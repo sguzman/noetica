@@ -91,3 +91,9 @@ Batch 14 follow-up: all 84 cumulative source blobs matched; CI 49025759344 passe
 ## Batch 15 — reviewed media — 2026-12-12
 
 Both reviewed-media articles imported as text-only provisional works. Pinned trees identify four PNG blobs; inherited changelogs document removal of unverified illustrations. Preserve names, source hashes, sizes and dispositions without copying binaries. Canonical bodies contain no Markdown image references or asset paths. Builder now enforces source-only exclusion manifests and surfaces them in article metadata. No new image rights determination or claim audit. Counts: {"pending-review":72,"excluded-legacy-archived":10,"imported-provisional":30,"held-legacy-blocked":3}. Destination verification pending.
+
+Batch 15 follow-up: all 90 text hashes matched; four source-only assets absent as intended; CI 49026648335 passed.
+
+## Standard text screening 01 — 2026-12-12
+
+Screened four older packages using actual pinned bodies, metadata, and tree entries. Christian Socialism pair has 99.8491% normalized five-token shingle Jaccard similarity (6615 shared unique shingles; sets 6621 and 6619); provisional one-work disposition, no automatic duplicate retirement. Number theory and early socialism require structural/citation revision. Full tree audit detected 10 root-level images across 9 packages, outside prior asset counts. Recorded source-only hashes; no binaries copied. No changes to article catalog or publication eligibility. Next: implement explicit absent-history and separate editable-body support with tests, then normalize first canonical standard-text candidate.

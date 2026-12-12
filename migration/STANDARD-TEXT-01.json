@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "source_repository": "sguzman/ai-research-reports",
+  "source_commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+  "scope": "Structural and duplicate screening only; not claim or quote verification. No articles promoted or republished.",
+  "method": "Normalized Unicode NFKC lowercase letter/number tokens after stripping HTTP(S) URLs and escaped numbered citation labels; compare sets of contiguous five-token shingles. Not semantic equivalence or proof of identical text.",
+  "comparison": {
+    "a": "2christian-socialism",
+    "b": "christian-socialism-report-request",
+    "intersection": 6615,
+    "unique_a": 6621,
+    "unique_b": 6619,
+    "jaccard": 0.9984905660377359,
+    "containment_a": 0.9990937924784775,
+    "containment_b": 0.9993956791056051,
+    "provisional_disposition": "one canonical living article; both source identities preserved, final difference review pending"
+  },
+  "reviewed": [
+    {
+      "slug": "number-theory-from-euler",
+      "source_path": "data/md/number-theory-from-euler",
+      "source_files": [
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "57a6246d3f9bd3287e65ea519d367600ed3deb13",
+          "size_bytes": 4461
+        },
+        {
+          "name": "main.md",
+          "git_blob_sha": "1dfbe59927fc603f782d2a2ad2e3634dd138cdfb",
+          "size_bytes": 97202
+        }
+      ],
+      "stage": "revision-required",
+      "reason": "Single title H1; 220 escaped numbered citation markers; extensive conversion bibliography; 2025 frontier section and acknowledgments need inspection. Legacy metadata slug differs from folder; preserve source identity. No changelog.",
+      "next": "Normalize citations and structure in a separate editable version; verify mathematical historical claims and date-bound open problems; compare relevant long-form surveys.",
+      "legacy_history": "absent-at-pinned-source"
+    },
+    {
+      "slug": "1inventing-socialism",
+      "source_path": "data/md/1inventing-socialism",
+      "source_files": [
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "eac05322b0be527d88c367415f42213caab99a18",
+          "size_bytes": 3833
+        },
+        {
+          "name": "cover.jpg",
+          "git_blob_sha": "b78f531a5b43296810466f64f9dd47de36f4ad0a",
+          "size_bytes": 1767153
+        },
+        {
+          "name": "main.md",
+          "git_blob_sha": "b562febf6724cb411d06f73e631aca8052e24c20",
+          "size_bytes": 55271
+        }
+      ],
+      "stage": "revision-required",
+      "reason": "Five H1 headings, 126 escaped numbered citations, annotated quotations and conversion tables. No changelog; root cover has unresolved provenance. Distinct focus on early socialist terminology and utopian movements from reviewed Marx/Engels and Proudhon articles.",
+      "next": "Normalize heading hierarchy, check primary quotations, translations, dates and priority assertions; retain original cover only at pinned source.",
+      "legacy_history": "absent-at-pinned-source"
+    },
+    {
+      "slug": "2christian-socialism",
+      "source_path": "data/md/2christian-socialism",
+      "source_files": [
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "415ce44d6f60235340ca0eed403e1a4cdfae6b60",
+          "size_bytes": 4669
+        },
+        {
+          "name": "cover.png",
+          "git_blob_sha": "7a447afa58e2a2fafa08971d3890291eb74b0c1b",
+          "size_bytes": 1886403
+        },
+        {
+          "name": "main.md",
+          "git_blob_sha": "27aa2cdc3985818788304db779d29a546cdb2382",
+          "size_bytes": 79599
+        }
+      ],
+      "stage": "duplicate-resolution-required",
+      "reason": "Published legacy metadata; near-identical normalized text to christian-socialism-report-request. Root cover unresolved, 212 escaped numbered citations, conversion-damaged tables; no changelog.",
+      "next": "Use as preferred canonical source identity provisionally; compare textual differences and table fidelity against alternate; build one reviewed editable article, not two.",
+      "legacy_history": "absent-at-pinned-source"
+    },
+    {
+      "slug": "christian-socialism-report-request",
+      "source_path": "data/md/christian-socialism-report-request",
+      "source_files": [
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "20e96a6a37e245a26d983c9086b635c99ddd4517",
+          "size_bytes": 4142
+        },
+        {
+          "name": "main.md",
+          "git_blob_sha": "088944218d9eb00445c5c2abbdb934e8a2e41e3e",
+          "size_bytes": 77939
+        }
+      ],
+      "stage": "duplicate-resolution-required",
+      "reason": "Near-identical alternate conversion of 2christian-socialism, with Markdown tables and typographic differences. Legacy complete status, no changelog. Do not publish separately.",
+      "next": "Retain alternate provenance and use table formatting only after verifying semantic differences; final canonical disposition pending.",
+      "legacy_history": "absent-at-pinned-source"
+    }
+  ],
+  "root_media_audit": {
+    "packages": 9,
+    "files": 10,
+    "policy": "Root-level image files omitted by census asset count; preserve pinned inventory, do not import or publish without rights review.",
+    "items": [
+      {
+        "slug": "1inventing-socialism",
+        "files": [
+          {
+            "name": "cover.jpg",
+            "git_blob_sha": "b78f531a5b43296810466f64f9dd47de36f4ad0a",
+            "size_bytes": 1767153,
+            "disposition": "source-only-pending-rights-review"
+          }
+        ]
+      },
+      {
+        "slug": "2christian-socialism",
+        "files": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "7a447afa58e2a2fafa08971d3890291eb74b0c1b",
+            "size_bytes": 1886403,
+            "disposition": "source-only-pending-rights-review"
+          }
+        ]
+      },
+      {
+        "slug": "3mutualism",
+        "files": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "d6ae1a22a39fdc8bd4c30eb10af1b28b29cdc296",
+            "size_bytes": 1744878,
+            "disposition": "source-only-pending-rights-review"
+          },
+          {
+            "name": "mutualism-cover.png",
+            "git_blob_sha": "981d936db6b55ac3494b286dbb9cf25a5dff08e5",
+            "size_bytes": 178443,
+            "disposition": "source-only-pending-rights-review"
+          }
+        ]
+      },
+      {
+        "slug": "4chartist",
+        "files": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "2d64c77b148259146575a2321dce563ee1b7e0cc",
+            "size_bytes": 1945502,
+            "disposition": "source-only-pending-rights-review"
+          }
+        ]
+      },
+      {
+        "slug": "css-history",
+        "files": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "11c3d2e66da10cb493b6e7b8e6bde68cfbf1ec07",
+            "size_bytes": 1890739,
+            "disposition": "source-only-pending-rights-review"
+          }
+        ]
+      },
+      {
+        "slug": "mauler",
+        "files": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "d196a9e21e16f65de163ac8618040f2855594e82",
+            "size_bytes": 156770,
+            "disposition": "source-only-pending-rights-review"
+          }
+        ]
+      },
+      {
+        "slug": "obj-vs-sub",
+        "files": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "3bdd9117f759b22f92d7b8cb63be10722fe636d7",
+            "size_bytes": 170787,
+            "disposition": "source-only-pending-rights-review"
+          }
+        ]
+      },
+      {
+        "slug": "taylor",
+        "files": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "1f467a08a67b2a376473a5d0c1400643e4fed2fa",
+            "size_bytes": 1721671,
+            "disposition": "source-only-pending-rights-review"
+          }
+        ]
+      },
+      {
+        "slug": "topology",
+        "files": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "5ec91f01de444db28799e75a0711603135e5d836",
+            "size_bytes": 1772954,
+            "disposition": "source-only-pending-rights-review"
+          }
+        ]
+      }
+    ]
+  }
+}

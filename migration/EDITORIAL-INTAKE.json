@@ -141,5 +141,6 @@
     "critical-review-of-major-official-financial-crisis-inquiry-reports",
     "heaviside"
   ],
-  "gate": "Read pinned body and metadata/changelog, evaluate flags and scope, preserve inherited status, record claim-level limitations, verify immutable files and CI; no automatic publication of unresolved packages."
+  "gate": "Read pinned body and metadata/changelog, evaluate flags and scope, preserve inherited status, record claim-level limitations, verify immutable files and CI; no automatic publication of unresolved packages.",
+  "standard_text_screening": "migration/STANDARD-TEXT-01.json"
 }
