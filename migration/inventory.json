@@ -3227,7 +3227,7 @@
       "slug": "number-theory-from-euler",
       "path": "data/md/number-theory-from-euler",
       "source_tree_sha": "fe6cfda70e61487c179d0a2b9971a8bf75d81d0e",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Number Theory from Euler to Today",
         "lifecycle": "published",
@@ -3252,7 +3252,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -3275,8 +3275,19 @@
           }
         ],
         "checked_on": "2026-12-12",
-        "legacy_history": "absent-at-pinned-source"
-      }
+        "legacy_history": "absent-at-pinned-source",
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Presentation normalization and targeted reference/date corrections",
+          "markers": 220,
+          "verified_sources": [
+            "https://old.maa.org/press/periodicals/convergence/david-hilberts-radio-address-hilbert-and-mathematical-inquiry",
+            "https://annals.math.princeton.edu/2008/167-2/p03"
+          ],
+          "limitations": "Audit theorem hypotheses, chronology and references section by section; compare related mathematical surveys; normalize converted mathematical notation after math rendering support; independently update research frontier only in a later dated revision."
+        }
+      },
+      "noetica_id": "ART-0031"
     },
     {
       "slug": "obj-vs-sub",
@@ -4387,9 +4398,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "pending-review": 72,
+      "pending-review": 71,
       "excluded-legacy-archived": 10,
-      "imported-provisional": 30,
+      "imported-provisional": 31,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation.",

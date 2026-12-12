@@ -103,3 +103,9 @@ Standard screening CI passed (49027018437).
 ## Editable revision infrastructure — 2026-12-12
 
 Implemented explicit source-history absence, separate current body/changelog, strict legacy text manifest checks, root cover exclusions and rendering labels. Ten synthetic regression tests wired into Nix build. Existing catalog unchanged; no new article claims or publication promotions. CI pending.
+
+Editable revision infrastructure CI 49027239988 passed.
+
+## Batch 16 — first independently edited legacy work — 2026-12-12
+
+Number theory historical survey imported with explicit absent legacy history and editable current body/changelog. Targeted normalization and two externally checked bibliographic/date corrections, inherited frontier dated 2025, no comprehensive claim audit. Counts: {"pending-review":71,"excluded-legacy-archived":10,"imported-provisional":31,"held-legacy-blocked":3}. Source hash and CI verification pending.

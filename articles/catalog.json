@@ -1022,6 +1022,37 @@
       "body": "legacy/main.md",
       "review": "Interpretive federalism hypothesis, explicitly distinguishes analogy from constitutional classification, recognizes rights constraints and disclaims comprehensive current legal advice. Previous review removed two illustrations because provenance remained unresolved. Inherited distinct disposition retained. Bounded intake screening only; no independent comprehensive source or claim audit.",
       "next_action": "Verify constitutional and historical claims and source destinations; distinguish historical cases from current law and test the centralization hypothesis without assuming causation."
+    },
+    {
+      "id": "ART-0031",
+      "slug": "number-theory-from-euler",
+      "title": "Number Theory from Euler to the Twenty-First Century",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "partially-screened-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/number-theory-from-euler",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "1dfbe59927fc603f782d2a2ad2e3634dd138cdfb"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "57a6246d3f9bd3287e65ea519d367600ed3deb13"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed. No cover copied.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Independent editorial revision with limited bibliographic/date corrections; inherited 2025 frontier snapshot remains dated. Original source preserved. Comprehensive historical and mathematical claim audit and source verification remain pending.",
+      "next_action": "Audit theorem hypotheses, chronology and references section by section; compare related mathematical surveys; normalize converted mathematical notation after math rendering support; independently update research frontier only in a later dated revision."
     }
   ]
 }

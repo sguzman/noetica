@@ -1,0 +1,181 @@
+---
+abstract: A historical and thematic survey of number theory from Euler’s late-18th-century breakthroughs
+  through modern developments, emphasizing the field’s expansion across analytic, algebraic, geometric,
+  probabilistic, and computational methods, with a focus on Europe and the United States and on major
+  landmark results and milestones.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Mathematics
+- Number theory
+- History of mathematics
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: rr-number-theory-euler-to-today
+date: '2026-02-12'
+description: A research-report style history of number theory from Euler to the present, tracing the interplay
+  of algebra, analysis, geometry, probability, and computation, and highlighting key results from quadratic
+  reciprocity and Dirichlet’s theorem through modern cryptography-adjacent and “structure vs randomness”
+  perspectives.
+draft: false
+edition: '1.0'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: true
+epub_cover_image: cover.png
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: gva:rr:number-theory-from-euler-to-today:2026-02-12
+isCJKLanguage: false
+keywords:
+- number theory
+- history of number theory
+- Euler
+- Gauss
+- Dirichlet
+- Riemann zeta function
+- prime number theorem
+- L-functions
+- quadratic reciprocity
+- algebraic number theory
+- class field theory
+- elliptic curves
+- Langlands program
+- probabilistic number theory
+- computational number theory
+- cryptography
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  caption: Number theory
+  class: QA241
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Mathematics
+license: CC0-1.0
+linkTitle: Number Theory from Euler to Today
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References and Further Reading
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: mathematics
+  domain: mathematics
+  emphasis:
+  - analytic, algebraic, geometric, probabilistic, and computational themes
+  - major milestones and landmark results
+  focus: ''
+  id: gva:rr:number-theory-from-euler-to-today:2026-02-12
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Number Theory from Euler to Today
+  notes: ''
+  number: '042'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: Europe & the United States
+  scope_years: ''
+  series: research-reports
+  stance: ''
+  structure: ''
+  subdiscipline: mathematical history and theory
+  subject: ''
+  time_scope: ''
+  time_span: late 18th century to present
+  topic: Number Theory from Euler to Today
+  type: article
+  version: '1'
+  year: 2026
+report-no: '042'
+report-number: '042'
+report-year: '2026'
+report_no: 42
+report_number: 42
+report_year: 2026
+resources: []
+revision: '1'
+rights: CC0 1.0 Universal (CC0-1.0)
+series: research-reports
+series-number: 42
+series-title: Research Reports
+series_number: 42
+series_title: Research Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: number-theory-from-euler-to-today
+status: published
+subject:
+- Mathematics
+- Number theory
+- History of mathematics
+subjects:
+- Mathematics
+- Number theory
+- History of mathematics
+subtitle: 'Europe & the United States: A Research Report'
+summary: A research-report style history of number theory from Euler to the present, tracing the interplay
+  of algebra, analysis, geometry, probability, and computation, and highlighting key results from quadratic
+  reciprocity and Dirichlet’s theorem through modern cryptography-adjacent and “structure vs randomness”
+  perspectives.
+tags:
+- math-history
+- euler
+- gauss
+- dirichlet
+- riemann
+- primes
+- zeta-function
+- l-functions
+- reciprocity
+- class-field-theory
+- elliptic-curves
+- langlands
+- probability
+- algorithms
+- cryptography
+title: Number Theory from Euler to Today
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: article
+url: ''
+weight: 0
+...
