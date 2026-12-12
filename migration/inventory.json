@@ -1469,7 +1469,7 @@
       "slug": "global-population-dynamics-peaks-in-population-level-and-growth-rates",
       "path": "data/md/global-population-dynamics-peaks-in-population-level-and-growth-rates",
       "source_tree_sha": "aeb390d077710cb0b5ee59b6773b3fc71858b5dc",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'Global Population Dynamics: Peaks in Population Level and Growth Rates'",
         "lifecycle": "published",
@@ -1492,15 +1492,21 @@
       },
       "intake": {
         "cohort": "reviewed-text",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance"
-        ]
-      }
+        ],
+        "disposition": {
+          "flag": "time_sensitive_policy_or_market",
+          "disposition": "Dated demographic synthesis explicitly bounded to August 2026 and WPP 2024; observed growth, population stock and conditional projections distinguished. Current revision status and future release date not independently checked in this intake. Preserve as dated working draft, not a live demographic forecast.",
+          "next": "Verify UN revision calendar and projection tables directly, refresh dated assertions when warranted, and audit headline figures and uncertainty."
+        }
+      },
+      "noetica_id": "ART-0026"
     },
     {
       "slug": "grrm-deconstructed",
@@ -2311,7 +2317,7 @@
       "slug": "liberal-gothic-an-analytical-report",
       "path": "data/md/liberal-gothic-an-analytical-report",
       "source_tree_sha": "75f2da5e0f5769d04a99edfd41dfe59299a80d7f",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'Liberal Gothic: A Diagnostic Taxonomy'",
         "lifecycle": "published",
@@ -2334,15 +2340,21 @@
       },
       "intake": {
         "cohort": "reviewed-text",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance"
-        ]
-      }
+        ],
+        "disposition": {
+          "flag": "time_sensitive_policy_or_market",
+          "disposition": "Conceptual literary and media taxonomy, not current market or policy guidance. Proposed criteria and selected illustrative cases, not validated classification or inference of individual political affiliation. Inherited fork disposition retained; no new full-text duplicate comparison.",
+          "next": "Test criteria against a broader independently coded corpus; verify critical citations and compare related culture-gothic essay."
+        }
+      },
+      "noetica_id": "ART-0027"
     },
     {
       "slug": "liberal-gothic-quick-facts",
@@ -3363,7 +3375,7 @@
       "slug": "report-elite-discourse-and-structural-critique",
       "path": "data/md/report-elite-discourse-and-structural-critique",
       "source_tree_sha": "1f10f301570f55c2d872c5f1588324a468b3b35c",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Elite Discourse and Structural Critique",
         "lifecycle": "published",
@@ -3386,15 +3398,21 @@
       },
       "intake": {
         "cohort": "reviewed-text",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "disposition": {
+          "flag": "absolute_path_in_body",
+          "disposition": "Inherited changelog identifies legitimate HTTPS /home/ paths as mechanical false positive. Verify path matches in canonical body; proposed comparative design explicitly disclaims completed corpus and empirical results. No new claim of directional asymmetry or statistical evidence. Canonical body path scan found 1 matching lines, all matches within HTTP(S) URLs.",
+          "next": "Verify candidate references, define sampling and annotation protocol, and compare against companion selective-attribution study; do not report results without collected data."
+        }
+      },
+      "noetica_id": "ART-0028"
     },
     {
       "slug": "republican-administrations-as-the-enforcers-of-u-s-imperial-policy",
@@ -4177,9 +4195,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "pending-review": 77,
+      "pending-review": 74,
       "excluded-legacy-archived": 10,
-      "imported-provisional": 25,
+      "imported-provisional": 28,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation.",

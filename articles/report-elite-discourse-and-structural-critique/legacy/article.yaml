@@ -1,0 +1,159 @@
+---
+abstract: A proposed research framework for testing whether structural critique in selected U.S. institutional discourse is directed asymmetrically toward external rather than internal targets. No completed empirical corpus or measured results are claimed.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Politics
+- History
+- Political Theory
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-02-27'
+description: A hypothesis and proposed research design for studying the direction of institutional structural critique.
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:elite-discourse-and-structural-critique
+isCJKLanguage: false
+keywords:
+- Elite Discourse and Structural Critique
+- Politics
+- History
+- Political Theory
+- Political science (General)
+lang: en
+language: English
+lastmod: '2026-12-06'
+layout: ''
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+license: CC0-1.0
+linkTitle: Elite Discourse and Structural Critique
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-02-27'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: Report_ Elite Discourse and Structural Critique.docx
+    tool: pandoc 3.6
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:elite-discourse-and-structural-critique
+  intent: ''
+  is_report: true
+  kind: critical analysis
+  level: ''
+  method: ''
+  methods: []
+  name: Elite Discourse and Structural Critique
+  notes: ''
+  number: '053'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Elite Discourse and Structural Critique
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '053'
+report-number: '053'
+report-year: '2026'
+report_no: 53
+report_number: 53
+report_year: 2026
+resources: []
+revision: '2.0.0'
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 53
+series-title: Marginalia Reports
+series_number: 53
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: report-elite-discourse-and-structural-critique
+status: published
+editorial_profile: academic
+voice: neutral
+relationships:
+  related:
+  - selective-freudian-explanations-in-political-and-media-discourse
+  - rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti
+  - conserving-radicalism
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: report-elite-discourse-and-structural-critique
+    rationale: Tests the direction of structural explanations relative to the speaker; related reports study psychological attribution, symbolic versus material dissent, and movement incorporation rather than this coding question.
+subject:
+- Politics
+- History
+subjects:
+- Politics
+- History
+subtitle: ''
+summary: A testable hypothesis about institutional self-critique, with illustrative source material and a proposed comparative coding design.
+tags:
+- elite-discourse-and-structural-critique
+- politics
+- history
+- political-theory
+title: Elite Discourse and Structural Critique
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

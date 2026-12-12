@@ -1,0 +1,235 @@
+---
+title: 'Liberal Gothic: A Diagnostic Taxonomy'
+linkTitle: Liberal Gothic
+subtitle: Operational Criteria, Boundary Cases, and Cross-Media Tests
+slug: liberal-gothic-an-analytical-report
+aliases: []
+date: '2026-04-13'
+lastmod: '2026-08-29'
+publishDate: '2026-04-13'
+draft: false
+status: published
+type: report
+editorial_profile: academic
+voice: neutral
+revision: 1.0.1
+license: CC0-1.0
+rights: CC0-1.0
+publisher: Marginalia
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+creator:
+- Salvador Guzman
+categories:
+- Cultural Criticism
+- Media Studies
+- Gothic Studies
+tags:
+- liberal-gothic
+- contemporary-gothic
+- trauma-fiction
+- wounded-protagonist
+- narrative-games
+- media-taxonomy
+keywords:
+- Liberal Gothic
+- contemporary Gothic
+- trauma fiction
+- trauma plot
+- wounded protagonist
+- Gothic recurrence
+- limited mastery
+- OXENFREE II Lost Signals
+- What Remains of Edith Finch
+- Gone Home
+- Firewatch
+subject:
+- Contemporary Gothic
+- Cultural criticism
+- Narrative theory
+subjects:
+- Proposed liberal-gothic mode
+- Gothic recurrence and trauma
+- Wounded interpretation
+- Cross-media narrative taxonomy
+summary: >-
+  A bounded diagnostic taxonomy of “liberal gothic” as a proposed mode in which Gothic recurrence, wounded
+  interpretation, and limited mastery converge, with explicit exclusion tests and cross-media boundary cases.
+description: >-
+  This report replaces a broad equation of introspective progressive media with “liberal gothic” by defining a narrower
+  formal mode: unresolved pasts return, wounded protagonists gain partial interpretive knowledge, and recognition exceeds
+  the power to repair compromised institutions or unsafe intimacy.
+abstract: >-
+  “Liberal gothic” is treated here as a proposed critical label rather than an established scholarly genre. The report
+  requires three core structures—Gothic recurrence, wounded interpretation, and limited mastery—and treats compromised
+  institutions, unsafe intimacy, and modern therapeutic/recognitional moral language as supporting criteria. Sadness,
+  trauma, progressive politics, middle-class protagonists, slow plots, and prestige-indie aesthetics are explicitly
+  insufficient on their own. OXENFREE II: Lost Signals and What Remains of Edith Finch are analyzed as strong members;
+  Gone Home and Firewatch as boundary cases; and A Little Life and BoJack Horseman as adjacent or negative controls.
+  The report also distinguishes a restrained form that preserves opacity and ambiguity from a degraded form in which
+  injury becomes an automatic credential for depth or moral authority. The broader market/incentive argument remains in
+  the separate published essay `culture-gothic`; the retired `liberal-gothic-quick-facts` package is not treated as a
+  competing canonical article.
+build:
+  list: always
+  publishResources: true
+  render: always
+relationships:
+  exact_duplicates: []
+  near_duplicates: []
+  derived_from: []
+  derivatives: []
+  merged_from: []
+  merged_into: ''
+  related:
+  - culture-gothic
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: fork
+    disposition: keep-separate
+    canonical_slug: liberal-gothic-an-analytical-report
+    rationale: >-
+      `culture-gothic` and this package share the proposed term but now perform deliberately separate functions.
+      `culture-gothic` is a published stylized polemic about trauma markets, institutional incentives, diagnostic versus
+      necrotic versus restorative culture, and the limits of causal indictment. This report is a neutral formal taxonomy
+      with operational membership criteria, exclusions, and cross-media case tests. `liberal-gothic-quick-facts` was
+      independently retired on 2026-08-28 as an archived provenance artifact and is not a competing canonical package.
+report:
+  number: '088'
+  year: 2026
+  type: report
+  version: 1.0.1
+  kind: conceptual taxonomy and cross-media analysis
+  collection: cultural-theory
+  discipline: media and cultural studies
+  subdiscipline: Gothic studies, narrative theory, and criticism
+  domain: culture and media
+  topic: Liberal Gothic
+  subject: a proposed contemporary Gothic mode organized around wounded interpretation and limited mastery
+  audience: general reader, critic, media scholar, and narrative designer
+  intent: >-
+    turn the inherited “liberal gothic” intuition into a bounded and falsifiable formal category rather than a synonym
+    for sad, introspective, progressive-coded, or trauma-centered prestige media.
+  method: >-
+    Conceptual taxonomy grounded in contemporary Gothic and trauma-fiction scholarship, followed by cross-media
+    inclusion, boundary, adjacency, and negative-control tests using primary works and reputable critical commentary.
+  methods:
+  - conceptual analysis
+  - genre and mode comparison
+  - inclusion and exclusion testing
+  - boundary-case analysis
+  - source-to-claim audit
+  - relationship review
+  emphasis:
+  - Gothic recurrence
+  - wounded interpretation
+  - limited mastery
+  - compromised institutions
+  - unsafe intimacy
+  - liberal-therapeutic moral vocabulary
+  - restrained versus degraded form
+  - negative controls
+  focus: >-
+    when haunting, psychological injury, compromised trust, and incomplete agency form one narrative structure rather
+    than merely co-occurring as melancholy subject matter
+  scope:
+  - contemporary Gothic and trauma-fiction context
+  - operational diagnostic criteria
+  - exclusion tests
+  - 'OXENFREE II: Lost Signals'
+  - What Remains of Edith Finch
+  - Gone Home
+  - Firewatch
+  - A Little Life
+  - BoJack Horseman
+  period: contemporary media with historical Gothic context
+  period_covered: late twentieth- and twenty-first-century narrative culture with historical comparison
+  population_focus: selected cross-media narrative works used as diagnostic cases rather than a statistical corpus
+  primary_texts:
+  - 'OXENFREE II: Lost Signals'
+  - What Remains of Edith Finch
+  - Gone Home
+  - Firewatch
+  - A Little Life
+  - BoJack Horseman
+  region: primarily Anglophone media
+  region_focus: Anglophone literature, television, film, and narrative games
+  scope_years: contemporary works through 2026 review context
+  stance: neutral analytical
+  structure: >-
+    thesis, conceptual boundaries, required/supporting criteria, insufficiency tests, strong cases, boundary cases,
+    negative controls, case matrix, restrained/degraded forms, neighboring modes, modifier audit, practical test,
+    conclusion, and named sources
+  time_scope: contemporary cultural analysis
+  time_span: contemporary media with Gothic and trauma-fiction antecedents
+  organization: Marginalia
+  series: Marginalia Reports
+  is_report: true
+  id: urn:marginalia:liberal-gothic-an-analytical-report
+  conversion:
+    date: '2026-04-20'
+    source_docx: Liberal Gothic_ An Analytical Report.docx
+    tool: pandoc 3.6
+  notes: >-
+    The 2026-08-29 final audit replaced the inherited twelve-work catalog and broad “educated progressive protagonists
+    foreground trauma” definition with a diagnostic taxonomy. Political/demographic vibe-coding is rejected as evidence;
+    sadness, therapy language, mental illness, slow plotting, and prestige-indie aesthetics are explicitly insufficient.
+    The rewrite requires Gothic recurrence, wounded interpretation, and limited mastery; uses compromised institutions,
+    unsafe intimacy, and modern recognitional/therapeutic moral language only as supporting evidence; introduces strong,
+    boundary, adjacent, and negative-control cases; and separates restrained ambiguity from a degraded prestige-trauma
+    variant. The report is now functionally distinct from the published polemical essay `culture-gothic`. The archived
+    `liberal-gothic-quick-facts` package remains provenance-only. Both inherited Edith Finch conversion screenshots were
+    deleted because no provenance or license was recorded and neither was necessary to the argument. Raw escaped numbered
+    citations, duplicate source export, vague bibliography prompts, prompt/user residue, and absolute workstation image
+    paths were removed.
+report-no: '088'
+report-number: '088'
+report-year: '2026'
+report_no: 88
+report_number: 88
+report_year: 2026
+series: Marginalia Reports
+series-number: 88
+series-title: Marginalia Reports
+series_number: 88
+series_title: Marginalia Reports
+identifier: urn:marginalia:liberal-gothic-an-analytical-report
+dataset_id: cultural-theory
+language: English
+lang: en
+toc: true
+toc-depth: 3
+toc-title: Contents
+number-sections: true
+reference-section-title: Sources and further reading
+format: markdown
+resources: []
+cover-image: ''
+cover_image: ''
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+headless: false
+highlight-style: tango
+isCJKLanguage: false
+layout: ''
+markup: ''
+outputs: []
+plate_id: ''
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+translationKey: ''
+url: ''
+weight: 0
+...

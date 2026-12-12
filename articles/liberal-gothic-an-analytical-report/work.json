@@ -1,0 +1,33 @@
+{
+  "id": "ART-0027",
+  "slug": "liberal-gothic-an-analytical-report",
+  "title": "Liberal Gothic: A Diagnostic Taxonomy",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/liberal-gothic-an-analytical-report",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "ddb0fb4ac0c1c301e047cbf600dcde1c04f78922"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "15f54f5db7de5a20913a4f017288ed7f4b06f4c9"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "72ff0ef5567cc12377ee575704f2d393c90c0683"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed. Bounded intake screening: Conceptual literary and media taxonomy, not current market or policy guidance. Proposed criteria and selected illustrative cases, not validated classification or inference of individual political affiliation. Inherited fork disposition retained; no new full-text duplicate comparison. No independent comprehensive source or claim audit.",
+  "next_action": "Test criteria against a broader independently coded corpus; verify critical citations and compare related culture-gothic essay."
+}

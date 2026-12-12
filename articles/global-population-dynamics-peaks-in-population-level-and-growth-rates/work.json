@@ -1,0 +1,33 @@
+{
+  "id": "ART-0026",
+  "slug": "global-population-dynamics-peaks-in-population-level-and-growth-rates",
+  "title": "Global Population Dynamics: Peaks in Population Level and Growth Rates",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/global-population-dynamics-peaks-in-population-level-and-growth-rates",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "1f75eff25c025a05f70a50254bcc417007c9ae6a"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "2f8e4e7ece1287c63333b9b51de78bc5ff318f14"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "4537a83038b22d84cfd3385d13f7926430601c7a"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed. Bounded intake screening: Dated demographic synthesis explicitly bounded to August 2026 and WPP 2024; observed growth, population stock and conditional projections distinguished. Current revision status and future release date not independently checked in this intake. Preserve as dated working draft, not a live demographic forecast. No independent comprehensive source or claim audit.",
+  "next_action": "Verify UN revision calendar and projection tables directly, refresh dated assertions when warranted, and audit headline figures and uncertainty."
+}

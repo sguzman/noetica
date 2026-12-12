@@ -1,0 +1,33 @@
+{
+  "id": "ART-0028",
+  "slug": "report-elite-discourse-and-structural-critique",
+  "title": "Elite Discourse and Structural Critique",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/report-elite-discourse-and-structural-critique",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "372df96ba1afb1a4a76eb64b1e5693a0ef443e04"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "1d07bfab9713754604aea5531525706944d0ca10"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "be5e0d35240aac64625bd4ef8caf4ea1f2ecd47f"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed. Bounded intake screening: Inherited changelog identifies legitimate HTTPS /home/ paths as mechanical false positive. Verify path matches in canonical body; proposed comparative design explicitly disclaims completed corpus and empirical results. No new claim of directional asymmetry or statistical evidence. Canonical body path scan found 1 matching lines, all matches within HTTP(S) URLs. No independent comprehensive source or claim audit.",
+  "next_action": "Verify candidate references, define sampling and annotation protocol, and compare against companion selective-attribution study; do not report results without collected data."
+}

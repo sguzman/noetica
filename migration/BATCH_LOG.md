@@ -79,3 +79,9 @@ Reopened pinned census and restored list-valued risk and mechanical flags omitte
 ## Batch 13 — reviewed-text risk screening — 2026-12-12
 
 Routing CI 49024848807 passed. Two historical reports screened against pinned article text, metadata and inherited changelogs. Finance flag scoped to historical inquiry analysis; engineering flag scoped to theoretical and historical exposition. No current actionable guidance introduced. Maxwell/Heaviside section headings compared; inherited independent disposition retained, not full new duplicate audit. Original flags retained with bounded dispositions. Source references not reopened externally; no comprehensive claim audit or new fact verification. Formula rendering is a known follow-up. Counts: {"pending-review":77,"excluded-legacy-archived":10,"imported-provisional":25,"held-legacy-blocked":3}. Source hash/CI verification pending.
+
+Batch 13 follow-up: 75 cumulative source blobs matched; CI 49025175551 passed.
+
+## Batch 14 — 2026-12-12
+
+Imported final three reviewed-text candidates after bounded screening of dated demographic projections, literary taxonomy scope, and URL path false positive. Original flags and dispositions retained. No new external verification or full duplicate comparison. All five reviewed-text cohort items provisionally imported. Counts: {"pending-review":74,"excluded-legacy-archived":10,"imported-provisional":28,"held-legacy-blocked":3}. Source hash and CI verification pending.

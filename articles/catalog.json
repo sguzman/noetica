@@ -825,6 +825,105 @@
       "body": "legacy/main.md",
       "review": "Inherited published and duplicate-reviewed. Bounded intake risk screening: Historical mathematical-engineering exposition, not installation or electrical safety guidance. Distributed RLCG model and distortionless condition are presented as theoretical relationships; no operational wiring procedure. Related Maxwell article has distinct broader historical scope (headings compared; inherited duplicate review retained). Formula typesetting remains unverified and renderer needs math support. No independent source or comprehensive claim audit.",
       "next_action": "Validate equations, conditions and historical attribution against primary texts; establish mathematical typesetting and compare overlapping Maxwell sections before mature publication."
+    },
+    {
+      "id": "ART-0026",
+      "slug": "global-population-dynamics-peaks-in-population-level-and-growth-rates",
+      "title": "Global Population Dynamics: Peaks in Population Level and Growth Rates",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "unassessed-by-noetica",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/global-population-dynamics-peaks-in-population-level-and-growth-rates",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "1f75eff25c025a05f70a50254bcc417007c9ae6a"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "2f8e4e7ece1287c63333b9b51de78bc5ff318f14"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "git_blob_sha": "4537a83038b22d84cfd3385d13f7926430601c7a"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+      "imported": "2026-12-12",
+      "revision": "0.1.0",
+      "body": "legacy/main.md",
+      "review": "Inherited published and duplicate-reviewed. Bounded intake screening: Dated demographic synthesis explicitly bounded to August 2026 and WPP 2024; observed growth, population stock and conditional projections distinguished. Current revision status and future release date not independently checked in this intake. Preserve as dated working draft, not a live demographic forecast. No independent comprehensive source or claim audit.",
+      "next_action": "Verify UN revision calendar and projection tables directly, refresh dated assertions when warranted, and audit headline figures and uncertainty."
+    },
+    {
+      "id": "ART-0027",
+      "slug": "liberal-gothic-an-analytical-report",
+      "title": "Liberal Gothic: A Diagnostic Taxonomy",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "unassessed-by-noetica",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/liberal-gothic-an-analytical-report",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "ddb0fb4ac0c1c301e047cbf600dcde1c04f78922"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "15f54f5db7de5a20913a4f017288ed7f4b06f4c9"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "git_blob_sha": "72ff0ef5567cc12377ee575704f2d393c90c0683"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+      "imported": "2026-12-12",
+      "revision": "0.1.0",
+      "body": "legacy/main.md",
+      "review": "Inherited published and duplicate-reviewed. Bounded intake screening: Conceptual literary and media taxonomy, not current market or policy guidance. Proposed criteria and selected illustrative cases, not validated classification or inference of individual political affiliation. Inherited fork disposition retained; no new full-text duplicate comparison. No independent comprehensive source or claim audit.",
+      "next_action": "Test criteria against a broader independently coded corpus; verify critical citations and compare related culture-gothic essay."
+    },
+    {
+      "id": "ART-0028",
+      "slug": "report-elite-discourse-and-structural-critique",
+      "title": "Elite Discourse and Structural Critique",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "unassessed-by-noetica",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/report-elite-discourse-and-structural-critique",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "372df96ba1afb1a4a76eb64b1e5693a0ef443e04"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "1d07bfab9713754604aea5531525706944d0ca10"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "git_blob_sha": "be5e0d35240aac64625bd4ef8caf4ea1f2ecd47f"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+      "imported": "2026-12-12",
+      "revision": "0.1.0",
+      "body": "legacy/main.md",
+      "review": "Inherited published and duplicate-reviewed. Bounded intake screening: Inherited changelog identifies legitimate HTTPS /home/ paths as mechanical false positive. Verify path matches in canonical body; proposed comparative design explicitly disclaims completed corpus and empirical results. No new claim of directional asymmetry or statistical evidence. Canonical body path scan found 1 matching lines, all matches within HTTP(S) URLs. No independent comprehensive source or claim audit.",
+      "next_action": "Verify candidate references, define sampling and annotation protocol, and compare against companion selective-attribution study; do not report results without collected data."
     }
   ]
 }
