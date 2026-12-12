@@ -367,6 +367,222 @@
         "Provisional descriptive label, not established psychiatric construct; separate co-occurrence from compensation, subjective preference from long-term outcomes, and explanation from recommendation. Consider evidence of preserved valued engagement with reduced symptoms."
       ],
       "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0015",
+      "priority": 15,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Commutativity and fungibility: distinguishing algebraic symmetry from interchangeability",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 22,
+        "original_title": "Commutativity as Fungibility"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Specify equivalence relations and operations; test examples and counterexamples."
+    },
+    {
+      "id": "RQ-0016",
+      "priority": 16,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Self-describing objects and embedded pedagogy",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 28,
+        "original_title": "Objects that contain their own pedagogy"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Define self-description, discoverability and instructional affordances; compare formal and software examples."
+    },
+    {
+      "id": "RQ-0017",
+      "priority": 17,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Can open-problem counts measure the adequacy of mathematical formalisms?",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 35,
+        "original_title": "Using number of open math problems as the strength of current formalisms"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Specify denominators, difficulty and historical selection biases; test whether the proposed proxy is meaningful."
+    },
+    {
+      "id": "RQ-0018",
+      "priority": 18,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Symbolic notation, cognitive load, and mathematics anxiety",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 38,
+        "original_title": "Symbol fatigue and math anxiety"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Review cognitive-load and mathematics-education literature; separate notation complexity from clinical anxiety."
+    },
+    {
+      "id": "RQ-0019",
+      "priority": 19,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Measuring the relationship between speculative trading volume and asset prices",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 59,
+        "original_title": "How to measure the impact of speculative volumes on security prices"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Distinguish causal identification from predictive association; define measurable proxies and confounders."
+    },
+    {
+      "id": "RQ-0020",
+      "priority": 20,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Financial transparency and resilience to rumor-driven shocks",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 60,
+        "original_title": "Rumor-proof finances through comprehensive transparency"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Study whether disclosure improves information quality; examine limits, costs and counterexamples."
+    },
+    {
+      "id": "RQ-0021",
+      "priority": 21,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Virtual economies as laboratories for institutional and market design",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 103,
+        "original_title": "Video game economies"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Define scope and compare documented virtual economies with explicit limits on external validity."
+    },
+    {
+      "id": "RQ-0022",
+      "priority": 22,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "A pragmatic theory of linguistic register",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 175,
+        "original_title": "Linguistic Pragmatic Register Theory"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Compare existing register theory and pragmatics before claiming novelty; operationalize context and communicative goals."
+    },
+    {
+      "id": "RQ-0023",
+      "priority": 23,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Set-like interpretations of proper names",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 184,
+        "original_title": "Proper nouns with set-like semantics"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Compare formal semantics of names, reference and context; test counterexamples."
+    },
+    {
+      "id": "RQ-0024",
+      "priority": 24,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Scope discipline as a practice of intellectual inquiry",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 190,
+        "original_title": "Intellectual scoping as a sign of intellectual maturity"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Define scope discipline and distinguish epistemic virtues from unsupported judgments about persons."
+    },
+    {
+      "id": "RQ-0025",
+      "priority": 25,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Proof assistants as granular logical computation",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 178,
+        "original_title": "Proof Assistants as granular logical computation"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Cross-reference RQ-0005; distinguish proof checking, elaboration, reduction and trusted computation."
+    },
+    {
+      "id": "RQ-0026",
+      "priority": 26,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Incremental institutional improvement and the problem of composability",
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 192,
+        "original_title": "Incremental Utopia"
+      },
+      "epistemic_status": "unassessed; recovered idea, not an established claim",
+      "next_action": "Treat as a normative and formal proposal; examine trade-offs, noncommuting reforms and failure modes."
     }
   ]
 }
