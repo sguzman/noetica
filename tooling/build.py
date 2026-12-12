@@ -37,7 +37,7 @@ def records(root):
     catalog = load(root / "articles/catalog.json")
     queue = load(root / "research/queue.json")
     require(catalog["schema_version"] == queue["schema_version"] == 1, "Unsupported schema")
-    ids, slugs = set(), set()
+    ids, slugs, native_queue = set(), set(), {}
     for work in catalog["works"]:
         for key in ("id", "slug", "title", "stage", "epistemic_status", "revision",
                     "body", "review", "next_action", "rights", "source"):
@@ -60,6 +60,23 @@ def records(root):
         else:
             require("revision_history" not in work, "Legacy body cannot declare editable history")
         source = work["source"]
+        if source.get("kind") == "native":
+            require(set(source) == {"kind", "queue_id"}, "Unexpected native provenance fields")
+            qid = source["queue_id"]
+            require(re.fullmatch(r"RQ-\d{4,}", qid) and qid not in native_queue, "Invalid or duplicate native research ID")
+            require(work["body"] == "current/main.md", "Native work requires current body")
+            require(work.get("type") == "living-article", "Unsupported native work type")
+            require(work.get("stage") not in {"proposal", "outline"}, "Native article not ready for publication")
+            require(re.fullmatch(r"\d{4}-\d{2}-\d{2}", work.get("created", "")), "Missing native creation date")
+            require("imported" not in work and not (pkg / "legacy").exists() and not (pkg / "alternates").exists(),
+                    "Native work cannot claim inherited source material")
+            require(work.get("evidence") == "current/EVIDENCE.md", "Missing native evidence ledger")
+            evidence = inside(pkg, work["evidence"])
+            require(evidence.is_file() and bool(evidence.read_text(encoding="utf-8").strip()), "Empty native evidence ledger")
+            require(bool(inside(pkg, work["body"]).read_text(encoding="utf-8").strip()), "Empty native body")
+            native_queue[qid] = work["id"]
+            continue
+        require("kind" not in source, "Unknown source kind")
         require(source["repository"] == "sguzman/ai-research-reports", "Unapproved source")
         require(re.fullmatch(r"[0-9a-f]{40}", source["commit"]), "Unpinned source")
         require(source["path"] == f"data/md/{slug}", "Unexpected source path")
@@ -116,6 +133,12 @@ def records(root):
         require(item["status"] in {"candidate","queued","investigating","drafting","review","paused","complete","rejected"}, "Invalid queue state")
         for key in ("title","next_action","epistemic_status"):
             require(bool(item.get(key)), f"Missing queue field {key}")
+        if item["id"] in native_queue:
+            require(item["status"] in {"drafting", "review", "complete"}, "Native research not active")
+            require(item.get("work_id") == native_queue[item["id"]], "Native queue/work mismatch")
+        elif "work_id" in item:
+            require(item["work_id"] not in native_queue.values(), "Incorrect native queue link")
+    require(set(native_queue) <= qids, "Missing native research queue entry")
     return catalog["works"], sorted(queue["items"], key=lambda x: (x["priority"], x["id"]))
 
 def layout(title, body, prefix="", description="A living intellectual portfolio"):
@@ -151,6 +174,21 @@ def render_article(root, out, w):
     raw = re.sub(r"^# " + re.escape(w["title"]) + r"\s*\n", "", raw, count=1)
     body = MD.render(raw)
     src = w["source"]
+    if src.get("kind") == "native":
+        revisions = MD.render(inside(pkg, w["revision_history"]).read_text(encoding="utf-8"))
+        evidence = MD.render(inside(pkg, w["evidence"]).read_text(encoding="utf-8"))
+        history_url = f"{REPO}/commits/main/articles/{w['slug']}"
+        content = f'''<div class="eyebrow"><a href="../../library/index.html">Library</a> / {esc(w['id'])}</div>
+<article><h1>{esc(w['title'])}</h1><div class="status-panel"><strong>{esc(w['stage'].replace('-', ' ').title())} · v{esc(w['revision'])}</strong>
+<p>Epistemic status: {esc(w['epistemic_status'].replace('-', ' '))}. Created {esc(w['created'])}.</p>
+<p>Original Noetica research · <a href="../../research/index.html">{esc(src['queue_id'])}</a></p>
+<p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>
+<p><a href="{esc(history_url)}">Noetica revision history</a></p></div>
+<div class="prose">{body}</div><section class="review"><h2>Research and review agenda</h2><p>{esc(w['next_action'])}</p>
+<details><summary>Evidence and limitations ledger</summary><div class="prose">{evidence}</div></details>
+<details open><summary>Noetica editorial revision history</summary><div class="prose">{revisions}</div></details></section></article>'''
+        write(out, f"articles/{w['slug']}/index.html", layout(w["title"], content, "../../"))
+        return
     source_url = f"https://github.com/{src['repository']}/tree/{src['commit']}/{src['path']}"
     history_url = f"{REPO}/commits/main/articles/{w['slug']}"
     alternate_links = "".join(
@@ -188,7 +226,7 @@ def build(root, out):
     for name in ("site.css", "search.js"):
         write(out, f"assets/{name}", (root / "site" / name).read_text(encoding="utf-8"))
     write(out, ".nojekyll", "")
-    first = next((q for q in queue if q["status"] == "queued"), None)
+    first = next((q for q in queue if q["status"] in {"investigating", "drafting", "review", "queued"}), None)
     front = f'''<div class="eyebrow">An open intellectual workshop</div><h1 class="hero">Ideas in<br>development.</h1>
 <p class="lead">A living portfolio of concepts, arguments, research and scholarship. Uncertainty, revisions and corrections are part of the published record.</p>
 <div class="metrics"><div><strong>{len(public)}</strong><span>Living works</span></div><div><strong>{len(queue)}</strong><span>Research proposals</span></div></div>

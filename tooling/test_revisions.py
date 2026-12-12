@@ -146,5 +146,82 @@ class RevisionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Alternate source mismatch"):
             records(self.root)
 
+    def native(self):
+        import shutil
+        shutil.rmtree(self.pkg / "legacy")
+        self.editable()
+        self.work.pop("imported")
+        self.work.update(type="living-article",created="2026-12-12",
+                         source={"kind":"native","queue_id":"RQ-0001"},
+                         evidence="current/EVIDENCE.md")
+        (self.pkg/"current/EVIDENCE.md").write_text("## Limitations\n\nNo verified findings.")
+        self.queue("drafting")
+
+    def queue(self, status, work_id="ART-0001"):
+        (self.root/"research/queue.json").write_text(json.dumps({"schema_version":1,"items":[
+            {"id":"RQ-0001","title":"Example research","status":status,"priority":1,
+             "next_action":"Review","epistemic_status":"Provisional","work_id":work_id}]}))
+
+    def test_native_render(self):
+        self.native()
+        self.save()
+        records(self.root)
+        render_article(self.root,self.root/"out",self.work)
+        page = (self.root/"out/articles/example/index.html").read_text()
+        self.assertIn("Original Noetica research",page)
+        self.assertIn("No verified findings.",page)
+        self.assertIn("Normalized headings.",page)
+        self.assertNotIn("Pinned legacy source",page)
+        self.assertNotIn("Inherited revision history",page)
+
+    def test_native_missing_ledger(self):
+        self.native()
+        (self.pkg/"current/EVIDENCE.md").unlink()
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Empty native evidence ledger"):
+            records(self.root)
+
+    def test_native_paused_queue(self):
+        self.native()
+        self.queue("paused")
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Native research not active"):
+            records(self.root)
+
+    def test_native_wrong_work_id(self):
+        self.native()
+        self.queue("drafting","ART-0002")
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Native queue/work mismatch"):
+            records(self.root)
+
+    def test_native_missing_queue(self):
+        self.native()
+        (self.root/"research/queue.json").write_text('{"schema_version":1,"items":[]}')
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Missing native research queue entry"):
+            records(self.root)
+
+    def test_native_reject_import(self):
+        self.native()
+        self.work["source"]["repository"] = "private/example"
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Unexpected native provenance fields"):
+            records(self.root)
+
+    def test_native_no_inherited_files(self):
+        self.native()
+        (self.pkg/"legacy").mkdir()
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Native work cannot claim inherited"):
+            records(self.root)
+
+    def test_native_no_outline_publication(self):
+        self.native()
+        self.work["stage"] = "outline"
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Native article not ready"):
+            records(self.root)
+
 if __name__ == "__main__":
     unittest.main()

@@ -151,3 +151,5 @@ Batch 21 follow-up: 104 primary/alternate hashes matched; CI 49030317824 passed.
 ## Batch 22 — Carousel of Right-Wing Resistance
 
 Four hypotheses retained, four dated examples supported by six official record/text search results. Separated visibility from material effects and legal reversibility. Original body and metadata intact; omitted case evidence pending audit. Counts: {"imported-provisional":37,"excluded-legacy-archived":10,"pending-review":64,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending. Institutional reconstruction tranche paused here to prioritize C03 native schema and C07 first original research; remaining standard-text items stay pending.
+
+Batch 22 follow-up: 106/106 primary/alternate source hashes matched; CI 49030682186 passed. Legacy intake checkpoint retained. C03 native article support added with eight regression tests; no catalog or queue changes; CI pending.

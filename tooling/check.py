@@ -24,7 +24,11 @@ def check(root, site):
         require(page.exists() == (w["stage"]!="withdrawn"), f"Incorrect inclusion: {w['id']}")
         if page.exists():
             content = page.read_text()
-            require(w["id"] in content and "Epistemic status:" in content and "Pinned legacy source" in content, "Missing provenance/assessment")
+            provenance = "Original Noetica research" if w["source"].get("kind") == "native" else "Pinned legacy source"
+            require(w["id"] in content and "Epistemic status:" in content and provenance in content, "Missing provenance/assessment")
+            if w["source"].get("kind") == "native":
+                require("Evidence and limitations ledger" in content and "Inherited revision history" not in content,
+                        "Incorrect native research panels")
     queue_page = (site/"research/index.html").read_text()
     require(all(q["id"] in queue_page for q in queue), "Queue entry missing")
     require("<script>" not in MD.render("<script>alert(1)</script>"), "Unsafe raw HTML")
