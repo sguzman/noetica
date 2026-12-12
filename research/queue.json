@@ -5,7 +5,7 @@
     {
       "id": "RQ-0001",
       "priority": 1,
-      "status": "investigating",
+      "status": "drafting",
       "kind": "living-article",
       "title": "Prescience, responsibility, and uncertainty: an obsessive-compulsive reading of Paul Atreides",
       "disciplines": [
@@ -18,18 +18,19 @@
       },
       "question": "What does an obsessive-compulsive interpretive lens illuminate, and fail to illuminate, about Paul Atreides's relationship to prophetic knowledge, responsibility, intrusive possibilities and constrained agency in Frank Herbert's Dune?",
       "scope": "Begin with the 1965 novel; distinguish later novels and adaptations explicitly. Spoilers expected.",
-      "epistemic_status": "interpretive hypothesis; preliminary excerpt and literature review, full-text access incomplete",
+      "epistemic_status": "working interpretive hypothesis; direct opening-excerpt analysis and attributed literary counter-readings; full-novel access incomplete",
       "limits": [
         "Do not diagnose a fictional character or infer authorial intent without evidence.",
         "Distinguish genuine in-world prescience from intrusive thoughts, obsessions, compulsions and ordinary strategic planning; do not equate OCD with monomania, prophecy, violence or extraordinary ability.",
         "Test disconfirming passages and rival readings (political messianism, tragedy, trauma, determinism).",
         "Use edition-specific textual references and credible clinical scholarship; avoid personal biographical details."
       ],
-      "next_action": "Obtain lawful full-novel access for edition-specific passage verification; review clinical sources in depth and assess rival readings. If access remains unavailable, draft only a bounded excerpt-based argument with explicit limitations.",
+      "next_action": "Obtain lawful fixed-edition access; verify later passages and critique the responsibility analogy against risk-taking, political agency and narrative determinism.",
       "research_files": [
         "research/RQ-0001/PASSAGES.md",
         "research/RQ-0001/BIBLIOGRAPHY.md"
-      ]
+      ],
+      "work_id": "ART-0038"
     },
     {
       "id": "RQ-0002",

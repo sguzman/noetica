@@ -155,3 +155,5 @@ Four hypotheses retained, four dated examples supported by six official record/t
 Batch 22 follow-up: 106/106 primary/alternate source hashes matched; CI 49030682186 passed. Legacy intake checkpoint retained. C03 native article support added with eight regression tests; no catalog or queue changes; CI pending.
 
 Native schema CI passed (49031596008). Legacy intake checkpoint maintained. C07 RQ-0001 activated; preliminary source ledger and bibliography committed; full-text access gap documented. No native article publication yet.
+
+RQ-0001 dossier CI passed (49032777367). First native article ART-0038 committed as working draft; no change to legacy migration counts. Full-novel access remains incomplete. CI pending.

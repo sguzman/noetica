@@ -1287,6 +1287,26 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Narrowed reconstruction after source-label mismatches. Six official record/text search results checked; four bounded historical illustrations and four falsifiable hypotheses retained. No causal or representative analysis.",
       "next_action": "Audit omitted case claims, document objectives and coalition preferences, establish balanced sampling and persistence horizons, and test substitution against plausible alternative actions; compare ART-0036 without presuming mutual confirmation."
+    },
+    {
+      "id": "ART-0038",
+      "slug": "prescience-responsibility-and-uncertainty-paul-atreides",
+      "title": "Prescience, Responsibility, and Uncertainty: An Obsessive-Compulsive Reading of Paul Atreides",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "interpretive-hypothesis-partially-supported",
+      "source": {
+        "kind": "native",
+        "queue_id": "RQ-0001"
+      },
+      "created": "2026-12-12",
+      "rights": "Original commentary; no novel excerpts reproduced.",
+      "revision": "0.1.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "evidence": "current/EVIDENCE.md",
+      "review": "Bounded opening-excerpt interpretation with clinical concepts and attributed literary counter-readings. No diagnosis, full-text coverage, systematic literature review or established novelty.",
+      "next_action": "Obtain lawful fixed-edition access; verify later passages and critique the responsibility analogy against risk-taking, political agency and narrative determinism."
     }
   ]
 }
