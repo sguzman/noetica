@@ -1,0 +1,33 @@
+{
+  "id": "ART-0017",
+  "slug": "intergenerational-extraction-in-liberal-democracies",
+  "title": "Intergenerational Extraction in Liberal Democracies",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/intergenerational-extraction-in-liberal-democracies",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "7f4e85092a3dce65ab1c6248dd522ab05a20d702"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "7671f1ce5c17282e3501bebec77a0528cf8e6603"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "1453f88bc876591a57e95345eeeaf3746b6a495b"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}

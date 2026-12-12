@@ -1,0 +1,33 @@
+{
+  "id": "ART-0018",
+  "slug": "liberalism-social-disembedding-and-managed-dependency",
+  "title": "Liberalism, Social Disembedding, and Managed Dependency",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/liberalism-social-disembedding-and-managed-dependency",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "b365e01d8e2dab13e69294b12f9622fb04223d1c"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "6abc1d25a2b610cae678c4f14c50fe069bbd9602"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "807230f2eeb221621ede79f8b5e840ba8241572e"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}

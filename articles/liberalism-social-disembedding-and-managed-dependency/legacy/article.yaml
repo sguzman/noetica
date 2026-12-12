@@ -1,0 +1,156 @@
+---
+title: Liberalism, Social Disembedding, and Managed Dependency
+linkTitle: Liberalism, Social Disembedding, and Managed Dependency
+subtitle: Dependency Shifts, Re-Embedding, and Contestability
+slug: liberalism-social-disembedding-and-managed-dependency
+date: '2026-06-02'
+lastmod: '2026-08-21'
+publishDate: '2026-06-02'
+draft: false
+status: published
+type: report
+editorial_profile: academic
+voice: neutral
+revision: 1.1.0
+license: CC0-1.0
+rights: CC0-1.0
+publisher: Marginalia
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+categories:
+- Politics
+- History
+- Political Theory
+tags:
+- liberalism
+- social-disembedding
+- managed-dependency
+- political-economy
+- welfare-state
+- decommodification
+- state-legibility
+- algorithmic-management
+keywords:
+- liberalism
+- social disembedding
+- managed dependency
+- decommodification
+- defamilialization
+- welfare state
+- political domestication
+- state legibility
+- algorithmic management
+- social trust
+subject:
+- Politics
+- History
+- Political economy
+subjects:
+- Liberalism
+- Social disembedding
+- Welfare state
+- State capacity
+- Algorithmic management
+- Social trust
+summary: >-
+  Examines how modern liberal-capitalist societies shift dependency from inherited persons and communities
+  toward markets, public administration, credentials, professions, and digital infrastructures, and asks
+  when those systems expand practical freedom versus creating opaque or weakly contestable dependency.
+description: >-
+  A comparative political-economy account of dependency shifts under liberal modernity, including marketization,
+  welfare re-embedding, state legibility, credentials, digital administration, social connection, and trust.
+abstract: >-
+  A source-audited analysis of how modern liberal-capitalist societies shift dependency among personal,
+  market, administrative, credentialed, and digital institutions. Welfare decommodification and
+  defamilialization are treated as counterexamples to a simple atomization theory, while institutional
+  contestability is used to distinguish enabling mediation from domination.
+relationships:
+  exact_duplicates: []
+  near_duplicates: []
+  derived_from: []
+  derivatives: []
+  merged_from:
+  - liberalism-as-political-domestication
+  merged_into: ''
+  related:
+  - intergenerational-extraction-in-liberal-democracies
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: merge-cluster
+    disposition: merge-into-canonical
+    canonical_slug: liberalism-social-disembedding-and-managed-dependency
+    rationale: >-
+      `liberalism-as-political-domestication` substantially overlaps this report in thesis, mechanisms,
+      theorists, empirical indicators, and conclusion. Its distinct material on legal-rational substitution,
+      state legibility, and government through incentives has been synthesized here as one mechanism rather
+      than maintained as a second independent report.
+report:
+  number: '107'
+  year: 2026
+  type: report
+  version: 1.1.0
+  kind: research report
+  discipline: political science
+  subdiscipline: political economy, historical sociology, and social theory
+  domain: political economy and social theory
+  topic: Liberalism, Social Disembedding, and Managed Dependency
+  subject: liberalism, social disembedding, and institutional dependency
+  audience: general reader
+  intent: >-
+    Evaluate social-disembedding and political-domestication critiques against historical sociology,
+    welfare-state research, social-connection evidence, and current workplace administration.
+  method: >-
+    Comparative institutional synthesis that treats market dependence, family dependence, welfare
+    decommodification, administrative legibility, credentials, digital management, social connection, and
+    generalized trust as distinct mechanisms rather than one atomization index.
+  scope:
+  - marketization and commodification
+  - welfare decommodification and defamilialization
+  - political domestication and state legibility
+  - credentials and professions
+  - algorithmic management
+  - social connection and trust
+  - institutional contestability
+  period: modern and contemporary liberal political economy
+  period_covered: nineteenth century through 2026 evidence context
+  region: comparative OECD democracies
+  region_focus: United States and Europe with comparative welfare and workplace evidence
+  stance: neutral analytical
+  structure: dependency framework, market disembedding, welfare re-embedding, administrative mediation, social evidence, counterevidence, contestability criteria, and conclusion
+  notes: >-
+    The 2026-08-21 final audit resolved a merge cluster with `liberalism-as-political-domestication` and
+    incorporated its unique Weber/Scott/Foucault legibility material into this broader canonical report.
+    The revised article replaces a blanket atomization story with a dependency-shift model: market and
+    administrative systems can displace inherited personal dependence, while welfare can reduce dependence
+    on markets or relatives. OECD social-connection and U.S. trust trends are treated as outcomes requiring
+    causal caution, not proof that liberalism produced them. Five converted chart assets were replaced by
+    native Markdown and removed. The build-derived Marginalia page was subsequently verified at
+    `/research/liberalism-social-disembedding-and-managed-dependency/`; publication closure changed no prose,
+    sources, assets, or revision/version.
+report-no: '107'
+report-number: '107'
+report-year: '2026'
+report_no: 107
+report_number: 107
+report_year: 2026
+series: Marginalia Reports
+series-number: 107
+series-title: Marginalia Reports
+series_number: 107
+series_title: Marginalia Reports
+identifier: urn:marginalia:liberalism-social-disembedding-and-managed-dependency
+language: English
+lang: en
+toc: true
+toc-depth: 3
+toc-title: Contents
+number-sections: true
+reference-section-title: Sources
+format: markdown
+resources: []
+...
