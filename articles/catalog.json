@@ -1256,6 +1256,37 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Narrowed reconstruction following citation mismatch findings. Six public source records checked at record/abstract level; four documentary illustrations retained. Four diagnostics preserved; unmeasured case ratings removed. No causal or representative evidence established.",
       "next_action": "Verify theoretical source leads and omitted cases; operationalize costs, power loci, substitution and institutional comfort; preregister comparative coding and counterfactual tests; compare ART-0035 and right-wing resistance framework."
+    },
+    {
+      "id": "ART-0037",
+      "slug": "the-carousel-of-right-wing-resistance-in-the-united-states",
+      "title": "The Carousel of Right-Wing Resistance: Insurgent Branding and Policy Durability",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "partially-screened-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/the-carousel-of-right-wing-resistance-in-the-united-states",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "55b375c7b4eda724edd63b35a35fe9e6bce6acc3"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "90ea8c6c0f8c071417249271f9009e06e65b12fa"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party rights not independently reassessed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Narrowed reconstruction after source-label mismatches. Six official record/text search results checked; four bounded historical illustrations and four falsifiable hypotheses retained. No causal or representative analysis.",
+      "next_action": "Audit omitted case claims, document objectives and coalition preferences, establish balanced sampling and persistence horizons, and test substitution against plausible alternative actions; compare ART-0036 without presuming mutual confirmation."
     }
   ]
 }

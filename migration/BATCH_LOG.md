@@ -145,3 +145,9 @@ Batch 20 follow-up: all 102 primary/alternate hashes matched; CI 49029946518 pas
 ## Batch 21 — Rebel-PMC
 
 Narrowed reconstruction after systemic citation mismatches; retained four diagnostics, removed unmeasured ratings and illustrative 70/30 allocation, checked six source records and preserved four bounded examples. Original text and metadata intact. Counts: {"imported-provisional":36,"excluded-legacy-archived":10,"pending-review":65,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.
+
+Batch 21 follow-up: 104 primary/alternate hashes matched; CI 49030317824 passed.
+
+## Batch 22 — Carousel of Right-Wing Resistance
+
+Four hypotheses retained, four dated examples supported by six official record/text search results. Separated visibility from material effects and legal reversibility. Original body and metadata intact; omitted case evidence pending audit. Counts: {"imported-provisional":37,"excluded-legacy-archived":10,"pending-review":64,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending. Institutional reconstruction tranche paused here to prioritize C03 native schema and C07 first original research; remaining standard-text items stay pending.

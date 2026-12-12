@@ -4206,7 +4206,7 @@
       "slug": "the-carousel-of-right-wing-resistance-in-the-united-states",
       "path": "data/md/the-carousel-of-right-wing-resistance-in-the-united-states",
       "source_tree_sha": "1d6f92973523868c6d7ce359173f55e682836792",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "The Carousel of Right-Wing Resistance in the United States",
         "lifecycle": "complete",
@@ -4234,7 +4234,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -4266,8 +4266,47 @@
         },
         "next": "Visible citation mismatches in source-priority list; verify laws, outcomes, dates and source labels; replace raw mechanism diagram; no claims of completed tests without evidence. Compare ART-0021 and rebel-PMC framework.",
         "legacy_history": "absent-at-pinned-source",
-        "checked_on": "2026-12-12"
-      }
+        "checked_on": "2026-12-12",
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Hypothesis-led reconstruction with four historical illustrations",
+          "checked_on": "2026-12-12",
+          "checked_records": [
+            {
+              "claim": "2011 statute record",
+              "source": "https://www.govinfo.gov/app/details/PLAW-112publ25",
+              "scope": "official record or text search result, not comprehensive document audit"
+            },
+            {
+              "claim": "2011 enacted text",
+              "source": "https://www.govinfo.gov/content/pkg/PLAW-112publ25/html/PLAW-112publ25.htm",
+              "scope": "official record or text search result, not comprehensive document audit"
+            },
+            {
+              "claim": "2017 statute record",
+              "source": "https://www.govinfo.gov/app/details/PLAW-115publ97/summary",
+              "scope": "official record or text search result, not comprehensive document audit"
+            },
+            {
+              "claim": "Joint Committee explanation record",
+              "source": "https://www.govinfo.gov/content/pkg/CPRT-115JPRT33137/html/CPRT-115JPRT33137.htm",
+              "scope": "official record or text search result, not comprehensive document audit"
+            },
+            {
+              "claim": "2021 express revocation",
+              "source": "https://www.govinfo.gov/content/pkg/DCPD-202100061/html/DCPD-202100061.htm",
+              "scope": "official record or text search result, not comprehensive document audit"
+            },
+            {
+              "claim": "2023 House roll call",
+              "source": "https://clerk.house.gov/Votes/2023519",
+              "scope": "official record or text search result, not comprehensive document audit"
+            }
+          ],
+          "limitations": "Audit omitted case claims, document objectives and coalition preferences, establish balanced sampling and persistence horizons, and test substitution against plausible alternative actions; compare ART-0036 without presuming mutual confirmation."
+        }
+      },
+      "noetica_id": "ART-0037"
     },
     {
       "slug": "the-economy-of-non-bitcoin-cryptocurrencies",
@@ -4744,9 +4783,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 36,
+      "imported-provisional": 37,
       "excluded-legacy-archived": 10,
-      "pending-review": 65,
+      "pending-review": 64,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
