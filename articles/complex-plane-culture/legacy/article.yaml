@@ -1,0 +1,182 @@
+---
+abstract: A historical survey of complex numbers, geometric representation, analytic methods, engineering, quantum theory and computational visualization, distinguishing mathematical results from cultural and philosophical interpretation.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Mathematics
+- History of Mathematics
+- Complex Analysis
+- Mathematical Culture
+- Philosophy of Mathematics
+creator:
+- Salvador Guzman
+dataset_id: gva.article.complex-plane-culture.v1
+date: '2026-02-12'
+description: Historical development and applications of complex numbers and the complex plane.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-stylesheet: epub.css
+epub-title-page: false
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: gva:complex-plane-culture:2026-02-12
+isCJKLanguage: false
+keywords:
+- complex plane
+- complex numbers
+- imaginary numbers
+- Argand diagram
+- Euler
+- Gauss
+- history of mathematics
+- complex analysis
+- Fourier analysis
+- quantum mechanics
+- electrical engineering
+- fractals
+- mathematical aesthetics
+- mathematical visualization
+lang: en-US
+language: English
+lastmod: '2026-12-06'
+layout: ''
+library_of_congress_classification:
+  class: QA
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Mathematics
+  note: Complex analysis / functions of a complex variable
+  primary: QA331.7
+license: CC0-1.0
+linkTitle: Imagining the Imaginary
+markup: ''
+number-sections: true
+outputs: []
+plate_id: complex-plane-culture
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: Sources
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: mathematics
+  domain: mathematics
+  emphasis: ''
+  focus: ''
+  id: gva:complex-plane-culture:2026-02-12
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Imagining the Imaginary
+  notes: ''
+  number: '021'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: A Cultural and Intellectual History of the Complex Plane
+  scope_years: ''
+  series: Complex Plane
+  stance: ''
+  structure: ''
+  subdiscipline: mathematical history and theory
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Imagining the Imaginary
+  type: posts
+  version: '2026-02-12'
+  year: 2026
+report-no: '021'
+report-number: '021'
+report-year: '2026'
+report_no: 21
+report_number: 21
+report_year: 2026
+resources: []
+revision: '2026-12-06'
+rights: CC0-1.0 (Public Domain Dedication)
+series: Complex Plane
+series-number: 21
+series-title: Complex Plane Essays
+series_number: 21
+series_title: Complex Plane Essays
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: complex-plane-culture
+status: published
+editorial_profile: academic
+voice: neutral
+relationships:
+  related:
+  - complex-plane-canvas
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: complex-plane-culture
+    rationale: Historical and cultural development of complex numbers differs from the companion methodological survey of complex analysis; shared historical background does not duplicate their central purposes.
+subject:
+- Complex numbers
+- Complex plane
+- History of mathematics
+- Mathematical visualization
+- Mathematics in culture
+subjects:
+- Complex analysis
+- Argand plane
+- Euler's formula
+- Mathematics and physics
+- Mathematics and technology
+- Mathematics and art
+- Fractals
+- Quantum phase
+subtitle: A Cultural and Intellectual History of the Complex Plane
+summary: A historical survey of complex numbers from algebraic origins to geometry, physical models and computational visualization.
+tags:
+- complex-plane
+- complex-numbers
+- history
+- math-history
+- culture
+- visualization
+- complex-analysis
+- euler
+- gauss
+- fractals
+- quantum
+title: Imagining the Imaginary
+toc: true
+toc-depth: 3
+toc-title: Table of Contents
+translationKey: ''
+type: posts
+url: ''
+weight: 0
+...

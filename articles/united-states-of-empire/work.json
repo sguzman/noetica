@@ -1,0 +1,49 @@
+{
+  "id": "ART-0030",
+  "slug": "united-states-of-empire",
+  "title": "The United States of Empire",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/united-states-of-empire",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "cbd9c38dff3d88df5bbf3ca9b3db6ff49ec59513"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "946617e59a31d0b969c3fa0762655fee1e3d2d72"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "b298b7d671f0cea407469a7c111c92595e19f110"
+      }
+    ],
+    "excluded_assets": [
+      {
+        "name": "assets/media/rId24.png",
+        "git_blob_sha": "37b86c0f89281cf6e0359a85952b6ae6f17fe21a",
+        "size_bytes": 863329,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Inherited editorial review removed illustration references; asset provenance unresolved. Binary remains at pinned source, not copied or published."
+      },
+      {
+        "name": "assets/media/rId32.png",
+        "git_blob_sha": "25f65377d3d4d9c6297cb41dfe6ae858f58a007f",
+        "size_bytes": 1290241,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Inherited editorial review removed illustration references; asset provenance unresolved. Binary remains at pinned source, not copied or published."
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited text metadata; third-party quotation rights not independently reassessed. Two unverified illustrations excluded from republication.",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Interpretive federalism hypothesis, explicitly distinguishes analogy from constitutional classification, recognizes rights constraints and disclaims comprehensive current legal advice. Previous review removed two illustrations because provenance remained unresolved. Inherited distinct disposition retained. Bounded intake screening only; no independent comprehensive source or claim audit.",
+  "next_action": "Verify constitutional and historical claims and source destinations; distinguish historical cases from current law and test the centralization hypothesis without assuming causation."
+}

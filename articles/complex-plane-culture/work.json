@@ -1,0 +1,49 @@
+{
+  "id": "ART-0029",
+  "slug": "complex-plane-culture",
+  "title": "Imagining the Imaginary: A Cultural and Intellectual History of the Complex Plane",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/complex-plane-culture",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "3ebeb8c68ab3bfc6a5ed87d690750ae1954ad0dd"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "478f58bc0c4f10b14d261a9802d3aa300c0b834c"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "f020ec10dd06eb93e465900d1ab9f583b741be3c"
+      }
+    ],
+    "excluded_assets": [
+      {
+        "name": "assets/media/rId29.png",
+        "git_blob_sha": "d07bd1a621563fae30cd9fae4d6311c0a2b625f5",
+        "size_bytes": 35947,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Inherited editorial review removed illustration references; asset provenance unresolved. Binary remains at pinned source, not copied or published."
+      },
+      {
+        "name": "assets/media/rId59.png",
+        "git_blob_sha": "427fa4c53022fb8610dfd9ed10325088b9f66671",
+        "size_bytes": 351225,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Inherited editorial review removed illustration references; asset provenance unresolved. Binary remains at pinned source, not copied or published."
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited text metadata; third-party quotation rights not independently reassessed. Two unverified illustrations excluded from republication.",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Historical and cultural mathematical survey, distinct from companion methodological survey per inherited review. Previous editorial revision removed unverified illustration references and stale cover metadata. Bibliographic identities previously checked; no fresh claim validation. Bounded intake screening only; no independent comprehensive source or claim audit.",
+  "next_action": "Verify mathematical and quantum-theory claims against primary sources; compare companion complex-plane-canvas; consider original or explicitly licensed illustrations only."
+}

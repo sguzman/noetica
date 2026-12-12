@@ -64,6 +64,18 @@ def records(root):
             require(path.is_file() and blob_sha(path) == f["git_blob_sha"],
                     f"Immutable source mismatch: {slug}/{name}")
         require({"main.md", "article.yaml", "CHANGELOG.md"} <= names, "Incomplete legacy package")
+        for asset in source.get("excluded_assets", []):
+            name = asset["name"]
+            require(re.fullmatch(r"assets/media/[A-Za-z0-9_.-]+", name), "Invalid excluded asset path")
+            require(name not in names, "Duplicate or conflicting asset disposition")
+            names.add(name)
+            require(re.fullmatch(r"[0-9a-f]{40}", asset["git_blob_sha"]), "Invalid excluded asset hash")
+            require(type(asset["size_bytes"]) is int and asset["size_bytes"] > 0, "Invalid excluded asset size")
+            require(asset["disposition"] == "source-only-unverified-rights" and bool(asset["reason"]),
+                    "Invalid excluded asset disposition")
+            require(not inside(pkg / "legacy", name).exists(), "Excluded asset unexpectedly present")
+            require(name not in inside(pkg, work["body"]).read_text(encoding="utf-8"),
+                    "Body references excluded asset")
     qids = set()
     for item in queue["items"]:
         require(re.fullmatch(r"RQ-\d{4,}", item["id"]) and item["id"] not in qids, "Invalid or duplicate queue ID")
@@ -109,10 +121,13 @@ def render_article(root, out, w):
     source_url = f"https://github.com/{src['repository']}/tree/{src['commit']}/{src['path']}"
     history_url = f"{REPO}/commits/main/articles/{w['slug']}"
     changes = MD.render((pkg / "legacy/CHANGELOG.md").read_text(encoding="utf-8"))
+    excluded = src.get("excluded_assets", [])
+    asset_note = (f"<p>{len(excluded)} inherited illustration(s) retained in the pinned source only; provenance unresolved.</p>"
+                  if excluded else "")
     content = f'''<div class="eyebrow"><a href="../../library/index.html">Library</a> / {esc(w['id'])}</div>
 <article><h1>{esc(w['title'])}</h1><div class="status-panel"><strong>{esc(w['stage'].replace('-', ' ').title())} · v{esc(w['revision'])}</strong>
 <p>Epistemic status: {esc(w['epistemic_status'].replace('-', ' '))}. Imported {esc(w['imported'])}.</p>
-<p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>
+<p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>{asset_note}
 <p><a href="{esc(source_url)}">Pinned legacy source</a> · <a href="{esc(history_url)}">Noetica revision history</a></p></div>
 <div class="prose">{body}</div><section class="review"><h2>Research and review agenda</h2><p>{esc(w['next_action'])}</p>
 <p>Claim-level assessment has not yet been performed in Noetica.</p>

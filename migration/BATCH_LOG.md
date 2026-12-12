@@ -85,3 +85,9 @@ Batch 13 follow-up: 75 cumulative source blobs matched; CI 49025175551 passed.
 ## Batch 14 — 2026-12-12
 
 Imported final three reviewed-text candidates after bounded screening of dated demographic projections, literary taxonomy scope, and URL path false positive. Original flags and dispositions retained. No new external verification or full duplicate comparison. All five reviewed-text cohort items provisionally imported. Counts: {"pending-review":74,"excluded-legacy-archived":10,"imported-provisional":28,"held-legacy-blocked":3}. Source hash and CI verification pending.
+
+Batch 14 follow-up: all 84 cumulative source blobs matched; CI 49025759344 passed.
+
+## Batch 15 — reviewed media — 2026-12-12
+
+Both reviewed-media articles imported as text-only provisional works. Pinned trees identify four PNG blobs; inherited changelogs document removal of unverified illustrations. Preserve names, source hashes, sizes and dispositions without copying binaries. Canonical bodies contain no Markdown image references or asset paths. Builder now enforces source-only exclusion manifests and surfaces them in article metadata. No new image rights determination or claim audit. Counts: {"pending-review":72,"excluded-legacy-archived":10,"imported-provisional":30,"held-legacy-blocked":3}. Destination verification pending.

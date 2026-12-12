@@ -723,7 +723,7 @@
       "slug": "complex-plane-culture",
       "path": "data/md/complex-plane-culture",
       "source_tree_sha": "27b01ab3d334909c4741ec83a6a4307ba13e0ed7",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Imagining the Imaginary",
         "lifecycle": "published",
@@ -744,15 +744,35 @@
       },
       "intake": {
         "cohort": "reviewed-media",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "asset provenance and relative link/render validation"
-        ]
-      }
+        ],
+        "disposition": {
+          "assets": [
+            {
+              "name": "assets/media/rId29.png",
+              "git_blob_sha": "d07bd1a621563fae30cd9fae4d6311c0a2b625f5",
+              "size_bytes": 35947,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited editorial review removed illustration references; asset provenance unresolved. Binary remains at pinned source, not copied or published."
+            },
+            {
+              "name": "assets/media/rId59.png",
+              "git_blob_sha": "427fa4c53022fb8610dfd9ed10325088b9f66671",
+              "size_bytes": 351225,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited editorial review removed illustration references; asset provenance unresolved. Binary remains at pinned source, not copied or published."
+            }
+          ],
+          "review": "Historical and cultural mathematical survey, distinct from companion methodological survey per inherited review. Previous editorial revision removed unverified illustration references and stale cover metadata. Bibliographic identities previously checked; no fresh claim validation."
+        }
+      },
+      "noetica_id": "ART-0029"
     },
     {
       "slug": "conserving-radicalism",
@@ -3992,7 +4012,7 @@
       "slug": "united-states-of-empire",
       "path": "data/md/united-states-of-empire",
       "source_tree_sha": "fcae730c66f9df5d2df46da52745f36d579c0ccd",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "The United States of Empire",
         "lifecycle": "published",
@@ -4013,15 +4033,35 @@
       },
       "intake": {
         "cohort": "reviewed-media",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "asset provenance and relative link/render validation"
-        ]
-      }
+        ],
+        "disposition": {
+          "assets": [
+            {
+              "name": "assets/media/rId24.png",
+              "git_blob_sha": "37b86c0f89281cf6e0359a85952b6ae6f17fe21a",
+              "size_bytes": 863329,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited editorial review removed illustration references; asset provenance unresolved. Binary remains at pinned source, not copied or published."
+            },
+            {
+              "name": "assets/media/rId32.png",
+              "git_blob_sha": "25f65377d3d4d9c6297cb41dfe6ae858f58a007f",
+              "size_bytes": 1290241,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited editorial review removed illustration references; asset provenance unresolved. Binary remains at pinned source, not copied or published."
+            }
+          ],
+          "review": "Interpretive federalism hypothesis, explicitly distinguishes analogy from constitutional classification, recognizes rights constraints and disclaims comprehensive current legal advice. Previous review removed two illustrations because provenance remained unresolved. Inherited distinct disposition retained."
+        }
+      },
+      "noetica_id": "ART-0030"
     },
     {
       "slug": "when-subverted-masculinity-boomerangs-into-underdog-masculinity",
@@ -4195,9 +4235,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "pending-review": 74,
+      "pending-review": 72,
       "excluded-legacy-archived": 10,
-      "imported-provisional": 28,
+      "imported-provisional": 30,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation.",
