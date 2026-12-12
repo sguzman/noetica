@@ -685,7 +685,7 @@
       "slug": "distinguishing-borderer-right-coded-vs-left-awkward-authentic-internet-memes-a-research-framewo",
       "path": "data/md/distinguishing-borderer-right-coded-vs-left-awkward-authentic-internet-memes-a-research-framewo",
       "source_tree_sha": "210dbec0cbb4c046e39f1a415d0a4f206bfbb57c",
-      "state": "candidate-simple-import",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'The Borderer Signal: Separating Meme Style from Ideology'",
         "lifecycle": "published",
@@ -703,7 +703,8 @@
         "mechanical_flags": "[]",
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
-      }
+      },
+      "noetica_id": "ART-0020"
     },
     {
       "slug": "electric-motor-design-principles-types-and-practices",
@@ -1846,7 +1847,7 @@
       "slug": "meme-culture-and-borderer-right-style-a-research-report",
       "path": "data/md/meme-culture-and-borderer-right-style-a-research-report",
       "source_tree_sha": "f90785e8b5e1805f67a2648c8b63f8e4efe6d501",
-      "state": "candidate-simple-import",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Meme Culture and the “Borderer-Right” Style Hypothesis",
         "lifecycle": "published",
@@ -1864,7 +1865,8 @@
         "mechanical_flags": "[]",
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
-      }
+      },
+      "noetica_id": "ART-0019"
     },
     {
       "slug": "moby-dick-as-yankee-self-aggrandizement-and-self-indictment",
@@ -2694,9 +2696,9 @@
     "counts": {
       "pending-review": 79,
       "excluded-legacy-archived": 10,
-      "imported-provisional": 18,
-      "candidate-simple-import": 5,
-      "held-legacy-blocked": 3
+      "imported-provisional": 20,
+      "held-legacy-blocked": 3,
+      "candidate-simple-import": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation."
   }

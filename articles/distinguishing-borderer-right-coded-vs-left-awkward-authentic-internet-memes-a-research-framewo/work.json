@@ -1,0 +1,33 @@
+{
+  "id": "ART-0020",
+  "slug": "distinguishing-borderer-right-coded-vs-left-awkward-authentic-internet-memes-a-research-framewo",
+  "title": "Testing a “Borderer” Meme-Style Hypothesis: A Research Framework",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/distinguishing-borderer-right-coded-vs-left-awkward-authentic-internet-memes-a-research-framewo",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "fa403ab4b7e3754f2e93796ae89f0f2ea07116e8"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "deeb50120418146d39dd95b3ab1aec0daa9d2a67"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "0c4177bef6becc2c72e62ca051b222bc301d682e"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger; distinguish stylistic hypotheses from ideological classification and compare companion study."
+}

@@ -1,0 +1,191 @@
+---
+abstract: >-
+  A non-circular research framework for testing whether a proposed “borderer” meme style is associated with
+  political ideology. It assigns ideology independently from style, codes neutral dimensions such as hostility,
+  taboo-breaking, irony, anti-elitism, status inversion, in-group signaling, vulnerability, care, and aesthetic
+  register, and requires cross-platform validation and explicit falsification criteria.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+categories:
+- Culture
+- Media Studies
+- Research Methods
+creator:
+- Salvador Guzman
+date: '2026-03-04'
+description: >-
+  A methodological framework for testing a proposed borderer-style meme construct without defining ideology
+  through the features being measured, using independent labels, neutral coding dimensions, balanced corpus
+  design, reliability testing, held-out validation, and preregistered falsification rules.
+draft: false
+edition: '1'
+editorial_profile: academic
+format: markdown
+identifier: urn:marginalia:distinguishing-borderer-right-coded-vs-left-awkward-authentic-internet-memes-a-research-framewo
+keywords:
+- internet memes
+- political memes
+- borderer style hypothesis
+- content analysis
+- coding rubric
+- construct validity
+- coder reliability
+- political communication
+- cross-platform validation
+lang: en
+language: English
+lastmod: '2026-08-21'
+library_of_congress_classification:
+  class: PN
+  description: Literature, media studies, criticism, and cultural analysis.
+  label: Literature and media studies
+license: CC0-1.0
+linkTitle: 'The Borderer Signal: Separating Meme Style from Ideology'
+number-sections: true
+publishDate: '2026-03-04'
+publisher: Marginalia
+reference-section-title: Sources
+relationships:
+  exact_duplicates: []
+  near_duplicates: []
+  derived_from: []
+  derivatives: []
+  merged_from: []
+  merged_into: ''
+  related:
+  - meme-culture-and-borderer-right-style-a-research-report
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: fork
+    disposition: keep-separate
+    canonical_slug: ''
+    rationale: >-
+      This artifact operationalizes and attempts to falsify the proposed borderer-style construct, whereas
+      the companion report evaluates the cultural thesis and empirical literature. Shared concepts and sources
+      are expected, but the methodological framework has a distinct reusable editorial function.
+report:
+  audience: readers interested in meme research, content analysis, and political communication methods
+  discipline: media and cultural studies
+  domain: research methods and political communication
+  emphasis: >-
+    independent ideological labeling, neutral style variables, corpus design, coder reliability, construct
+    validation, contextual controls, held-out testing, and falsification
+  focus: >-
+    determining whether a proposed borderer meme-style construct exists and whether it is associated with
+    political ideology after platform, community, topic, format, time, and template effects are controlled
+  id: urn:marginalia:distinguishing-borderer-right-coded-vs-left-awkward-authentic-internet-memes-a-research-framewo
+  intent: methodological research framework
+  is_report: true
+  kind: research framework
+  method: >-
+    proposed comparative content analysis with independently assigned ideological context, blinded or
+    metadata-reduced style coding where feasible, per-variable reliability assessment, latent-construct testing,
+    multivariable modelling, and out-of-domain validation
+  methods:
+  - content analysis
+  - independent ideological labeling
+  - human coding
+  - intercoder reliability
+  - latent-dimension analysis
+  - multivariable regression or classification
+  - cross-platform validation
+  - preregistered falsification
+  name: 'The Borderer Signal: Separating Meme Style from Ideology'
+  notes: >-
+    The 2026-08-21 final audit replaced the inherited two-category rubric because it circularly defined
+    right-coded memes as aggressive/callous and left-coded memes as empathetic/vulnerable, then proposed to
+    test the same distinction. The revised framework separates source ideology from style, adds cross-ideological
+    evidence that taboo-breaking and threatening out-groups also occur on the left, and treats platform, topic,
+    format, source identifiability, and engagement as contextual variables rather than ideological proxies.
+    The new codebook uses neutral dimensions for target orientation, hostility, humor, taboo, irony, anti-elitism,
+    status inversion, performative aggression, in-group signaling, self-disclosure, care/solidarity, and aesthetic
+    register. The design includes balanced multi-platform sampling, negative controls, template-family leakage
+    protection, coder training, per-variable reliability, latent-factor testing, multivariable controls, held-out
+    platform/community/time validation, and explicit rules for splitting or rejecting the borderer construct.
+    Political effects are reserved for separate experimental or longitudinal designs. Raw Mermaid, hypothetical
+    result claims, conversion-reference residue, and three unprovenanced illustrative converted images were removed.
+    The broad cultural-analysis companion remains a separate related fork. No known source, conversion, asset,
+    duplicate, or rendering blocker remains.
+  number: 059
+  organization: Marginalia
+  period: contemporary internet meme culture
+  period_covered: methodological framework for contemporary comparative meme corpora
+  population_focus: internet meme artifacts across political, apolitical, platform, and community contexts
+  primary_texts: []
+  region: comparative digital culture
+  region_focus: multi-platform and, where possible, cross-national meme communities
+  scope: >-
+    construct definition, source ideology, content/form/stance separation, neutral coding dimensions, corpus
+    sampling, coder reliability, factor validation, ideological modelling, out-of-domain validation, engagement,
+    effects extensions, ethics, and falsification criteria
+  scope_years: contemporary digital era
+  series: Marginalia Reports
+  stance: neutral analytical
+  structure: >-
+    research questions, conceptual architecture, codebook, corpus design, ideological labeling, reliability,
+    analysis plan, hypotheses, effects extension, ethics, construct decision rules, and reporting requirements
+  subdiscipline: research methods and media analysis
+  subject: empirical testing of political meme-style hypotheses
+  time_scope: contemporary digital culture
+  time_span: internet era-present
+  topic: Borderer meme style and ideology
+  type: report
+  version: 1.0.3
+  year: 2026
+report-no: 059
+report-number: 059
+report-year: '2026'
+report_no: 59
+report_number: 59
+report_year: 2026
+resources: []
+revision: 1.0.3
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 59
+series-title: Marginalia Reports
+series_number: 59
+series_title: Marginalia Reports
+slug: distinguishing-borderer-right-coded-vs-left-awkward-authentic-internet-memes-a-research-framewo
+status: published
+subject:
+- Culture
+- Media studies
+- Research methods
+subjects:
+- Internet memes
+- Political communication
+- Content analysis
+- Coding methodology
+- Construct validity
+subtitle: Independent Labels, Neutral Style Coding, and Falsification
+summary: >-
+  Replaces a circular right-aggression/left-empathy classification with a testable design in which political
+  ideology and meme style are measured independently and the proposed borderer construct must demonstrate
+  reliability, coherence, and cross-context predictive validity to survive.
+tags:
+- internet-memes
+- borderer-style
+- research-methods
+- content-analysis
+- coding-rubric
+- construct-validity
+- political-communication
+title: 'The Borderer Signal: Separating Meme Style from Ideology'
+toc: true
+toc-depth: 3
+toc-title: Contents
+type: report
+voice: neutral
+weight: 0
+...

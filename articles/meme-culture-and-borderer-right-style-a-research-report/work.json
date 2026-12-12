@@ -1,0 +1,33 @@
+{
+  "id": "ART-0019",
+  "slug": "meme-culture-and-borderer-right-style-a-research-report",
+  "title": "Meme Culture and the “Borderer-Right” Style Hypothesis",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/meme-culture-and-borderer-right-style-a-research-report",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "555deb06295f53c4078f4415518c3321146346fb"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "391064b9f4718239b06a614d7c66e46d0114131f"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "50b581e3c843d9070e3c1aa1a0b105ccedaf2696"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger; distinguish stylistic hypotheses from ideological classification and compare companion study."
+}
