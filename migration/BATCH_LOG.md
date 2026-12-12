@@ -115,3 +115,9 @@ Batch 16 CI passed (49027924605); 92 original text blobs matched. MAA and Annals
 ## Batch 17 — Christian Socialism consolidation
 
 One canonical provisional work with alternate conversion retained as immutable provenance. All body word tokens excluding title/URLs and 228 ordered URLs match; punctuation and layout differ. Added alternate manifest validation and regression test. Cover source-only. Historical claims unverified. Counts: {"pending-review":69,"imported-provisional":32,"excluded-legacy-archived":10,"consolidated-alternate":1,"held-legacy-blocked":3}.
+
+Batch 17 follow-up: 96 primary/alternate text hashes matched; CI 49028246857 passed.
+
+## Batch 18 — Inventing Socialism
+
+Reconstructed converted timeline, repaired heading hierarchy, normalized citation labels with URL sequence unchanged. Qualified priority claims and conflicting source attribution; retained unverified cover source-only. No independent historical claim or quote audit. Counts: {"imported-provisional":33,"excluded-legacy-archived":10,"pending-review":68,"consolidated-alternate":1,"held-legacy-blocked":3}.

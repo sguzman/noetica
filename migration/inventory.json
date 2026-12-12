@@ -9,7 +9,7 @@
       "slug": "1inventing-socialism",
       "path": "data/md/1inventing-socialism",
       "source_tree_sha": "2787b51112f54961d47b291d28a7e1bb6c2120e8",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Inventing Socialism",
         "lifecycle": "published",
@@ -43,7 +43,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -71,8 +71,16 @@
           }
         ],
         "checked_on": "2026-12-12",
-        "legacy_history": "absent-at-pinned-source"
-      }
+        "legacy_history": "absent-at-pinned-source",
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Structural normalization, source-label preservation, targeted source attribution and priority qualification",
+          "markers": 126,
+          "urls": 140,
+          "limitations": "Verify early English and French attestations separately for socialism/socialist/socialisme/socialiste; authenticate 1831 journal and author, check Deville attribution and Cabet edition details, verify quotations/translations against primary sources, compare related intellectual history reports."
+        }
+      },
+      "noetica_id": "ART-0033"
     },
     {
       "slug": "2christian-socialism",
@@ -4411,9 +4419,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "pending-review": 69,
-      "imported-provisional": 32,
+      "imported-provisional": 33,
       "excluded-legacy-archived": 10,
+      "pending-review": 68,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },

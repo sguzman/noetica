@@ -1,0 +1,40 @@
+{
+  "id": "ART-0033",
+  "slug": "1inventing-socialism",
+  "title": "Inventing Socialism: How a Name Emerged in Britain and France (1820–1840)",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "partially-screened-unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/1inventing-socialism",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "b562febf6724cb411d06f73e631aca8052e24c20"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "eac05322b0be527d88c367415f42213caab99a18"
+      }
+    ],
+    "excluded_assets": [
+      {
+        "name": "cover.jpg",
+        "git_blob_sha": "b78f531a5b43296810466f64f9dd47de36f4ad0a",
+        "size_bytes": 1767153,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Root-level cover provenance unresolved; stale metadata refers to cover.png."
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited text metadata; third-party quotation and translation rights not independently reassessed. Unverified cover excluded.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Structural normalization and targeted evidentiary qualification. Priority claims and quotations remain provisional; 1831 journal conflict and Cabet secondary-source attribution flagged. No independent historical source audit.",
+  "next_action": "Verify early English and French attestations separately for socialism/socialist/socialisme/socialiste; authenticate 1831 journal and author, check Deville attribution and Cabet edition details, verify quotations/translations against primary sources, compare related intellectual history reports."
+}

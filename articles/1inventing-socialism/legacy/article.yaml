@@ -1,0 +1,165 @@
+---
+abstract: A source-driven overview of how “socialism” and “socialist” entered English and French usage
+  (1820-1840), tracing early Owenite, Saint-Simonian, Fourierist, and Icarian meanings and the competing
+  doctrinal emphases that shaped the term’s first public life.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- History of Ideas
+- Political Thought
+- 19th Century
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: gva-inventing-socialism
+date: '2026-02-12'
+description: A compact research note on the earliest documented uses of “socialism/socialist” in Britain
+  and France (1820-1840), with mini-profiles and comparative analysis of Owenites, Saint-Simonians, Fourierists,
+  and Cabet’s Icarians.
+draft: false
+edition: 1.0.0
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: cover.png
+expiryDate: ''
+format: article
+headless: false
+highlight-style: tango
+identifier: urn:gva:inventing-socialism
+isCJKLanguage: false
+keywords:
+- socialism
+- socialist
+- utopian socialism
+- Robert Owen
+- Saint-Simonianism
+- Claude Henri de Saint-Simon
+- Charles Fourier
+- Fourierism
+- Etienne Cabet
+- Icaria
+- co-operative movement
+- industrial capitalism
+- France
+- Britain
+- nineteenth century
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: HX
+  description: Socialism, communism, anarchism, and related intellectual history.
+  label: Socialism. Communism. Anarchism
+  note: Socialism. Communism. Anarchism
+license: CC0-1.0
+linkTitle: Inventing Socialism
+markup: ''
+number-sections: true
+outputs: []
+plate_id: gva-plate-inventing-socialism
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political theory
+  domain: political theory
+  emphasis: ''
+  focus: ''
+  id: urn:gva:inventing-socialism
+  intent: ''
+  is_report: true
+  kind: research note
+  level: ''
+  method: ''
+  methods: []
+  name: Inventing Socialism
+  notes: ''
+  number: '011'
+  organization: Marginalia
+  period: ''
+  period_covered: 1820-1840
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: history of political vocabulary
+  scope_years: ''
+  series: Origins of Modern Ideologies
+  stance: ''
+  structure: ''
+  subdiscipline: socialist and radical thought
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Inventing Socialism
+  type: essay
+  version: r1
+  year: 2026
+report-no: '011'
+report-number: '011'
+report-year: '2026'
+report_no: 11
+report_number: 11
+report_year: 2026
+resources: []
+revision: r1
+rights: CC0-1.0
+series: Origins of Modern Ideologies
+series-number: 11
+series-title: Origins of Modern Ideologies
+series_number: 11
+series_title: Origins of Modern Ideologies
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: inventing-socialism
+status: published
+subject:
+- History of socialism
+- Political terminology
+- Utopian movements
+subjects:
+- History of socialism
+- Political terminology
+- Utopian movements
+subtitle: How a Name Emerged in Britain and France (1820-1840)
+summary: A compact research note on the earliest documented uses of “socialism/socialist” in Britain and
+  France (1820-1840), with mini-profiles and comparative analysis of Owenites, Saint-Simonians, Fourierists,
+  and Cabet’s Icarians.
+tags:
+- socialism
+- history
+- political-theory
+- utopianism
+- 19th-century
+title: Inventing Socialism
+toc: true
+toc-depth: 3
+toc-title: Table of Contents
+translationKey: ''
+type: essay
+url: ''
+weight: 0
+...
