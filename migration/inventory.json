@@ -3708,7 +3708,7 @@
       "slug": "rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti",
       "path": "data/md/rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti",
       "source_tree_sha": "1b68cf50a5b10becfd2dc67808a05df6c46c2a4d",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Rebel-PMC Paradox_ Symbolic Rebellion and Professional-Managerial Embeddedness in Left‑Liberal Insti",
         "lifecycle": "complete",
@@ -3735,7 +3735,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -3767,8 +3767,47 @@
         },
         "next": "Visible mismatches between case heading and linked source (e.g. museum heading links to Avaaz document); audit citation-to-claim alignment before publication; distinguish illustrative cases from completed tests; replace raw diagram.",
         "legacy_history": "absent-at-pinned-source",
-        "checked_on": "2026-12-12"
-      }
+        "checked_on": "2026-12-12",
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Hypothesis-led reconstruction; four diagnostics and four documentary illustrations",
+          "checked_on": "2026-12-12",
+          "checked_records": [
+            {
+              "claim": "Resource mobilization theory bibliographic record and abstract",
+              "source": "https://www.jstor.org/stable/2777934?googleloggedin=true&read-now=1",
+              "scope": "public record or abstract, not full independent causal assessment"
+            },
+            {
+              "claim": "Met exhibition description",
+              "source": "https://www.metmuseum.org/exhibitions/listings/2013/punk",
+              "scope": "public record or abstract, not full independent causal assessment"
+            },
+            {
+              "claim": "Yale renaming decision",
+              "source": "https://salovey.yale.edu/writings-and-speeches/statements/decision-name-calhoun-college",
+              "scope": "public record or abstract, not full independent causal assessment"
+            },
+            {
+              "claim": "Starbucks planned training announcement",
+              "source": "https://investor.starbucks.com/news/financial-releases/news-details/2018/Starbucks-to-Close-All-Stores-Nationwide-for-Racial-Bias-Education-onMay-29/default.aspx",
+              "scope": "public record or abstract, not full independent causal assessment"
+            },
+            {
+              "claim": "NLRB ballot count report",
+              "source": "https://www.nlrb.gov/news-outreach/region-03-buffalo/nlrb-region-3-buffalo-announces-results-of-starbucks-ballot-count",
+              "scope": "public record or abstract, not full independent causal assessment"
+            },
+            {
+              "claim": "Elmwood case vote tally",
+              "source": "https://www.nlrb.gov/case/03-RC-282115?page=1%2C0",
+              "scope": "public record or abstract, not full independent causal assessment"
+            }
+          ],
+          "limitations": "Verify theoretical source leads and omitted cases; operationalize costs, power loci, substitution and institutional comfort; preregister comparative coding and counterfactual tests; compare ART-0035 and right-wing resistance framework."
+        }
+      },
+      "noetica_id": "ART-0036"
     },
     {
       "slug": "report-elite-discourse-and-structural-critique",
@@ -4705,9 +4744,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 35,
+      "imported-provisional": 36,
       "excluded-legacy-archived": 10,
-      "pending-review": 66,
+      "pending-review": 65,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },

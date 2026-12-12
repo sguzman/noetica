@@ -139,3 +139,9 @@ Batch 19 follow-up: all 100 primary/alternate hashes matched; CI 49029204104 pas
 ## Batch 20 — corporate capital
 
 Systemic citation mismatches required narrower working reconstruction rather than mechanical normalization. Eight hypotheses retained; four bounded illustrations checked against seven public records. Original body and metadata retained; omitted cases pending individual review. Counts: {"imported-provisional":35,"excluded-legacy-archived":10,"pending-review":66,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.
+
+Batch 20 follow-up: all 102 primary/alternate hashes matched; CI 49029946518 passed.
+
+## Batch 21 — Rebel-PMC
+
+Narrowed reconstruction after systemic citation mismatches; retained four diagnostics, removed unmeasured ratings and illustrative 70/30 allocation, checked six source records and preserved four bounded examples. Original text and metadata intact. Counts: {"imported-provisional":36,"excluded-legacy-archived":10,"pending-review":65,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.

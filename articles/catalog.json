@@ -1225,6 +1225,37 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Narrowed reconstruction after systemic citation mismatch findings. Seven public source records checked for four illustrative cases; no comprehensive or causal validation. Original full report retained.",
       "next_action": "Audit omitted case citations and numerical claims against primary records, compare related institutional reports, and build reproducible balanced sample before making general frequency or causal claims."
+    },
+    {
+      "id": "ART-0036",
+      "slug": "rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti",
+      "title": "The Rebel-PMC Paradox: Symbolic Dissent and Institutional Embeddedness",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "partially-screened-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "231e045257200df5a90130eb88c1fb898433cc64"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "bc7be0f126ce7ba3921fe60e4c1d27a31c90b3b8"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited text metadata; third-party rights not independently reassessed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Narrowed reconstruction following citation mismatch findings. Six public source records checked at record/abstract level; four documentary illustrations retained. Four diagnostics preserved; unmeasured case ratings removed. No causal or representative evidence established.",
+      "next_action": "Verify theoretical source leads and omitted cases; operationalize costs, power loci, substitution and institutional comfort; preregister comparative coding and counterfactual tests; compare ART-0035 and right-wing resistance framework."
     }
   ]
 }
