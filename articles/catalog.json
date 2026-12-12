@@ -1053,6 +1053,67 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Independent editorial revision with limited bibliographic/date corrections; inherited 2025 frontier snapshot remains dated. Original source preserved. Comprehensive historical and mathematical claim audit and source verification remain pending.",
       "next_action": "Audit theorem hypotheses, chronology and references section by section; compare related mathematical surveys; normalize converted mathematical notation after math rendering support; independently update research frontier only in a later dated revision."
+    },
+    {
+      "id": "ART-0032",
+      "slug": "2christian-socialism",
+      "title": "Christian Socialism in Mid-Victorian Britain",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "partially-screened-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/2christian-socialism",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "27aa2cdc3985818788304db779d29a546cdb2382"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "415ce44d6f60235340ca0eed403e1a4cdfae6b60"
+          }
+        ],
+        "excluded_assets": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "7a447afa58e2a2fafa08971d3890291eb74b0c1b",
+            "size_bytes": 1886403,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Legacy cover provenance unresolved; not referenced by current text."
+          }
+        ],
+        "alternates": [
+          {
+            "repository": "sguzman/ai-research-reports",
+            "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+            "path": "data/md/christian-socialism-report-request",
+            "slug": "christian-socialism-report-request",
+            "history": "absent-at-pinned-source",
+            "files": [
+              {
+                "name": "main.md",
+                "git_blob_sha": "088944218d9eb00445c5c2abbdb934e8a2e41e3e"
+              },
+              {
+                "name": "article.yaml",
+                "git_blob_sha": "20e96a6a37e245a26d983c9086b635c99ddd4517"
+              }
+            ],
+            "relationship": "alternate-conversion",
+            "review": "All normalized body word tokens after removing the title and URLs match in sequence; all 228 URL occurrences match exactly in sequence. Punctuation and Markdown layout are not claimed byte-identical."
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited text metadata; third-party quotation rights not independently reassessed. Unverified cover excluded.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Canonical source selected from published legacy variant; alternate conversion used for readable table. Full normalized body token sequence and 228 ordered URLs match. Historical claims and quotations remain unaudited; journal chronology flagged.",
+      "next_action": "Verify primary-text quotations, dates, reception claims and historical interpretations; reconcile journal closing chronology; review related early-socialism survey; replace inherited conversion bibliography with verified source records."
     }
   ]
 }

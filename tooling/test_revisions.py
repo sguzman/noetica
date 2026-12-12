@@ -124,5 +124,27 @@ class RevisionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Invalid body path"):
             records(self.root)
 
+    def test_alternate_integrity(self):
+        self.editable()
+        self.absent()
+        folder = self.pkg / "alternates/alternate-example"
+        folder.mkdir(parents=True)
+        files = []
+        for name, content in [("main.md", "Alternate body"), ("article.yaml", "title: Alternate")]:
+            p = folder / name
+            p.write_text(content)
+            files.append({"name":name,"git_blob_sha":blob_sha(p)})
+        self.work["source"]["alternates"] = [{"slug":"alternate-example",
+            "repository":"sguzman/ai-research-reports","commit":"a"*40,
+            "path":"data/md/alternate-example","relationship":"alternate-conversion",
+            "history":"absent-at-pinned-source","review":"Fixture","files":files}]
+        self.save()
+        records(self.root)
+        render_article(self.root,self.root/"out",self.work)
+        self.assertIn("Alternate conversion:",(self.root/"out/articles/example/index.html").read_text())
+        (folder/"main.md").write_text("Altered")
+        with self.assertRaisesRegex(ValueError,"Alternate source mismatch"):
+            records(self.root)
+
 if __name__ == "__main__":
     unittest.main()

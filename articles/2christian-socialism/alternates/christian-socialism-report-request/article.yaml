@@ -1,0 +1,154 @@
+---
+abstract: '**Executive Summary** In mid‑Victorian Britain, Anglican priests Frederick Denison Maurice
+  and Charles Kingsley pioneered a movement known as “Christian Socialism.” Confronting the upheavals
+  of 1848, they argued that Christianity’s core doctrines—especially the **Fatherhood of God and the resulting
+  Brotherhood of Man**—demanded social reform in industrial society[\[1\]](https://archive.org/download/lordsprayernine00maur/lordsprayernine00maur.pdf#:~:text=they%20hope%20for%20a%20brotherhood,is%20right%2C%20this%20is%20be)[\[2\]](https://spartacus-educational.com/REsocialism.htm#:~:text=other%20trades%2C%20averaging%2024s%20per,operation%2C%20joint%20ownership%20and%20with).
+  Maurice, a theologian at King’s College London, maintained that true social **brotherhood** was impossible
+  without fir…'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Political Theory
+- History
+- Socialism
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-01-25'
+description: '**Executive Summary** In mid‑Victorian Britain, Anglican priests Frederick Denison Maurice
+  and Charles Kingsley pioneered a movement known as “Christian Socialism.” Confronting the upheavals
+  of 1848, they argued that Christianity’s core do…'
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:christian-socialism-report-request
+isCJKLanguage: false
+keywords:
+- Christian Socialism Report Request
+- Political Theory
+- History
+- Socialism
+- Socialism. Communism. Anarchism
+lang: en
+language: English
+lastmod: '2026-01-25'
+layout: ''
+library_of_congress_classification:
+  class: HX
+  description: Socialism, communism, anarchism, and related intellectual history.
+  label: Socialism. Communism. Anarchism
+license: CC0-1.0
+linkTitle: Christian Socialism Report Request
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-01-25'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: Christian Socialism Report Request.docx
+    tool: pandoc 3.6
+  discipline: political theory
+  domain: political theory
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:christian-socialism-report-request
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Christian Socialism Report Request
+  notes: ''
+  number: '003'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: socialist and radical thought
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Christian Socialism Report Request
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '003'
+report-number: '003'
+report-year: '2026'
+report_no: 3
+report_number: 3
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 3
+series-title: Marginalia Reports
+series_number: 3
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: christian-socialism-report-request
+status: complete
+subject:
+- Political theory
+- Socialism
+subjects:
+- Political theory
+- Socialism
+subtitle: ''
+summary: '**Executive Summary** In mid‑Victorian Britain, Anglican priests Frederick Denison Maurice and
+  Charles Kingsley pioneered a movement known as “Christian Socialism.” Confronting the upheavals of 1848,
+  they argued that Christianity’s core do…'
+tags:
+- christian-socialism-report-request
+- political-theory
+- history
+- socialism
+title: Christian Socialism Report Request
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

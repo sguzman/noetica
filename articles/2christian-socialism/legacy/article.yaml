@@ -1,0 +1,174 @@
+---
+abstract: 'In mid-Victorian Britain, Anglican priests Frederick Denison Maurice and Charles Kingsley advanced
+  “Christian Socialism” as a theological response to industrial poverty and the revolutionary anxieties
+  of 1848. Grounding social reform in the doctrines of God’s Fatherhood and the resulting brotherhood
+  of humanity, they argued that Christianity’s core claims demand concrete social duties in wages, education,
+  housing, and public health.
+
+  This article maps the movement’s key texts and events (1848–1865), profiles its principal figures, and
+  explains how Maurice and Kingsley re-framed “socialism” as voluntary Christian cooperation rather than
+  atheistic revolution. It also traces their institutional experiments (co-operatives, workingmen’s education)
+  and assesses their legacy in Anglican social thought and later Christian labor movements.'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- History
+- Political Thought
+- Religion
+- Victorian Britain
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzmán
+dataset_id: gva.christian-socialism
+date: '2026-02-12'
+description: A research note on mid-Victorian Anglican “Christian Socialism,” focusing on F. D. Maurice
+  and Charles Kingsley, their theological rationale, key texts, and practical experiments in co-operation
+  and adult education.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: true
+epub_cover_image: cover.png
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: gva:christian-socialism
+isCJKLanguage: false
+keywords:
+- Christian Socialism
+- Frederick Denison Maurice
+- Charles Kingsley
+- Anglicanism
+- Victorian Britain
+- Chartism
+- co-operatives
+- Working Men's College
+- social reform
+- political theology
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: BR115.S6
+  description: Socialism, communism, anarchism, and related intellectual history.
+  label: Socialism. Communism. Anarchism
+  note: Christianity and social problems / social justice (closest LoC fit for this topic)
+license: CC0-1.0
+linkTitle: Christian Socialism in Mid-Victorian Britain
+markup: ''
+number-sections: true
+outputs: []
+plate_id: gva-plate-christian-socialism
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: Bibliography
+report:
+  false: GVA-RN-2026-CS-01
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political theory
+  domain: political theory
+  emphasis: ''
+  focus: ''
+  id: gva:christian-socialism
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Christian Socialism in Mid-Victorian Britain
+  notes: ''
+  number: '012'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: Maurice, Kingsley, and the Anglican Roots of Social Reform (1848–1865)
+  scope_years: ''
+  series: political-theology-notes
+  stance: ''
+  structure: ''
+  subdiscipline: socialist and radical thought
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Christian Socialism in Mid-Victorian Britain
+  type: Research Note
+  version: r1
+  year: 2026
+report-no: '012'
+report-number: '012'
+report-year: '2026'
+report_no: 12
+report_number: 12
+report_year: 2026
+resources: []
+revision: r1
+rights: CC0-1.0 (public domain dedication)
+series: political-theology-notes
+series-number: 12
+series-title: Political Theology Notes
+series_number: 12
+series_title: Political Theology Notes
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: christian-socialism
+status: published
+subject:
+- Christian Socialism
+- Anglicanism
+- Social reform
+- Victorian era
+subjects:
+- Christian Socialism
+- Anglicanism
+- Social reform
+- Victorian era
+subtitle: Maurice, Kingsley, and the Anglican Roots of Social Reform (1848–1865)
+summary: A research note on mid-Victorian Anglican “Christian Socialism,” focusing on F. D. Maurice and
+  Charles Kingsley, their theological rationale, key texts, and practical experiments in co-operation
+  and adult education.
+tags:
+- christian-socialism
+- anglicanism
+- victorian-britain
+- maurice
+- kingsley
+- chartism
+- cooperatives
+- working-mens-college
+title: Christian Socialism in Mid-Victorian Britain
+toc: true
+toc-depth: 2
+toc-title: Contents
+translationKey: ''
+type: article
+url: ''
+weight: 0
+...

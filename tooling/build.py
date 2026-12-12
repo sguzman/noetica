@@ -92,6 +92,23 @@ def records(root):
             require(not inside(pkg / "legacy", name).exists(), "Excluded asset unexpectedly present")
             require(name not in inside(pkg, work["body"]).read_text(encoding="utf-8"),
                     "Body references excluded asset")
+        alt_slugs = set()
+        for alt in source.get("alternates", []):
+            alt_slug = alt["slug"]
+            require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", alt_slug), "Invalid alternate slug")
+            require(alt_slug != slug and alt_slug not in alt_slugs, "Duplicate alternate source")
+            alt_slugs.add(alt_slug)
+            require(alt["repository"] == source["repository"] and alt["commit"] == source["commit"],
+                    "Unapproved alternate source")
+            require(alt["path"] == f"data/md/{alt_slug}" and alt["relationship"] == "alternate-conversion",
+                    "Invalid alternate provenance")
+            require(alt["history"] == "absent-at-pinned-source" and bool(alt["review"]), "Invalid alternate history")
+            alt_names = [f["name"] for f in alt["files"]]
+            require(sorted(alt_names) == ["article.yaml", "main.md"], "Invalid alternate text manifest")
+            for f in alt["files"]:
+                path = inside(pkg / "alternates" / alt_slug, f["name"])
+                require(path.is_file() and blob_sha(path) == f["git_blob_sha"], "Alternate source mismatch")
+            require(not inside(pkg / "alternates" / alt_slug, "CHANGELOG.md").exists(), "Fabricated alternate history")
     qids = set()
     for item in queue["items"]:
         require(re.fullmatch(r"RQ-\d{4,}", item["id"]) and item["id"] not in qids, "Invalid or duplicate queue ID")
@@ -136,6 +153,9 @@ def render_article(root, out, w):
     src = w["source"]
     source_url = f"https://github.com/{src['repository']}/tree/{src['commit']}/{src['path']}"
     history_url = f"{REPO}/commits/main/articles/{w['slug']}"
+    alternate_links = "".join(
+        f'<p>Alternate conversion: <a href="https://github.com/{esc(a["repository"])}/tree/{esc(a["commit"])}/{esc(a["path"])}">{esc(a["slug"])}</a> · {esc(a["review"])}</p>'
+        for a in src.get("alternates", []))
     if src.get("history", "present") == "present":
         changes = MD.render((pkg / "legacy/CHANGELOG.md").read_text(encoding="utf-8"))
     else:
@@ -153,7 +173,7 @@ def render_article(root, out, w):
     content = f'''<div class="eyebrow"><a href="../../library/index.html">Library</a> / {esc(w['id'])}</div>
 <article><h1>{esc(w['title'])}</h1><div class="status-panel"><strong>{esc(w['stage'].replace('-', ' ').title())} · v{esc(w['revision'])}</strong>
 <p>Epistemic status: {esc(w['epistemic_status'].replace('-', ' '))}. Imported {esc(w['imported'])}.</p>
-<p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>{asset_note}{revision_note}
+<p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>{asset_note}{revision_note}{alternate_links}
 <p><a href="{esc(source_url)}">Pinned legacy source</a> · <a href="{esc(history_url)}">Noetica revision history</a></p></div>
 <div class="prose">{body}</div><section class="review"><h2>Research and review agenda</h2><p>{esc(w['next_action'])}</p>
 <p>Claim-level assessment has not yet been performed in Noetica.</p>

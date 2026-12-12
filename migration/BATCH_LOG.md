@@ -109,3 +109,9 @@ Editable revision infrastructure CI 49027239988 passed.
 ## Batch 16 — first independently edited legacy work — 2026-12-12
 
 Number theory historical survey imported with explicit absent legacy history and editable current body/changelog. Targeted normalization and two externally checked bibliographic/date corrections, inherited frontier dated 2025, no comprehensive claim audit. Counts: {"pending-review":71,"excluded-legacy-archived":10,"imported-provisional":31,"held-legacy-blocked":3}. Source hash and CI verification pending.
+
+Batch 16 CI passed (49027924605); 92 original text blobs matched. MAA and Annals date corrections confirmed against public source records on 2026-12-12.
+
+## Batch 17 — Christian Socialism consolidation
+
+One canonical provisional work with alternate conversion retained as immutable provenance. All body word tokens excluding title/URLs and 228 ordered URLs match; punctuation and layout differ. Added alternate manifest validation and regression test. Cover source-only. Historical claims unverified. Counts: {"pending-review":69,"imported-provisional":32,"excluded-legacy-archived":10,"consolidated-alternate":1,"held-legacy-blocked":3}.

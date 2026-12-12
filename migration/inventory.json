@@ -78,7 +78,7 @@
       "slug": "2christian-socialism",
       "path": "data/md/2christian-socialism",
       "source_tree_sha": "f2882d36b281d40836626c67e3624f972188090c",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Christian Socialism in Mid-Victorian Britain",
         "lifecycle": "published",
@@ -111,7 +111,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "duplicate-resolution-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -139,8 +139,14 @@
           }
         ],
         "checked_on": "2026-12-12",
-        "legacy_history": "absent-at-pinned-source"
-      }
+        "legacy_history": "absent-at-pinned-source",
+        "disposition": {
+          "revision": "0.2.0",
+          "alternate": "christian-socialism-report-request",
+          "comparison": "All normalized body word tokens after removing the title and URLs match in sequence; all 228 URL occurrences match exactly in sequence. Punctuation and Markdown layout are not claimed byte-identical."
+        }
+      },
+      "noetica_id": "ART-0032"
     },
     {
       "slug": "3mutualism",
@@ -640,7 +646,7 @@
       "slug": "christian-socialism-report-request",
       "path": "data/md/christian-socialism-report-request",
       "source_tree_sha": "8d7f866110e6246cf5015c7b3e68d7051b7cbb6e",
-      "state": "pending-review",
+      "state": "consolidated-alternate",
       "legacy": {
         "title": "Christian Socialism Report Request",
         "lifecycle": "complete",
@@ -666,7 +672,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "duplicate-resolution-required",
+        "stage": "consolidated-provenance",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -689,8 +695,15 @@
           }
         ],
         "checked_on": "2026-12-12",
-        "legacy_history": "absent-at-pinned-source"
-      }
+        "legacy_history": "absent-at-pinned-source",
+        "disposition": {
+          "canonical_slug": "2christian-socialism",
+          "canonical_id": "ART-0032",
+          "comparison": "All normalized body word tokens after removing the title and URLs match in sequence; all 228 URL occurrences match exactly in sequence. Punctuation and Markdown layout are not claimed byte-identical.",
+          "originals_preserved": true
+        }
+      },
+      "noetica_id": "ART-0032"
     },
     {
       "slug": "civilizing-injustice-colonial-conquest-and-moral-pretexts",
@@ -4398,9 +4411,10 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "pending-review": 71,
+      "pending-review": 69,
+      "imported-provisional": 32,
       "excluded-legacy-archived": 10,
-      "imported-provisional": 31,
+      "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation.",
