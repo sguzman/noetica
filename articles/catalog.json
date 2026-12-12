@@ -1194,6 +1194,37 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Targeted philosophical and bibliographic corrections, presentation normalization and explicit limits on empirical and cross-cultural scope. Selected source records checked; comprehensive claim audit pending.",
       "next_action": "Audit historical attributions and named citations, particularly Daston/Galison, Haraway and cross-cultural accounts; verify survey dates and figures; distinguish intersubjective agreement from truth and assess counterexamples; compare related epistemology work."
+    },
+    {
+      "id": "ART-0035",
+      "slug": "corporate-capital-and-progressive-cultural-politics",
+      "title": "Corporate Capital and Progressive Cultural Politics: An Instrumental Alignment Hypothesis",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "partially-screened-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/corporate-capital-and-progressive-cultural-politics",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "cab630543396bea7937a3db74bf57570d04ccebe"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "a26abe6e3fe6d9000f6560e3687222cc8bafc341"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited text metadata; third-party rights not independently reassessed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Narrowed reconstruction after systemic citation mismatch findings. Seven public source records checked for four illustrative cases; no comprehensive or causal validation. Original full report retained.",
+      "next_action": "Audit omitted case citations and numerical claims against primary records, compare related institutional reports, and build reproducible balanced sample before making general frequency or causal claims."
     }
   ]
 }

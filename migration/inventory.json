@@ -935,7 +935,7 @@
       "slug": "corporate-capital-and-progressive-cultural-politics",
       "path": "data/md/corporate-capital-and-progressive-cultural-politics",
       "source_tree_sha": "d9aefdfcb34050463e9250d4e791328501defbb4",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Corporate Capital and Progressive Cultural Politics",
         "lifecycle": "complete",
@@ -963,7 +963,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -995,8 +995,52 @@
         },
         "next": "Treat mechanism diagram as hypotheses; verify company examples, denominators and cited indicators, separate current policy from historical cases; audit tracking links and quantitative claims.",
         "legacy_history": "absent-at-pinned-source",
-        "checked_on": "2026-12-12"
-      }
+        "checked_on": "2026-12-12",
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Narrowed reconstruction; eight testable mechanisms, four bounded illustrations",
+          "checked_on": "2026-12-12",
+          "checked_records": [
+            {
+              "claim": "Business Roundtable statement and 181 initial CEO signatories",
+              "source": "https://www.businessroundtable.org/business-roundtable-redefines-the-purpose-of-a-corporation-to-promote-an-economy-that-serves-all-americans",
+              "scope": "Organizational statement only"
+            },
+            {
+              "claim": "Target May 2023 changes and safety rationale",
+              "source": "https://corporate.target.com/press/statement/2023/05/target-statement-on-2023-pride-collection",
+              "scope": "Company account; not independent causal estimate"
+            },
+            {
+              "claim": "Target 2024 risk disclosures",
+              "source": "https://corporate.target.com/investors/annual/2024-annual-report/10-k-report/10-k-part-i/item-1a-risk-factors",
+              "scope": "Company risk disclosure"
+            },
+            {
+              "claim": "December 11 2024 vacatur",
+              "source": "https://law.justia.com/cases/federal/appellate-courts/ca5/21-60626/21-60626-2024-12-11.html",
+              "scope": "Court decision record"
+            },
+            {
+              "claim": "Nasdaq reference record of vacatur",
+              "source": "https://listingcenter.nasdaq.com/Material_search.aspx?cid=157%0A%0A&criteria=2&materials=1873&mcd=LQ",
+              "scope": "Exchange FAQ record"
+            },
+            {
+              "claim": "NAFSA 2024–25 estimates",
+              "source": "https://www.nafsa.org/about/about-nafsa/international-students-contributed-43-billion-us-economy-2024-2025-fall-2025?trk=article-ssr-frontend-pulse_little-text-block",
+              "scope": "Association estimate"
+            },
+            {
+              "claim": "NAFSA 2025–26 estimates",
+              "source": "https://www.nafsa.org/about/about-nafsa/international-students-contributed-399-billion-us-economy-2025-2026-fall-2026",
+              "scope": "Association estimate; dated extension"
+            }
+          ],
+          "limitations": "Audit omitted case citations and numerical claims against primary records, compare related institutional reports, and build reproducible balanced sample before making general frequency or causal claims."
+        }
+      },
+      "noetica_id": "ART-0035"
     },
     {
       "slug": "critical-review-of-major-official-financial-crisis-inquiry-reports",
@@ -4661,9 +4705,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 34,
+      "imported-provisional": 35,
       "excluded-legacy-archived": 10,
-      "pending-review": 67,
+      "pending-review": 66,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },

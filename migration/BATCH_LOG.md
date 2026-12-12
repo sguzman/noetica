@@ -133,3 +133,9 @@ Standard-text screening 02 CI passed (49028987040).
 ## Batch 19 — Objectivity and Subjectivity
 
 Editable revision with targeted checked corrections to Nietzsche attribution, coherentism and SPJ code description. Removed unsupported methodological assurances, qualified Madhyamaka inference and scope. Original source links preserved, three added; unverified cover excluded. Counts: {"imported-provisional":34,"excluded-legacy-archived":10,"pending-review":67,"consolidated-alternate":1,"held-legacy-blocked":3}.
+
+Batch 19 follow-up: all 100 primary/alternate hashes matched; CI 49029204104 passed.
+
+## Batch 20 — corporate capital
+
+Systemic citation mismatches required narrower working reconstruction rather than mechanical normalization. Eight hypotheses retained; four bounded illustrations checked against seven public records. Original body and metadata retained; omitted cases pending individual review. Counts: {"imported-provisional":35,"excluded-legacy-archived":10,"pending-review":66,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.

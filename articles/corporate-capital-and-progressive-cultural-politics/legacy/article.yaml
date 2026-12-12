@@ -1,0 +1,145 @@
+---
+abstract: Corporate Capital and Progressive Cultural Politics
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Politics
+- History
+- Political Theory
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-02-15'
+description: Corporate Capital and Progressive Cultural Politics
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:corporate-capital-and-progressive-cultural-politics
+isCJKLanguage: false
+keywords:
+- Corporate Capital and Progressive Cultural Politics
+- Politics
+- History
+- Political Theory
+- Political science (General)
+lang: en
+language: English
+lastmod: '2026-02-15'
+layout: ''
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+license: CC0-1.0
+linkTitle: Corporate Capital and Progressive Cultural Politics
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-02-15'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: Corporate Capital and Progressive Cultural Politics.docx
+    tool: pandoc 3.6
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:corporate-capital-and-progressive-cultural-politics
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Corporate Capital and Progressive Cultural Politics
+  notes: ''
+  number: 048
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Corporate Capital and Progressive Cultural Politics
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: 048
+report-number: 048
+report-year: '2026'
+report_no: 48
+report_number: 48
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 48
+series-title: Marginalia Reports
+series_number: 48
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: corporate-capital-and-progressive-cultural-politics
+status: complete
+subject:
+- Politics
+- History
+subjects:
+- Politics
+- History
+subtitle: ''
+summary: Corporate Capital and Progressive Cultural Politics
+tags:
+- corporate-capital-and-progressive-cultural-politics
+- politics
+- history
+- political-theory
+title: Corporate Capital and Progressive Cultural Politics
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...
