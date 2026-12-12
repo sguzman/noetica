@@ -583,6 +583,150 @@
       },
       "epistemic_status": "unassessed; recovered idea, not an established claim",
       "next_action": "Treat as a normative and formal proposal; examine trade-offs, noncommuting reforms and failure modes."
+    },
+    {
+      "id": "RQ-0027",
+      "priority": 27,
+      "status": "paused",
+      "kind": "concept",
+      "title": "Psychological neoteny as a metaphor for enduring fascination",
+      "disciplines": [
+        "psychology",
+        "conceptual analysis"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Intellectual and affective neoteny"
+      },
+      "question": "Can retained curiosity, wonder and imagination be distinguished from immature judgment in adulthood?",
+      "epistemic_status": "unassessed proposal; metaphorical terminology and literature leads require verification",
+      "next_action": "Define the biological analogy's boundaries; compare lifespan personality and developmental research; examine whether the term already has established meanings.",
+      "limits": [
+        "Do not infer individual personality, maturity or diagnosis from anecdotal observations.",
+        "Do not equate playfulness with compulsivity, mood elevation, or intellectual competence; distinguish subjective experience from measured outcomes."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0028",
+      "priority": 28,
+      "status": "paused",
+      "kind": "living-article",
+      "title": "Adult playfulness and the persistence of intellectual and whimsical engagement",
+      "disciplines": [
+        "psychology",
+        "conceptual analysis"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Intellectual and affective neoteny"
+      },
+      "question": "How do intellectual, whimsical, other-directed and lighthearted playfulness differ across adulthood?",
+      "epistemic_status": "unassessed proposal; metaphorical terminology and literature leads require verification",
+      "next_action": "Locate René Proyer's four-dimensional adult playfulness model and age-related studies; verify measures, effect sizes and longitudinal versus cross-sectional findings.",
+      "limits": [
+        "Do not infer individual personality, maturity or diagnosis from anecdotal observations.",
+        "Do not equate playfulness with compulsivity, mood elevation, or intellectual competence; distinguish subjective experience from measured outcomes."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0029",
+      "priority": 29,
+      "status": "paused",
+      "kind": "concept",
+      "title": "Seriousness and playfulness as partially independent personality dimensions",
+      "disciplines": [
+        "psychology",
+        "conceptual analysis"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Intellectual and affective neoteny"
+      },
+      "question": "Can intellectual play and absurdist humor coexist with pessimism, deliberation and concern about consequences?",
+      "epistemic_status": "unassessed proposal; metaphorical terminology and literature leads require verification",
+      "next_action": "Operationalize the proposed distinction and investigate correlations and counterexamples without assuming independence.",
+      "limits": [
+        "Do not infer individual personality, maturity or diagnosis from anecdotal observations.",
+        "Do not equate playfulness with compulsivity, mood elevation, or intellectual competence; distinguish subjective experience from measured outcomes."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0030",
+      "priority": 30,
+      "status": "paused",
+      "kind": "living-article",
+      "title": "Curiosity, persistent attention and adult intellectual expression",
+      "disciplines": [
+        "psychology",
+        "conceptual analysis"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Intellectual and affective neoteny"
+      },
+      "question": "What relationships, if any, connect curiosity and playfulness, persistent fixation, difficulty disengaging and creative or technical activity?",
+      "epistemic_status": "unassessed proposal; metaphorical terminology and literature leads require verification",
+      "next_action": "Distinguish enduring traits, attentional mechanisms, ordinary engagement and clinical symptoms; examine alternative causal models and evidence of separability.",
+      "limits": [
+        "Do not infer individual personality, maturity or diagnosis from anecdotal observations.",
+        "Do not equate playfulness with compulsivity, mood elevation, or intellectual competence; distinguish subjective experience from measured outcomes."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0031",
+      "priority": 31,
+      "status": "paused",
+      "kind": "concept",
+      "title": "Exuberant charisma and the social communication of fascination",
+      "disciplines": [
+        "psychology",
+        "conceptual analysis"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Intellectual and affective neoteny"
+      },
+      "question": "How might expressive enthusiasm, mischievousness and shared wonder differ from composure- or authority-based charisma?",
+      "epistemic_status": "unassessed proposal; metaphorical terminology and literature leads require verification",
+      "next_action": "Review charisma, social expressiveness, humor and emotional contagion research; test whether proposed dimensions add explanatory value.",
+      "limits": [
+        "Do not infer individual personality, maturity or diagnosis from anecdotal observations.",
+        "Do not equate playfulness with compulsivity, mood elevation, or intellectual competence; distinguish subjective experience from measured outcomes."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0032",
+      "priority": 32,
+      "status": "paused",
+      "kind": "living-article",
+      "title": "Intellectual and affective neoteny: a conceptual synthesis",
+      "disciplines": [
+        "psychology",
+        "conceptual analysis"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Intellectual and affective neoteny"
+      },
+      "question": "Can a metaphor of retained youthful fascination and expressiveness alongside adult reasoning support a useful research framework?",
+      "epistemic_status": "unassessed proposal; metaphorical terminology and literature leads require verification",
+      "next_action": "Synthesize the preceding proposals only after their reviews; distinguish developmental persistence from differential maturation and identify falsifiable predictions.",
+      "limits": [
+        "Do not infer individual personality, maturity or diagnosis from anecdotal observations.",
+        "Do not equate playfulness with compulsivity, mood elevation, or intellectual competence; distinguish subjective experience from measured outcomes."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
     }
   ]
 }
