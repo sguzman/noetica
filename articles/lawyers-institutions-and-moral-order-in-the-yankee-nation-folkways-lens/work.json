@@ -1,0 +1,31 @@
+{
+  "id": "ART-0041",
+  "slug": "lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens",
+  "title": "Lawyers, Institutions, and Moral Order: A Folkways Hypothesis",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "partially-screened-unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "989b316152714f7e25ceb199fe8a75f45eb6f3d3"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "5929b3e8b223d6ec275f1273efa7e6fb2b4052ac"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party rights not independently reassessed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Bounded reconstruction separating legal-profession mechanism from untested regional genealogy; eleven source records consulted at catalog/abstract/search-result depth. Historical illustrations, counterevidence, and explicit law-at-time limits. Full audit pending.",
+  "next_action": "Read theoretical works and original historical decisions in context; audit contemporary law and statistics separately, test institutional transmission comparatively, and compare pending Yankee courts/legal bias before asserting distinct contribution."
+}

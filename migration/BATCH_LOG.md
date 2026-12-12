@@ -171,3 +171,9 @@ Batch 23 follow-up: 108/108 primary/alternate hashes matched; CI 49034074098 pas
 ## Batch 24 — Journalists and the U.S. State
 
 Conditional alignment hypothesis retained; three historical examples and six reviewed source records, including competing evidence and GAO scope limits. Broader inherited claims and statistics deferred. Original preserved. Counts: {"imported-provisional":39,"excluded-legacy-archived":10,"pending-review":62,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.
+
+Batch 24 follow-up: 110/110 hashes matched; CI 49034459762 passed.
+
+## Batch 25 — Lawyers and Folkways
+
+Retained legal-operator mechanism and separated untested regional genealogy. Eleven public records consulted at declared depth. Historical contrasts and procedural asymmetry with counterevidence; contemporary legal claims deferred. Original text and metadata intact. Counts: {"imported-provisional":40,"excluded-legacy-archived":10,"pending-review":61,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.

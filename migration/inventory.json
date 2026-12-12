@@ -2572,7 +2572,7 @@
       "slug": "lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens",
       "path": "data/md/lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens",
       "source_tree_sha": "73a1210c075da0d1ae44fff0594a62ad0c51d6be",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Lawyers, Institutions, and Moral Order in the “Yankee Nation” Folkways Lens",
         "lifecycle": "complete",
@@ -2600,7 +2600,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2632,8 +2632,72 @@
         },
         "next": "Scope folkways as historical interpretive framework, not inherent group traits; verify cases, distinguish law at time of events from current law, convert mechanism graph and audit links. Compare American judicial process and Yankee courts articles.",
         "legacy_history": "absent-at-pinned-source",
-        "checked_on": "2026-12-12"
-      }
+        "checked_on": "2026-12-12",
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Legal-operator hypothesis, historical contrasts, regional research design",
+          "checked_on": "2026-12-12",
+          "checked_records": [
+            {
+              "claim": "Fischer book catalog and contents",
+              "source": "https://www.historicnewengland.org/explore/collections-access/gusn/313528",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            },
+            {
+              "claim": "Woodard book catalog",
+              "source": "https://www.si.edu/object/american-nations-history-eleven-rival-regional-cultures-north-america-colin-woodard%3Asiris_sil_1049136",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            },
+            {
+              "claim": "Abbott publisher description and contents",
+              "source": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo5965590.html",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            },
+            {
+              "claim": "Plessy historical guide",
+              "source": "https://guides.loc.gov/plessy-ferguson/introduction",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            },
+            {
+              "claim": "Library of Congress historical exhibition",
+              "source": "https://www.loc.gov/exhibits/brown/brown-segregation.html",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            },
+            {
+              "claim": "Brown opinion archive record and transcript search result",
+              "source": "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            },
+            {
+              "claim": "1935 NLRA archive record and transcript search result",
+              "source": "https://www.archives.gov/milestone-documents/national-labor-relations-act",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            },
+            {
+              "claim": "Codified rulemaking provision record",
+              "source": "https://www.archives.gov/federal-register/laws/administrative-procedure/553.html",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            },
+            {
+              "claim": "Galanter chapter abstract",
+              "source": "https://academic.oup.com/book/41631/chapter-abstract/353480290",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            },
+            {
+              "claim": "Appellate outcomes study abstract",
+              "source": "https://www.cambridge.org/core/journals/law-and-society-review/article/abs/do-the-haves-come-out-ahead-over-time-applying-galanters-framework-to-decisions-of-the-us-courts-of-appeals-19251988/1AD08662936BCA9950F6707C46801102",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            },
+            {
+              "claim": "1999 symposium index and abstracts",
+              "source": "https://www.cambridge.org/core/journals/law-and-society-review/issue/8AAB8E1F8E9DB9F108AC2B40F1E8DBEE",
+              "scope": "public search result/catalog/abstract; no full-source audit"
+            }
+          ],
+          "limitations": "Read theoretical works and original historical decisions in context; audit contemporary law and statistics separately, test institutional transmission comparatively, and compare pending Yankee courts/legal bias before asserting distinct contribution."
+        }
+      },
+      "noetica_id": "ART-0041"
     },
     {
       "slug": "liberal-gothic-an-analytical-report",
@@ -4853,9 +4917,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 39,
+      "imported-provisional": 40,
       "excluded-legacy-archived": 10,
-      "pending-review": 62,
+      "pending-review": 61,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
