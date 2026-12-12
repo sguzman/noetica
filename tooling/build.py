@@ -50,7 +50,15 @@ def records(root):
         require(work["stage"] in STAGES, f"Unknown stage: {work['stage']}")
         pkg = root / "articles" / slug
         require(load(pkg / "work.json") == work, f"Catalog/package drift: {slug}")
+        require(work["body"] in {"legacy/main.md", "current/main.md"}, "Invalid body path")
         require(inside(pkg, work["body"]).is_file(), f"Missing body: {slug}")
+        if work["body"] == "current/main.md":
+            require(work.get("revision_history") == "current/CHANGELOG.md", "Missing editable revision history")
+            history = inside(pkg, work["revision_history"])
+            require(history.is_file() and bool(history.read_text(encoding="utf-8").strip()),
+                    "Missing or empty editable changelog")
+        else:
+            require("revision_history" not in work, "Legacy body cannot declare editable history")
         source = work["source"]
         require(source["repository"] == "sguzman/ai-research-reports", "Unapproved source")
         require(re.fullmatch(r"[0-9a-f]{40}", source["commit"]), "Unpinned source")
@@ -58,15 +66,23 @@ def records(root):
         names = set()
         for f in source["files"]:
             name = f["name"]
+            require(name in {"main.md", "article.yaml", "CHANGELOG.md"}, "Unexpected immutable text filename")
             require(name not in names, "Duplicate source filename")
             names.add(name)
             path = inside(pkg / "legacy", name)
             require(path.is_file() and blob_sha(path) == f["git_blob_sha"],
                     f"Immutable source mismatch: {slug}/{name}")
-        require({"main.md", "article.yaml", "CHANGELOG.md"} <= names, "Incomplete legacy package")
+        require({"main.md", "article.yaml"} <= names, "Incomplete legacy package")
+        history_status = source.get("history", "present")
+        require(history_status in {"present", "absent-at-pinned-source"}, "Invalid legacy history status")
+        require(("CHANGELOG.md" in names) == (history_status == "present"), "Legacy history manifest mismatch")
+        if history_status == "absent-at-pinned-source":
+            require(not inside(pkg / "legacy", "CHANGELOG.md").exists(), "Fabricated legacy changelog")
+            require(work["body"] == "current/main.md", "Missing editorial revision for history-less legacy package")
         for asset in source.get("excluded_assets", []):
             name = asset["name"]
-            require(re.fullmatch(r"assets/media/[A-Za-z0-9_.-]+", name), "Invalid excluded asset path")
+            require(re.fullmatch(r"(?:assets/media/[A-Za-z0-9_.-]+|[A-Za-z0-9_-]+\.(?:png|jpe?g|webp|gif|svg|tiff?|bmp|avif))", name, re.I),
+                    "Invalid excluded asset path")
             require(name not in names, "Duplicate or conflicting asset disposition")
             names.add(name)
             require(re.fullmatch(r"[0-9a-f]{40}", asset["git_blob_sha"]), "Invalid excluded asset hash")
@@ -120,18 +136,28 @@ def render_article(root, out, w):
     src = w["source"]
     source_url = f"https://github.com/{src['repository']}/tree/{src['commit']}/{src['path']}"
     history_url = f"{REPO}/commits/main/articles/{w['slug']}"
-    changes = MD.render((pkg / "legacy/CHANGELOG.md").read_text(encoding="utf-8"))
+    if src.get("history", "present") == "present":
+        changes = MD.render((pkg / "legacy/CHANGELOG.md").read_text(encoding="utf-8"))
+    else:
+        changes = "<p>No inherited changelog exists in the pinned source package.</p>"
+    if w["body"] == "current/main.md":
+        revisions = MD.render(inside(pkg, w["revision_history"]).read_text(encoding="utf-8"))
+        revision_note = "<p>Current text: editable Noetica revision. Original source preserved separately.</p>"
+        revision_panel = f'<details open><summary>Noetica editorial revision history</summary><div class="prose">{revisions}</div></details>'
+    else:
+        revision_note = "<p>Current text: unchanged legacy source.</p>"
+        revision_panel = ""
     excluded = src.get("excluded_assets", [])
     asset_note = (f"<p>{len(excluded)} inherited illustration(s) retained in the pinned source only; provenance unresolved.</p>"
                   if excluded else "")
     content = f'''<div class="eyebrow"><a href="../../library/index.html">Library</a> / {esc(w['id'])}</div>
 <article><h1>{esc(w['title'])}</h1><div class="status-panel"><strong>{esc(w['stage'].replace('-', ' ').title())} · v{esc(w['revision'])}</strong>
 <p>Epistemic status: {esc(w['epistemic_status'].replace('-', ' '))}. Imported {esc(w['imported'])}.</p>
-<p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>{asset_note}
+<p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>{asset_note}{revision_note}
 <p><a href="{esc(source_url)}">Pinned legacy source</a> · <a href="{esc(history_url)}">Noetica revision history</a></p></div>
 <div class="prose">{body}</div><section class="review"><h2>Research and review agenda</h2><p>{esc(w['next_action'])}</p>
 <p>Claim-level assessment has not yet been performed in Noetica.</p>
-<details><summary>Inherited revision history</summary><div class="prose">{changes}</div></details></section></article>'''
+{revision_panel}<details><summary>Inherited revision history</summary><div class="prose">{changes}</div></details></section></article>'''
     write(out, f"articles/{w['slug']}/index.html", layout(w["title"], content, "../../"))
 
 def build(root, out):

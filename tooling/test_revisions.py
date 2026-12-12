@@ -1,0 +1,128 @@
+"""Regression tests for immutable sources and independently editable revisions."""
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from build import blob_sha, records, render_article
+
+class RevisionTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        self.pkg = self.root / "articles/example"
+        (self.pkg / "legacy").mkdir(parents=True)
+        (self.root / "research").mkdir()
+        (self.root / "research/queue.json").write_text('{"schema_version":1,"items":[]}')
+        self.work = {
+            "id":"ART-0001", "slug":"example", "title":"Example",
+            "stage":"working-draft", "epistemic_status":"unassessed-by-noetica",
+            "revision":"0.1.0", "body":"legacy/main.md", "review":"Provisional",
+            "next_action":"Review", "rights":"Test fixture", "imported":"2026-12-12",
+            "source":{"repository":"sguzman/ai-research-reports","commit":"a"*40,
+                      "path":"data/md/example","files":[]}
+        }
+        for name, text in [("main.md","# Example\n\nOriginal body."),
+                           ("article.yaml","title: Example\n"),
+                           ("CHANGELOG.md","# Legacy history\n\nOriginal entry.")]:
+            path = self.pkg / "legacy" / name
+            path.write_text(text)
+            self.work["source"]["files"].append({"name":name,"git_blob_sha":blob_sha(path)})
+
+    def save(self):
+        (self.pkg / "work.json").write_text(json.dumps(self.work))
+        (self.root / "articles/catalog.json").write_text(json.dumps({"schema_version":1,"works":[self.work]}))
+
+    def editable(self):
+        (self.pkg / "current").mkdir()
+        (self.pkg / "current/main.md").write_text("# Example\n\nRevised body.")
+        (self.pkg / "current/CHANGELOG.md").write_text("# Editorial history\n\nNormalized headings.")
+        self.work.update(body="current/main.md",revision_history="current/CHANGELOG.md")
+
+    def absent(self):
+        (self.pkg / "legacy/CHANGELOG.md").unlink()
+        self.work["source"]["files"] = [f for f in self.work["source"]["files"] if f["name"] != "CHANGELOG.md"]
+        self.work["source"]["history"] = "absent-at-pinned-source"
+
+    def test_existing_legacy(self):
+        self.save()
+        records(self.root)
+        render_article(self.root,self.root/"out",self.work)
+        page = (self.root/"out/articles/example/index.html").read_text()
+        self.assertIn("Original body.",page)
+        self.assertIn("unchanged legacy source",page)
+
+    def test_editable_with_inherited_history(self):
+        self.editable()
+        self.save()
+        records(self.root)
+        render_article(self.root,self.root/"out",self.work)
+        page = (self.root/"out/articles/example/index.html").read_text()
+        self.assertIn("Revised body.",page)
+        self.assertNotIn("Original body.",page)
+        self.assertIn("Original entry.",page)
+        self.assertIn("Normalized headings.",page)
+
+    def test_editable_without_inherited_history(self):
+        self.editable()
+        self.absent()
+        self.save()
+        records(self.root)
+        render_article(self.root,self.root/"out",self.work)
+        page = (self.root/"out/articles/example/index.html").read_text()
+        self.assertIn("No inherited changelog exists",page)
+        self.assertIn("Normalized headings.",page)
+
+    def test_absent_requires_revision(self):
+        self.absent()
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Missing editorial revision"):
+            records(self.root)
+
+    def test_fake_history_rejected(self):
+        self.editable()
+        self.absent()
+        (self.pkg/"legacy/CHANGELOG.md").write_text("Invented history")
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Fabricated legacy changelog"):
+            records(self.root)
+
+    def test_missing_editable_history(self):
+        self.editable()
+        (self.pkg/"current/CHANGELOG.md").unlink()
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Missing or empty editable changelog"):
+            records(self.root)
+
+    def test_immutable_tamper(self):
+        self.editable()
+        (self.pkg/"legacy/main.md").write_text("Altered original")
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Immutable source mismatch"):
+            records(self.root)
+
+    def test_undeclared_missing_history(self):
+        self.absent()
+        del self.work["source"]["history"]
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Legacy history manifest mismatch"):
+            records(self.root)
+
+    def test_root_cover_exclusion(self):
+        self.editable()
+        self.work["source"]["excluded_assets"] = [{"name":"cover.jpg","git_blob_sha":"b"*40,
+            "size_bytes":123,"disposition":"source-only-unverified-rights","reason":"Unverified fixture"}]
+        self.save()
+        records(self.root)
+        (self.pkg/"legacy/cover.jpg").write_bytes(b"not authorized")
+        with self.assertRaisesRegex(ValueError,"Excluded asset unexpectedly present"):
+            records(self.root)
+
+    def test_path_escape(self):
+        self.work["body"] = "../outside.md"
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Invalid body path"):
+            records(self.root)
+
+if __name__ == "__main__":
+    unittest.main()

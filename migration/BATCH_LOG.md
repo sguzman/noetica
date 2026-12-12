@@ -97,3 +97,9 @@ Batch 15 follow-up: all 90 text hashes matched; four source-only assets absent a
 ## Standard text screening 01 — 2026-12-12
 
 Screened four older packages using actual pinned bodies, metadata, and tree entries. Christian Socialism pair has 99.8491% normalized five-token shingle Jaccard similarity (6615 shared unique shingles; sets 6621 and 6619); provisional one-work disposition, no automatic duplicate retirement. Number theory and early socialism require structural/citation revision. Full tree audit detected 10 root-level images across 9 packages, outside prior asset counts. Recorded source-only hashes; no binaries copied. No changes to article catalog or publication eligibility. Next: implement explicit absent-history and separate editable-body support with tests, then normalize first canonical standard-text candidate.
+
+Standard screening CI passed (49027018437).
+
+## Editable revision infrastructure — 2026-12-12
+
+Implemented explicit source-history absence, separate current body/changelog, strict legacy text manifest checks, root cover exclusions and rendering labels. Ten synthetic regression tests wired into Nix build. Existing catalog unchanged; no new article claims or publication promotions. CI pending.

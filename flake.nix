@@ -16,6 +16,7 @@
           nativeBuildInputs = [ (pythonFor pkgs) ];
           src = self;
         } ''
+          PYTHONDONTWRITEBYTECODE=1 python "$src/tooling/test_revisions.py"
           python "$src/tooling/build.py" --root "$src" --out "$out"
           python "$src/tooling/check.py" --root "$src" --site "$out"
         '';
