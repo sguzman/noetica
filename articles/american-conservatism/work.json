@@ -1,0 +1,33 @@
+{
+  "id": "ART-0011",
+  "slug": "american-conservatism",
+  "title": "Conserving a Revolution",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/american-conservatism",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "a66005ae4028a2e5787e512d22954edcfecfcc00"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "f00749cf6e25f75c8bd4271746411451e9395f4d"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "fcb4ed472434606727bb90c580a031a749e3e62f"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}

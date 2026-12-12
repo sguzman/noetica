@@ -197,7 +197,7 @@
       "slug": "american-conservatism",
       "path": "data/md/american-conservatism",
       "source_tree_sha": "796303c8d0949ba6fcda9e94efb90f263510e6c3",
-      "state": "candidate-simple-import",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Conserving a Revolution",
         "lifecycle": "published",
@@ -215,13 +215,14 @@
         "mechanical_flags": "[]",
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
-      }
+      },
+      "noetica_id": "ART-0011"
     },
     {
       "slug": "american-judicial-process",
       "path": "data/md/american-judicial-process",
       "source_tree_sha": "0b3bed04a8c343b211ebd85fed88d86497a840f2",
-      "state": "candidate-simple-import",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Judges in the Judicial Process of the United States",
         "lifecycle": "published",
@@ -239,7 +240,8 @@
         "mechanical_flags": "[]",
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
-      }
+      },
+      "noetica_id": "ART-0012"
     },
     {
       "slug": "analysis-semantics",
@@ -2686,8 +2688,8 @@
     "counts": {
       "pending-review": 79,
       "excluded-legacy-archived": 10,
-      "imported-provisional": 10,
-      "candidate-simple-import": 13,
+      "imported-provisional": 12,
+      "candidate-simple-import": 11,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation."

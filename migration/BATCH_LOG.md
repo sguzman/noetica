@@ -27,3 +27,9 @@ Batch 04 follow-up: all 24 cumulative destination source blob hashes matched; wo
 ## Batch 05 — 2026-12-12
 
 Imported Marx and Engels and Proudhon mutualism packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":10,"candidate-simple-import":13,"held-legacy-blocked":3}. No new research or epistemic audit performed.
+
+Batch 05 follow-up: all 30 cumulative destination source blob hashes matched; workflow 49019374051 completed successfully.
+
+## Batch 06 — 2026-12-12
+
+Imported American conservatism and judicial process packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":12,"candidate-simple-import":11,"held-legacy-blocked":3}. No new research or epistemic audit performed.

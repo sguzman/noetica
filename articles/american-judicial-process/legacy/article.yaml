@@ -1,0 +1,183 @@
+---
+abstract: An institutional overview of judges in the United States judicial process, covering the constitutional
+  distinction between Article III judges and other judicial officers, the structure of federal and representative
+  state systems, methods of selection, powers and constraints, compensation, and the practical variation
+  across jurisdictions. The report treats “judge” not as a single office but as a family of positions
+  shaped by constitutional design, statute, court structure, and political selection mechanisms.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Law
+- Courts
+- United States Law
+- Judicial Administration
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: american-judicial-process
+date: '2026-04-30'
+description: A structured guide to U.S. judges and judicial offices across federal and state systems,
+  including tenure, appointment, elections, powers, and pay.
+draft: false
+edition: '1.0'
+editorial_profile: academic
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: urn:gva:american-judicial-process
+isCJKLanguage: false
+keywords:
+- judges
+- judicial process
+- Article III
+- federal courts
+- state courts
+- magistrate judges
+- bankruptcy judges
+- territorial courts
+- Court of International Trade
+- judicial selection
+- judicial compensation
+- administrative law judges
+lang: en
+language: English
+lastmod: '2026-08-20'
+layout: ''
+library_of_congress_classification:
+  class: KF
+  description: United States law, courts, legal doctrine, and legal institutions.
+  label: Law of the United States
+license: CC0-1.0
+linkTitle: Judges in the Judicial Process of the United States
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-04-30'
+publisher: Marginalia
+reference-section-title: References
+relationships:
+  exact_duplicates:
+  - judges-in-the-judicial-process-of-the-united-states
+  near_duplicates: []
+  derived_from: []
+  derivatives: []
+  merged_from: []
+  merged_into: ''
+  related: []
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: exact-duplicate
+    disposition: archive-duplicate
+    canonical_slug: american-judicial-process
+    rationale: Report 096 was an exact-body duplicate of this report 095 at the inherited corpus snapshot. Report 095 remains canonical; report 096 is retained only as an archived migration artifact.
+report:
+  audience: general legal reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-05-03'
+    source_docx: american-judicial-process.docx
+    tool: pandoc 3.6
+  discipline: law
+  domain: law
+  emphasis: federal and state judicial structure, selection, powers, tenure, and compensation
+  focus: institutional differences among Article III judges, territorial judges, non-Article III judicial officers, and representative state judiciaries
+  id: urn:gva:american-judicial-process
+  intent: institutional reference
+  is_report: true
+  kind: institutional overview
+  level: ''
+  method: synthesis of constitutional, statutory, judicial-administration, and representative state sources
+  methods: []
+  name: Judges in the Judicial Process of the United States
+  notes: Canonical report-095 copy; the later report-096 exact-body duplicate is explicitly linked in relationship metadata and remains archived. Mechanical conversion defects and prompt residue were repaired on 2026-08-19, followed by a current-source audit of compensation and citation-to-claim pairings. Final legal editorial review on 2026-08-20 clarified the distinction between 91 Article III district courts and three term-appointed territorial district courts, added the Court of International Trade to the Article III inventory, replaced transient salary-vacancy links with the durable statutory 92-percent compensation rule, strengthened representative state-selection sources, and rechecked current 2026 compensation. The article passed the repository's ready threshold and was published to Marginalia on 2026-08-20 as a publisher-managed projection. Future maintenance should recheck compensation and state-selection links.
+  number: 095
+  organization: Marginalia
+  period: current institutional structure with verified 2026 compensation examples
+  period_covered: current law and selected 2026 compensation data
+  population_focus: federal and state judges and judicial officers
+  primary_texts: []
+  region: United States
+  region_focus: federal system plus representative state systems
+  scope: federal and representative state systems, powers, selection, tenure, accountability, and compensation
+  scope_years: current through 2026
+  series: american-law-guides
+  stance: neutral
+  structure: executive summary, federal structure, appointment and career structure, representative state selection systems, tenure and compensation, judicial powers, accountability, and limitations
+  subdiscipline: united states law
+  subject: judges and judicial administration
+  time_scope: current institutional reference
+  time_span: through 2026
+  topic: Judges in the Judicial Process of the United States
+  type: report
+  version: 1.0.6
+  year: 2026
+report-no: 095
+report-number: 095
+report-year: '2026'
+report_no: 95
+report_number: 95
+report_year: 2026
+resources: []
+revision: 1.0.6
+rights: CC0-1.0
+series: american-law-guides
+series-number: 95
+series-title: American Law Guides
+series_number: 95
+series_title: American Law Guides
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: american-judicial-process
+status: published
+subject:
+- Judges
+- United States courts
+- Judicial administration
+subjects:
+- Federal judges
+- State judges
+- Judicial selection
+- Judicial powers
+- Judicial compensation
+subtitle: ''
+summary: A structured guide to U.S. judges and judicial offices across federal and state systems, including
+  tenure, appointment, elections, powers, and pay.
+tags:
+- judges
+- courts
+- american-law
+- article-iii
+- judicial-selection
+- judicial-administration
+title: Judges in the Judicial Process of the United States
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+voice: neutral
+weight: 0
+...

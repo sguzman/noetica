@@ -1,0 +1,33 @@
+{
+  "id": "ART-0012",
+  "slug": "american-judicial-process",
+  "title": "Judges in the Judicial Process of the United States",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/american-judicial-process",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "7ecdb5cf7426435424580145a158dbd013a6bbf4"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "5e6be7769a14663b0c4947506bf341622240aed9"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "8fee38bd33c69097faf25e217d4c1f8dae719d3c"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}
