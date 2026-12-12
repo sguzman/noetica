@@ -165,3 +165,9 @@ ART-0038 v0.1.1 CI passed (49033501940).
 ## Batch 23 — Yankee Left
 
 Four lenses retained, historical and coalition hypotheses separated from empirical findings. Seven public records inspected at declared depth; countervailing evidence included. Original preserved. Mechanism cluster complete as provisional revisions; four higher-scrutiny standard-text packages remain. Counts: {"imported-provisional":38,"excluded-legacy-archived":10,"pending-review":63,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.
+
+Batch 23 follow-up: 108/108 primary/alternate hashes matched; CI 49034074098 passed.
+
+## Batch 24 — Journalists and the U.S. State
+
+Conditional alignment hypothesis retained; three historical examples and six reviewed source records, including competing evidence and GAO scope limits. Broader inherited claims and statistics deferred. Original preserved. Counts: {"imported-provisional":39,"excluded-legacy-archived":10,"pending-review":62,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.

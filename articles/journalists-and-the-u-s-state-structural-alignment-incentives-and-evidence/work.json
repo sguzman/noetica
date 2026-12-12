@@ -1,0 +1,31 @@
+{
+  "id": "ART-0040",
+  "slug": "journalists-and-the-u-s-state-structural-alignment-incentives-and-evidence",
+  "title": "Journalists and the U.S. State: Structural Alignment, Incentives, and Evidence",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "partially-screened-unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/journalists-and-the-u-s-state-structural-alignment-incentives-and-evidence",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "3798194575d9e045dc47cc65808f0e516a343ec9"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "d7bb171f7e3495e2f1d3df848a0b42be9c3d8f52"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party rights not independently reassessed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Bounded reconstruction around three documented episodes, six source records at explicit access depth and a comparative design. Broader historical, quantitative and causal claims remain unvalidated.",
+  "next_action": "Audit Iraq intelligence and contemporaneous coverage, other inherited cases and theoretical sources; build a balanced dated corpus and verify historical statistics before generalizing."
+}

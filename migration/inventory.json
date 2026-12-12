@@ -2324,7 +2324,7 @@
       "slug": "journalists-and-the-u-s-state-structural-alignment-incentives-and-evidence",
       "path": "data/md/journalists-and-the-u-s-state-structural-alignment-incentives-and-evidence",
       "source_tree_sha": "08411993c9cb278c7ad91fb18abd7bf673f11b83",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Journalists and the U.S. State_ Structural Alignment, Incentives, and Evidence",
         "lifecycle": "complete",
@@ -2351,7 +2351,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2383,8 +2383,41 @@
         },
         "next": "Separate institutional alignment hypothesis from coordination allegation; verify cited cases and survey dates, avoid unsupported claims about named people; audit tracking links.",
         "legacy_history": "absent-at-pinned-source",
-        "checked_on": "2026-12-12"
-      }
+        "checked_on": "2026-12-12",
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Three historical cases and comparative research design",
+          "checked_on": "2026-12-12",
+          "checked_records": [
+            {
+              "source": "https://doi.org/10.1111/j.1460-2466.1990.tb02265.x",
+              "scope": "bibliographic record, not full article"
+            },
+            {
+              "source": "https://academic.oup.com/edited-volume/34621/chapter-abstract/294945264",
+              "scope": "2014 chapter abstract"
+            },
+            {
+              "source": "https://www.gao.gov/products/b-316443",
+              "scope": "decision summary and conclusion inspected, including scope limits"
+            },
+            {
+              "source": "https://www.hrw.org/reports/pdfs/k/kuwait/kuwait922.pdf",
+              "scope": "introduction and conclusions inspected; printed page 2 image checked"
+            },
+            {
+              "source": "https://www.pulitzer.org/winners/james-risen-and-eric-lichtblau",
+              "scope": "archived original reporting, delay paragraph and prize record"
+            },
+            {
+              "source": "https://www.intelligence.senate.gov/2004/07/09/publications-report-us-intelligence-communitys-prewar-intelligence-assessments-iraq-s-2386-july-9/",
+              "scope": "report landing record only, findings not audited"
+            }
+          ],
+          "limitations": "Audit Iraq intelligence and contemporaneous coverage, other inherited cases and theoretical sources; build a balanced dated corpus and verify historical statistics before generalizing."
+        }
+      },
+      "noetica_id": "ART-0040"
     },
     {
       "slug": "judges-in-the-judicial-process-of-the-united-states",
@@ -4820,9 +4853,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 38,
+      "imported-provisional": 39,
       "excluded-legacy-archived": 10,
-      "pending-review": 63,
+      "pending-review": 62,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
