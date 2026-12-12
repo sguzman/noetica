@@ -1,0 +1,183 @@
+---
+abstract: >-
+  An evidence-tiered test of the hypothesis that culture feeds on unmet human needs. The report separates
+  compensatory use, symbolic substitution, extractive monetization, and the stronger claim of reproductive
+  dependence, finding direct evidence for bounded compensatory mechanisms and affective reinforcement but
+  not for a universal theory in which culture requires persistent dissatisfaction.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+categories:
+- Culture
+- Social Theory
+- Psychology
+creator:
+- Salvador Guzman
+dataset_id: marginalia-culture-parasitic-unsatisfied-needs-2026-06-30
+date: '2026-06-30'
+description: >-
+  A source-audited test of when cultural use compensates for frustrated needs and what additional evidence
+  is required before a cultural industry can be said to depend on those needs remaining unresolved.
+draft: false
+edition: '1'
+editorial_profile: academic
+format: markdown
+identifier: urn:marginalia:testing-the-hypothesis-that-culture-is-parasitic-on-unsatisfied-human-needs
+keywords:
+- cultural theory
+- compensatory consumption
+- unmet needs
+- social surrogacy
+- parasocial media
+- moral outrage
+- attention markets
+- self-determination theory
+- cultural reproduction
+lang: en
+language: English
+lastmod: '2026-08-21'
+library_of_congress_classification:
+  class: HM
+  description: Sociology, social psychology, cultural theory, and media systems.
+  label: Sociology
+license: CC0-1.0
+linkTitle: 'The Hungry Mirror: Culture and Unmet Human Need'
+number-sections: false
+publishDate: '2026-06-30'
+publisher: Marginalia
+reference-section-title: Sources
+relationships:
+  exact_duplicates: []
+  near_duplicates: []
+  derived_from: []
+  derivatives: []
+  merged_from: []
+  merged_into: ''
+  related:
+  - nietzche-math-critique
+  - culture-gothic
+  - corporate-capital-and-progressive-cultural-politics
+  - meme-culture-and-borderer-right-style-a-research-report
+  - distinguishing-borderer-right-coded-vs-left-awkward-authentic-internet-memes-a-research-framewo
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: testing-the-hypothesis-that-culture-is-parasitic-on-unsatisfied-human-needs
+    rationale: >-
+      Corpus review found several related cultural-theory and meme/prestige artifacts but no second package
+      that tests the same compensation-versus-reproductive-dependence hypothesis or duplicates this evidence
+      structure. Related artifacts are recorded as conceptual neighbors rather than merged sources.
+report:
+  audience: general intellectually curious reader
+  discipline: social theory
+  domain: culture
+  emphasis: compensatory cultural use, symbolic substitution, affective reproduction, and institutional incentives
+  focus: distinguishing evidence for need-driven cultural use from the stronger claim that cultural systems depend on unresolved need
+  id: urn:marginalia:testing-the-hypothesis-that-culture-is-parasitic-on-unsatisfied-human-needs
+  intent: test a cultural-theory hypothesis against consumer psychology, social psychology, digital-network research, motivation theory, and market evidence
+  is_report: true
+  kind: analytical report
+  method: >-
+    Evidence-tiered conceptual synthesis. Individual compensatory mechanisms, cultural effects, digital
+    reinforcement, commercial scale, and system-level reproductive dependence are treated as separate causal
+    claims rather than inferred from one another.
+  methods:
+  - literature review
+  - conceptual analysis
+  - causal-claim decomposition
+  - counterexample testing
+  name: 'The Hungry Mirror: Culture and Unmet Human Need'
+  notes: >-
+    Earlier cleanup repaired converted asset paths, tracking URLs, academic self-reference, and reference-export
+    residue. The 2026-08-21 final audit substantially rewrote the report around three distinguishable claims:
+    compensation, symbolic substitution, and reproductive dependence. Direct evidence from compensatory
+    consumer behavior, favored-media social surrogacy, and compensatory-control research now supports only
+    bounded need-regulation claims. Online outrage studies support affective reinforcement and transmission but
+    are not treated as proof that platforms create or require unmet needs. Current IAB market figures are used
+    as scale context rather than causal evidence. WHO loneliness prevalence is likewise separated from causal
+    claims about media use. Self-determination theory and arts/well-being evidence provide explicit
+    counterexamples to a universal deficit theory of culture. The legacy section that cited old Marginalia
+    `/posts/` pages as primary evidence was removed; related corpus artifacts now live only in relationship
+    metadata. Two converted Mermaid PNGs were removed and replaced by native Markdown tables. Duplicate review
+    found no competing canonical artifact. No known source, conversion, asset, or duplicate blocker remains.
+    Build-derived publication was verified at
+    `/research/testing-the-hypothesis-that-culture-is-parasitic-on-unsatisfied-human-needs/` before lifecycle
+    closure; the publication-only transition changed no article prose, sources, assets, or revision/version.
+  number: '115'
+  organization: Marginalia
+  period: modern and contemporary
+  period_covered: twentieth century through 2026 evidence context
+  population_focus: cultural consumers, media users, creators, and platform participants
+  primary_texts: []
+  region: comparative
+  region_focus: contemporary mass and digital culture, with evidence drawn primarily from U.S. and European studies
+  scope: compensation, symbolic substitution, digital affective reinforcement, commercial attention systems, counterexamples, and empirical tests of reproductive dependence
+  scope_years: twentieth century through 2026
+  series: Marginalia Reports
+  stance: neutral analytical and critical
+  structure: executive summary, claim decomposition, compensatory evidence, affective reproduction, market context, counterevidence, taxonomy, test design, and conclusion
+  subdiscipline: cultural sociology and social psychology
+  subject: cultural reproduction and unmet human needs
+  time_scope: modern comparative
+  time_span: twentieth century-present
+  topic: Culture and unmet human needs
+  type: report
+  version: 1.0.3
+  year: 2026
+report-no: '115'
+report-number: '115'
+report-year: '2026'
+report_no: 115
+report_number: 115
+report_year: 2026
+resources: []
+revision: 1.0.3
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 115
+series-title: Marginalia Reports
+series_number: 115
+series_title: Marginalia Reports
+slug: testing-the-hypothesis-that-culture-is-parasitic-on-unsatisfied-human-needs
+status: published
+subject:
+- Culture
+- Social theory
+- Social psychology
+subjects:
+- Compensatory consumption
+- Social surrogacy
+- Cultural reproduction
+- Digital affect
+- Attention markets
+subtitle: Compensation, Symbolic Substitution, and Reproductive Dependence
+summary: >-
+  Finds good evidence that some cultural use compensates for frustrated needs and that some digital affects are
+  self-reinforcing, but reserves the stronger label "parasitic" for systems shown to benefit from recurrent
+  unresolved need rather than inferring dependence from market size or cultural popularity.
+tags:
+- culture-theory
+- social-psychology
+- compensatory-consumption
+- social-surrogacy
+- media-critique
+- attention-economy
+- self-determination
+title: 'The Hungry Mirror: Culture and Unmet Human Need'
+toc: true
+toc-depth: 3
+toc-title: Contents
+type: report
+voice: neutral
+weight: 0
+...

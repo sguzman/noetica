@@ -660,6 +660,72 @@
       "body": "legacy/main.md",
       "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
       "next_action": "Check bibliography; establish Noetica working version and claim ledger; distinguish stylistic hypotheses from ideological classification and compare companion study."
+    },
+    {
+      "id": "ART-0021",
+      "slug": "republicans-as-moderating-opposition-without-a-rival-order",
+      "title": "Republicans as Moderating Opposition Without a Rival Order",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "unassessed-by-noetica",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/republicans-as-moderating-opposition-without-a-rival-order",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "0b7fc8c1ecec4228d3aa56bcab5fc3f8e35de98a"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "83b9dbb3d1b12281df023657b4f6eff2ad6c21a3"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "git_blob_sha": "a0c19cfe0584534275c03570ec90ce986b606cdb"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+      "imported": "2026-12-12",
+      "revision": "0.1.0",
+      "body": "legacy/main.md",
+      "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+      "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+    },
+    {
+      "id": "ART-0022",
+      "slug": "testing-the-hypothesis-that-culture-is-parasitic-on-unsatisfied-human-needs",
+      "title": "Testing the Hypothesis That Culture Is Parasitic on Unsatisfied Human Needs",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "unassessed-by-noetica",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/testing-the-hypothesis-that-culture-is-parasitic-on-unsatisfied-human-needs",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "1d3e4dcccad2317ec26126e8318adb8d7966035b"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "45700d60faba771b66e831310664b0d8543f3f60"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "git_blob_sha": "c5dc50a3976ed627ff4e812be3d7a61a2975c206"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+      "imported": "2026-12-12",
+      "revision": "0.1.0",
+      "body": "legacy/main.md",
+      "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+      "next_action": "Check bibliography; establish Noetica working version and claim ledger."
     }
   ]
 }
