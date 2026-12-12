@@ -9,3 +9,9 @@ Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional
 ## Batch 02 — 2026-12-12
 
 Imported type theory and electromagnetism packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":4,"candidate-simple-import":19,"held-legacy-blocked":3}. No new research or epistemic audit performed.
+
+Batch 02 follow-up: all 12 cumulative destination source blob hashes matched; workflow 49017092708 completed successfully.
+
+## Batch 03 — 2026-12-12
+
+Imported knowledge patronage and comparative fantasy literature packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":6,"candidate-simple-import":17,"held-legacy-blocked":3}. No new research or epistemic audit performed.

@@ -1,0 +1,33 @@
+{
+  "id": "ART-0005",
+  "slug": "prestige-economy-of-knowledge-in-early-modern-europe-c-1100-c-1850",
+  "title": "What Knowledge Was Worth: Office, Patronage, and Technical Power in Europe, c.1100–1850",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/prestige-economy-of-knowledge-in-early-modern-europe-c-1100-c-1850",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "5eeda8e6d906d5a31fea30884e8e49f9ad7f1ea2"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "b59fd51329e646433ae3351f152e1f3a05845282"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "108df54d288713335b3cbbdbef77bffbf3ce2724"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}

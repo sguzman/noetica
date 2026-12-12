@@ -1,0 +1,33 @@
+{
+  "id": "ART-0006",
+  "slug": "grrm-deconstructed",
+  "title": "The World Beneath the War: Material Reality in Westeros and Middle-earth",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/grrm-deconstructed",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "cb6018dc0c184008b84b5613a49d71adb0f5d7b0"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "8400ad0069d29f8adc58e4c831aefba0faf70304"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "20e0febe3c78308da2e32eea774c85fa255e4574"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}

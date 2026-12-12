@@ -958,7 +958,7 @@
       "slug": "grrm-deconstructed",
       "path": "data/md/grrm-deconstructed",
       "source_tree_sha": "27314b92d3a5e47fbed30d4997c36b162fda0c0d",
-      "state": "candidate-simple-import",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'The World Beneath the War: Material Reality in Westeros and Middle-earth'",
         "lifecycle": "published",
@@ -976,7 +976,8 @@
         "mechanical_flags": "[]",
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
-      }
+      },
+      "noetica_id": "ART-0006"
     },
     {
       "slug": "hasan",
@@ -2070,7 +2071,7 @@
       "slug": "prestige-economy-of-knowledge-in-early-modern-europe-c-1100-c-1850",
       "path": "data/md/prestige-economy-of-knowledge-in-early-modern-europe-c-1100-c-1850",
       "source_tree_sha": "27a472fbedc7d86bc769a91cedab23b610c03c2d",
-      "state": "candidate-simple-import",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'What Knowledge Was Worth: Office, Patronage, and Technical Power in Europe, c.1100–1850'",
         "lifecycle": "published",
@@ -2088,7 +2089,8 @@
         "mechanical_flags": "[]",
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
-      }
+      },
+      "noetica_id": "ART-0005"
     },
     {
       "slug": "proudhon-mutualism-report",
@@ -2680,8 +2682,8 @@
     "counts": {
       "pending-review": 79,
       "excluded-legacy-archived": 10,
-      "imported-provisional": 4,
-      "candidate-simple-import": 19,
+      "imported-provisional": 6,
+      "candidate-simple-import": 17,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation."
