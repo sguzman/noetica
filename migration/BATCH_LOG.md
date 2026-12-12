@@ -183,3 +183,9 @@ Batch 25 follow-up: 112/112 hashes matched; CI 49035245158 passed.
 ## Batch 26 — Neil Young
 
 Reframed authenticity and recognition without presuming deception; ten source records reviewed at declared depth. Added dated counterevidence and corrected award year. Original preserved; one standard-text package remains. Counts: {"imported-provisional":41,"excluded-legacy-archived":10,"pending-review":60,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.
+
+Batch 26 follow-up: 114/114 hashes matched; CI 49036285978 last observed queued.
+
+## Batch 27 — Republican foreign policy
+
+Five historical examples, seven official records reviewed; corrected Chile chronology and partisan attribution, retained counterexamples and testable hypotheses. Original preserved. Standard-text intake exhausted. Counts: {"imported-provisional":42,"excluded-legacy-archived":10,"pending-review":59,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending. Next tranche: bounded public research-idea harvest.

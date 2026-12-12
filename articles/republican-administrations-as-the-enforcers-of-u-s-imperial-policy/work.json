@@ -1,0 +1,31 @@
+{
+  "id": "ART-0043",
+  "slug": "republican-administrations-as-the-enforcers-of-u-s-imperial-policy",
+  "title": "Republican Administrations and U.S. Foreign Intervention: A Partisan Continuity Hypothesis",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "partially-screened-unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/republican-administrations-as-the-enforcers-of-u-s-imperial-policy",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "23ef13cdb07473daa3fd6ce2065e4e860548625e"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "061d529b4ed283483c5323d69cd188f1a19b74ba"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party rights not independently reassessed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Five bounded historical illustrations and seven official records at declared depth; partisan comparative and imperial-continuity hypotheses remain untested.",
+  "next_action": "Build a balanced intervention dataset and independently audit omitted cases, local perspectives, legal context and outcomes; compare related legacy works without presuming confirmation."
+}

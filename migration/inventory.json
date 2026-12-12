@@ -4012,7 +4012,7 @@
       "slug": "republican-administrations-as-the-enforcers-of-u-s-imperial-policy",
       "path": "data/md/republican-administrations-as-the-enforcers-of-u-s-imperial-policy",
       "source_tree_sha": "e41d1084ad18252627b555c91c88d06cf2e0dcad",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Republican Administrations as the Enforcers of U.S. Imperial Policy",
         "lifecycle": "complete",
@@ -4038,7 +4038,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -4070,8 +4070,52 @@
         },
         "next": "Remove loaded terminology; verify dated interventions and actor attribution, include counterexamples and alternative explanations; distinguish conjectured agenda from evidence. Compare ART-0021 and ART-0030.",
         "legacy_history": "absent-at-pinned-source",
-        "checked_on": "2026-12-12"
-      }
+        "checked_on": "2026-12-12",
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Historical partisan-continuity hypothesis; five bounded examples",
+          "checked_on": "2026-12-12",
+          "checked_records": [
+            {
+              "claim": "Guatemala archival source description",
+              "source": "https://history.state.gov/historicaldocuments/frus1952-54Guat/sources",
+              "scope": "direct source description, lines 11–16"
+            },
+            {
+              "claim": "Brazil historical guide",
+              "source": "https://guides.loc.gov/brazil-us-relations/brazil-coup-1964",
+              "scope": "direct guide, paragraphs on domestic actors and proposed assistance"
+            },
+            {
+              "claim": "Chile 1970 task-force report",
+              "source": "https://history.state.gov/historicaldocuments/frus1969-76ve16/d39",
+              "scope": "direct selected sections and summary, not full archival corpus"
+            },
+            {
+              "claim": "Chile 1973 CIA memorandum",
+              "source": "https://history.state.gov/historicaldocuments/frus1969-76ve16/d145",
+              "scope": "direct selected sections, agency account not independently conclusive"
+            },
+            {
+              "claim": "Iraq authorization",
+              "source": "https://www.govinfo.gov/app/details/PLAW-107publ243",
+              "scope": "indexed official record; not current legal status"
+            },
+            {
+              "claim": "House roll call 455",
+              "source": "https://clerk.house.gov/evs/2002/roll455",
+              "scope": "direct party breakdown"
+            },
+            {
+              "claim": "Obama Libya letter",
+              "source": "https://obamawhitehouse.archives.gov/the-press-office/2011/03/21/presidential-letter-libya",
+              "scope": "indexed archive text; direct open redirected"
+            }
+          ],
+          "limitations": "Build a balanced intervention dataset and independently audit omitted cases, local perspectives, legal context and outcomes; compare related legacy works without presuming confirmation."
+        }
+      },
+      "noetica_id": "ART-0043"
     },
     {
       "slug": "republicans-as-moderating-opposition-without-a-rival-order",
@@ -4976,9 +5020,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 41,
+      "imported-provisional": 42,
       "excluded-legacy-archived": 10,
-      "pending-review": 60,
+      "pending-review": 59,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },

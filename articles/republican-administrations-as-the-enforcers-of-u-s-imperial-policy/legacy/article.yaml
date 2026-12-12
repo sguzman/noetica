@@ -1,0 +1,145 @@
+---
+abstract: Republican Administrations as the Enforcers of U.S. Imperial Policy
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Politics
+- History
+- Political Theory
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-03-22'
+description: Republican Administrations as the Enforcers of U.S. Imperial Policy
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:republican-administrations-as-the-enforcers-of-u-s-imperial-policy
+isCJKLanguage: false
+keywords:
+- Republican Administrations as the Enforcers of U.S. Imperial Policy
+- Politics
+- History
+- Political Theory
+- Political science (General)
+lang: en
+language: English
+lastmod: '2026-03-22'
+layout: ''
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+license: CC0-1.0
+linkTitle: Republican Administrations as the Enforcers of U.S. Imperial Policy
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-03-22'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: Republican Administrations as the Enforcers of U.S. Imperial Policy.docx
+    tool: pandoc 3.6
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:republican-administrations-as-the-enforcers-of-u-s-imperial-policy
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Republican Administrations as the Enforcers of U.S. Imperial Policy
+  notes: ''
+  number: 078
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Republican Administrations as the Enforcers of U.S. Imperial Policy
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: 078
+report-number: 078
+report-year: '2026'
+report_no: 78
+report_number: 78
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 78
+series-title: Marginalia Reports
+series_number: 78
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: republican-administrations-as-the-enforcers-of-u-s-imperial-policy
+status: complete
+subject:
+- Politics
+- History
+subjects:
+- Politics
+- History
+subtitle: ''
+summary: Republican Administrations as the Enforcers of U.S. Imperial Policy
+tags:
+- republican-administrations-as-the-enforcers-of-u-s-imperial-policy
+- politics
+- history
+- political-theory
+title: Republican Administrations as the Enforcers of U.S. Imperial Policy
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...
