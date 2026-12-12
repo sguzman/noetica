@@ -69,3 +69,9 @@ Batch 11 follow-up: 66 cumulative blob hashes matched; CI still running at follo
 ## Batch 12 — 2026-12-12
 
 Final straightforward candidate imported as provisional working draft, explicitly retaining ready/in-progress legacy distinction. Changelog confirms preview passed and editorial advancement to ready; no assertion of legacy publication. Initial candidate cohort exhausted. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":23,"held-legacy-blocked":3}. Destination verification pending.
+
+Batch 11 and 12 follow-up: all 69 cumulative destination source blobs match. Both CI runs passed (49024568281, 49024653492).
+
+## Deeper intake routing — 2026-12-12
+
+Reopened pinned census and restored list-valued risk and mechanical flags omitted by the initial flattening. All 79 pending packages routed conservatively to seven mutually exclusive review cohorts. No state promotion, article content changes, or claim validation. Counts: {"reviewed-text":5,"reviewed-media":2,"high-scrutiny":28,"media-conversion":5,"long-form":22,"draft-recovery":4,"standard-text":13}.

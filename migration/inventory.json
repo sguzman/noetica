@@ -23,9 +23,26 @@
         "legacy_media_files": "0",
         "body_bytes": "55271",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "h1_count_not_one"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -46,9 +63,25 @@
         "legacy_media_files": "0",
         "body_bytes": "79599",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -69,8 +102,8 @@
         "legacy_media_files": "0",
         "body_bytes": "97203",
         "local_link_or_image_count": "1",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "archived",
         "queue_work_state": "done-for-now"
       }
@@ -93,9 +126,26 @@
         "legacy_media_files": "0",
         "body_bytes": "103276",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -116,9 +166,26 @@
         "legacy_media_files": "0",
         "body_bytes": "50771",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "draft-recovery",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -139,8 +206,8 @@
         "legacy_media_files": "0",
         "body_bytes": "35196",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "archived",
         "queue_work_state": "done-for-now"
       }
@@ -163,8 +230,8 @@
         "legacy_media_files": "0",
         "body_bytes": "29375",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -188,9 +255,26 @@
         "legacy_media_files": "0",
         "body_bytes": "248850",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -211,8 +295,8 @@
         "legacy_media_files": "0",
         "body_bytes": "35486",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -236,8 +320,8 @@
         "legacy_media_files": "0",
         "body_bytes": "18995",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -261,9 +345,26 @@
         "legacy_media_files": "0",
         "body_bytes": "230311",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -284,8 +385,8 @@
         "legacy_media_files": "0",
         "body_bytes": "31040",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -309,9 +410,27 @@
         "legacy_media_files": "0",
         "body_bytes": "200613",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -332,9 +451,27 @@
         "legacy_media_files": "0",
         "body_bytes": "199252",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -355,9 +492,28 @@
         "legacy_media_files": "0",
         "body_bytes": "53619",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -378,9 +534,26 @@
         "legacy_media_files": "0",
         "body_bytes": "136401",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -401,9 +574,26 @@
         "legacy_media_files": "0",
         "body_bytes": "77939",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -424,9 +614,28 @@
         "legacy_media_files": "0",
         "body_bytes": "46867",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "absolute_path_in_body"
+        ]
+      },
+      "intake": {
+        "cohort": "media-conversion",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -447,9 +656,27 @@
         "legacy_media_files": "0",
         "body_bytes": "697557",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -470,9 +697,26 @@
         "legacy_media_files": "0",
         "body_bytes": "127033",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -493,10 +737,21 @@
         "legacy_media_files": "0",
         "body_bytes": "10874",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
+      },
+      "intake": {
+        "cohort": "reviewed-media",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation"
+        ]
       }
     },
     {
@@ -517,9 +772,26 @@
         "legacy_media_files": "0",
         "body_bytes": "307562",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -540,9 +812,28 @@
         "legacy_media_files": "0",
         "body_bytes": "56958",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -563,9 +854,23 @@
         "legacy_media_files": "0",
         "body_bytes": "32988",
         "local_link_or_image_count": "0",
-        "mechanical_flags": "[]",
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
-        "queue_work_state": "done-for-now"
+        "queue_work_state": "done-for-now",
+        "risk_hints": [
+          "time_sensitive_policy_or_market"
+        ]
+      },
+      "intake": {
+        "cohort": "reviewed-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance"
+        ]
       }
     },
     {
@@ -586,9 +891,27 @@
         "legacy_media_files": "0",
         "body_bytes": "193546",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -609,8 +932,8 @@
         "legacy_media_files": "0",
         "body_bytes": "33452",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "archived",
         "queue_work_state": "done-for-now"
       }
@@ -634,7 +957,29 @@
         "body_bytes": "43673",
         "local_link_or_image_count": "0",
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "risk_hints": [
+          "time_sensitive_policy_or_market"
+        ],
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -656,7 +1001,31 @@
         "body_bytes": "42818",
         "local_link_or_image_count": "0",
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "risk_hints": [
+          "engineering_or_physical_safety"
+        ],
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "absolute_path_in_body",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -678,7 +1047,30 @@
         "body_bytes": "64015",
         "local_link_or_image_count": "0",
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "risk_hints": [
+          "engineering_or_physical_safety"
+        ],
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "absolute_path_in_body",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -699,8 +1091,8 @@
         "legacy_media_files": "0",
         "body_bytes": "29013",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -725,7 +1117,31 @@
         "body_bytes": "48344",
         "local_link_or_image_count": "0",
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "risk_hints": [
+          "engineering_or_physical_safety"
+        ],
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "absolute_path_in_body",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -747,7 +1163,29 @@
         "body_bytes": "49382",
         "local_link_or_image_count": "0",
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "risk_hints": [
+          "engineering_or_physical_safety"
+        ],
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -768,8 +1206,8 @@
         "legacy_media_files": "0",
         "body_bytes": "39209",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -793,9 +1231,27 @@
         "legacy_media_files": "0",
         "body_bytes": "39615",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "h1_count_not_one"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -816,8 +1272,8 @@
         "legacy_media_files": "0",
         "body_bytes": "17952",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -842,7 +1298,29 @@
         "body_bytes": "47382",
         "local_link_or_image_count": "0",
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "risk_hints": [
+          "time_sensitive_policy_or_market"
+        ],
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "h1_count_not_one"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -863,9 +1341,29 @@
         "legacy_media_files": "0",
         "body_bytes": "46296",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -886,9 +1384,12 @@
         "legacy_media_files": "0",
         "body_bytes": "12712",
         "local_link_or_image_count": "0",
-        "mechanical_flags": "[]",
+        "mechanical_flags": [],
         "queue_lifecycle": "archived",
-        "queue_work_state": "done-for-now"
+        "queue_work_state": "done-for-now",
+        "risk_hints": [
+          "health_or_self_harm"
+        ]
       }
     },
     {
@@ -909,9 +1410,12 @@
         "legacy_media_files": "0",
         "body_bytes": "29134",
         "local_link_or_image_count": "0",
-        "mechanical_flags": "[]",
+        "mechanical_flags": [],
         "queue_lifecycle": "review",
-        "queue_work_state": "blocked"
+        "queue_work_state": "blocked",
+        "risk_hints": [
+          "health_or_self_harm"
+        ]
       }
     },
     {
@@ -932,9 +1436,27 @@
         "legacy_media_files": "0",
         "body_bytes": "257589",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -955,9 +1477,23 @@
         "legacy_media_files": "0",
         "body_bytes": "19865",
         "local_link_or_image_count": "0",
-        "mechanical_flags": "[]",
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
-        "queue_work_state": "done-for-now"
+        "queue_work_state": "done-for-now",
+        "risk_hints": [
+          "time_sensitive_policy_or_market"
+        ]
+      },
+      "intake": {
+        "cohort": "reviewed-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance"
+        ]
       }
     },
     {
@@ -978,8 +1514,8 @@
         "legacy_media_files": "0",
         "body_bytes": "24849",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -1003,9 +1539,27 @@
         "legacy_media_files": "0",
         "body_bytes": "190020",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1026,9 +1580,28 @@
         "legacy_media_files": "0",
         "body_bytes": "183513",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1049,9 +1622,23 @@
         "legacy_media_files": "0",
         "body_bytes": "29898",
         "local_link_or_image_count": "0",
-        "mechanical_flags": "[]",
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
-        "queue_work_state": "done-for-now"
+        "queue_work_state": "done-for-now",
+        "risk_hints": [
+          "engineering_or_physical_safety"
+        ]
+      },
+      "intake": {
+        "cohort": "reviewed-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance"
+        ]
       }
     },
     {
@@ -1073,7 +1660,28 @@
         "body_bytes": "67818",
         "local_link_or_image_count": "1",
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "risk_hints": [
+          "engineering_or_physical_safety"
+        ],
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1094,9 +1702,25 @@
         "legacy_media_files": "0",
         "body_bytes": "47238",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "draft-recovery",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1118,7 +1742,28 @@
         "body_bytes": "51902",
         "local_link_or_image_count": "0",
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "risk_hints": [
+          "time_sensitive_policy_or_market"
+        ],
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1139,9 +1784,26 @@
         "legacy_media_files": "0",
         "body_bytes": "47565",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1162,9 +1824,27 @@
         "legacy_media_files": "0",
         "body_bytes": "208189",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "absolute_path_in_body"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1185,8 +1865,8 @@
         "legacy_media_files": "0",
         "body_bytes": "27993",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -1210,9 +1890,26 @@
         "legacy_media_files": "0",
         "body_bytes": "150531",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1234,7 +1931,31 @@
         "body_bytes": "54737",
         "local_link_or_image_count": "0",
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "risk_hints": [
+          "engineering_or_physical_safety"
+        ],
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "absolute_path_in_body",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1255,8 +1976,8 @@
         "legacy_media_files": "0",
         "body_bytes": "28679",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -1280,9 +2001,26 @@
         "legacy_media_files": "0",
         "body_bytes": "211082",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1303,9 +2041,26 @@
         "legacy_media_files": "0",
         "body_bytes": "38600",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1326,9 +2081,27 @@
         "legacy_media_files": "0",
         "body_bytes": "58095",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1349,9 +2122,12 @@
         "legacy_media_files": "0",
         "body_bytes": "49823",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": "archived",
-        "queue_work_state": "done-for-now"
+        "queue_work_state": "done-for-now",
+        "mechanical_flags": [
+          "raw_diagram_source"
+        ]
       }
     },
     {
@@ -1372,9 +2148,27 @@
         "legacy_media_files": "0",
         "body_bytes": "48451",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "h1_count_not_one"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1395,9 +2189,27 @@
         "legacy_media_files": "0",
         "body_bytes": "55835",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1418,9 +2230,27 @@
         "legacy_media_files": "0",
         "body_bytes": "283540",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1441,9 +2271,28 @@
         "legacy_media_files": "0",
         "body_bytes": "63269",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1464,9 +2313,23 @@
         "legacy_media_files": "0",
         "body_bytes": "30455",
         "local_link_or_image_count": "0",
-        "mechanical_flags": "[]",
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
-        "queue_work_state": "done-for-now"
+        "queue_work_state": "done-for-now",
+        "risk_hints": [
+          "time_sensitive_policy_or_market"
+        ]
+      },
+      "intake": {
+        "cohort": "reviewed-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance"
+        ]
       }
     },
     {
@@ -1487,9 +2350,14 @@
         "legacy_media_files": "0",
         "body_bytes": "29109",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": "archived",
-        "queue_work_state": "done-for-now"
+        "queue_work_state": "done-for-now",
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "duplicate_review_unresolved",
+          "raw_diagram_source"
+        ]
       }
     },
     {
@@ -1510,8 +2378,8 @@
         "legacy_media_files": "4",
         "body_bytes": "39821",
         "local_link_or_image_count": "4",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "archived",
         "queue_work_state": "done-for-now"
       }
@@ -1534,9 +2402,27 @@
         "legacy_media_files": "2",
         "body_bytes": "49521",
         "local_link_or_image_count": "2",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "media-conversion",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1557,8 +2443,8 @@
         "legacy_media_files": "0",
         "body_bytes": "32093",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -1582,9 +2468,26 @@
         "legacy_media_files": "0",
         "body_bytes": "25413",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "h1_count_not_one"
+        ]
+      },
+      "intake": {
+        "cohort": "draft-recovery",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1606,7 +2509,15 @@
         "body_bytes": "277993",
         "local_link_or_image_count": "0",
         "queue_lifecycle": "archived",
-        "queue_work_state": "done-for-now"
+        "queue_work_state": "done-for-now",
+        "risk_hints": [
+          "health_or_self_harm"
+        ],
+        "mechanical_flags": [
+          "absolute_path_in_body",
+          "conversion_or_chatgpt_marker",
+          "h1_count_not_one"
+        ]
       }
     },
     {
@@ -1627,9 +2538,12 @@
         "legacy_media_files": "0",
         "body_bytes": "38228",
         "local_link_or_image_count": "0",
-        "mechanical_flags": "[]",
+        "mechanical_flags": [],
         "queue_lifecycle": "review",
-        "queue_work_state": "blocked"
+        "queue_work_state": "blocked",
+        "risk_hints": [
+          "health_or_self_harm"
+        ]
       }
     },
     {
@@ -1650,9 +2564,12 @@
         "legacy_media_files": "0",
         "body_bytes": "61060",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": "archived",
-        "queue_work_state": "done-for-now"
+        "queue_work_state": "done-for-now",
+        "mechanical_flags": [
+          "conversion_or_chatgpt_marker"
+        ]
       }
     },
     {
@@ -1673,8 +2590,8 @@
         "legacy_media_files": "0",
         "body_bytes": "22190",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -1698,9 +2615,27 @@
         "legacy_media_files": "0",
         "body_bytes": "200335",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1721,9 +2656,26 @@
         "legacy_media_files": "0",
         "body_bytes": "407429",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1744,9 +2696,27 @@
         "legacy_media_files": "0",
         "body_bytes": "392729",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1767,9 +2737,29 @@
         "legacy_media_files": "0",
         "body_bytes": "48052",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1790,9 +2780,27 @@
         "legacy_media_files": "0",
         "body_bytes": "189465",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1813,9 +2821,26 @@
         "legacy_media_files": "0",
         "body_bytes": "185582",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1836,8 +2861,8 @@
         "legacy_media_files": "0",
         "body_bytes": "24059",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -1861,8 +2886,8 @@
         "legacy_media_files": "0",
         "body_bytes": "24937",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -1886,8 +2911,8 @@
         "legacy_media_files": "0",
         "body_bytes": "27397",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -1911,9 +2936,28 @@
         "legacy_media_files": "2",
         "body_bytes": "54396",
         "local_link_or_image_count": "2",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker"
+        ]
+      },
+      "intake": {
+        "cohort": "media-conversion",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1934,9 +2978,29 @@
         "legacy_media_files": "0",
         "body_bytes": "39090",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "absolute_path_in_body",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "media-conversion",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -1957,9 +3021,26 @@
         "legacy_media_files": "0",
         "body_bytes": "250301",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -1980,8 +3061,8 @@
         "legacy_media_files": "0",
         "body_bytes": "67089",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "archived",
         "queue_work_state": "done-for-now"
       }
@@ -2004,9 +3085,25 @@
         "legacy_media_files": "0",
         "body_bytes": "97202",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2027,9 +3124,27 @@
         "legacy_media_files": "0",
         "body_bytes": "68675",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2050,9 +3165,26 @@
         "legacy_media_files": "0",
         "body_bytes": "143174",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -2073,9 +3205,30 @@
         "legacy_media_files": "0",
         "body_bytes": "54476",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "absolute_path_in_body",
+          "raw_diagram_source",
+          "h1_count_not_one"
+        ]
+      },
+      "intake": {
+        "cohort": "media-conversion",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2096,8 +3249,8 @@
         "legacy_media_files": "0",
         "body_bytes": "36278",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -2121,8 +3274,8 @@
         "legacy_media_files": "0",
         "body_bytes": "32009",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -2146,8 +3299,8 @@
         "legacy_media_files": "0",
         "body_bytes": "32195",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -2171,9 +3324,27 @@
         "legacy_media_files": "0",
         "body_bytes": "61632",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2194,9 +3365,23 @@
         "legacy_media_files": "0",
         "body_bytes": "8563",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": "published",
-        "queue_work_state": "done-for-now"
+        "queue_work_state": "done-for-now",
+        "mechanical_flags": [
+          "absolute_path_in_body"
+        ]
+      },
+      "intake": {
+        "cohort": "reviewed-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2217,9 +3402,26 @@
         "legacy_media_files": "0",
         "body_bytes": "42811",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2240,8 +3442,8 @@
         "legacy_media_files": "0",
         "body_bytes": "20965",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -2266,7 +3468,13 @@
         "body_bytes": "26524",
         "local_link_or_image_count": "0",
         "queue_lifecycle": "review",
-        "queue_work_state": "blocked"
+        "queue_work_state": "blocked",
+        "risk_hints": [
+          "engineering_or_physical_safety"
+        ],
+        "mechanical_flags": [
+          "duplicate_review_unresolved"
+        ]
       }
     },
     {
@@ -2287,8 +3495,8 @@
         "legacy_media_files": "0",
         "body_bytes": "8603",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "ready",
         "queue_work_state": "in-progress"
       },
@@ -2313,7 +3521,29 @@
         "body_bytes": "55486",
         "local_link_or_image_count": "0",
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "risk_hints": [
+          "time_sensitive_policy_or_market"
+        ],
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2334,9 +3564,28 @@
         "legacy_media_files": "0",
         "body_bytes": "45594",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2357,9 +3606,31 @@
         "legacy_media_files": "0",
         "body_bytes": "43035",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "absolute_path_in_body",
+          "conversion_or_chatgpt_marker",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2380,9 +3651,29 @@
         "legacy_media_files": "0",
         "body_bytes": "287147",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "h1_count_not_one"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -2403,8 +3694,8 @@
         "legacy_media_files": "0",
         "body_bytes": "21438",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -2428,9 +3719,28 @@
         "legacy_media_files": "0",
         "body_bytes": "56705",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2451,9 +3761,26 @@
         "legacy_media_files": "0",
         "body_bytes": "46123",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "draft-recovery",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2474,9 +3801,28 @@
         "legacy_media_files": "3",
         "body_bytes": "77699",
         "local_link_or_image_count": "3",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2497,8 +3843,8 @@
         "legacy_media_files": "0",
         "body_bytes": "31849",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -2522,9 +3868,27 @@
         "legacy_media_files": "0",
         "body_bytes": "147333",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "long-form",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags",
+          "section-wise full-text inspection"
+        ]
       }
     },
     {
@@ -2545,9 +3909,28 @@
         "legacy_media_files": "0",
         "body_bytes": "41050",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2568,8 +3951,8 @@
         "legacy_media_files": "0",
         "body_bytes": "13843",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
       },
@@ -2593,10 +3976,21 @@
         "legacy_media_files": "0",
         "body_bytes": "13122",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
-        "mechanical_flags": "[]",
+        "risk_hints": [],
+        "mechanical_flags": [],
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
+      },
+      "intake": {
+        "cohort": "reviewed-media",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "asset provenance and relative link/render validation"
+        ]
       }
     },
     {
@@ -2617,9 +4011,29 @@
         "legacy_media_files": "0",
         "body_bytes": "72464",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "conversion_or_chatgpt_marker",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2640,9 +4054,27 @@
         "legacy_media_files": "0",
         "body_bytes": "29387",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2663,9 +4095,27 @@
         "legacy_media_files": "0",
         "body_bytes": "50301",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved",
+          "raw_diagram_source"
+        ]
+      },
+      "intake": {
+        "cohort": "standard-text",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     },
     {
@@ -2686,9 +4136,27 @@
         "legacy_media_files": "0",
         "body_bytes": "40418",
         "local_link_or_image_count": "0",
-        "risk_hints": "[]",
+        "risk_hints": [],
         "queue_lifecycle": null,
-        "queue_work_state": null
+        "queue_work_state": null,
+        "mechanical_flags": [
+          "legacy_or_unknown_lifecycle",
+          "editorial_profile_unresolved",
+          "changelog_missing",
+          "duplicate_review_unresolved"
+        ]
+      },
+      "intake": {
+        "cohort": "high-scrutiny",
+        "stage": "unreviewed-routing",
+        "checks": [
+          "pinned source and rights metadata",
+          "inspect body for sensitive content, prompt residue, citations and unsupported claims",
+          "compare actual candidate duplicate texts",
+          "assign register and readiness; record limits",
+          "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
+          "resolve or explicitly disposition census flags"
+        ]
       }
     }
   ],
@@ -2702,6 +4170,20 @@
       "imported-provisional": 23,
       "held-legacy-blocked": 3
     },
-    "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation."
+    "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation.",
+    "editorial_routing": {
+      "date": "2026-12-12",
+      "counts": {
+        "reviewed-text": 5,
+        "reviewed-media": 2,
+        "high-scrutiny": 28,
+        "media-conversion": 5,
+        "long-form": 22,
+        "draft-recovery": 4,
+        "standard-text": 13
+      },
+      "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
+      "plan": "migration/EDITORIAL-INTAKE.json"
+    }
   }
 }

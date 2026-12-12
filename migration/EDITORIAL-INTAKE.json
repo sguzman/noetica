@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "source_commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+  "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
+  "method": "Mechanical routing from pinned census and conservative title-based review leads; not substantive assessment. Missing list values in earlier flattened inventory recovered. Cohorts are mutually exclusive routing, not approval. Inherited holds and archived states untouched.",
+  "priority_order": [
+    "reviewed-text",
+    "reviewed-media",
+    "high-scrutiny",
+    "media-conversion",
+    "long-form",
+    "draft-recovery",
+    "standard-text"
+  ],
+  "counts": {
+    "reviewed-text": 5,
+    "reviewed-media": 2,
+    "high-scrutiny": 28,
+    "media-conversion": 5,
+    "long-form": 22,
+    "draft-recovery": 4,
+    "standard-text": 13
+  },
+  "groups": {
+    "reviewed-text": {
+      "description": "Previously editorial-reviewed, text-only; resolve specific risk or conversion flags before import.",
+      "items": [
+        "critical-review-of-major-official-financial-crisis-inquiry-reports",
+        "global-population-dynamics-peaks-in-population-level-and-growth-rates",
+        "heaviside",
+        "liberal-gothic-an-analytical-report",
+        "report-elite-discourse-and-structural-critique"
+      ]
+    },
+    "reviewed-media": {
+      "description": "Previously reviewed; inspect asset provenance, references, safe publication and rendering.",
+      "items": [
+        "complex-plane-culture",
+        "united-states-of-empire"
+      ]
+    },
+    "high-scrutiny": {
+      "description": "Title-based and census-flag routing for allegations, identity-related claims, legal/financial currency, engineering safety or similar higher-stakes topics; no findings implied.",
+      "items": [
+        "cesar-chavez-after-the-allegations",
+        "current-year-structure-of-taxes-in-the-united-states",
+        "darrieus-vawt-design-construction-1-10-kw",
+        "desalination-plant-design-and-construction",
+        "electric-motor-design-principles-types-and-practices",
+        "electric-motors-v2",
+        "federal-legal-landscape",
+        "formalizing-the-elite-xenophilia-hypothesis",
+        "hasan",
+        "hasanabi-popularity-analysis",
+        "highway-engineering",
+        "history-of-quantitative-finance",
+        "hitler-philosophy",
+        "in-house-vertical-farms",
+        "jewish-political-activism",
+        "kern-weed",
+        "labor-competition-and-intergroup-tension-between-african-americans-and-mexican-and-latino-workers-in",
+        "land-rooted-ethno",
+        "mass-and-indiscriminate-immigration-as-indirect-corporate-welfare",
+        "structure-and-layout-of-the-cryptocurrency-ecosystem",
+        "structure-and-sources-of-american-law",
+        "symbolic-post-masculinity",
+        "taylor",
+        "the-female-shadow",
+        "tyler-and-jews",
+        "when-subverted-masculinity-boomerangs-into-underdog-masculinity",
+        "yankee-courts-and-legal-bias",
+        "yankee-white-supremacy"
+      ]
+    },
+    "media-conversion": {
+      "description": "Unreviewed with local assets, links or legacy media; establish rights and safe conversion before publication.",
+      "items": [
+        "civilizing-injustice-colonial-conquest-and-moral-pretexts",
+        "liberalism-equality-and-the-leftward-drift-thesis",
+        "modern-progressive-marxism",
+        "nations-right-wing-critique",
+        "piketty-liberal-pmc-critique"
+      ]
+    },
+    "long-form": {
+      "description": "Unreviewed text over 100,000 source bytes; section-wise review and duplicate comparison.",
+      "items": [
+        "4chartist",
+        "algebra-evolution",
+        "analysis-semantics",
+        "category-theory-research-scope",
+        "category-theory",
+        "chip-industry",
+        "co-opting-the-left",
+        "complex-plane-canvas",
+        "conserving-radicalism",
+        "css-history",
+        "geometry-semantics",
+        "homological-algebra",
+        "html-history",
+        "javascript-history",
+        "marxism-bibliography",
+        "marxism-evolution",
+        "marxism-research-clarifications",
+        "matrix-culture",
+        "mauler",
+        "neural-networks",
+        "operators-social-history",
+        "topology"
+      ]
+    },
+    "draft-recovery": {
+      "description": "Unreviewed, inherited draft/final-draft or draft flag; scope, register and structural review.",
+      "items": [
+        "a-history-of-functional-analysis",
+        "history-of-business-accounting",
+        "linear-algebra-history-report",
+        "the-economy-of-non-bitcoin-cryptocurrencies"
+      ]
+    },
+    "standard-text": {
+      "description": "Remaining unreviewed text; inspect body, metadata, duplicate candidates, rights, and register.",
+      "items": [
+        "1inventing-socialism",
+        "2christian-socialism",
+        "christian-socialism-report-request",
+        "corporate-capital-and-progressive-cultural-politics",
+        "fake-populism-and-neil-young",
+        "journalists-and-the-u-s-state-structural-alignment-incentives-and-evidence",
+        "lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens",
+        "number-theory-from-euler",
+        "obj-vs-sub",
+        "rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti",
+        "republican-administrations-as-the-enforcers-of-u-s-imperial-policy",
+        "the-carousel-of-right-wing-resistance-in-the-united-states",
+        "yankee-left"
+      ]
+    }
+  },
+  "first_batch": [
+    "critical-review-of-major-official-financial-crisis-inquiry-reports",
+    "heaviside"
+  ],
+  "gate": "Read pinned body and metadata/changelog, evaluate flags and scope, preserve inherited status, record claim-level limitations, verify immutable files and CI; no automatic publication of unresolved packages."
+}
