@@ -1,0 +1,33 @@
+{
+  "id": "ART-0025",
+  "slug": "heaviside",
+  "title": "The Calculus of the Wire: Oliver Heaviside and the Engineering of Electromagnetism",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/heaviside",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "7ff4660f0a8fe6336dcc4f0a52233d9556085a19"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "5fe66117d358cfb789804458e50e6a4d88ded9db"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "925aaa5044c6b4e726a797127e52422cb6cf894b"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed. Bounded intake risk screening: Historical mathematical-engineering exposition, not installation or electrical safety guidance. Distributed RLCG model and distortionless condition are presented as theoretical relationships; no operational wiring procedure. Related Maxwell article has distinct broader historical scope (headings compared; inherited duplicate review retained). Formula typesetting remains unverified and renderer needs math support. No independent source or comprehensive claim audit.",
+  "next_action": "Validate equations, conditions and historical attribution against primary texts; establish mathematical typesetting and compare overlapping Maxwell sections before mature publication."
+}

@@ -759,6 +759,72 @@
       "body": "legacy/main.md",
       "review": "Legacy ready/in-progress, not published; preview and duplicate review recorded, production and exhaustive source verification pending. Proposed discourse hypothesis, not empirical finding.",
       "next_action": "Verify primary sources and comparative coding protocol; assess competing explanations and avoid unsupported psychological attribution."
+    },
+    {
+      "id": "ART-0024",
+      "slug": "critical-review-of-major-official-financial-crisis-inquiry-reports",
+      "title": "Critical Review of Major Official Financial-Crisis Inquiry Reports",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "unassessed-by-noetica",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/critical-review-of-major-official-financial-crisis-inquiry-reports",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "2b0156fb5976f61e14424216017205fe4c3ae4ad"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "97a00419764052a119eda02fbe1894aa91d9fece"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "git_blob_sha": "5f1124b4924abd63274c0cd3bbaba34d62971d51"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+      "imported": "2026-12-12",
+      "revision": "0.1.0",
+      "body": "legacy/main.md",
+      "review": "Inherited published and duplicate-reviewed. Bounded intake risk screening: Historical inquiry review of 2007–2013, not contemporary market advice or a statement of current regulatory requirements. Existing source-based revision explicitly separates event chronology, empirical causation, counterfactuals and normative recommendations. Retain as provisional; independently verify original citations and qualify remaining expectation-effect assertions in later claim audit. No independent source or comprehensive claim audit.",
+      "next_action": "Audit FCIC, SEC, GAO and Federal Reserve citations against primary documents; distinguish documented rescue precedent from measured changes in market expectations. Remove residual references to inherited article during editable revision."
+    },
+    {
+      "id": "ART-0025",
+      "slug": "heaviside",
+      "title": "The Calculus of the Wire: Oliver Heaviside and the Engineering of Electromagnetism",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "unassessed-by-noetica",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/heaviside",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "7ff4660f0a8fe6336dcc4f0a52233d9556085a19"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "5fe66117d358cfb789804458e50e6a4d88ded9db"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "git_blob_sha": "925aaa5044c6b4e726a797127e52422cb6cf894b"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+      "imported": "2026-12-12",
+      "revision": "0.1.0",
+      "body": "legacy/main.md",
+      "review": "Inherited published and duplicate-reviewed. Bounded intake risk screening: Historical mathematical-engineering exposition, not installation or electrical safety guidance. Distributed RLCG model and distortionless condition are presented as theoretical relationships; no operational wiring procedure. Related Maxwell article has distinct broader historical scope (headings compared; inherited duplicate review retained). Formula typesetting remains unverified and renderer needs math support. No independent source or comprehensive claim audit.",
+      "next_action": "Validate equations, conditions and historical attribution against primary texts; establish mathematical typesetting and compare overlapping Maxwell sections before mature publication."
     }
   ]
 }

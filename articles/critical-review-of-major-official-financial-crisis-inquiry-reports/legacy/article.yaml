@@ -1,0 +1,201 @@
+---
+abstract: >-
+  A critical comparison of major U.S. and U.K. official inquiries into the 2007–2009 financial crisis,
+  examining how they allocate responsibility and how their causal framing compares with primary evidence
+  on investment-bank supervision, housing policy, emergency rescues, and shadow banking.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Public Finance
+- Economics
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-03-21'
+description: A source-disciplined critical review of official financial-crisis inquiries and competing causal accounts of regulation, housing policy, rescue design, and shadow banking.
+draft: false
+edition: '1'
+editorial_profile: academic
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:critical-review-of-major-official-financial-crisis-inquiry-reports
+isCJKLanguage: false
+keywords:
+- financial crisis
+- FCIC
+- official inquiries
+- financial regulation
+- moral hazard
+- crisis intervention
+- shadow banking
+- Fannie Mae
+- Freddie Mac
+- AIG
+- Bear Stearns
+lang: en
+language: English
+lastmod: '2026-08-21'
+layout: ''
+library_of_congress_classification:
+  class: HJ
+  description: Public finance, taxation, and fiscal policy.
+  label: Public finance
+license: CC0-1.0
+linkTitle: Critical Review of Major Official Financial-Crisis Inquiry Reports
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-03-21'
+publisher: Marginalia
+reference-section-title: References
+relationships:
+  exact_duplicates: []
+  near_duplicates: []
+  derived_from: []
+  derivatives: []
+  merged_from: []
+  merged_into: ''
+  related: []
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: critical-review-of-major-official-financial-crisis-inquiry-reports
+    rationale: >-
+      Corpus triage found no second package presenting the same comparative official-inquiry review or a
+      competing canonical version. Other economics and political-economy material in the corpus is topical
+      context rather than a duplicate of this bounded FCIC/U.K.-inquiry analysis.
+report:
+  audience: policy-oriented general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: Critical Review of Major Official Financial-Crisis Inquiry Reports.docx
+    tool: pandoc 3.6
+  discipline: economics
+  domain: public finance
+  emphasis: institutional framing, causal identification, regulatory design, and crisis accountability
+  focus: FCIC and major U.K. inquiry narratives tested against primary institutional and empirical evidence
+  id: urn:marginalia:critical-review-of-major-official-financial-crisis-inquiry-reports
+  intent: critical institutional review
+  is_report: true
+  kind: research report
+  level: ''
+  method: >-
+    Comparative reading of official inquiry reports with claim-to-source testing against contemporaneous
+    agency documents, inspector-general and GAO records, and empirical Federal Reserve/NBER research.
+    Interpretive claims about institutional framing are explicitly separated from factual and causal claims.
+  methods: []
+  name: Critical Review of Major Official Financial-Crisis Inquiry Reports
+  notes: >-
+    Prompt-conditioned direct address, document self-reference, raw timeline source, assistant-outro language,
+    and the redundant conversion-generated reference export were removed on 2026-08-19. The 2026-08-21 final
+    evidence pass substantially rewrote the report rather than preserving its inherited anti-state causal
+    shorthand. It corrected the myth that the SEC's 2004 CSE amendments simply removed a universal 12:1
+    leverage cap while retaining the documented CSE supervision failures identified by the SEC Inspector
+    General; separated the narrow CRA/GSE affordable-housing-goals hypothesis from broader GSE guarantee and
+    mortgage-market questions; qualified AIG counterparty-at-par claims using GAO's record of alternative
+    Maiden Lane III structures; recast shadow banking as private intermediation embedded in a public legal and
+    emergency-support order; and recognized that the FCIC and U.K. inquiries directly criticized regulators
+    rather than treating official authorship as proof of self-exoneration. The period was extended through
+    2013 because the retained Parliamentary Commission on Banking Standards report postdates 2011. Duplicate
+    review found no competing canonical artifact. No known factual, citation, conversion, asset, or duplicate
+    blocker remains after this pass.
+  number: 069
+  organization: Marginalia
+  period: 2007-2009 financial crisis and major post-crisis inquiries
+  period_covered: 2007-2013
+  population_focus: ''
+  primary_texts:
+  - Financial Crisis Inquiry Commission final report and dissents
+  - U.K. Treasury Committee crisis inquiries
+  - Parliamentary Commission on Banking Standards final report
+  region: United States and United Kingdom
+  region_focus: United States and United Kingdom
+  scope: major official financial-crisis inquiries and primary-source tests of disputed causal claims
+  scope_years: '2007-2013'
+  series: Marginalia Reports
+  stance: critical and evidence-oriented
+  structure: executive summary, scope and method, inquiry comparison, contested causal mechanisms, framing analysis, accountability framework, conclusion
+  subdiscipline: public finance and financial regulation
+  subject: official explanations of the financial crisis
+  time_scope: crisis and post-crisis inquiry period
+  time_span: 2007-2013
+  topic: Official financial-crisis inquiry reports
+  type: report
+  version: 1.0.3
+  year: 2026
+report-no: 069
+report-number: 069
+report-year: '2026'
+report_no: 69
+report_number: 69
+report_year: 2026
+resources: []
+revision: 1.0.3
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 69
+series-title: Marginalia Reports
+series_number: 69
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: critical-review-of-major-official-financial-crisis-inquiry-reports
+status: published
+subject:
+- Public finance
+- Financial regulation
+- Financial crisis inquiries
+subjects:
+- Public finance
+- Financial regulation
+- Financial crisis inquiries
+subtitle: Institutional Framing, Causal Claims, and Accountability
+summary: >-
+  Compares the FCIC and major U.K. inquiry reports with primary evidence on investment-bank supervision,
+  housing policy, AIG and Bear Stearns rescue design, and shadow banking, distinguishing legitimate framing
+  critique from unsupported claims of institutional intent.
+tags:
+- financial-crisis
+- fcic
+- financial-regulation
+- public-finance
+- moral-hazard
+- shadow-banking
+- aig
+- gse
+title: Critical Review of Major Official Financial-Crisis Inquiry Reports
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+voice: neutral
+weight: 0
+...

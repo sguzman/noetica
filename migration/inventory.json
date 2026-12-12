@@ -840,7 +840,7 @@
       "slug": "critical-review-of-major-official-financial-crisis-inquiry-reports",
       "path": "data/md/critical-review-of-major-official-financial-crisis-inquiry-reports",
       "source_tree_sha": "d09f7db498f1bcae1dab338ec93cb3f8a86943d0",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Critical Review of Major Official Financial-Crisis Inquiry Reports",
         "lifecycle": "published",
@@ -863,15 +863,21 @@
       },
       "intake": {
         "cohort": "reviewed-text",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance"
-        ]
-      }
+        ],
+        "disposition": {
+          "flag": "time_sensitive_policy_or_market",
+          "disposition": "Historical inquiry review of 2007–2013, not contemporary market advice or a statement of current regulatory requirements. Existing source-based revision explicitly separates event chronology, empirical causation, counterfactuals and normative recommendations. Retain as provisional; independently verify original citations and qualify remaining expectation-effect assertions in later claim audit.",
+          "next": "Audit FCIC, SEC, GAO and Federal Reserve citations against primary documents; distinguish documented rescue precedent from measured changes in market expectations. Remove residual references to inherited article during editable revision."
+        }
+      },
+      "noetica_id": "ART-0024"
     },
     {
       "slug": "css-history",
@@ -1608,7 +1614,7 @@
       "slug": "heaviside",
       "path": "data/md/heaviside",
       "source_tree_sha": "555d1d0dee3071715daae44cc0d22da17ef5361e",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'The Calculus of the Wire: Oliver Heaviside and the Engineering of Electromagnetism'",
         "lifecycle": "published",
@@ -1631,15 +1637,21 @@
       },
       "intake": {
         "cohort": "reviewed-text",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance"
-        ]
-      }
+        ],
+        "disposition": {
+          "flag": "engineering_or_physical_safety",
+          "disposition": "Historical mathematical-engineering exposition, not installation or electrical safety guidance. Distributed RLCG model and distortionless condition are presented as theoretical relationships; no operational wiring procedure. Related Maxwell article has distinct broader historical scope (headings compared; inherited duplicate review retained). Formula typesetting remains unverified and renderer needs math support.",
+          "next": "Validate equations, conditions and historical attribution against primary texts; establish mathematical typesetting and compare overlapping Maxwell sections before mature publication."
+        }
+      },
+      "noetica_id": "ART-0025"
     },
     {
       "slug": "highway-engineering",
@@ -4165,9 +4177,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "pending-review": 79,
+      "pending-review": 77,
       "excluded-legacy-archived": 10,
-      "imported-provisional": 23,
+      "imported-provisional": 25,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation.",

@@ -75,3 +75,7 @@ Batch 11 and 12 follow-up: all 69 cumulative destination source blobs match. Bot
 ## Deeper intake routing — 2026-12-12
 
 Reopened pinned census and restored list-valued risk and mechanical flags omitted by the initial flattening. All 79 pending packages routed conservatively to seven mutually exclusive review cohorts. No state promotion, article content changes, or claim validation. Counts: {"reviewed-text":5,"reviewed-media":2,"high-scrutiny":28,"media-conversion":5,"long-form":22,"draft-recovery":4,"standard-text":13}.
+
+## Batch 13 — reviewed-text risk screening — 2026-12-12
+
+Routing CI 49024848807 passed. Two historical reports screened against pinned article text, metadata and inherited changelogs. Finance flag scoped to historical inquiry analysis; engineering flag scoped to theoretical and historical exposition. No current actionable guidance introduced. Maxwell/Heaviside section headings compared; inherited independent disposition retained, not full new duplicate audit. Original flags retained with bounded dispositions. Source references not reopened externally; no comprehensive claim audit or new fact verification. Formula rendering is a known follow-up. Counts: {"pending-review":77,"excluded-legacy-archived":10,"imported-provisional":25,"held-legacy-blocked":3}. Source hash/CI verification pending.
