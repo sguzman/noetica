@@ -1126,6 +1126,487 @@
       },
       "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
       "next_action": "Read Kuhn and mathematical historiography; compare cumulative proof, conceptual change and disciplinary practice. Test whether the proposed contrast is justified."
+    },
+    {
+      "id": "RQ-0051",
+      "priority": 51,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Heidegger's ready-to-hand and present-at-hand distinction",
+      "disciplines": [
+        "philosophy",
+        "phenomenology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 41,
+        "original_title": "Heidegger's Ready-to-hand vs. present-at-hand Concept"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Read the relevant sections of Being and Time in a specified edition; distinguish modes of encounter from a simple useful-object versus observed-object dichotomy."
+    },
+    {
+      "id": "RQ-0052",
+      "priority": 52,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "The costs of win-at-all-costs politics",
+      "disciplines": [
+        "political philosophy",
+        "institutional design"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 42,
+        "original_title": "The problem with \"Win at all Costs\" politics"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define victory, permissible means, institutional costs and time horizons; compare cases across political traditions."
+    },
+    {
+      "id": "RQ-0053",
+      "priority": 53,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "When political means undermine their intended emancipatory ends",
+      "disciplines": [
+        "political philosophy",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 43,
+        "original_title": "Endangering the Utopia by using Marxist Praxis"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify which Marxist traditions and practices are under examination; distinguish normative critique from historical causal claims."
+    },
+    {
+      "id": "RQ-0054",
+      "priority": 54,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Sexual norms, autonomy, and women's safety: evaluating trade-offs",
+      "disciplines": [
+        "sociology",
+        "ethics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 44,
+        "original_title": "Balancing the Trade-offs of liberal sexual attitudes vs traditional attitudes in terms of women's safety"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define specific norms, safety outcomes, consent and autonomy; compare evidence and confounders without blaming victims or assuming either normative regime is superior."
+    },
+    {
+      "id": "RQ-0055",
+      "priority": 55,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Parasocial relationships and alternative forms of social connection",
+      "disciplines": [
+        "media studies",
+        "psychology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 45,
+        "original_title": "Parasocial relationships in context: what can replace parasocial relationships?"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define parasocial interaction and relationship; distinguish complementary from substitutive social roles and avoid assuming all parasocial bonds are harmful."
+    },
+    {
+      "id": "RQ-0056",
+      "priority": 56,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Competitive ideological signaling within left-wing movements",
+      "disciplines": [
+        "political sociology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 46,
+        "original_title": "\"More Left than you\": Understanding leftist praxis"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define ideological status competition, boundary policing and sincere disagreement; compare observed behavior across movements."
+    },
+    {
+      "id": "RQ-0057",
+      "priority": 57,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Measuring gaps between progressive policy expectations and outcomes",
+      "disciplines": [
+        "public policy",
+        "political sociology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 47,
+        "original_title": "Enumerating the domains and singleton instances of the contradiction in progressive politics in terms of expectations and actual outcomes"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Predefine policy cases, stated goals, outcome measures and counterfactuals; include successes, failures and mixed outcomes."
+    },
+    {
+      "id": "RQ-0058",
+      "priority": 58,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Contextualizing the changing meanings of woke in public discourse",
+      "disciplines": [
+        "linguistics",
+        "political sociology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 48,
+        "original_title": "Understanding Wokeness by putting it in context"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Trace dated usage across speakers and communities; distinguish self-description, criticism and semantic change."
+    },
+    {
+      "id": "RQ-0059",
+      "priority": 59,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Jerma985 and the formation of participatory internet folklore",
+      "disciplines": [
+        "media studies",
+        "cultural history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 49,
+        "original_title": "How Jerma985 interwove himself into the fabric of internet lore"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Build a dated corpus of publicly available performances, audience memes and remix practices; distinguish documented provenance from fan recollection."
+    },
+    {
+      "id": "RQ-0060",
+      "priority": 60,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Defining the political left across historical contexts",
+      "disciplines": [
+        "political theory",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 51,
+        "original_title": "What is the Left?"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare relational, institutional and ideological definitions; test against historical counterexamples and avoid imposing one timeless essence."
+    },
+    {
+      "id": "RQ-0061",
+      "priority": 61,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Mapping the normative dimensions of a utopian society",
+      "disciplines": [
+        "political philosophy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 52,
+        "original_title": "Outlining the contours of the utopia"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Separate institutional arrangements, material constraints, freedom, pluralism and welfare; connect to RQ-0026 without presupposing a single ideal."
+    },
+    {
+      "id": "RQ-0062",
+      "priority": 62,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Boredom as a design problem in imagined utopias",
+      "disciplines": [
+        "philosophy",
+        "speculative fiction"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 53,
+        "original_title": "Utopic lore: battling boredom"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Examine fictional and philosophical accounts of abundant leisure, agency and meaningful activity; distinguish narrative experiments from empirical predictions."
+    },
+    {
+      "id": "RQ-0063",
+      "priority": 63,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Boredom and the organization of leisure in liberal societies",
+      "disciplines": [
+        "sociology",
+        "philosophy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 54,
+        "original_title": "Boredom as the pre-eminent concern of liberal societies"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Treat the original superlative as a hypothesis; compare boredom with other social concerns and define populations and measures."
+    },
+    {
+      "id": "RQ-0064",
+      "priority": 64,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Hedonic adaptation and the limits of lasting satisfaction",
+      "disciplines": [
+        "psychology",
+        "philosophy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 55,
+        "original_title": "The inescapability of the hedonism treadmill"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Review adaptation research and exceptions; distinguish a metaphor from a universal psychological law."
+    },
+    {
+      "id": "RQ-0065",
+      "priority": 65,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Tolerable institutional dysfunction and incremental reform",
+      "disciplines": [
+        "political philosophy",
+        "institutional design"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 57,
+        "original_title": "Tolerable dysfunction as political praxis: democracy and neo-liberalism as \"good enough\" for now but eyeing innovative improvements"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define acceptable performance, reform thresholds and opportunity costs; relate to RQ-0026 while retaining the distinct question of when to tolerate defects."
+    },
+    {
+      "id": "RQ-0066",
+      "priority": 66,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Behavioral habits and the retrospective construction of genius",
+      "disciplines": [
+        "history of science",
+        "psychology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 58,
+        "original_title": "What a genius do: studying personal behaviorial habits as a mark of genius"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare documented practices and relevant control cases; avoid diagnosing individuals or inferring ability from eccentricity."
+    },
+    {
+      "id": "RQ-0067",
+      "priority": 67,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Strategic silence and selective attention in political movements",
+      "disciplines": [
+        "political communication",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 61,
+        "original_title": "Hostile ignorance. Weaponizing silence for political currency. Example: Communists never undertaking a systematic analysis of the fall of the USSR"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Operationalize silence against an explicit corpus and expected coverage; test the original historical example rather than presuming absence of analysis."
+    },
+    {
+      "id": "RQ-0068",
+      "priority": 68,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Nationalist rhetoric and Chinese foreign diplomacy",
+      "disciplines": [
+        "international relations",
+        "political communication"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 62,
+        "original_title": "Chinese Chauvanism and its detrimental affect on international diplomacy"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define official nationalist rhetoric and diplomatic outcomes in dated cases; distinguish government positions from characteristics of Chinese people."
+    },
+    {
+      "id": "RQ-0069",
+      "priority": 69,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Managerial status, professional authority and organizational hierarchy",
+      "disciplines": [
+        "organizational sociology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 63,
+        "original_title": "Manager Chauvanism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish status claims from formal decision rights; compare with ART-0039 and ART-0041 before activation."
+    },
+    {
+      "id": "RQ-0070",
+      "priority": 70,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Consumption as an existential metaphor",
+      "disciplines": [
+        "philosophy",
+        "cultural criticism"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 64,
+        "original_title": "Consumption as the small death"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify the small-death metaphor through textual interpretation; distinguish consumption, satisfaction, loss and renewal without presenting metaphor as clinical fact."
+    },
+    {
+      "id": "RQ-0071",
+      "priority": 71,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "A comparative framework for political ideologies and their evolution",
+      "disciplines": [
+        "political theory",
+        "methodology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 66,
+        "original_title": "Political Dynamics: Studying and categorizing political ideology and innovations"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define dimensions, units of analysis and changes over time; test classification against hybrid or ambiguous cases."
+    },
+    {
+      "id": "RQ-0072",
+      "priority": 72,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Authority, convention and justification in mathematical manipulation",
+      "disciplines": [
+        "philosophy of mathematics",
+        "pedagogy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 67,
+        "original_title": "Authoritarianism as the norm in mathematical manipulations"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify the original authoritarianism metaphor; distinguish rule-governed inference, pedagogical authority and unjustified convention; relate RQ-0044."
     }
   ]
 }

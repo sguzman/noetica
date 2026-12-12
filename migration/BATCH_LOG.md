@@ -195,3 +195,7 @@ Batch 27 follow-up: 116/116 primary/alternate source hashes matched. Batch 26 an
 ## Treatises harvest 01
 
 Pinned public checklist lines 11–40 dispositioned. 18 new candidates, 1 related extension, 7 held, 4 already queued. 38/183 unchecked ideas dispositioned cumulatively; 145 untriaged. Queue 50. No article changes or active research. CI pending.
+
+## Treatises harvest 02
+
+Batch 26 and 27 CI passed. Lines 41–70 dispositioned, 22 candidates, six holds, two previously queued. Queue 72; 66/183 unchecked entries dispositioned, 117 untriaged. No research activated. Harvest CI pending.

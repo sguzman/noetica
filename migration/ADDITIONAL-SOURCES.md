@@ -11,3 +11,7 @@ All sources read-only. Sensitive, unsupported, duplicative or ambiguous topics r
 ## Treatise harvest checkpoint 01
 
 Pinned checklist lines 11–40 reviewed: 4 already queued, 18 new candidates (RQ-0033–RQ-0050), 1 related extension linked to RQ-0015, 7 held for clarification or screening. Including earlier selections, 38 of 183 unchecked ideas now have dispositions; 145 remain untriaged. Next start at line 41; skip previously recorded lines. All candidates remain unassessed; no external research, cross-repository deduplication, or drafting performed in this tranche. Previously parked owner proposals remain unchanged.
+
+## Treatise harvest checkpoint 02
+
+Lines 41–70 dispositioned: 22 new candidates RQ-0051–RQ-0072, six held, two previously queued. Cumulative 66/183 unchecked entries dispositioned; 117 remain. Scope distinctions against queue and relevant catalog titles are preliminary, not full cross-project deduplication. No research activated.

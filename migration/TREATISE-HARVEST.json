@@ -27,6 +27,19 @@
       "new_candidates": 18,
       "related": 1,
       "held": 7
+    },
+    {
+      "id": 2,
+      "date": "2026-12-12",
+      "range": [
+        41,
+        70
+      ],
+      "reviewed": 30,
+      "previously_queued": 2,
+      "new_candidates": 22,
+      "related": 0,
+      "held": 6
     }
   ],
   "entries": [
@@ -212,6 +225,114 @@
       "batch": 1
     },
     {
+      "line": 41,
+      "disposition": "candidate",
+      "queue_id": "RQ-0051",
+      "batch": 2
+    },
+    {
+      "line": 42,
+      "disposition": "candidate",
+      "queue_id": "RQ-0052",
+      "batch": 2
+    },
+    {
+      "line": 43,
+      "disposition": "candidate",
+      "queue_id": "RQ-0053",
+      "batch": 2
+    },
+    {
+      "line": 44,
+      "disposition": "candidate",
+      "queue_id": "RQ-0054",
+      "batch": 2
+    },
+    {
+      "line": 45,
+      "disposition": "candidate",
+      "queue_id": "RQ-0055",
+      "batch": 2
+    },
+    {
+      "line": 46,
+      "disposition": "candidate",
+      "queue_id": "RQ-0056",
+      "batch": 2
+    },
+    {
+      "line": 47,
+      "disposition": "candidate",
+      "queue_id": "RQ-0057",
+      "batch": 2
+    },
+    {
+      "line": 48,
+      "disposition": "candidate",
+      "queue_id": "RQ-0058",
+      "batch": 2
+    },
+    {
+      "line": 49,
+      "disposition": "candidate",
+      "queue_id": "RQ-0059",
+      "batch": 2
+    },
+    {
+      "line": 50,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Public creators' interpersonal relationship: scope limited to documented public interactions; avoid speculation about private motives or relationships; requires clarification.",
+      "batch": 2
+    },
+    {
+      "line": 51,
+      "disposition": "candidate",
+      "queue_id": "RQ-0060",
+      "batch": 2
+    },
+    {
+      "line": 52,
+      "disposition": "candidate",
+      "queue_id": "RQ-0061",
+      "batch": 2
+    },
+    {
+      "line": 53,
+      "disposition": "candidate",
+      "queue_id": "RQ-0062",
+      "batch": 2
+    },
+    {
+      "line": 54,
+      "disposition": "candidate",
+      "queue_id": "RQ-0063",
+      "batch": 2
+    },
+    {
+      "line": 55,
+      "disposition": "candidate",
+      "queue_id": "RQ-0064",
+      "batch": 2
+    },
+    {
+      "line": 56,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Unsupported biological generalization about populations; requires substantive evidence and ethical screening before any public candidate promotion.",
+      "batch": 2
+    },
+    {
+      "line": 57,
+      "disposition": "candidate",
+      "queue_id": "RQ-0065",
+      "batch": 2
+    },
+    {
+      "line": 58,
+      "disposition": "candidate",
+      "queue_id": "RQ-0066",
+      "batch": 2
+    },
+    {
       "line": 59,
       "disposition": "candidate",
       "queue_id": "RQ-0019",
@@ -222,6 +343,66 @@
       "disposition": "candidate",
       "queue_id": "RQ-0020",
       "batch": 0
+    },
+    {
+      "line": 61,
+      "disposition": "candidate",
+      "queue_id": "RQ-0067",
+      "batch": 2
+    },
+    {
+      "line": 62,
+      "disposition": "candidate",
+      "queue_id": "RQ-0068",
+      "batch": 2
+    },
+    {
+      "line": 63,
+      "disposition": "candidate",
+      "queue_id": "RQ-0069",
+      "batch": 2
+    },
+    {
+      "line": 64,
+      "disposition": "candidate",
+      "queue_id": "RQ-0070",
+      "batch": 2
+    },
+    {
+      "line": 65,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Clinical topic requires precise construct, non-diagnostic framing and clinical literature review; no empirical generalization adopted.",
+      "batch": 2
+    },
+    {
+      "line": 66,
+      "disposition": "candidate",
+      "queue_id": "RQ-0071",
+      "batch": 2
+    },
+    {
+      "line": 67,
+      "disposition": "candidate",
+      "queue_id": "RQ-0072",
+      "batch": 2
+    },
+    {
+      "line": 68,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Ambiguous claim about covert coordination; define documented mechanisms and distinguish evidence from suspicion.",
+      "batch": 2
+    },
+    {
+      "line": 69,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Related covert-coordination topic; clarify scope and evidence standards before combining or promoting.",
+      "batch": 2
+    },
+    {
+      "line": 70,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Broad generalization about covert planning; distinguish ordinary coordination, documented misconduct and speculative claims.",
+      "batch": 2
     },
     {
       "line": 103,
@@ -261,13 +442,13 @@
     }
   ],
   "counts": {
-    "candidate": 30,
-    "held-for-clarification-or-screening": 7,
+    "candidate": 52,
+    "held-for-clarification-or-screening": 13,
     "related-to-existing": 1
   },
-  "untriaged_unchecked": 145,
+  "untriaged_unchecked": 117,
   "next": {
-    "start_line": 41,
+    "start_line": 71,
     "method": "Continue bounded line-by-line triage, skip existing dispositions; compare against queue and catalog. Cross-project overlap checks remain prerequisites to activation."
   }
 }
