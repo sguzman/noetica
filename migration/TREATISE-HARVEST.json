@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/articles",
+    "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+    "path": "notes/treatise.md",
+    "git_blob_sha": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+    "checked": 6,
+    "unchecked": 183
+  },
+  "policy": "Line-level dispositions are not scholarly findings. Candidate promotion preserves original wording and pinned provenance; held entries keep line locators and reasons without copying raw formulations. Related entries are scope leads, not confirmed duplicates. Checked works belong to separate migration review. No research or drafting activated.",
+  "batches": [
+    {
+      "id": 0,
+      "description": "Prior initial selections",
+      "new_candidates": 12
+    },
+    {
+      "id": 1,
+      "date": "2026-12-12",
+      "range": [
+        11,
+        40
+      ],
+      "reviewed": 30,
+      "previously_queued": 4,
+      "new_candidates": 18,
+      "related": 1,
+      "held": 7
+    }
+  ],
+  "entries": [
+    {
+      "line": 11,
+      "disposition": "candidate",
+      "queue_id": "RQ-0033",
+      "batch": 1
+    },
+    {
+      "line": 12,
+      "disposition": "candidate",
+      "queue_id": "RQ-0034",
+      "batch": 1
+    },
+    {
+      "line": 13,
+      "disposition": "candidate",
+      "queue_id": "RQ-0035",
+      "batch": 1
+    },
+    {
+      "line": 14,
+      "disposition": "candidate",
+      "queue_id": "RQ-0036",
+      "batch": 1
+    },
+    {
+      "line": 15,
+      "disposition": "candidate",
+      "queue_id": "RQ-0037",
+      "batch": 1
+    },
+    {
+      "line": 16,
+      "disposition": "candidate",
+      "queue_id": "RQ-0038",
+      "batch": 1
+    },
+    {
+      "line": 17,
+      "disposition": "candidate",
+      "queue_id": "RQ-0039",
+      "batch": 1
+    },
+    {
+      "line": 18,
+      "disposition": "candidate",
+      "queue_id": "RQ-0040",
+      "batch": 1
+    },
+    {
+      "line": 19,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Sensitive empirical generalization; needs precise population, outcome and evidence design before public candidate promotion.",
+      "batch": 1
+    },
+    {
+      "line": 20,
+      "disposition": "candidate",
+      "queue_id": "RQ-0041",
+      "batch": 1
+    },
+    {
+      "line": 21,
+      "disposition": "candidate",
+      "queue_id": "RQ-0042",
+      "batch": 1
+    },
+    {
+      "line": 22,
+      "disposition": "candidate",
+      "queue_id": "RQ-0015",
+      "batch": 0
+    },
+    {
+      "line": 23,
+      "disposition": "related-to-existing",
+      "queue_id": "RQ-0015",
+      "batch": 1,
+      "reason": "Adjacent algebra-of-fungibility proposal; retain as possible extension, not a separate article until scope is distinguished."
+    },
+    {
+      "line": 24,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Undefined proposed axiom; recover intended formal statement before assigning scope.",
+      "batch": 1
+    },
+    {
+      "line": 25,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Sensitive clinical and identity-related subject; requires careful non-diagnostic framing and clear research question.",
+      "batch": 1
+    },
+    {
+      "line": 26,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Ambiguous political-theoretical objective; distinguish proposed institutional model from critique before promotion.",
+      "batch": 1
+    },
+    {
+      "line": 27,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Undefined information measure and algebraic objects; clarify notation and intended claim.",
+      "batch": 1
+    },
+    {
+      "line": 28,
+      "disposition": "candidate",
+      "queue_id": "RQ-0016",
+      "batch": 0
+    },
+    {
+      "line": 29,
+      "disposition": "candidate",
+      "queue_id": "RQ-0043",
+      "batch": 1
+    },
+    {
+      "line": 30,
+      "disposition": "candidate",
+      "queue_id": "RQ-0044",
+      "batch": 1
+    },
+    {
+      "line": 31,
+      "disposition": "candidate",
+      "queue_id": "RQ-0045",
+      "batch": 1
+    },
+    {
+      "line": 32,
+      "disposition": "candidate",
+      "queue_id": "RQ-0046",
+      "batch": 1
+    },
+    {
+      "line": 33,
+      "disposition": "candidate",
+      "queue_id": "RQ-0047",
+      "batch": 1
+    },
+    {
+      "line": 34,
+      "disposition": "candidate",
+      "queue_id": "RQ-0048",
+      "batch": 1
+    },
+    {
+      "line": 35,
+      "disposition": "candidate",
+      "queue_id": "RQ-0017",
+      "batch": 0
+    },
+    {
+      "line": 36,
+      "disposition": "candidate",
+      "queue_id": "RQ-0049",
+      "batch": 1
+    },
+    {
+      "line": 37,
+      "disposition": "candidate",
+      "queue_id": "RQ-0050",
+      "batch": 1
+    },
+    {
+      "line": 38,
+      "disposition": "candidate",
+      "queue_id": "RQ-0018",
+      "batch": 0
+    },
+    {
+      "line": 39,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Ambiguous title; distinguish from adjacent proposal before assigning research question.",
+      "batch": 1
+    },
+    {
+      "line": 40,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Ambiguous title; possible adjacent variant, not established duplicate.",
+      "batch": 1
+    },
+    {
+      "line": 59,
+      "disposition": "candidate",
+      "queue_id": "RQ-0019",
+      "batch": 0
+    },
+    {
+      "line": 60,
+      "disposition": "candidate",
+      "queue_id": "RQ-0020",
+      "batch": 0
+    },
+    {
+      "line": 103,
+      "disposition": "candidate",
+      "queue_id": "RQ-0021",
+      "batch": 0
+    },
+    {
+      "line": 175,
+      "disposition": "candidate",
+      "queue_id": "RQ-0022",
+      "batch": 0
+    },
+    {
+      "line": 178,
+      "disposition": "candidate",
+      "queue_id": "RQ-0025",
+      "batch": 0
+    },
+    {
+      "line": 184,
+      "disposition": "candidate",
+      "queue_id": "RQ-0023",
+      "batch": 0
+    },
+    {
+      "line": 190,
+      "disposition": "candidate",
+      "queue_id": "RQ-0024",
+      "batch": 0
+    },
+    {
+      "line": 192,
+      "disposition": "candidate",
+      "queue_id": "RQ-0026",
+      "batch": 0
+    }
+  ],
+  "counts": {
+    "candidate": 30,
+    "held-for-clarification-or-screening": 7,
+    "related-to-existing": 1
+  },
+  "untriaged_unchecked": 145,
+  "next": {
+    "start_line": 41,
+    "method": "Continue bounded line-by-line triage, skip existing dispositions; compare against queue and catalog. Cross-project overlap checks remain prerequisites to activation."
+  }
+}

@@ -189,3 +189,9 @@ Batch 26 follow-up: 114/114 hashes matched; CI 49036285978 last observed queued.
 ## Batch 27 — Republican foreign policy
 
 Five historical examples, seven official records reviewed; corrected Chile chronology and partisan attribution, retained counterexamples and testable hypotheses. Original preserved. Standard-text intake exhausted. Counts: {"imported-provisional":42,"excluded-legacy-archived":10,"pending-review":59,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending. Next tranche: bounded public research-idea harvest.
+
+Batch 27 follow-up: 116/116 primary/alternate source hashes matched. Batch 26 and 27 CI still queued at last observation.
+
+## Treatises harvest 01
+
+Pinned public checklist lines 11–40 dispositioned. 18 new candidates, 1 related extension, 7 held, 4 already queued. 38/183 unchecked ideas dispositioned cumulatively; 145 untriaged. Queue 50. No article changes or active research. CI pending.

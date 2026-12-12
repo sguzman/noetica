@@ -733,6 +733,399 @@
         "Do not equate playfulness with compulsivity, mood elevation, or intellectual competence; distinguish subjective experience from measured outcomes."
       ],
       "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0033",
+      "priority": 33,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Interpretation-independent structure in algebraic equations",
+      "disciplines": [
+        "mathematics",
+        "philosophy of mathematics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 11,
+        "original_title": "interpration-agnostic interpretation of algebraic equations"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish syntax, interpretations, model-theoretic invariance and equivalence; use explicit examples rather than presuming interpretation independence."
+    },
+    {
+      "id": "RQ-0034",
+      "priority": 34,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Infinity and the expressive limits of mathematical toolsets",
+      "disciplines": [
+        "mathematics",
+        "philosophy of mathematics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 12,
+        "original_title": "infinity as intractibility of domain specific toolset"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Separate genuine infinity, unboundedness, undecidability and computational intractability; determine whether the original metaphor admits a precise claim."
+    },
+    {
+      "id": "RQ-0035",
+      "priority": 35,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Representing infinite recursion with explicit termination and productivity boundaries",
+      "disciplines": [
+        "computer science",
+        "logic"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 13,
+        "original_title": "non-naive interpretation of recursion to offer halting-proof encoding of infinite recursion"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare guarded recursion, coinduction, totality and termination checking. Do not promise a general halting decision procedure; check overlap with existing recursion research before activation."
+    },
+    {
+      "id": "RQ-0036",
+      "priority": 36,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Mathematical discovery and the idea of divine inspiration",
+      "disciplines": [
+        "philosophy",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 14,
+        "original_title": "math as divinely inspired"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish theological accounts, historical testimony and philosophical theories of discovery; do not present theological propositions as empirical findings."
+    },
+    {
+      "id": "RQ-0037",
+      "priority": 37,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Logical consequence and causal explanation",
+      "disciplines": [
+        "logic",
+        "philosophy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 15,
+        "original_title": "logic as justified cause and effect"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish deductive consequence, causal inference and explanatory justification; investigate counterexamples to treating them as equivalent."
+    },
+    {
+      "id": "RQ-0038",
+      "priority": 38,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Symbolic notation as a constraint on ambiguity",
+      "disciplines": [
+        "semiotics",
+        "mathematics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 16,
+        "original_title": "symbols as ambiguity circumscription"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare formal symbols, context-dependent conventions and natural-language ambiguity; identify cases where notation relocates ambiguity rather than eliminating it."
+    },
+    {
+      "id": "RQ-0039",
+      "priority": 39,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Reading without the ideal of perfect comprehension",
+      "disciplines": [
+        "pedagogy",
+        "epistemology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 17,
+        "original_title": "How not to read a book (disabusing perfect comprehension)"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare reading goals, comprehension standards, rereading and selective extraction; distinguish practical strategy from empirical claims."
+    },
+    {
+      "id": "RQ-0040",
+      "priority": 40,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Fungibility of knowledge across books and other sources",
+      "disciplines": [
+        "epistemology",
+        "information science"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 18,
+        "original_title": "Banality of epistomology (books are interchangeable in knowledge content because wisdom is fungible)"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify when two sources convey substitutable knowledge and when context, argument, evidence or perspective makes substitution inadequate; relate RQ-0015 without conflating objects and information."
+    },
+    {
+      "id": "RQ-0041",
+      "priority": 41,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Elitism, excellence and the legitimacy of hierarchy",
+      "disciplines": [
+        "political philosophy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 20,
+        "original_title": "Defending elitism (elitist tendencies is part of human nature)"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Separate descriptive claims about status seeking from normative defenses of hierarchy; compare merit, exclusion and accountability. Do not assume elitism is innate."
+    },
+    {
+      "id": "RQ-0042",
+      "priority": 42,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Persuasion through incentives rather than penalties",
+      "disciplines": [
+        "political science",
+        "institutional design"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 21,
+        "original_title": "Using only carrots to persuade (reference the book *Europe Undivided* for arguments of success)"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Identify the referenced Europe Undivided work before citing it; compare positive incentives, coercive alternatives, context and measurable outcomes."
+    },
+    {
+      "id": "RQ-0043",
+      "priority": 43,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Can operator-semigroup methods illuminate Collatz dynamics?",
+      "disciplines": [
+        "mathematics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 29,
+        "original_title": "Applying the theory of semigroups of bounded linear operators to the collatz conjecture"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify an operator, state space and mathematical claim; check overlap with existing Collatz and operator-theory research before activation. No proof or research result claimed."
+    },
+    {
+      "id": "RQ-0044",
+      "priority": 44,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "A critical account of mathematical practice, pedagogy and professional culture",
+      "disciplines": [
+        "philosophy of mathematics",
+        "sociology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 30,
+        "original_title": "Critical Math theory: non-marxist, anti-bazaar outlook, pro-pedagogical, anti-mythological"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify the owner's proposed normative framework and terms; distinguish historical evidence from methodological criticism, and compare rival philosophies."
+    },
+    {
+      "id": "RQ-0045",
+      "priority": 45,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Mathematics for intellectual exploration versus industrial use",
+      "disciplines": [
+        "mathematics",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 31,
+        "original_title": "Mathematics by trinkets vs Mathematics by Industrial Use"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define exploratory and applied research goals; examine cases that cross the distinction and avoid treating either form as inherently superior."
+    },
+    {
+      "id": "RQ-0046",
+      "priority": 46,
+      "status": "candidate",
+      "kind": "concept",
+      "title": "An exponential identity and the role of domains in symbolic rewriting",
+      "disciplines": [
+        "mathematics",
+        "pedagogy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 32,
+        "original_title": "Exp[x]== x^(x/Log[x])"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Check the original expression and its domain, branches, exceptional points and pedagogical significance. Treat as a small concept note unless a substantive question emerges."
+    },
+    {
+      "id": "RQ-0047",
+      "priority": 47,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Narrow and expansive interpretations of mathematical results",
+      "disciplines": [
+        "philosophy of mathematics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 33,
+        "original_title": "Interpretating mathematic results narrowly vs. Unbounded expansive interpretations"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare theorem statements, legitimate generalizations and speculative analogies; specify criteria for extending a result beyond its original setting."
+    },
+    {
+      "id": "RQ-0048",
+      "priority": 48,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Innovation as infrastructure for further innovation",
+      "disciplines": [
+        "science studies",
+        "economics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 34,
+        "original_title": "Innovation ennervates more innovation by establishing as a platform speculative research for future researchers to scaffold off of"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define research platforms and downstream reuse; distinguish causal effects from selection and retrospective attribution."
+    },
+    {
+      "id": "RQ-0049",
+      "priority": 49,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Does competition from computer science change the direction of mathematical research?",
+      "disciplines": [
+        "history of mathematics",
+        "science studies"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 36,
+        "original_title": "Predicting the speculative turn of mathematics given competition from computer science that exclusively focuses on utility and function"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define speculative and utility-oriented research; build historical comparisons and test the hypothesized shift rather than assuming computer science is exclusively utilitarian."
+    },
+    {
+      "id": "RQ-0050",
+      "priority": 50,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Mathematics and the limits of Kuhn's normal-science framework",
+      "disciplines": [
+        "philosophy of science",
+        "mathematics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 37,
+        "original_title": "Mathematics as an anti-normal science in the thomas kuhn sense"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Read Kuhn and mathematical historiography; compare cumulative proof, conceptual change and disciplinary practice. Test whether the proposed contrast is justified."
     }
   ]
 }
