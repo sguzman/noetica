@@ -1,0 +1,31 @@
+{
+  "id": "ART-0039",
+  "slug": "yankee-left",
+  "title": "The Yankee Left: A Hypothesis of Managerial Authority, Prestige, and Moral Discourse",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "partially-screened-unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/yankee-left",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "43c3bbca393f8a27f75135a9acede76155207b4a"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "aeb463bdbca326104b839f04a3af63b332bce636"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party rights not independently reassessed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Narrowed hypothesis-led reconstruction; seven source records inspected with explicit access depth. Historical genealogy, coalition hypothesis and empirical generalization unvalidated.",
+  "next_action": "Verify original historical and speech attributions; construct primary-source genealogy and comparative corpus; inspect full corporate studies and methods; compare ART-0013, ART-0028, ART-0035 and ART-0036 without treating overlapping hypotheses as corroboration."
+}

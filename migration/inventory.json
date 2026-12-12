@@ -4674,7 +4674,7 @@
       "slug": "yankee-left",
       "path": "data/md/yankee-left",
       "source_tree_sha": "73a8a593a1ec67d635b52310ee1b0b117ba40219",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "The Yankee Left",
         "lifecycle": "complete",
@@ -4701,7 +4701,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -4733,8 +4733,45 @@
         },
         "next": "Distinguish historical cultural traditions from generalizations about contemporary people; qualify causal thesis, verify primary quotations and evidence; replace raw diagram. Compare ART-0013 and elite discourse framework.",
         "legacy_history": "absent-at-pinned-source",
-        "checked_on": "2026-12-12"
-      }
+        "checked_on": "2026-12-12",
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Four theoretical lenses and bounded empirical evidence with counterexample",
+          "checked_on": "2026-12-12",
+          "checked_records": [
+            {
+              "source": "https://plato.stanford.edu/entries/gramsci/",
+              "scope": "indexed scholarly encyclopedia discussion of consent and hegemony"
+            },
+            {
+              "source": "https://transversal.at/transversal/0401/mouffe/en",
+              "scope": "direct essay text, publication date January 2001, European context"
+            },
+            {
+              "source": "https://www.gsb.stanford.edu/faculty-research/working-papers/limited-corporate-response-dei-controversies",
+              "scope": "indexed working paper record; direct retrieval unavailable"
+            },
+            {
+              "source": "https://www.gsb.stanford.edu/insights/after-dei-controversies-companies-talk-diversity-hiring-tells-another-story",
+              "scope": "indexed institutional research summary"
+            },
+            {
+              "source": "https://www.chicagobooth.edu/review/after-dei-controversies-companies-made-limited-changes",
+              "scope": "indexed research summary on hiring and departures"
+            },
+            {
+              "source": "https://www.gsb.stanford.edu/faculty-research/publications/diversity-washing",
+              "scope": "indexed publication record; direct retrieval unavailable"
+            },
+            {
+              "source": "https://www.gsb.stanford.edu/index.php/faculty-research/publications/human-capital-disclosure-labor-market-outcomes-evidence-regulation",
+              "scope": "indexed publication summary of countervailing evidence"
+            }
+          ],
+          "limitations": "Verify original historical and speech attributions; construct primary-source genealogy and comparative corpus; inspect full corporate studies and methods; compare ART-0013, ART-0028, ART-0035 and ART-0036 without treating overlapping hypotheses as corroboration."
+        }
+      },
+      "noetica_id": "ART-0039"
     },
     {
       "slug": "yankee-white-supremacy",
@@ -4783,9 +4820,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 37,
+      "imported-provisional": 38,
       "excluded-legacy-archived": 10,
-      "pending-review": 64,
+      "pending-review": 63,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },

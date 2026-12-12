@@ -159,3 +159,9 @@ Native schema CI passed (49031596008). Legacy intake checkpoint maintained. C07 
 RQ-0001 dossier CI passed (49032777367). First native article ART-0038 committed as working draft; no change to legacy migration counts. Full-novel access remains incomplete. CI pending.
 
 ART-0038 v0.1.0 CI passed (49033182912). v0.1.1 bounded editorial audit committed; under-review, queue review. Full-novel access gap and live-rendering verification gap documented; resume legacy intake without repeated access attempts. CI pending.
+
+ART-0038 v0.1.1 CI passed (49033501940).
+
+## Batch 23 — Yankee Left
+
+Four lenses retained, historical and coalition hypotheses separated from empirical findings. Seven public records inspected at declared depth; countervailing evidence included. Original preserved. Mechanism cluster complete as provisional revisions; four higher-scrutiny standard-text packages remain. Counts: {"imported-provisional":38,"excluded-legacy-archived":10,"pending-review":63,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.
