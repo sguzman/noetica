@@ -963,14 +963,39 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "unreviewed-routing",
+        "stage": "revision-required",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "slug": "corporate-capital-and-progressive-cultural-politics",
+        "source_path": "data/md/corporate-capital-and-progressive-cultural-politics",
+        "source_files": [
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "a26abe6e3fe6d9000f6560e3687222cc8bafc341",
+            "size_bytes": 3079
+          },
+          {
+            "name": "main.md",
+            "git_blob_sha": "cab630543396bea7937a3db74bf57570d04ccebe",
+            "size_bytes": 56958
+          }
+        ],
+        "scope": "Corporate incentive mechanisms and progressive cultural positioning.",
+        "review_group": "mechanism-cluster",
+        "diagnostics": {
+          "escaped_citation_labels": 186,
+          "tracking_url_occurrences": 38,
+          "raw_diagram_detected": true,
+          "h1_count": 1
+        },
+        "next": "Treat mechanism diagram as hypotheses; verify company examples, denominators and cited indicators, separate current policy from historical cases; audit tracking links and quantitative claims.",
+        "legacy_history": "absent-at-pinned-source",
+        "checked_on": "2026-12-12"
       }
     },
     {
@@ -1395,14 +1420,39 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "unreviewed-routing",
+        "stage": "revision-required",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "slug": "fake-populism-and-neil-young",
+        "source_path": "data/md/fake-populism-and-neil-young",
+        "source_files": [
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "115783b2451fa61b1841be6d9d89caa8bee4d0c8",
+            "size_bytes": 4017
+          },
+          {
+            "name": "main.md",
+            "git_blob_sha": "2ce498ef2e97eb8ef49e28a93f55cf1551a0477f",
+            "size_bytes": 39615
+          }
+        ],
+        "scope": "Case study of artistic authenticity and institutional recognition.",
+        "review_group": "higher-scrutiny",
+        "diagnostics": {
+          "escaped_citation_labels": 94,
+          "tracking_url_occurrences": 0,
+          "raw_diagram_detected": false,
+          "h1_count": 9
+        },
+        "next": "Replace accusatory framing with testable distinction between self-presentation and institutional participation; no inference of deception or motives merely from awards. Verify quotes and individual claims; repair nine H1 headings.",
+        "legacy_history": "absent-at-pinned-source",
+        "checked_on": "2026-12-12"
       }
     },
     {
@@ -2257,14 +2307,39 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "unreviewed-routing",
+        "stage": "revision-required",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "slug": "journalists-and-the-u-s-state-structural-alignment-incentives-and-evidence",
+        "source_path": "data/md/journalists-and-the-u-s-state-structural-alignment-incentives-and-evidence",
+        "source_files": [
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "d7bb171f7e3495e2f1d3df848a0b42be9c3d8f52",
+            "size_bytes": 3420
+          },
+          {
+            "name": "main.md",
+            "git_blob_sha": "3798194575d9e045dc47cc65808f0e516a343ec9",
+            "size_bytes": 58095
+          }
+        ],
+        "scope": "Newsroom routines and official-source dependence.",
+        "review_group": "higher-scrutiny",
+        "diagnostics": {
+          "escaped_citation_labels": 196,
+          "tracking_url_occurrences": 21,
+          "raw_diagram_detected": false,
+          "h1_count": 1
+        },
+        "next": "Separate institutional alignment hypothesis from coordination allegation; verify cited cases and survey dates, avoid unsupported claims about named people; audit tracking links.",
+        "legacy_history": "absent-at-pinned-source",
+        "checked_on": "2026-12-12"
       }
     },
     {
@@ -2448,14 +2523,39 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "unreviewed-routing",
+        "stage": "revision-required",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "slug": "lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens",
+        "source_path": "data/md/lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens",
+        "source_files": [
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "5929b3e8b223d6ec275f1273efa7e6fb2b4052ac",
+            "size_bytes": 3360
+          },
+          {
+            "name": "main.md",
+            "git_blob_sha": "989b316152714f7e25ceb199fe8a75f45eb6f3d3",
+            "size_bytes": 63269
+          }
+        ],
+        "scope": "Professional legal operators and translation of values into procedures.",
+        "review_group": "higher-scrutiny",
+        "diagnostics": {
+          "escaped_citation_labels": 255,
+          "tracking_url_occurrences": 46,
+          "raw_diagram_detected": true,
+          "h1_count": 1
+        },
+        "next": "Scope folkways as historical interpretive framework, not inherent group traits; verify cases, distinguish law at time of events from current law, convert mechanism graph and audit links. Compare American judicial process and Yankee courts articles.",
+        "legacy_history": "absent-at-pinned-source",
+        "checked_on": "2026-12-12"
       }
     },
     {
@@ -3349,14 +3449,44 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "unreviewed-routing",
+        "stage": "revision-required",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "slug": "obj-vs-sub",
+        "source_path": "data/md/obj-vs-sub",
+        "source_files": [
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "7cef48319066295066d41f076aa2f0db512368e5",
+            "size_bytes": 5152
+          },
+          {
+            "name": "cover.png",
+            "git_blob_sha": "3bdd9117f759b22f92d7b8cb63be10722fe636d7",
+            "size_bytes": 170787
+          },
+          {
+            "name": "main.md",
+            "git_blob_sha": "29d23203ac126ecec2b787012bdc4b3acf5c3c72",
+            "size_bytes": 68675
+          }
+        ],
+        "scope": "Philosophical taxonomy and history of objectivity; distinct disciplinary synthesis.",
+        "review_group": "first-revision",
+        "diagnostics": {
+          "escaped_citation_labels": 107,
+          "tracking_url_occurrences": 0,
+          "raw_diagram_detected": false,
+          "h1_count": 1
+        },
+        "next": "Repair malformed citation/text-fragment syntax, check philosophical attributions and cross-cultural generalizations; root cover excluded pending rights review.",
+        "legacy_history": "absent-at-pinned-source",
+        "checked_on": "2026-12-12"
       }
     },
     {
@@ -3549,14 +3679,39 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "unreviewed-routing",
+        "stage": "revision-required",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "slug": "rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti",
+        "source_path": "data/md/rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti",
+        "source_files": [
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "bc7be0f126ce7ba3921fe60e4c1d27a31c90b3b8",
+            "size_bytes": 3760
+          },
+          {
+            "name": "main.md",
+            "git_blob_sha": "231e045257200df5a90130eb88c1fb898433cc64",
+            "size_bytes": 61632
+          }
+        ],
+        "scope": "Proposed model of symbolic dissent and organizational embeddedness.",
+        "review_group": "mechanism-cluster",
+        "diagnostics": {
+          "escaped_citation_labels": 186,
+          "tracking_url_occurrences": 0,
+          "raw_diagram_detected": true,
+          "h1_count": 1
+        },
+        "next": "Visible mismatches between case heading and linked source (e.g. museum heading links to Avaaz document); audit citation-to-claim alignment before publication; distinguish illustrative cases from completed tests; replace raw diagram.",
+        "legacy_history": "absent-at-pinned-source",
+        "checked_on": "2026-12-12"
       }
     },
     {
@@ -3632,14 +3787,39 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "unreviewed-routing",
+        "stage": "revision-required",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "slug": "republican-administrations-as-the-enforcers-of-u-s-imperial-policy",
+        "source_path": "data/md/republican-administrations-as-the-enforcers-of-u-s-imperial-policy",
+        "source_files": [
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "061d529b4ed283483c5323d69cd188f1a19b74ba",
+            "size_bytes": 3283
+          },
+          {
+            "name": "main.md",
+            "git_blob_sha": "23ef13cdb07473daa3fd6ce2065e4e860548625e",
+            "size_bytes": 42811
+          }
+        ],
+        "scope": "Foreign intervention and partisan continuity hypothesis.",
+        "review_group": "higher-scrutiny",
+        "diagnostics": {
+          "escaped_citation_labels": 98,
+          "tracking_url_occurrences": 0,
+          "raw_diagram_detected": false,
+          "h1_count": 1
+        },
+        "next": "Remove loaded terminology; verify dated interventions and actor attribution, include counterexamples and alternative explanations; distinguish conjectured agenda from evidence. Compare ART-0021 and ART-0030.",
+        "legacy_history": "absent-at-pinned-source",
+        "checked_on": "2026-12-12"
       }
     },
     {
@@ -3959,14 +4139,39 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "unreviewed-routing",
+        "stage": "revision-required",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "slug": "the-carousel-of-right-wing-resistance-in-the-united-states",
+        "source_path": "data/md/the-carousel-of-right-wing-resistance-in-the-united-states",
+        "source_files": [
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "90ea8c6c0f8c071417249271f9009e06e65b12fa",
+            "size_bytes": 3176
+          },
+          {
+            "name": "main.md",
+            "git_blob_sha": "55b375c7b4eda724edd63b35a35fe9e6bce6acc3",
+            "size_bytes": 56705
+          }
+        ],
+        "scope": "Insurgent branding versus governing outcomes.",
+        "review_group": "mechanism-cluster",
+        "diagnostics": {
+          "escaped_citation_labels": 185,
+          "tracking_url_occurrences": 21,
+          "raw_diagram_detected": true,
+          "h1_count": 1
+        },
+        "next": "Visible citation mismatches in source-priority list; verify laws, outcomes, dates and source labels; replace raw mechanism diagram; no claims of completed tests without evidence. Compare ART-0021 and rebel-PMC framework.",
+        "legacy_history": "absent-at-pinned-source",
+        "checked_on": "2026-12-12"
       }
     },
     {
@@ -4362,14 +4567,39 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "unreviewed-routing",
+        "stage": "revision-required",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
           "compare actual candidate duplicate texts",
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "slug": "yankee-left",
+        "source_path": "data/md/yankee-left",
+        "source_files": [
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "aeb463bdbca326104b839f04a3af63b332bce636",
+            "size_bytes": 3900
+          },
+          {
+            "name": "main.md",
+            "git_blob_sha": "43c3bbca393f8a27f75135a9acede76155207b4a",
+            "size_bytes": 50301
+          }
+        ],
+        "scope": "Hypothesis of managerial moral authority and regional intellectual traditions.",
+        "review_group": "mechanism-cluster",
+        "diagnostics": {
+          "escaped_citation_labels": 131,
+          "tracking_url_occurrences": 0,
+          "raw_diagram_detected": true,
+          "h1_count": 1
+        },
+        "next": "Distinguish historical cultural traditions from generalizations about contemporary people; qualify causal thesis, verify primary quotations and evidence; replace raw diagram. Compare ART-0013 and elite discourse framework.",
+        "legacy_history": "absent-at-pinned-source",
+        "checked_on": "2026-12-12"
       }
     },
     {

@@ -121,3 +121,9 @@ Batch 17 follow-up: 96 primary/alternate text hashes matched; CI 49028246857 pas
 ## Batch 18 — Inventing Socialism
 
 Reconstructed converted timeline, repaired heading hierarchy, normalized citation labels with URL sequence unchanged. Qualified priority claims and conflicting source attribution; retained unverified cover source-only. No independent historical claim or quote audit. Counts: {"imported-provisional":33,"excluded-legacy-archived":10,"pending-review":68,"consolidated-alternate":1,"held-legacy-blocked":3}.
+
+Batch 18 follow-up: 98 primary/alternate text hashes matched; CI 49028424580 passed.
+
+## Standard text screening 02 — 2026-12-12
+
+All nine remaining standard-text packages screened for structure, citation conversion, raw diagrams, topical scope and pairwise shingle overlap. 36 pair comparisons; max Jaccard 0.0002803, no near-duplicate signal within batch. Distinct claims and cross-corpus relationships still require review. Four mechanism-cluster, four higher-scrutiny and one first-revision candidate. Identified actual mismatched case-source links in rebel-PMC and carousel reports, not simply cosmetic conversion issues. No publication promotion. Counts: {"imported-provisional":33,"excluded-legacy-archived":10,"pending-review":68,"consolidated-alternate":1,"held-legacy-blocked":3}.
