@@ -1,0 +1,180 @@
+---
+abstract: A historical survey of type theory from Russell and Church to dependent types, proof assistants, formal verification, and homotopy type theory. Distinguishes the logical and computational guarantees of particular systems and their assumptions.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- mathematics
+- computer science
+- logic
+- history of ideas
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-02-12'
+description: A historical survey of type theory from Russell and Church to dependent types, proof assistants, formal verification, and homotopy type theory. Distinguishes the logical and computational guarantees of particular systems and their assumptions.
+draft: false
+edition: '1.0'
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: gva-type-theory-history-1900s-present
+isCJKLanguage: false
+keywords:
+- type theory
+- typed lambda calculus
+- Curry-Howard correspondence
+- dependent types
+- polymorphism
+- type inference
+- Martin-Lof type theory
+- System F
+- proof assistants
+- formal verification
+- Homotopy Type Theory
+- programming languages
+lang: en
+language: English
+lastmod: '2026-12-06'
+layout: ''
+library_of_congress_classification:
+  class: QA76
+  description: Computer science, software, web standards, and computing history.
+  label: Computer science
+license: CC0-1.0
+linkTitle: 'From Paradox to Proof: The History of Type Theory'
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general technically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: computer science
+  domain: computing
+  emphasis: ''
+  focus: ''
+  id: gva-type-theory-history-1900s-present
+  intent: ''
+  is_report: true
+  kind: historical survey
+  level: ''
+  method: ''
+  methods: []
+  name: 'From Paradox to Proof: The History of Type Theory'
+  notes: ''
+  number: '047'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: computing history and software systems
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: 'From Paradox to Proof: The History of Type Theory'
+  type: article
+  version: '3'
+  year: 2026
+report-no: '047'
+report-number: '047'
+report-year: '2026'
+report_no: 47
+report_number: 47
+report_year: 2026
+resources: []
+revision: '3'
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 47
+series-title: Marginalia Reports
+series_number: 47
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: type-theory-history
+status: published
+subject:
+- Type theory
+- Mathematical logic
+- Programming languages
+- Formal methods
+subjects:
+- Type theory
+- History of type theory
+- Typed lambda calculus
+- Curry-Howard correspondence
+- Dependent type theory
+- Polymorphic type systems
+- Type inference and unification
+- Proof assistants and theorem provers
+- Software and systems verification
+- Homotopy Type Theory
+subtitle: ''
+summary: A historical survey of type theory from Russell and Church to dependent types, proof assistants, formal verification, and homotopy type theory. Distinguishes the logical and computational guarantees of particular systems and their assumptions.
+tags:
+- type-theory
+- logic
+- foundations
+- programming-languages
+- formal-verification
+- proof-assistants
+- history
+title: 'From Paradox to Proof: The History of Type Theory'
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+editorial_profile: academic
+voice: neutral
+relationships:
+  related:
+  - category-theory
+  - category-theory-research-scope
+  - homological-algebra
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: type-theory-history
+    rationale: 'Corpus title and scope screen and neighboring body outline comparison distinguish this survey of typed logic and computation from category-theory origins and homological algebra. Overlap in categorical semantics is contextual, not a competing treatment of the same thesis.'
+url: ''
+weight: 0
+...

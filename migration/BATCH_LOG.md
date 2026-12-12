@@ -5,3 +5,7 @@
 Pinned source a9134946bc2cbccaff76187f1ce0e8b35dab83ea. Reconciled 115 directory candidates against the mechanical census and editorial queue. Two academic, previously published, duplicate-reviewed, no-asset packages imported with source file SHAs, original metadata/changelogs and provisional Noetica records. Connector text retrieved at pinned ref; byte-for-byte destination equivalence and full package listings not yet checked. No independent epistemic audit or rendered publication. Existing holds and exclusions retained. RQ-0002 grounded in two actual article bodies; RQ-0005 and RQ-0006 are newly proposed extensions from read sections, not historical owner proposals.
 
 Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":2,"candidate-simple-import":21,"held-legacy-blocked":3}.
+
+## Batch 02 — 2026-12-12
+
+Imported type theory and electromagnetism packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":4,"candidate-simple-import":19,"held-legacy-blocked":3}. No new research or epistemic audit performed.

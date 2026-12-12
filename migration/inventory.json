@@ -1812,7 +1812,7 @@
       "slug": "maxwells-equations-a-human-centered-historical-and-scientific-analysis",
       "path": "data/md/maxwells-equations-a-human-centered-historical-and-scientific-analysis",
       "source_tree_sha": "c1c7b5ee6f14ef0192f603597cdb48815231c987",
-      "state": "candidate-simple-import",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'The Light in the Field: Maxwell, Faraday, and the Making of Electromagnetism'",
         "lifecycle": "published",
@@ -1830,7 +1830,8 @@
         "mechanical_flags": "[]",
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
-      }
+      },
+      "noetica_id": "ART-0004"
     },
     {
       "slug": "meme-culture-and-borderer-right-style-a-research-report",
@@ -2534,7 +2535,7 @@
       "slug": "type-theory-history",
       "path": "data/md/type-theory-history",
       "source_tree_sha": "271064dd685ffde427f97f44e17c02aa61d1c718",
-      "state": "candidate-simple-import",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'From Paradox to Proof: The History of Type Theory'",
         "lifecycle": "published",
@@ -2552,7 +2553,8 @@
         "mechanical_flags": "[]",
         "queue_lifecycle": "published",
         "queue_work_state": "done-for-now"
-      }
+      },
+      "noetica_id": "ART-0003"
     },
     {
       "slug": "united-states-of-empire",
@@ -2678,8 +2680,8 @@
     "counts": {
       "pending-review": 79,
       "excluded-legacy-archived": 10,
-      "imported-provisional": 2,
-      "candidate-simple-import": 21,
+      "imported-provisional": 4,
+      "candidate-simple-import": 19,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation."

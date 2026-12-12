@@ -1,0 +1,33 @@
+{
+  "id": "ART-0003",
+  "slug": "type-theory-history",
+  "title": "From Paradox to Proof: The History of Type Theory",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/type-theory-history",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "81197153c179c194978fd9eb8c62bd5c97f7c2d1"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "af4f5d730236c02d98740c09e8ee264dabae863d"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "4eabc15782fdd4547c7e939a00735f60c235aa41"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}
