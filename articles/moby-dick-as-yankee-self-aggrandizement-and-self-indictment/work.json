@@ -1,0 +1,33 @@
+{
+  "id": "ART-0008",
+  "slug": "moby-dick-as-yankee-self-aggrandizement-and-self-indictment",
+  "title": "The Yankee Leviathan: Grandeur and Self-Indictment in Moby-Dick",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/moby-dick-as-yankee-self-aggrandizement-and-self-indictment",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "cc485613ee346319f040bf09ec53f327917bc3cd"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "f69d1da789e04547c74e1ec3afbe8a694e632c3b"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "539e48bceeb6cd41b63fcb7ca6578b30c5d71502"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}

@@ -1,0 +1,182 @@
+---
+abstract: >-
+  A technical and historical survey of brickmaking materials, forming methods, drying and firing,
+  quality control, plant equipment, production planning, environmental constraints, economics,
+  and research-and-development considerations across artisanal and industrial scales.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Engineering
+- Technology
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-04-04'
+description: A technical survey of brickmaking history, materials, industrial processes, quality control, and production planning.
+draft: false
+edition: '1'
+editorial_profile: academic
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:brickmaking-history-materials-processes-and-production-planning
+isCJKLanguage: false
+keywords:
+- brickmaking
+- clay brick
+- kilns
+- ceramic processing
+- production planning
+- Engineering
+- Technology
+lang: en
+language: English
+lastmod: '2026-08-21'
+layout: ''
+library_of_congress_classification:
+  class: TA
+  description: Engineering, applied technology, infrastructure, and industrial design.
+  label: Engineering
+license: CC0-1.0
+linkTitle: 'Brickmaking: History, Materials, Processes, and Production Planning'
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-04-04'
+publisher: Marginalia
+reference-section-title: References
+relationships:
+  exact_duplicates: []
+  near_duplicates: []
+  derived_from: []
+  derivatives: []
+  merged_from: []
+  merged_into: ''
+  related: []
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: brickmaking-history-materials-processes-and-production-planning
+    rationale: >-
+      The full mechanical corpus census contains no second brickmaking package or competing brick-focused
+      title, and the editorial candidate scan found no substantive duplicate or merge target. This report is
+      therefore retained as an independent canonical artifact.
+report:
+  audience: technically curious general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: 'Brickmaking_ History, Materials, Processes, and Production Planning.docx'
+    tool: pandoc 3.6
+  discipline: engineering
+  domain: engineering
+  emphasis: process design, standards, and production planning
+  focus: brick materials, forming, drying, firing, quality control, environmental controls, equipment, and scale-up
+  id: urn:marginalia:brickmaking-history-materials-processes-and-production-planning
+  intent: technical survey and planning reference
+  is_report: true
+  kind: technical historical survey
+  level: ''
+  method: literature, standards, regulatory, and industry-source synthesis
+  methods: []
+  name: 'Brickmaking: History, Materials, Processes, and Production Planning'
+  notes: >-
+    Conversion residue was mechanically repaired on 2026-08-19. A current-claims audit then replaced the
+    inherited ASTM C109 brick-testing error with ASTM C67/C67M-25, anchored forming/drying/firing claims in
+    EPA AP-42, updated active ASTM product specifications, tied U.S. hazardous-air-pollutant discussion to the
+    current EPA NESHAP, removed unsupported universal CAPEX/OPEX ranges and weak commercial cost estimates,
+    and corrected the Wienerberger hydrogen-kiln timeline. The 2026-08-21 final source pass strengthened the
+    historical Hoffmann-kiln account with Historic England evidence; grounded clay mineralogy, firing,
+    porosity, and defect-mechanism claims in peer-reviewed ceramic/materials reviews and experimental work;
+    corrected the inherited AP-42 soft-mud moisture range from 20–30% to 15–28%; removed two nonessential
+    converted brickfield images whose provenance was not recorded; and completed an independent duplicate
+    review. With no remaining known source, asset, conversion, or duplicate blocker, the article advanced to
+    ready for build-derived publication.
+  number: 079
+  organization: Marginalia
+  period: historical development through contemporary production
+  period_covered: ancient brickmaking through 2026-era industrial practice
+  population_focus: ''
+  primary_texts: []
+  region: comparative
+  region_focus: industrial brickmaking with U.S. standards and international examples
+  scope: artisanal through industrial brick production
+  scope_years: historical through 2026
+  series: Marginalia Reports
+  stance: neutral
+  structure: executive summary, historical lineage, materials, forming, drying and firing, standards and quality, failures and microstructure, environmental controls, economic planning, equipment architecture, R&D, current technology, and planning checklist
+  subdiscipline: applied design and technology
+  subject: brick manufacturing
+  time_scope: historical and contemporary
+  time_span: ancient period-present
+  topic: Brickmaking
+  type: report
+  version: 1.0.4
+  year: 2026
+report-no: 079
+report-number: 079
+report-year: '2026'
+report_no: 79
+report_number: 79
+report_year: 2026
+resources: []
+revision: 1.0.4
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 79
+series-title: Marginalia Reports
+series_number: 79
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: brickmaking-history-materials-processes-and-production-planning
+status: published
+subject:
+- Engineering
+- Technology
+subjects:
+- Engineering
+- Technology
+subtitle: ''
+summary: >-
+  Covers brickmaking from raw-material preparation through forming, drying, firing, testing,
+  environmental control, production-scale planning, and current kiln-decarbonization work,
+  while distinguishing stable process knowledge from time-sensitive standards and project economics.
+tags:
+- brickmaking-history-materials-processes-and-production-planning
+- engineering
+- technology
+title: 'Brickmaking: History, Materials, Processes, and Production Planning'
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+voice: neutral
+weight: 0
+...

@@ -1,0 +1,33 @@
+{
+  "id": "ART-0007",
+  "slug": "brickmaking-history-materials-processes-and-production-planning",
+  "title": "Brickmaking: History, Materials, Processes, and Production Planning",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/brickmaking-history-materials-processes-and-production-planning",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "a700bdf2ab561583ba9f67c93a201e055f40fac3"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "de1dbf1487d315ad68e860a6ee4eec16bbb09f08"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "62c4f71f6379ef782ecf6395fce3758563d4e753"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}

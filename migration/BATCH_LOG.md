@@ -15,3 +15,9 @@ Batch 02 follow-up: all 12 cumulative destination source blob hashes matched; wo
 ## Batch 03 — 2026-12-12
 
 Imported knowledge patronage and comparative fantasy literature packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":6,"candidate-simple-import":17,"held-legacy-blocked":3}. No new research or epistemic audit performed.
+
+Batch 03 follow-up: all 18 cumulative destination source blob hashes matched; workflow 49017920347 completed successfully.
+
+## Batch 04 — 2026-12-12
+
+Imported brickmaking and Moby-Dick literary interpretation packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":8,"candidate-simple-import":15,"held-legacy-blocked":3}. No new research or epistemic audit performed.
