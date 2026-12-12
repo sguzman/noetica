@@ -1,0 +1,9 @@
+# Noetica editorial history
+
+## 0.2.0 — 2026-12-12
+
+- Preserved original body and metadata exactly; no inherited changelog exists at the pinned source.
+- Retitled survey, normalized 107 escaped citation labels, removed empty conversion comments, and identified the inherited bibliography as candidate records. All original URL occurrences retained; three source links added.
+- Removed unsupported claims of original figures, citation analysis and documented multilingual selection. Explicitly bounded inherited contemporary coverage and the comparative framing.
+- Checked Nietzsche's work date and notebook attribution against SEP; distinguished coherentist justification from relativism using SEP; corrected the description of the SPJ ethics code using its official text. Qualified the inherited inference from Madhyamaka emptiness without attempting a full doctrinal account.
+- No comprehensive philosophical, historical, empirical or quotation audit. Existing source-label/destination mismatches and bibliographic inaccuracies require further checking. Unverified cover excluded.

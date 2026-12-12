@@ -127,3 +127,9 @@ Batch 18 follow-up: 98 primary/alternate text hashes matched; CI 49028424580 pas
 ## Standard text screening 02 — 2026-12-12
 
 All nine remaining standard-text packages screened for structure, citation conversion, raw diagrams, topical scope and pairwise shingle overlap. 36 pair comparisons; max Jaccard 0.0002803, no near-duplicate signal within batch. Distinct claims and cross-corpus relationships still require review. Four mechanism-cluster, four higher-scrutiny and one first-revision candidate. Identified actual mismatched case-source links in rebel-PMC and carousel reports, not simply cosmetic conversion issues. No publication promotion. Counts: {"imported-provisional":33,"excluded-legacy-archived":10,"pending-review":68,"consolidated-alternate":1,"held-legacy-blocked":3}.
+
+Standard-text screening 02 CI passed (49028987040).
+
+## Batch 19 — Objectivity and Subjectivity
+
+Editable revision with targeted checked corrections to Nietzsche attribution, coherentism and SPJ code description. Removed unsupported methodological assurances, qualified Madhyamaka inference and scope. Original source links preserved, three added; unverified cover excluded. Counts: {"imported-provisional":34,"excluded-legacy-archived":10,"pending-review":67,"consolidated-alternate":1,"held-legacy-blocked":3}.

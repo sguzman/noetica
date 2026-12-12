@@ -3414,7 +3414,7 @@
       "slug": "obj-vs-sub",
       "path": "data/md/obj-vs-sub",
       "source_tree_sha": "e5c82e19f59226ad825f47f24b9bb8fd3fbfa59a",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'Objectivity vs. Subjectivity: Philosophical Debate and Implications'",
         "lifecycle": "complete",
@@ -3449,7 +3449,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -3486,8 +3486,20 @@
         },
         "next": "Repair malformed citation/text-fragment syntax, check philosophical attributions and cross-cultural generalizations; root cover excluded pending rights review.",
         "legacy_history": "absent-at-pinned-source",
-        "checked_on": "2026-12-12"
-      }
+        "checked_on": "2026-12-12",
+        "disposition": {
+          "revision": "0.2.0",
+          "markers": 107,
+          "original_url_occurrences": 122,
+          "checked_source_records": [
+            "https://www.spj.org/spj-code-of-ethics/",
+            "https://plato.stanford.edu/entries/nietzsche-life-works/",
+            "https://plato.stanford.edu/archives/spr2021/entries/justep-coherence/"
+          ],
+          "limitations": "Audit historical attributions and named citations, particularly Daston/Galison, Haraway and cross-cultural accounts; verify survey dates and figures; distinguish intersubjective agreement from truth and assess counterexamples; compare related epistemology work."
+        }
+      },
+      "noetica_id": "ART-0034"
     },
     {
       "slug": "operators-social-history",
@@ -4649,9 +4661,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 33,
+      "imported-provisional": 34,
       "excluded-legacy-archived": 10,
-      "pending-review": 68,
+      "pending-review": 67,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },

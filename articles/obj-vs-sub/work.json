@@ -1,0 +1,40 @@
+{
+  "id": "ART-0034",
+  "slug": "obj-vs-sub",
+  "title": "Objectivity and Subjectivity: Philosophical Debates and Intersubjective Methods",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "partially-screened-unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/obj-vs-sub",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "29d23203ac126ecec2b787012bdc4b3acf5c3c72"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "7cef48319066295066d41f076aa2f0db512368e5"
+      }
+    ],
+    "excluded_assets": [
+      {
+        "name": "cover.png",
+        "git_blob_sha": "3bdd9117f759b22f92d7b8cb63be10722fe636d7",
+        "size_bytes": 170787,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Root cover provenance unresolved; no current body reference."
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited text metadata; third-party quotation rights not independently reassessed. Unverified cover excluded.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Targeted philosophical and bibliographic corrections, presentation normalization and explicit limits on empirical and cross-cultural scope. Selected source records checked; comprehensive claim audit pending.",
+  "next_action": "Audit historical attributions and named citations, particularly Daston/Galison, Haraway and cross-cultural accounts; verify survey dates and figures; distinguish intersubjective agreement from truth and assess counterexamples; compare related epistemology work."
+}
