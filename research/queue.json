@@ -117,6 +117,256 @@
       },
       "epistemic_status": "unassessed",
       "next_action": "Compare primary texts and historical scholarship; distinguish mathematical equivalence, physical ontology and empirical prediction."
+    },
+    {
+      "id": "RQ-0007",
+      "priority": 7,
+      "status": "paused",
+      "kind": "living-article",
+      "disciplines": [
+        "psychology",
+        "psychiatry"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Reward, motivation, and obsessive-compulsive phenomenology"
+      },
+      "epistemic_status": "unassessed research proposal; source leads not verified",
+      "title": "Incompleteness, positive reinforcement, and experiences of ecstasy in obsessive-compulsive phenomenology",
+      "question": "To what extent can completeness-seeking and positively valenced experiences explain compulsive behavior alongside distress reduction?",
+      "source_leads": [
+        {
+          "title": "An Empirical Investigation of Incompleteness in a Large Clinical Sample of Obsessive Compulsive Disorder",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5003676/",
+          "verification": "unverified lead supplied in proposal"
+        }
+      ],
+      "next_action": "Trace Janet's historical terminology to primary texts; review evidence distinguishing positive reinforcement from relief of incompleteness.",
+      "limits": [
+        "Do not conflate historical ecstasy, clinical mania, ordinary satisfaction, and OCD; assess heterogeneity and alternative explanations."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0008",
+      "priority": 8,
+      "status": "paused",
+      "kind": "living-article",
+      "disciplines": [
+        "psychology",
+        "psychiatry"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Reward, motivation, and obsessive-compulsive phenomenology"
+      },
+      "epistemic_status": "unassessed research proposal; source leads not verified",
+      "title": "Anhedonia and reward processing in obsessive-compulsive disorder",
+      "question": "How do anticipatory and consummatory pleasure, depressive symptoms, and reward valuation relate to OCD symptoms?",
+      "source_leads": [
+        {
+          "title": "Contrasting Contributions of Anhedonia to Obsessive-Compulsive, Hoarding, and Post-Traumatic Stress Disorders",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8549853/",
+          "verification": "unverified lead supplied in proposal"
+        },
+        {
+          "title": "Patients With Obsessive-Compulsive Disorder Exhibit Deficits in Consummatory but Not Anticipatory Pleasure",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31231272/",
+          "verification": "unverified lead supplied in proposal"
+        }
+      ],
+      "next_action": "Verify study measures, samples, effect sizes, confounders, and replication; examine longitudinal evidence.",
+      "limits": [
+        "Associations do not establish a causal baseline or a universal reward deficit."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0009",
+      "priority": 9,
+      "status": "paused",
+      "kind": "living-article",
+      "disciplines": [
+        "psychology",
+        "psychiatry"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Reward, motivation, and obsessive-compulsive phenomenology"
+      },
+      "epistemic_status": "unassessed research proposal; source leads not verified",
+      "title": "Anticipated positive affect, habit strength, and compulsive behavior",
+      "question": "When and for whom is anticipated positive affect associated with compulsive behavior, and how does it interact with habit and distress reduction?",
+      "source_leads": [
+        {
+          "title": "Investigating the Role of Anticipatory Reward and Habit Strength in Obsessive-Compulsive Disorder",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28065178/",
+          "verification": "unverified lead supplied in proposal"
+        },
+        {
+          "title": "Toward a Neurocircuit-Based Taxonomy to Guide Treatment of Obsessive-Compulsive Disorder",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8260628/",
+          "verification": "unverified lead supplied in proposal"
+        }
+      ],
+      "next_action": "Verify reported estimates and distinguish anticipated from experienced reward; assess competing reinforcement and habit models.",
+      "limits": [
+        "Do not infer that compulsions improve overall functioning or that their rewarding properties justify intensifying them."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0010",
+      "priority": 10,
+      "status": "paused",
+      "kind": "living-article",
+      "disciplines": [
+        "psychology",
+        "psychiatry",
+        "behavioral economics"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Reward, motivation, and obsessive-compulsive phenomenology"
+      },
+      "epistemic_status": "unassessed research proposal; source leads not verified",
+      "title": "Relative reinforcement value and ambivalence toward changing harmful behavioral patterns",
+      "question": "Can a relative-reinforcement framework explain persistence of costly behaviors when perceived alternatives have low subjective value?",
+      "source_leads": [
+        {
+          "title": "A Contextualized Reinforcer Pathology Approach to Addiction",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10028332/",
+          "verification": "unverified lead supplied in proposal"
+        },
+        {
+          "title": "Anhedonia and the Relative Reward Value of Drug and Nondrug Reinforcers in Cigarette Smokers",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24886011/",
+          "verification": "unverified lead supplied in proposal"
+        }
+      ],
+      "next_action": "Review behavioral-economic mechanisms and evaluate whether their extension from addiction to OCD is empirically warranted.",
+      "limits": [
+        "Cross-disorder analogy is not evidence of diagnostic equivalence; explanation is not endorsement."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0011",
+      "priority": 11,
+      "status": "paused",
+      "kind": "living-article",
+      "disciplines": [
+        "psychology",
+        "psychiatry"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Reward, motivation, and obsessive-compulsive phenomenology"
+      },
+      "epistemic_status": "unassessed research proposal; source leads not verified",
+      "title": "Positive appraisals of mania and hypomania: identity, creativity, and treatment ambivalence",
+      "question": "What perceived benefits of elevated mood states have been documented, and how do these beliefs relate to treatment attitudes and longer-term outcomes?",
+      "source_leads": [
+        {
+          "title": "Positive Beliefs About Mania Held by Individuals With Bipolar Disorder: A Systematic Review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13749247/",
+          "verification": "unverified lead supplied in proposal"
+        },
+        {
+          "title": "The Clinical Significance of Creativity in Bipolar Disorder",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3409641/",
+          "verification": "unverified lead supplied in proposal"
+        }
+      ],
+      "next_action": "Verify the review's bibliographic details and included evidence; distinguish subjective appraisal, measured performance and clinical outcomes.",
+      "limits": [
+        "Bipolar evidence is comparative, not an OCD finding; do not equate elevated mood with productive engagement or present symptom maintenance as desirable."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0012",
+      "priority": 12,
+      "status": "paused",
+      "kind": "living-article",
+      "disciplines": [
+        "psychology",
+        "psychiatry"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Reward, motivation, and obsessive-compulsive phenomenology"
+      },
+      "epistemic_status": "unassessed research proposal; source leads not verified",
+      "title": "Obsessive and harmonious passion: identity, autonomy, and psychological costs",
+      "question": "How does the dualistic model of passion distinguish valued activity from internally pressured engagement, and what are its limits as a comparator for clinical OCD?",
+      "source_leads": [
+        {
+          "title": "Les Passions de l'Âme: On Obsessive and Harmonious Passion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14561128/",
+          "verification": "unverified lead supplied in proposal"
+        }
+      ],
+      "next_action": "Review the original construct, subsequent validation, and conceptual boundaries with OCD, motivation, and identity.",
+      "limits": [
+        "Obsessive passion is not itself an OCD diagnosis; distinguish enjoyment, compulsion and loss of control."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0013",
+      "priority": 13,
+      "status": "paused",
+      "kind": "living-article",
+      "disciplines": [
+        "psychology",
+        "psychiatry",
+        "behavioral economics"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Reward, motivation, and obsessive-compulsive phenomenology"
+      },
+      "epistemic_status": "unassessed research proposal; source leads not verified",
+      "title": "A decision-theoretic model of compensatory obsessionality under diminished perceived reward",
+      "question": "Can a provisional utility model explain preferences for costly obsessional engagement without assuming those preferences maximize welfare?",
+      "source_leads": [],
+      "next_action": "Formalize the illustrative U(a)=H(a)+M(a)+V(a)-C(a), with hedonic reward, meaning/identity, instrumental value, and psychological/functional costs; compare perceived and realized utility, time horizons, changing alternatives, uncertainty and treatment outcomes.",
+      "limits": [
+        "Illustrative model, not measured data or validated clinical theory; avoid assuming fixed anhedonia, inevitable loss of meaning, or treatment-induced loss of valued capacities."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
+    },
+    {
+      "id": "RQ-0014",
+      "priority": 14,
+      "status": "paused",
+      "kind": "living-article",
+      "disciplines": [
+        "psychology",
+        "psychiatry"
+      ],
+      "origin": {
+        "kind": "owner-proposal",
+        "date": "2026-12-12",
+        "series": "Reward, motivation, and obsessive-compulsive phenomenology"
+      },
+      "epistemic_status": "unassessed research proposal; source leads not verified",
+      "title": "The compensatory obsessionality model of anhedonia: an epistemic and causal assessment",
+      "question": "Is there evidence for a causal interaction in which rewarding obsessional engagement partially compensates for diminished reward or motivation elsewhere, and what would falsify that hypothesis?",
+      "source_leads": [],
+      "next_action": "Synthesize RQ-0007 through RQ-0013 only after separate evidence reviews; build claim ledger, causal alternatives, falsifiers and testable longitudinal predictions.",
+      "limits": [
+        "Provisional descriptive label, not established psychiatric construct; separate co-occurrence from compensation, subjective preference from long-term outcomes, and explanation from recommendation. Consider evidence of preserved valued engagement with reduced symptoms."
+      ],
+      "parked_reason": "Owner requested deferral; do not activate until explicitly authorized."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Continuation state — 2026-12-12
 
-C00 and C01 batch 01 committed. Six source blobs verified identical to pinned legacy source; two articles imported. 115 reconciled packages; 21 simple import candidates remain, 79 pending review, 10 archived exclusions, 3 inherited holds. Research queue has six items; RQ-0001 first.
+C00 and C01 batch 01 committed. Six source blobs verified identical to pinned legacy source; two articles imported. 115 reconciled packages; 21 simple import candidates remain, 79 pending review, 10 archived exclusions, 3 inherited holds. Research queue has 14 items; RQ-0001 remains first. RQ-0007–RQ-0014 are paused owner-requested research proposals on reward, motivation, and obsessive-compulsive phenomenology. No drafting or research authorized for those eight until explicitly resumed. Public queue contains general academic formulations and unverified bibliographic leads only; no personal material.
 
 C03 initial Nix static publication pipeline implemented: catalog-driven article pages, library and queue search, editorial standards, status/provenance/revision labels, Markdown safety checks and source hash validation. GitHub Actions build/deploy workflow added. Nix unavailable in local connector environment; flake.lock, successful build and actual Pages deployment not yet verified. Existing Pages source could not be inspected via connector; if deploy requires GitHub Actions source, ask owner only after build verification. Existing root landing page retained. No private content or legacy changes.
 
