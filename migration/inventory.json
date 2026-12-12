@@ -1437,7 +1437,7 @@
       "slug": "fake-populism-and-neil-young",
       "path": "data/md/fake-populism-and-neil-young",
       "source_tree_sha": "a3dd35d062d78cb0314ae1c8864059854ff64581",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Fake Populism and Neil Young",
         "lifecycle": "complete",
@@ -1464,7 +1464,7 @@
       },
       "intake": {
         "cohort": "standard-text",
-        "stage": "revision-required",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -1496,8 +1496,67 @@
         },
         "next": "Replace accusatory framing with testable distinction between self-presentation and institutional participation; no inference of deception or motives merely from awards. Verify quotes and individual claims; repair nine H1 headings.",
         "legacy_history": "absent-at-pinned-source",
-        "checked_on": "2026-12-12"
-      }
+        "checked_on": "2026-12-12",
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Artistic authenticity and institutional participation; explicit counterevidence",
+          "checked_on": "2026-12-12",
+          "checked_records": [
+            {
+              "claim": "Loss 2016, authenticity and reception",
+              "source": "https://www.popmatters.com/springsteen-the-working-class-and-authenticity-2495457186.html",
+              "scope": "direct essay, sections 1–2"
+            },
+            {
+              "claim": "1988 video controversy",
+              "source": "https://www.latimes.com/archives/la-xpm-1988-07-10-ca-9105-story.html",
+              "scope": "indexed contemporary report"
+            },
+            {
+              "claim": "1989 award and reversal",
+              "source": "https://au.rollingstone.com/music/music-lists/best-music-videos-28407/neil-young-this-notes-for-you-28423/",
+              "scope": "indexed retrospective"
+            },
+            {
+              "claim": "Hall of Fame dates",
+              "source": "https://rockhall.com/exhibitions/cities-and-sounds/",
+              "scope": "indexed official record"
+            },
+            {
+              "claim": "MusiCares 2010",
+              "source": "https://www.grammy.com/artists/neil-young/8101/",
+              "scope": "indexed official profile"
+            },
+            {
+              "claim": "Best Rock Song 2011",
+              "source": "https://www.grammy.com/awards/categories/best-rock-song/2011/",
+              "scope": "indexed official award record"
+            },
+            {
+              "claim": "Farm Aid founding",
+              "source": "https://www.farmaid.org/about-us/",
+              "scope": "indexed organizational history"
+            },
+            {
+              "claim": "2024 grants",
+              "source": "https://www.farmaid.org/our-work/meet-farm-aids-2024-grantees/",
+              "scope": "indexed organization-reported grant totals; not independent audit"
+            },
+            {
+              "claim": "Spotify 2022 withdrawal",
+              "source": "https://www.investing.com/news/stock-market-news/neil-youngs-music-to-go-off-spotify--wsj-2749640",
+              "scope": "indexed Reuters report syndicated by Investing.com"
+            },
+            {
+              "claim": "2024 announced return",
+              "source": "https://pitchfork.com/news/neil-young-to-return-to-spotify-accuses-streaming-services-of-serving-disinformation/",
+              "scope": "indexed contemporaneous report"
+            }
+          ],
+          "limitations": "Verify full primary materials, assess original quotation rights separately, compare peer artists with a predetermined corpus and document material outcomes before drawing causal conclusions."
+        }
+      },
+      "noetica_id": "ART-0042"
     },
     {
       "slug": "fallen-aristocracy",
@@ -4917,9 +4976,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 40,
+      "imported-provisional": 41,
       "excluded-legacy-archived": 10,
-      "pending-review": 61,
+      "pending-review": 60,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },

@@ -1400,6 +1400,37 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Bounded reconstruction separating legal-profession mechanism from untested regional genealogy; eleven source records consulted at catalog/abstract/search-result depth. Historical illustrations, counterevidence, and explicit law-at-time limits. Full audit pending.",
       "next_action": "Read theoretical works and original historical decisions in context; audit contemporary law and statistics separately, test institutional transmission comparatively, and compare pending Yankee courts/legal bias before asserting distinct contribution."
+    },
+    {
+      "id": "ART-0042",
+      "slug": "fake-populism-and-neil-young",
+      "title": "Neil Young and the Institutionalization of Artistic Authenticity",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "partially-screened-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/fake-populism-and-neil-young",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "2ce498ef2e97eb8ef49e28a93f55cf1551a0477f"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "115783b2451fa61b1841be6d9d89caa8bee4d0c8"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotations in original not independently reassessed; no lyrics reproduced in current text.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Bounded reconstruction with ten inspected source records at declared depth, dated examples and competing interpretations. No inference of deception or causal co-optation.",
+      "next_action": "Verify full primary materials, assess original quotation rights separately, compare peer artists with a predetermined corpus and document material outcomes before drawing causal conclusions."
     }
   ]
 }

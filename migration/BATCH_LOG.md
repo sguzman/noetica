@@ -177,3 +177,9 @@ Batch 24 follow-up: 110/110 hashes matched; CI 49034459762 passed.
 ## Batch 25 — Lawyers and Folkways
 
 Retained legal-operator mechanism and separated untested regional genealogy. Eleven public records consulted at declared depth. Historical contrasts and procedural asymmetry with counterevidence; contemporary legal claims deferred. Original text and metadata intact. Counts: {"imported-provisional":40,"excluded-legacy-archived":10,"pending-review":61,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.
+
+Batch 25 follow-up: 112/112 hashes matched; CI 49035245158 passed.
+
+## Batch 26 — Neil Young
+
+Reframed authenticity and recognition without presuming deception; ten source records reviewed at declared depth. Added dated counterevidence and corrected award year. Original preserved; one standard-text package remains. Counts: {"imported-provisional":41,"excluded-legacy-archived":10,"pending-review":60,"consolidated-alternate":1,"held-legacy-blocked":3}. CI pending.
