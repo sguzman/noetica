@@ -1,0 +1,33 @@
+{
+  "id": "ART-0010",
+  "slug": "proudhon-mutualism-report",
+  "title": "Proudhon’s Mutualism: Property, Reciprocity, and Mutual Credit",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/proudhon-mutualism-report",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "37f883cfc5e89df194bd69c3aa8ad0f9113b01f0"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "1da4d03182510d09d4249cc847b2411c680511c3"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "58c635b10242f216ab5c7c8c6fb28cf98b270fa9"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}

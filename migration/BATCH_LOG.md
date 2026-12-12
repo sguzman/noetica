@@ -21,3 +21,9 @@ Batch 03 follow-up: all 18 cumulative destination source blob hashes matched; wo
 ## Batch 04 — 2026-12-12
 
 Imported brickmaking and Moby-Dick literary interpretation packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":8,"candidate-simple-import":15,"held-legacy-blocked":3}. No new research or epistemic audit performed.
+
+Batch 04 follow-up: all 24 cumulative destination source blob hashes matched; workflow 49019112831 completed successfully.
+
+## Batch 05 — 2026-12-12
+
+Imported Marx and Engels and Proudhon mutualism packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":10,"candidate-simple-import":13,"held-legacy-blocked":3}. No new research or epistemic audit performed.
