@@ -396,6 +396,72 @@
       "body": "legacy/main.md",
       "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
       "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+    },
+    {
+      "id": "ART-0013",
+      "slug": "puritan-moral-psychology",
+      "title": "Puritan Moral Psychology and the Genealogy of American Progressivism",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "unassessed-by-noetica",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/puritan-moral-psychology",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "30bcb43aa7aec0ace4d69f21f6eef60531d639b0"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "8867be1ca7496b6f1ea46ea621f5a8daa93def00"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "git_blob_sha": "81d0e0240f0bbf120fa1f182231506af54dc912f"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+      "imported": "2026-12-12",
+      "revision": "0.1.0",
+      "body": "legacy/main.md",
+      "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+      "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+    },
+    {
+      "id": "ART-0014",
+      "slug": "the-u-s-post-world-war-ii-boom-1945-1975",
+      "title": "The American High Tide: The Postwar Boom and Its Breaking Point, 1945–1975",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "unassessed-by-noetica",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/the-u-s-post-world-war-ii-boom-1945-1975",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "9c45e1176f9a8198e28faae63aa7114685e89390"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "867d6c61c626cf4576ff55d278df9485fc5d319d"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "git_blob_sha": "307270c79ad76e22596d28deb168f62033e9ff8a"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+      "imported": "2026-12-12",
+      "revision": "0.1.0",
+      "body": "legacy/main.md",
+      "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+      "next_action": "Check bibliography; establish Noetica working version and claim ledger."
     }
   ]
 }

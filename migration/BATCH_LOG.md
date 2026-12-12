@@ -33,3 +33,9 @@ Batch 05 follow-up: all 30 cumulative destination source blob hashes matched; wo
 ## Batch 06 — 2026-12-12
 
 Imported American conservatism and judicial process packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":12,"candidate-simple-import":11,"held-legacy-blocked":3}. No new research or epistemic audit performed.
+
+Batch 06 follow-up: all 36 cumulative destination source blob hashes matched; workflow 49019610819 completed successfully.
+
+## Batch 07 — 2026-12-12
+
+Imported Puritan moral psychology and postwar U.S. economic history packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":14,"candidate-simple-import":9,"held-legacy-blocked":3}. No new research or epistemic audit performed.

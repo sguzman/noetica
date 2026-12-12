@@ -1,0 +1,191 @@
+---
+abstract: >-
+  Tests claims that American progressivism secularized Puritan moral psychology by separating direct
+  transmission, later reception and reuse, morphological continuity, and mere analogy. The evidence supports
+  a transformed Protestant reform lineage and later reinvention of Puritan national symbols, but not a single
+  uninterrupted Puritan genealogy for Progressive-era or modern administrative politics.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+categories:
+- Politics
+- History
+- Political Theory
+creator:
+- Salvador Guzman
+date: '2026-06-01'
+description: >-
+  A source-audited genealogy of Puritan influence on American reform that distinguishes Protestant
+  transmission and later reception from analogy, while incorporating transatlantic and alternative lineages
+  of Progressivism.
+draft: false
+edition: '1'
+editorial_profile: academic
+format: markdown
+identifier: urn:marginalia:puritan-moral-psychology
+keywords:
+- Puritanism
+- American progressivism
+- moral reform
+- jeremiad
+- Social Gospel
+- revivalism
+- transatlantic progressivism
+- American exceptionalism
+lang: en
+language: English
+lastmod: '2026-08-21'
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+license: CC0-1.0
+linkTitle: Puritan Moral Psychology and the Genealogy of American Progressivism
+number-sections: true
+publishDate: '2026-06-01'
+publisher: Marginalia
+reference-section-title: Sources
+relationships:
+  exact_duplicates: []
+  near_duplicates: []
+  derived_from: []
+  derivatives: []
+  merged_from: []
+  merged_into: ''
+  related:
+  - liberalism-social-disembedding-and-managed-dependency
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: puritan-moral-psychology
+    rationale: >-
+      Corpus title/topic review found no competing package centered on the historical transmission and later
+      reception of Puritan moral-political forms in American reform. Related political-theory reports address
+      liberal institutional dependency rather than the Puritan/revivalist/Social-Gospel genealogy developed here.
+report:
+  audience: general reader
+  discipline: history
+  domain: political and intellectual history
+  emphasis: transmission, reception, reform Protestantism, historiography, and competing genealogies
+  focus: >-
+    which elements of New England Puritan moral-political culture were actually transmitted into later
+    American reform, which were recovered through later reception, and which are only structural analogies
+  id: urn:marginalia:puritan-moral-psychology
+  intent: >-
+    evaluate a Puritan-to-progressive genealogy without converting rhetorical resemblance into unsupported
+    historical descent
+  is_report: true
+  kind: research report
+  method: >-
+    Historical-genealogical synthesis distinguishing direct transmission, documented reception/reuse,
+    morphological continuity, and analogy, with explicit counterevidence from transatlantic reform history
+    and alternative religious and political lineages
+  methods:
+  - intellectual history
+  - reception history
+  - institutional genealogy
+  - counterexample testing
+  name: Puritan Moral Psychology and the Genealogy of American Progressivism
+  notes: >-
+    The 2026-08-21 final audit replaced the inherited linear Puritan-to-modern-progressivism chain with an
+    evidence-graded genealogy. Puritan New England remains an important source of covenantal community,
+    disciplined moral order, jeremiadic correction, and exemplary mission, while revivalism and the Social
+    Gospel provide the strongest transformed Protestant transmission path into later reform. Daniel Rodgers's
+    transatlantic history of Progressive social policy and the direct Toynbee Hall influence on Hull House
+    substantially limit any self-contained New England genealogy. African American prophetic traditions are
+    treated as independent and interacting sources of American reform rhetoric rather than as derivatives of
+    white Puritanism. Abram Van Engen's reception history of Winthrop's `city upon a hill` demonstrates that
+    some modern Puritan influence was produced by twentieth-century recovery and canonization rather than
+    uninterrupted cultural memory. Contemporary DEI, bias-response, and cancellation practices were removed
+    from the core genealogy because the inherited article supplied analogy rather than traceable transmission.
+    Escaped numbered-link citations, conversion tables, the duplicate reference export, first-person process
+    narration, and the obsolete converted Mermaid asset were removed. Duplicate review found no competing
+    canonical artifact. No known source, conversion, asset, or relationship blocker remains. Build-derived
+    deployment was subsequently verified at `/research/puritan-moral-psychology/`; this lifecycle-only
+    publication closure changes no article prose, sources, assets, or revision/version.
+  number: '106'
+  organization: Marginalia
+  period: colonial New England through the Progressive Era, with later reception history
+  period_covered: seventeenth century through twentieth-century reception
+  population_focus: American religious reformers, Progressive-era reform networks, and later national mythmakers
+  primary_texts:
+  - John Winthrop, A Modell of Christian Charity
+  - John Winthrop, On Liberty
+  - Massachusetts Body of Liberties
+  - American Anti-Slavery Society, Declaration of Sentiments
+  region: United States and North Atlantic
+  region_focus: New England, the wider United States, Britain, and transatlantic reform networks
+  scope: >-
+    Puritan covenant and discipline, the jeremiad, revivalism, abolitionism, Social Gospel reform,
+    Progressive-era pluralism, transatlantic policy borrowing, Black prophetic alternatives, and modern
+    reception of Puritan national symbols
+  scope_years: seventeenth century through twentieth-century reception
+  series: Marginalia Reports
+  stance: neutral analytical
+  structure: >-
+    genealogical method, Puritan foundations, evangelical transmission, Social Gospel bridge, Progressive
+    pluralism and transatlantic origins, reception history, alternative prophetic lineages, revised map, and conclusion
+  subdiscipline: American intellectual, religious, and political history
+  subject: Puritan influence and the multiple genealogies of American progressivism
+  time_scope: long-run intellectual and institutional history
+  time_span: seventeenth century-twentieth century
+  topic: Puritan Moral Psychology and the Genealogy of American Progressivism
+  type: report
+  version: 1.0.2
+  year: 2026
+report-no: '106'
+report-number: '106'
+report-year: '2026'
+report_no: 106
+report_number: 106
+report_year: 2026
+resources: []
+revision: 1.0.2
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 106
+series-title: Marginalia Reports
+series_number: 106
+series_title: Marginalia Reports
+slug: puritan-moral-psychology
+status: published
+subject:
+- Politics
+- History
+- Religion
+subjects:
+- Puritanism
+- American progressivism
+- Protestant reform
+- Reception history
+subtitle: Transmission, Reinvention, and the Limits of a Genealogy
+summary: >-
+  Finds real Puritan influence through transformed Protestant reform and later national reception, while
+  rejecting a single uninterrupted genealogy that reduces the heterogeneous and transnational Progressive
+  movement to secularized New England moral psychology.
+tags:
+- puritanism
+- american-progressivism
+- jeremiad
+- social-gospel
+- revivalism
+- reception-history
+- transatlantic-history
+title: Puritan Moral Psychology and the Genealogy of American Progressivism
+toc: true
+toc-depth: 3
+toc-title: Contents
+type: report
+voice: neutral
+weight: 0
+...

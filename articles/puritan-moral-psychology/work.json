@@ -1,0 +1,33 @@
+{
+  "id": "ART-0013",
+  "slug": "puritan-moral-psychology",
+  "title": "Puritan Moral Psychology and the Genealogy of American Progressivism",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/puritan-moral-psychology",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "30bcb43aa7aec0ace4d69f21f6eef60531d639b0"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "8867be1ca7496b6f1ea46ea621f5a8daa93def00"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "81d0e0240f0bbf120fa1f182231506af54dc912f"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}
