@@ -726,6 +726,39 @@
       "body": "legacy/main.md",
       "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
       "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+    },
+    {
+      "id": "ART-0023",
+      "slug": "selective-freudian-explanations-in-political-and-media-discourse",
+      "title": "Selective Freudian Explanations in Political and Media Discourse",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "unassessed-by-noetica",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/selective-freudian-explanations-in-political-and-media-discourse",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "f7b00365676640c56456ac6540f60e948defe7fd"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "108588183d31f0e116c00a9a5ede50f2bd83faf0"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "git_blob_sha": "a4dd39adf6c83efaa447a8bfad1baeacde1f1e01"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+      "imported": "2026-12-12",
+      "revision": "0.1.0",
+      "body": "legacy/main.md",
+      "review": "Legacy ready/in-progress, not published; preview and duplicate review recorded, production and exhaustive source verification pending. Proposed discourse hypothesis, not empirical finding.",
+      "next_action": "Verify primary sources and comparative coding protocol; assess competing explanations and avoid unsupported psychological attribution."
     }
   ]
 }

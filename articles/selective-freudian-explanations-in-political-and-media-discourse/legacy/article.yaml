@@ -1,0 +1,159 @@
+---
+abstract: A proposed comparative framework for testing selective psychoanalytic attribution in political discourse, distinguishing illustrative commentary from empirical evidence.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Politics
+- History
+- Political Theory
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-03-21'
+description: A proposed comparative framework for testing selective psychoanalytic attribution in political discourse, distinguishing illustrative commentary from empirical evidence.
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:selective-freudian-explanations-in-political-and-media-discourse
+isCJKLanguage: false
+keywords:
+- Selective Freudian Explanations in Political and Media Discourse
+- Politics
+- History
+- Political Theory
+- Political science (General)
+lang: en
+language: English
+lastmod: '2026-12-06'
+layout: ''
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+license: CC0-1.0
+linkTitle: Selective Freudian Explanations in Political and Media Discourse
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-03-21'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: Selective Freudian Explanations in Political and Media Discourse.docx
+    tool: pandoc 3.6
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:selective-freudian-explanations-in-political-and-media-discourse
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Selective Freudian Explanations in Political and Media Discourse
+  notes: ''
+  number: '074'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Selective Freudian Explanations in Political and Media Discourse
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '074'
+report-number: '074'
+report-year: '2026'
+report_no: 74
+report_number: 74
+report_year: 2026
+resources: []
+revision: '2.0.0'
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 74
+series-title: Marginalia Reports
+series_number: 74
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: selective-freudian-explanations-in-political-and-media-discourse
+status: ready
+editorial_profile: academic
+voice: neutral
+relationships:
+  related:
+  - report-elite-discourse-and-structural-critique
+  - formalizing-the-elite-xenophilia-hypothesis
+  - puritan-moral-psychology
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: selective-freudian-explanations-in-political-and-media-discourse
+    rationale: Tests a distinct discourse-level hypothesis about psychological attribution; adjacent reports concern institutional self-critique, immigration incentives, historical genealogy or judicial outcomes.
+subject:
+- Politics
+- History
+subjects:
+- Politics
+- History
+subtitle: ''
+summary: A proposed comparative framework for testing selective psychoanalytic attribution in political discourse, distinguishing illustrative commentary from empirical evidence.
+tags:
+- selective-freudian-explanations-in-political-and-media-discourse
+- politics
+- history
+- political-theory
+title: Selective Freudian Explanations in Political and Media Discourse
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

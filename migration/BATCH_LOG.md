@@ -63,3 +63,9 @@ Batch 10 follow-up: all 60 cumulative destination source blob hashes matched; wo
 ## Batch 11 — 2026-12-12
 
 Imported political opposition and culture/unmet human need packages as provisional working drafts; retained three source blobs each with pinned provenance and inherited rights metadata. Remaining candidate has a ready/in-progress legacy status rather than published; inspect separately. Destination hash and CI verification pending at commit creation. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":22,"held-legacy-blocked":3,"candidate-simple-import":1}. No new research or epistemic audit performed.
+
+Batch 11 follow-up: 66 cumulative blob hashes matched; CI still running at follow-up.
+
+## Batch 12 — 2026-12-12
+
+Final straightforward candidate imported as provisional working draft, explicitly retaining ready/in-progress legacy distinction. Changelog confirms preview passed and editorial advancement to ready; no assertion of legacy publication. Initial candidate cohort exhausted. Counts: {"pending-review":79,"excluded-legacy-archived":10,"imported-provisional":23,"held-legacy-blocked":3}. Destination verification pending.
