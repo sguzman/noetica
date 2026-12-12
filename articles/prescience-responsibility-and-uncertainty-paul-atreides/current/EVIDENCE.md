@@ -14,7 +14,7 @@
 
 ## Assessment
 
-- Opening practice repetition is explicitly present; earlier dossier's wording was too categorical. Repetition alone does not establish a neutralization cycle.
+- Opening lesson repetition is explicitly present; repeated ritual initiation is not established. Repetition alone does not establish a neutralization cycle.
 - External Voice-induced compulsion is a fictional mechanism, not clinical terminology.
 - Later scenes remain indirect or unverified; no full-novel access obtained. No edition-page numbers invented.
 - Distinguish genuinely predictive cognition from appraisal of intrusive thoughts. Do not infer diagnosis or author's clinical intent.
@@ -22,3 +22,10 @@
 - No verbatim novel excerpts reproduced in article. No private personal information used.
 
 Expanded passage ledger and bibliography: [research dossier](https://github.com/sguzman/noetica/tree/main/research/RQ-0001). Next review: fixed-edition full text, later passages and rival interpretations.
+
+## Revision 0.1.1 audit
+
+- Rechecked the PRH opening passage, O'Reilly Chapter 4, indexed clinical abstracts and Berle/Starcevic publisher definitions.
+- Added [William Peden, Prisoners of Prophecy](https://philarchive.org/rec/PEDPOP-2), abstract-level only, as a philosophical comparison of choice-conditioned prediction and fixed-future knowledge. No later-series events imported into the direct textual analysis.
+- Clarified that the responsibility-neutralization chain is a criterion for this particular interpretation rather than a universal OCD criterion.
+- [Claim assessment and checkpoint](https://github.com/sguzman/noetica/blob/main/research/RQ-0001/AUDIT.md). Direct full-text access remains outstanding.

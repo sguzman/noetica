@@ -1293,7 +1293,7 @@
       "slug": "prescience-responsibility-and-uncertainty-paul-atreides",
       "title": "Prescience, Responsibility, and Uncertainty: An Obsessive-Compulsive Reading of Paul Atreides",
       "type": "living-article",
-      "stage": "working-draft",
+      "stage": "under-review",
       "epistemic_status": "interpretive-hypothesis-partially-supported",
       "source": {
         "kind": "native",
@@ -1301,12 +1301,12 @@
       },
       "created": "2026-12-12",
       "rights": "Original commentary; no novel excerpts reproduced.",
-      "revision": "0.1.0",
+      "revision": "0.1.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
       "evidence": "current/EVIDENCE.md",
-      "review": "Bounded opening-excerpt interpretation with clinical concepts and attributed literary counter-readings. No diagnosis, full-text coverage, systematic literature review or established novelty.",
-      "next_action": "Obtain lawful fixed-edition access; verify later passages and critique the responsibility analogy against risk-taking, political agency and narrative determinism."
+      "review": "Bounded claim-level editorial audit of opening-excerpt reading and selected clinical/literary source records; specific interpretive limits documented. Full novel, comprehensive literature and independent human review remain incomplete.",
+      "next_action": "Resume full-novel close reading when lawful fixed-edition access is available; verify later scene locators and assess developmental changes in risk, responsibility and control. Provisional bounded draft remains accessible."
     }
   ]
 }

@@ -157,3 +157,5 @@ Batch 22 follow-up: 106/106 primary/alternate source hashes matched; CI 49030682
 Native schema CI passed (49031596008). Legacy intake checkpoint maintained. C07 RQ-0001 activated; preliminary source ledger and bibliography committed; full-text access gap documented. No native article publication yet.
 
 RQ-0001 dossier CI passed (49032777367). First native article ART-0038 committed as working draft; no change to legacy migration counts. Full-novel access remains incomplete. CI pending.
+
+ART-0038 v0.1.0 CI passed (49033182912). v0.1.1 bounded editorial audit committed; under-review, queue review. Full-novel access gap and live-rendering verification gap documented; resume legacy intake without repeated access attempts. CI pending.

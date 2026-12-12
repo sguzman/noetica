@@ -36,3 +36,6 @@ Provisional research thesis: the novel may dramatize the burden of anticipatory 
 C06: Berle, D., & Starcevic, V. (2005). Thought–action fusion: Review of the literature and future directions. *Clinical Psychology Review*, 25(3), 263–284. [DOI](https://doi.org/10.1016/j.cpr.2004.12.001). Publisher abstract and introductory definitions inspected. Distinguishes moral and likelihood fusion; do not equate fictional reliable prediction with either.
 
 C04: PubMed abstract rechecked; direct PMC page returned browser challenge in this tranche. Full review not claimed here.
+
+
+L04: Peden, William (2022). Prisoners of Prophecy: Freedom and Foreknowledge in the Dune Series. In *Dune and Philosophy: Minds, Monads, and Muad'Dib*, edited by Kevin S. Decker. [DOI](https://doi.org/10.1002/9781119841425.ch14); [PhilPapers record](https://philpapers.org/rec/PEDPOP-2). Abstract and metadata inspected, full chapter not reviewed. A philosophical lead on choice-conditioned prediction; series-wide scope must not be conflated with first-novel textual evidence.
