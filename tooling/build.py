@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""Build a self-contained public static site from explicitly catalogued works."""
+import argparse
+import hashlib
+import html
+import json
+import re
+import shutil
+from pathlib import Path
+from markdown_it import MarkdownIt
+
+REPO = "https://github.com/sguzman/noetica"
+STAGES = {"proposal", "outline", "working-draft", "under-review", "revised",
+          "mature", "superseded", "withdrawn"}
+MD = MarkdownIt("commonmark", {"html": False, "linkify": False}).enable("table")
+
+def esc(value):
+    return html.escape(str(value), quote=True)
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+def inside(root, name):
+    path = (root / name).resolve()
+    require(path.is_relative_to(root.resolve()), f"Path escapes package: {name}")
+    return path
+
+def blob_sha(path):
+    data = path.read_bytes()
+    return hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
+
+def records(root):
+    catalog = load(root / "articles/catalog.json")
+    queue = load(root / "research/queue.json")
+    require(catalog["schema_version"] == queue["schema_version"] == 1, "Unsupported schema")
+    ids, slugs = set(), set()
+    for work in catalog["works"]:
+        for key in ("id", "slug", "title", "stage", "epistemic_status", "revision",
+                    "body", "review", "next_action", "rights", "source"):
+            require(key in work and bool(work[key]), f"Missing {key}")
+        slug = work["slug"]
+        require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug), f"Invalid slug {slug}")
+        require(re.fullmatch(r"ART-\d{4,}", work["id"]), "Invalid article ID")
+        require(work["id"] not in ids and slug not in slugs, "Duplicate work")
+        ids.add(work["id"]); slugs.add(slug)
+        require(work["stage"] in STAGES, f"Unknown stage: {work['stage']}")
+        pkg = root / "articles" / slug
+        require(load(pkg / "work.json") == work, f"Catalog/package drift: {slug}")
+        require(inside(pkg, work["body"]).is_file(), f"Missing body: {slug}")
+        source = work["source"]
+        require(source["repository"] == "sguzman/ai-research-reports", "Unapproved source")
+        require(re.fullmatch(r"[0-9a-f]{40}", source["commit"]), "Unpinned source")
+        require(source["path"] == f"data/md/{slug}", "Unexpected source path")
+        names = set()
+        for f in source["files"]:
+            name = f["name"]
+            require(name not in names, "Duplicate source filename")
+            names.add(name)
+            path = inside(pkg / "legacy", name)
+            require(path.is_file() and blob_sha(path) == f["git_blob_sha"],
+                    f"Immutable source mismatch: {slug}/{name}")
+        require({"main.md", "article.yaml", "CHANGELOG.md"} <= names, "Incomplete legacy package")
+    qids = set()
+    for item in queue["items"]:
+        require(re.fullmatch(r"RQ-\d{4,}", item["id"]) and item["id"] not in qids, "Invalid or duplicate queue ID")
+        qids.add(item["id"])
+        require(item["status"] in {"candidate","queued","investigating","drafting","review","paused","complete","rejected"}, "Invalid queue state")
+        for key in ("title","next_action","epistemic_status"):
+            require(bool(item.get(key)), f"Missing queue field {key}")
+    return catalog["works"], sorted(queue["items"], key=lambda x: (x["priority"], x["id"]))
+
+def layout(title, body, prefix="", description="A living intellectual portfolio"):
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)} · Noetica</title><meta name="description" content="{esc(description)}">
+<link rel="stylesheet" href="{prefix}assets/site.css"><script src="{prefix}assets/search.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="masthead"><a class="wordmark" href="{prefix}index.html">Noetica</a><nav aria-label="Main navigation"><a href="{prefix}library/index.html">Library</a><a href="{prefix}research/index.html">Research queue</a><a href="{prefix}editorial/index.html">Editorial standards</a></nav></header>
+<main id="main">{body}</main><footer>Open intellectual workshop · <a href="{REPO}">Source and revision history</a><p>Publication does not imply validation or peer review.</p></footer></body></html>
+'''
+
+def write(out, path, content):
+    target = inside(out, path)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(content, encoding="utf-8")
+
+def work_card(w, prefix=""):
+    return f'''<article class="entry" data-search="{esc(' '.join([w['id'], w['title'], w['stage'], w['epistemic_status']]))}">
+<div class="eyebrow">{esc(w['id'])} · {esc(w['stage'].replace('-', ' '))}</div>
+<h2><a href="{prefix}articles/{esc(w['slug'])}/index.html">{esc(w['title'])}</a></h2>
+<p class="muted">Revision {esc(w['revision'])} · {esc(w['epistemic_status'].replace('-', ' '))}</p></article>'''
+
+def queue_card(q):
+    return f'''<article class="entry" data-search="{esc(' '.join([q['id'],q['title'],q['status']]))}">
+<div class="eyebrow">{esc(q['id'])} · {esc(q['status'])}</div><h2>{esc(q['title'])}</h2>
+<p>{esc(q.get('question',''))}</p><p class="muted">{esc(q['epistemic_status'])}</p>
+<p><strong>Next investigation:</strong> {esc(q['next_action'])}</p></article>'''
+
+def render_article(root, out, w):
+    pkg = root / "articles" / w["slug"]
+    raw = inside(pkg, w["body"]).read_text(encoding="utf-8")
+    # The page supplies the H1; strip only a matching source H1 at the start.
+    raw = re.sub(r"^# " + re.escape(w["title"]) + r"\s*\n", "", raw, count=1)
+    body = MD.render(raw)
+    src = w["source"]
+    source_url = f"https://github.com/{src['repository']}/tree/{src['commit']}/{src['path']}"
+    history_url = f"{REPO}/commits/main/articles/{w['slug']}"
+    changes = MD.render((pkg / "legacy/CHANGELOG.md").read_text(encoding="utf-8"))
+    content = f'''<div class="eyebrow"><a href="../../library/index.html">Library</a> / {esc(w['id'])}</div>
+<article><h1>{esc(w['title'])}</h1><div class="status-panel"><strong>{esc(w['stage'].replace('-', ' ').title())} · v{esc(w['revision'])}</strong>
+<p>Epistemic status: {esc(w['epistemic_status'].replace('-', ' '))}. Imported {esc(w['imported'])}.</p>
+<p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>
+<p><a href="{esc(source_url)}">Pinned legacy source</a> · <a href="{esc(history_url)}">Noetica revision history</a></p></div>
+<div class="prose">{body}</div><section class="review"><h2>Research and review agenda</h2><p>{esc(w['next_action'])}</p>
+<p>Claim-level assessment has not yet been performed in Noetica.</p>
+<details><summary>Inherited revision history</summary><div class="prose">{changes}</div></details></section></article>'''
+    write(out, f"articles/{w['slug']}/index.html", layout(w["title"], content, "../../"))
+
+def build(root, out):
+    works, queue = records(root)
+    public = [w for w in works if w["stage"] != "withdrawn"]
+    require(not out.exists() or (out.is_dir() and not any(out.iterdir())), "Output must be a new or empty directory")
+    out.mkdir(parents=True, exist_ok=True)
+    for name in ("site.css", "search.js"):
+        write(out, f"assets/{name}", (root / "site" / name).read_text(encoding="utf-8"))
+    write(out, ".nojekyll", "")
+    first = next((q for q in queue if q["status"] == "queued"), None)
+    front = f'''<div class="eyebrow">An open intellectual workshop</div><h1 class="hero">Ideas in<br>development.</h1>
+<p class="lead">A living portfolio of concepts, arguments, research and scholarship. Uncertainty, revisions and corrections are part of the published record.</p>
+<div class="metrics"><div><strong>{len(public)}</strong><span>Living works</span></div><div><strong>{len(queue)}</strong><span>Research proposals</span></div></div>
+<section><div class="section-head"><h2>Library</h2><a href="library/index.html">Browse all works</a></div>{''.join(work_card(w) for w in public[:6])}</section>
+<section><div class="section-head"><h2>Research desk</h2><a href="research/index.html">Full queue</a></div>{queue_card(first) if first else '<p>No queued work.</p>'}</section>'''
+    write(out, "index.html", layout("Home", front))
+    search = '<label class="search">Filter by title, ID or status<input id="filter" type="search" autocomplete="off" placeholder="Search…"></label><p id="result-count" aria-live="polite"></p>'
+    write(out, "library/index.html", layout("Library", f'<div class="eyebrow">Living documents</div><h1>Library</h1><p>Current public works, including provisional drafts.</p>{search}'+''.join(work_card(w,"../") for w in public), "../"))
+    write(out, "research/index.html", layout("Research queue", f'<div class="eyebrow">Open questions and future work</div><h1>Research queue</h1><p>Proposals are not findings. Priorities and next actions remain visible.</p>{search}'+''.join(queue_card(q) for q in queue), "../"))
+    editorial = '<h1>Editorial standards</h1>'
+    for name in ("CONSTITUTION.md","REGISTER.md","EPISTEMIC.md"):
+        editorial += '<section class="prose">'+MD.render((root/"editorial"/name).read_text(encoding="utf-8"))+'</section>'
+    write(out, "editorial/index.html", layout("Editorial standards", editorial, "../"))
+    for w in public:
+        render_article(root,out,w)
+    print(f"Built {len(public)} article pages and {len(queue)} queue entries.")
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--out", type=Path, required=True)
+    args = parser.parse_args()
+    build(args.root.resolve(), args.out.resolve())

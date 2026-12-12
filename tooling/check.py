@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Check built page coverage, internal local links, draft labels and safe HTML handling."""
+import argparse
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+from build import records, MD, require
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.urls = []
+    def handle_starttag(self, tag, attrs):
+        for key, value in attrs:
+            if key in {"href","src"} and value:
+                self.urls.append(value)
+
+def check(root, site):
+    works, queue = records(root)
+    for name in ("index.html","library/index.html","research/index.html","editorial/index.html",".nojekyll"):
+        require((site/name).is_file(), f"Missing output {name}")
+    for w in works:
+        page = site/"articles"/w["slug"]/"index.html"
+        require(page.exists() == (w["stage"]!="withdrawn"), f"Incorrect inclusion: {w['id']}")
+        if page.exists():
+            content = page.read_text()
+            require(w["id"] in content and "Epistemic status:" in content and "Pinned legacy source" in content, "Missing provenance/assessment")
+    queue_page = (site/"research/index.html").read_text()
+    require(all(q["id"] in queue_page for q in queue), "Queue entry missing")
+    require("<script>" not in MD.render("<script>alert(1)</script>"), "Unsafe raw HTML")
+    require('href="javascript:' not in MD.render("[x](javascript:alert(1))"), "Unsafe markdown URI")
+    for path in site.rglob("*.html"):
+        p=Page();p.feed(path.read_text(encoding="utf-8"))
+        for url in p.urls:
+            parts=urlsplit(url)
+            if parts.scheme or parts.netloc or not parts.path:
+                continue
+            require(not parts.path.startswith("/"), f"Root-relative link in {path}: {url}")
+            target=(path.parent/unquote(parts.path)).resolve()
+            require(target.is_relative_to(site.resolve()) and target.exists(), f"Broken link in {path}: {url}")
+    print("PASS: source integrity, catalog, queue, page coverage, local links, Markdown safety")
+
+if __name__ == "__main__":
+    p=argparse.ArgumentParser()
+    p.add_argument("--root",type=Path,required=True)
+    p.add_argument("--site",type=Path,required=True)
+    a=p.parse_args()
+    check(a.root.resolve(),a.site.resolve())
