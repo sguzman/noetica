@@ -1,0 +1,178 @@
+---
+abstract: A comparative historical analysis of how hereditary and estate-based elites respond when formal privilege collapses but education, prestige, wealth, networks, or organizational capacity survive. Strong cases from revolutionary France, Meiji Japan, and post-imperial Europe are separated from boundary cases to test when elite status loss produces restoration, adaptation, or institutional conversion.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Political History
+- Intellectual History
+- Elite Studies
+- Comparative History
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: fallen-aristocracy
+date: '2026-05-04'
+description: A comparative study of status loss among hereditary and estate-based elites, emphasizing the conversion of residual elite resources into restoration, adaptation, or new forms of influence.
+draft: false
+edition: '1.0'
+editorial_profile: academic
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:fallen-aristocracy
+isCJKLanguage: false
+keywords:
+- fallen aristocrats
+- aristocracy
+- elite decline
+- status loss
+- status threat
+- counterrevolution
+- samurai
+- elite conversion
+- comparative history
+lang: en
+language: English
+lastmod: '2026-08-21'
+layout: ''
+library_of_congress_classification:
+  class: D13
+  description: World historical analysis of elites, political transformation, and comparative social change.
+  label: World history and historical sociology
+license: CC0-1.0
+linkTitle: 'Fallen Aristocrats: Status Loss, Elite Conversion, and Political Reaction'
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-05-04'
+publisher: Marginalia
+reference-section-title: Sources
+relationships:
+  exact_duplicates: []
+  near_duplicates: []
+  derived_from: []
+  derivatives: []
+  merged_from: []
+  merged_into: ''
+  related: []
+editorial:
+  duplicate_review:
+    status: reviewed
+    relationship: independent
+    disposition: keep-separate
+    canonical_slug: fallen-aristocracy
+    rationale: Repository title/body searches found no competing package centered on displaced hereditary elites, elite status loss, or the same comparative case structure. Adjacent elite and political-psychology reports address different hypotheses and do not duplicate this artifact.
+report:
+  audience: general reader with interest in history and political theory
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-05-06'
+    source_docx: fallen-aristocracy.docx
+    tool: pandoc 3.6
+  discipline: history
+  domain: comparative political and intellectual history
+  emphasis: elite displacement, residual elite resources, and conditional post-loss political outcomes
+  focus: hereditary or estate-based elites that lose institutional privilege while retaining convertible social, cultural, or organizational resources
+  id: urn:marginalia:fallen-aristocracy
+  intent: evaluate when elite status loss produces restoration, reaction, adaptation, or institutional conversion
+  is_report: true
+  kind: comparative historical analysis
+  level: ''
+  method: comparative case study with explicit boundary-case analysis
+  methods:
+  - comparative historical analysis
+  - case study synthesis
+  - category-boundary testing
+  name: 'Fallen Aristocrats: Status Loss, Elite Conversion, and Political Reaction'
+  notes: The 2026-08-21 source audit substantially narrowed the inherited category. French noble émigrés, former samurai as a functional analogue, and post-First World War aristocratic intellectuals are treated as the strongest cases; Russian White émigrés, Byzantine scholars, and Latin American creoles are retained only as boundary or negative cases because they do not cleanly represent a displaced hereditary aristocracy. Weak inherited examples and deterministic psychology were replaced with a conditional model distinguishing subjective status threat from retained elite capacity and successor-state incorporation. Direct academic, institutional, and historical sources replaced the earlier mixed citation architecture. Duplicate review found no competing canonical treatment. The package is ready for build-derived publication.
+  number: 099
+  organization: Marginalia
+  period: late 18th-20th century, with earlier boundary comparison
+  period_covered: revolutionary and post-imperial elite transitions
+  population_focus: displaced hereditary elites and closely specified functional analogues
+  primary_texts: []
+  region: transregional
+  region_focus: France, Japan, central Europe, with Russian, Byzantine, and Latin American boundary cases
+  scope: definition, mechanism, strong cases, boundary cases, comparative variables, limitations, and conditional conclusion
+  scope_years: late 18th-20th century
+  series: comparative-historical-studies
+  stance: analytical
+  structure: abstract, category definition, mechanism, strong comparative cases, boundary cases, conditional model, limitations, and conclusion
+  subdiscipline: elite studies and historical sociology
+  subject: status loss and resource conversion among former elites
+  time_scope: comparative long-run history
+  time_span: late 18th-20th century
+  topic: Fallen Aristocracy
+  type: report
+  version: 1.0.3
+  year: 2026
+report-no: 099
+report-number: 099
+report-year: '2026'
+report_no: 99
+report_number: 99
+report_year: 2026
+resources: []
+revision: 1.0.3
+rights: CC0-1.0
+series: comparative-historical-studies
+series-number: 99
+series-title: Comparative Historical Studies
+series_number: 99
+series_title: Comparative Historical Studies
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: fallen-aristocracy
+status: published
+subject:
+- Aristocracy
+- Elite decline
+- Comparative history
+subjects:
+- Status threat
+- Counterrevolution
+- Elite conversion
+- Intellectual history
+- Historical sociology
+subtitle: ''
+summary: A source-audited comparison of how former hereditary and estate-based elites convert residual prestige, networks, education, and organizational capacity after institutional privilege collapses.
+tags:
+- fallen-aristocracy
+- aristocracy
+- elite-decline
+- status-threat
+- elite-conversion
+- comparative-history
+- intellectual-history
+- political-history
+title: 'Fallen Aristocrats: Status Loss, Elite Conversion, and Political Reaction'
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+voice: neutral
+weight: 0
+...

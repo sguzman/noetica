@@ -1,0 +1,33 @@
+{
+  "id": "ART-0016",
+  "slug": "fallen-aristocracy",
+  "title": "Fallen Aristocrats: Status Loss, Elite Conversion, and Political Reaction",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/fallen-aristocracy",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "59b301ff5814c429c914365574c22b047cec3858"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "b6c0a5133dd57b040dfeb6d7cd61bd2622632bc2"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "b6d3ddf781475ba84dd855990c4bae384bc30f15"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+}
