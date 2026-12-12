@@ -1,0 +1,2 @@
+# noetica
+adventures in epistemics
