@@ -9,691 +9,2679 @@
       "slug": "1inventing-socialism",
       "path": "data/md/1inventing-socialism",
       "source_tree_sha": "2787b51112f54961d47b291d28a7e1bb6c2120e8",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Inventing Socialism",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "essay",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "55271",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "2christian-socialism",
       "path": "data/md/2christian-socialism",
       "source_tree_sha": "f2882d36b281d40836626c67e3624f972188090c",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Christian Socialism in Mid-Victorian Britain",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "79599",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "3mutualism",
       "path": "data/md/3mutualism",
       "source_tree_sha": "6e5701657fc202efb82b6acd64e9ccbe5d408631",
-      "state": "untriaged"
+      "state": "excluded-legacy-archived",
+      "legacy": {
+        "title": "'Mutualism: Markets Without Capitalism'",
+        "lifecycle": "archived",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "1",
+        "legacy_media_files": "0",
+        "body_bytes": "97203",
+        "local_link_or_image_count": "1",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "archived",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "4chartist",
       "path": "data/md/4chartist",
       "source_tree_sha": "8e265e5fea1c1a15c475620dc8e3b1b13fdac69b",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Chartists & Radical Republicans, 1840-1865",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "research-essay",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "103276",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "a-history-of-functional-analysis",
       "path": "data/md/a-history-of-functional-analysis",
       "source_tree_sha": "67713c31787a37bb924c04ce96e537d0f52b2ca9",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "A History of Functional Analysis",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "50771",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "a-literary-non-technical-history-of-the-hilbert-p-lya-conjecture",
       "path": "data/md/a-literary-non-technical-history-of-the-hilbert-p-lya-conjecture",
       "source_tree_sha": "8423a6fb402835e414d7745f7a7ac397649e3b70",
-      "state": "untriaged"
+      "state": "excluded-legacy-archived",
+      "legacy": {
+        "title": "The Unheard Instrument",
+        "lifecycle": "archived",
+        "draft": "true",
+        "type": "essay",
+        "editorial_profile": "stylized",
+        "voice": "literary-analytic",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "35196",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "archived",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "a-post-chomskyan-theory-of-language-in-the-age-of-llms",
       "path": "data/md/a-post-chomskyan-theory-of-language-in-the-age-of-llms",
       "source_tree_sha": "066b433b950fd5bf7a2525eb25417d3ae2c303cd",
-      "state": "untriaged"
+      "state": "imported-provisional",
+      "legacy": {
+        "title": "'Language Under Constraint: A Post-Chomskyan Theory for the LLM Era'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "29375",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      },
+      "noetica_id": "ART-0001"
     },
     {
       "slug": "algebra-evolution",
       "path": "data/md/algebra-evolution",
       "source_tree_sha": "d4c96f8569d0edd21065ebbe094a3978379bf496",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Evolution and Frontiers of Algebra",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "248850",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "american-conservatism",
       "path": "data/md/american-conservatism",
       "source_tree_sha": "796303c8d0949ba6fcda9e94efb90f263510e6c3",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "Conserving a Revolution",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "35486",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "american-judicial-process",
       "path": "data/md/american-judicial-process",
       "source_tree_sha": "0b3bed04a8c343b211ebd85fed88d86497a840f2",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "Judges in the Judicial Process of the United States",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "18995",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "analysis-semantics",
       "path": "data/md/analysis-semantics",
       "source_tree_sha": "2982e0e871326529f543973d19ff5218a0b61e48",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Semantics of \"Analysis\" in Mathematics",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "230311",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "brickmaking-history-materials-processes-and-production-planning",
       "path": "data/md/brickmaking-history-materials-processes-and-production-planning",
       "source_tree_sha": "6739a03361e3ed9cb17cc4fa64f0aefcaa858fe9",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'Brickmaking: History, Materials, Processes, and Production Planning'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "31040",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "category-theory-research-scope",
       "path": "data/md/category-theory-research-scope",
       "source_tree_sha": "09d765c78b0ea1002f57701150159d837efdbd6e",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Category Theory Research Scope",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "200613",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "category-theory",
       "path": "data/md/category-theory",
       "source_tree_sha": "b660816b3ac6fa9c69e0a57039d25f69d364d5e6",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "'Category Theory: Origins, Invention, and Early Reception (1935-1965)'",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "199252",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "cesar-chavez-after-the-allegations",
       "path": "data/md/cesar-chavez-after-the-allegations",
       "source_tree_sha": "cff066b3c52c49e65ca310fb6393ac83fb859d60",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Cesar Chavez After the Allegations",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "53619",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "chip-industry",
       "path": "data/md/chip-industry",
       "source_tree_sha": "0c05a8ee76d56856eee9c2d19e37236ef015e5a2",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Worldwide Computer Chip Industry",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "136401",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "christian-socialism-report-request",
       "path": "data/md/christian-socialism-report-request",
       "source_tree_sha": "8d7f866110e6246cf5015c7b3e68d7051b7cbb6e",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Christian Socialism Report Request",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "77939",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "civilizing-injustice-colonial-conquest-and-moral-pretexts",
       "path": "data/md/civilizing-injustice-colonial-conquest-and-moral-pretexts",
       "source_tree_sha": "2fb2bfa3e411b7207a1443c64c1183ea942cba1e",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Civilizing Injustice_ Colonial Conquest and Moral Pretexts",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "2",
+        "legacy_media_files": "0",
+        "body_bytes": "46867",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "co-opting-the-left",
       "path": "data/md/co-opting-the-left",
       "source_tree_sha": "6241e07be1a0d8ef94adef6a62a2068385df33d0",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Co-opting the Left",
+        "lifecycle": "final-draft",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "697557",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "complex-plane-canvas",
       "path": "data/md/complex-plane-canvas",
       "source_tree_sha": "7fcf8b791ca8d0e1f94544f1ead33eecb0e71b36",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Complex Analysis as a Universal Canvas",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "127033",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "complex-plane-culture",
       "path": "data/md/complex-plane-culture",
       "source_tree_sha": "27b01ab3d334909c4741ec83a6a4307ba13e0ed7",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Imagining the Imaginary",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "posts",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "2",
+        "legacy_media_files": "0",
+        "body_bytes": "10874",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "conserving-radicalism",
       "path": "data/md/conserving-radicalism",
       "source_tree_sha": "02cb47402779106b42b556ce0ae39aae1fbd5b20",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Conservation of Radicalism and Asymmetric Co-optability",
+        "lifecycle": "draft",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "307562",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "corporate-capital-and-progressive-cultural-politics",
       "path": "data/md/corporate-capital-and-progressive-cultural-politics",
       "source_tree_sha": "d9aefdfcb34050463e9250d4e791328501defbb4",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Corporate Capital and Progressive Cultural Politics",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "56958",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "critical-review-of-major-official-financial-crisis-inquiry-reports",
       "path": "data/md/critical-review-of-major-official-financial-crisis-inquiry-reports",
       "source_tree_sha": "d09f7db498f1bcae1dab338ec93cb3f8a86943d0",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Critical Review of Major Official Financial-Crisis Inquiry Reports",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "32988",
+        "local_link_or_image_count": "0",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "css-history",
       "path": "data/md/css-history",
       "source_tree_sha": "e8c2c2b65c7e9997b008f3acca63702cdbdcd6ce",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "A Comprehensive History of CSS",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "193546",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "culture-gothic",
       "path": "data/md/culture-gothic",
       "source_tree_sha": "937f042d9b59c4322e3f84bc9a7097ee74e3cece",
-      "state": "untriaged"
+      "state": "excluded-legacy-archived",
+      "legacy": {
+        "title": "Aesthetics for the Maimed",
+        "lifecycle": "archived",
+        "draft": "true",
+        "type": "essay",
+        "editorial_profile": "stylized",
+        "voice": "polemical",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "33452",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "archived",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "current-year-structure-of-taxes-in-the-united-states",
       "path": "data/md/current-year-structure-of-taxes-in-the-united-states",
       "source_tree_sha": "6a35bd1572f25ea2c59f4d827a5225c751edebb2",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Current-Year Structure of Taxes in the United States",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "43673",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "darrieus-vawt-design-construction-1-10-kw",
       "path": "data/md/darrieus-vawt-design-construction-1-10-kw",
       "source_tree_sha": "bcdbc7ca5926cf51468a661c06dd3c8b704ca5ac",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Darrieus VAWT Design & Construction (1–10 kW)",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "1",
+        "legacy_media_files": "0",
+        "body_bytes": "42818",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "desalination-plant-design-and-construction",
       "path": "data/md/desalination-plant-design-and-construction",
       "source_tree_sha": "3a7075b45e2d445f4c7b409c5a95105e872665e7",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Desalination Plant Design and Construction",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "64015",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "distinguishing-borderer-right-coded-vs-left-awkward-authentic-internet-memes-a-research-framewo",
       "path": "data/md/distinguishing-borderer-right-coded-vs-left-awkward-authentic-internet-memes-a-research-framewo",
       "source_tree_sha": "210dbec0cbb4c046e39f1a415d0a4f206bfbb57c",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'The Borderer Signal: Separating Meme Style from Ideology'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "29013",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "electric-motor-design-principles-types-and-practices",
       "path": "data/md/electric-motor-design-principles-types-and-practices",
       "source_tree_sha": "eff3993b5841ea9c8c1478fe802a63e8e421ab1e",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Electric Motor Design_ Principles, Types, and Practices",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "1",
+        "legacy_media_files": "0",
+        "body_bytes": "48344",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "electric-motors-v2",
       "path": "data/md/electric-motors-v2",
       "source_tree_sha": "db51c929116dabb0631ac3e0f86c6f8b4581404c",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "'Electric Motors: Design, Control, Manufacturing, and Future Trends'",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "49382",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "emptiness-of-deleuze",
       "path": "data/md/emptiness-of-deleuze",
       "source_tree_sha": "57b7bd6204e4728dcf767efc90b29138a8027346",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "The Emptiness of Deleuze",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "39209",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "fake-populism-and-neil-young",
       "path": "data/md/fake-populism-and-neil-young",
       "source_tree_sha": "a3dd35d062d78cb0314ae1c8864059854ff64581",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Fake Populism and Neil Young",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "39615",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "fallen-aristocracy",
       "path": "data/md/fallen-aristocracy",
       "source_tree_sha": "1ddc987ceae1066a326603e104cad89163b4c700",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'Fallen Aristocrats: Status Loss, Elite Conversion, and Political Reaction'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "17952",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "federal-legal-landscape",
       "path": "data/md/federal-legal-landscape",
       "source_tree_sha": "f1ec0c8856827da8e61d60c056c5fa592afcfb41",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Federal Legal Landscape",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "47382",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "formalizing-the-elite-xenophilia-hypothesis",
       "path": "data/md/formalizing-the-elite-xenophilia-hypothesis",
       "source_tree_sha": "52e20cfbafdccecd7b203c31393a90d8c3a989f1",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Formalizing the Elite Xenophilia Hypothesis",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "1",
+        "legacy_media_files": "0",
+        "body_bytes": "46296",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "gaht-research-report-summary",
       "path": "data/md/gaht-research-report-summary",
       "source_tree_sha": "b22820af8e4e7a9411f2cef6ea383bf0389a288b",
-      "state": "untriaged"
+      "state": "excluded-legacy-archived",
+      "legacy": {
+        "title": "GAHT Research Report Summary",
+        "lifecycle": "archived",
+        "draft": "true",
+        "type": "research-brief",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "12712",
+        "local_link_or_image_count": "0",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "archived",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "gaht",
       "path": "data/md/gaht",
       "source_tree_sha": "f94cc9a90d4ab71cb1870df9994b0834462fc893",
-      "state": "untriaged"
+      "state": "held-legacy-blocked",
+      "legacy": {
+        "title": "'Feminizing Gender-Affirming Hormone Therapy: Effects, Risks, and Evidence by Age'",
+        "lifecycle": "review",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "29134",
+        "local_link_or_image_count": "0",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "review",
+        "queue_work_state": "blocked"
+      }
     },
     {
       "slug": "geometry-semantics",
       "path": "data/md/geometry-semantics",
       "source_tree_sha": "9206ad102eae9697f4794a9488da2a440af6e29d",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Semantics of \"Geometry\" from Euler to Today",
+        "lifecycle": "final",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "257589",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "global-population-dynamics-peaks-in-population-level-and-growth-rates",
       "path": "data/md/global-population-dynamics-peaks-in-population-level-and-growth-rates",
       "source_tree_sha": "aeb390d077710cb0b5ee59b6773b3fc71858b5dc",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "'Global Population Dynamics: Peaks in Population Level and Growth Rates'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "19865",
+        "local_link_or_image_count": "0",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "grrm-deconstructed",
       "path": "data/md/grrm-deconstructed",
       "source_tree_sha": "27314b92d3a5e47fbed30d4997c36b162fda0c0d",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'The World Beneath the War: Material Reality in Westeros and Middle-earth'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "24849",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "hasan",
       "path": "data/md/hasan",
       "source_tree_sha": "f992ac39278665a446cd774b77cc4a8cec91c5f4",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "HasanAbi as a Platform-Native Political Brand",
+        "lifecycle": "draft",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "190020",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "hasanabi-popularity-analysis",
       "path": "data/md/hasanabi-popularity-analysis",
       "source_tree_sha": "b5f759018124f15c67ad77bc8f5afff80808f945",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "HasanAbi Popularity Analysis",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "183513",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "heaviside",
       "path": "data/md/heaviside",
       "source_tree_sha": "555d1d0dee3071715daae44cc0d22da17ef5361e",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "'The Calculus of the Wire: Oliver Heaviside and the Engineering of Electromagnetism'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "29898",
+        "local_link_or_image_count": "0",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "highway-engineering",
       "path": "data/md/highway-engineering",
       "source_tree_sha": "121376ba32f20f4c5c2c47557e0fd9e45dadfc67",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "From Dirt Track to Durable Highway",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "1",
+        "legacy_media_files": "0",
+        "body_bytes": "67818",
+        "local_link_or_image_count": "1",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "history-of-business-accounting",
       "path": "data/md/history-of-business-accounting",
       "source_tree_sha": "749466e2a53febe82c2cbd6eb9049f0edbf4a246",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "History of Business Accounting",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "47238",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "history-of-quantitative-finance",
       "path": "data/md/history-of-quantitative-finance",
       "source_tree_sha": "b8caf62b388de25326be9317387355780b06312f",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "A History of Quantitative Finance",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "51902",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "hitler-philosophy",
       "path": "data/md/hitler-philosophy",
       "source_tree_sha": "629fff64f2a79207ed8e8db7cb9768269acd3423",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Adolf Hitler's Ideology from Origins to Demise (1907--1945)",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "47565",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "homological-algebra",
       "path": "data/md/homological-algebra",
       "source_tree_sha": "ee3219ea9722d33b7aea6365ccedf3e758b2de3e",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The History and Impact of Homological Algebra",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "208189",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "how-llms-challenge-chomskyan-assumptions-analytical-report",
       "path": "data/md/how-llms-challenge-chomskyan-assumptions-analytical-report",
       "source_tree_sha": "fc94463d10c9c1264d60c177bed113a4ad4ad524",
-      "state": "untriaged"
+      "state": "imported-provisional",
+      "legacy": {
+        "title": "'The Learner in the Corpus: What LLMs Actually Show About Chomsky'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "27993",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      },
+      "noetica_id": "ART-0002"
     },
     {
       "slug": "html-history",
       "path": "data/md/html-history",
       "source_tree_sha": "412e0c596d73f8a7fd3f55c1f7824a5419cab24e",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "History of HTML (1990--2025)",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "150531",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "in-house-vertical-farms",
       "path": "data/md/in-house-vertical-farms",
       "source_tree_sha": "830b8385261e078ac6e1902c9af36ac15eccfd1c",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "In-House Vertical Farms",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "2",
+        "legacy_media_files": "0",
+        "body_bytes": "54737",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "intergenerational-extraction-in-liberal-democracies",
       "path": "data/md/intergenerational-extraction-in-liberal-democracies",
       "source_tree_sha": "d2ad6ddcf98b4feb241a2500fa1977adea283fe4",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "Intergenerational Extraction in Liberal Democracies",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "28679",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "javascript-history",
       "path": "data/md/javascript-history",
       "source_tree_sha": "864515e3896ef8640e36e6d663ab2c293b5988d7",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Formal and Informal History of JavaScript (1995--2025)",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "211082",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "jewish-political-activism",
       "path": "data/md/jewish-political-activism",
       "source_tree_sha": "2c0985300d37d74a82a1a00221916ce1fca6c870",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Jewish Political Activism in the United States",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "38600",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "journalists-and-the-u-s-state-structural-alignment-incentives-and-evidence",
       "path": "data/md/journalists-and-the-u-s-state-structural-alignment-incentives-and-evidence",
       "source_tree_sha": "08411993c9cb278c7ad91fb18abd7bf673f11b83",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Journalists and the U.S. State_ Structural Alignment, Incentives, and Evidence",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "58095",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "judges-in-the-judicial-process-of-the-united-states",
       "path": "data/md/judges-in-the-judicial-process-of-the-united-states",
       "source_tree_sha": "52aae79c47ce438b58a4db4fc4275a261a41cf7e",
-      "state": "untriaged"
+      "state": "excluded-legacy-archived",
+      "legacy": {
+        "title": "Judges in the Judicial Process of the United States",
+        "lifecycle": "archived",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "49823",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": "archived",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "kern-weed",
       "path": "data/md/kern-weed",
       "source_tree_sha": "d15d7a5c803527f1be8307de7f924391b4479590",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Kern County and the Cannabis Legal Environment",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "48451",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "labor-competition-and-intergroup-tension-between-african-americans-and-mexican-and-latino-workers-in",
       "path": "data/md/labor-competition-and-intergroup-tension-between-african-americans-and-mexican-and-latino-workers-in",
       "source_tree_sha": "29324e8c859bcde5a789164d05c9b8d770acf7d5",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Labor Competition and Intergroup Tension Between African Americans and Mexican and Latino Workers in",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "55835",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "land-rooted-ethno",
       "path": "data/md/land-rooted-ethno",
       "source_tree_sha": "b30e3a66657e6a6cc48200b8a0d5e2cd2926076e",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Land-Rooted Regional Ethnocultures, Elite Cultural Standardization, and Persistent Right Dissidence",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "research-essay",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "283540",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens",
       "path": "data/md/lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens",
       "source_tree_sha": "73a1210c075da0d1ae44fff0594a62ad0c51d6be",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Lawyers, Institutions, and Moral Order in the “Yankee Nation” Folkways Lens",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "63269",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "liberal-gothic-an-analytical-report",
       "path": "data/md/liberal-gothic-an-analytical-report",
       "source_tree_sha": "75f2da5e0f5769d04a99edfd41dfe59299a80d7f",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "'Liberal Gothic: A Diagnostic Taxonomy'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "30455",
+        "local_link_or_image_count": "0",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "liberal-gothic-quick-facts",
       "path": "data/md/liberal-gothic-quick-facts",
       "source_tree_sha": "7679bdafd2b291bbb0cbaa3aa9b940dd3dcecaa2",
-      "state": "untriaged"
+      "state": "excluded-legacy-archived",
+      "legacy": {
+        "title": "'Liberal Gothic: Quick Facts'",
+        "lifecycle": "archived",
+        "draft": "true",
+        "type": "briefing",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "29109",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": "archived",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "liberalism-as-political-domestication",
       "path": "data/md/liberalism-as-political-domestication",
       "source_tree_sha": "e10cfce1e81f35f47a9419450745968a55138cd0",
-      "state": "untriaged"
+      "state": "excluded-legacy-archived",
+      "legacy": {
+        "title": "Liberalism as Political Domestication",
+        "lifecycle": "archived",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "4",
+        "body_bytes": "39821",
+        "local_link_or_image_count": "4",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "archived",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "liberalism-equality-and-the-leftward-drift-thesis",
       "path": "data/md/liberalism-equality-and-the-leftward-drift-thesis",
       "source_tree_sha": "799632f25d73926ebc7de88d77af332f59655c90",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Liberalism, Equality, and the Leftward Drift Thesis",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "2",
+        "body_bytes": "49521",
+        "local_link_or_image_count": "2",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "liberalism-social-disembedding-and-managed-dependency",
       "path": "data/md/liberalism-social-disembedding-and-managed-dependency",
       "source_tree_sha": "bec52384261c14a714594899f0d60563868f7b6e",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "Liberalism, Social Disembedding, and Managed Dependency",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "32093",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "linear-algebra-history-report",
       "path": "data/md/linear-algebra-history-report",
       "source_tree_sha": "1f303a364b73267f9150d528c67a7800b16d4e74",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Making of Linear Algebra",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "25413",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "male-suicide-research-outline",
       "path": "data/md/male-suicide-research-outline",
       "source_tree_sha": "52598142024738b17914bc9d1a985be65480d45f",
-      "state": "untriaged"
+      "state": "excluded-legacy-archived",
+      "legacy": {
+        "title": "Male Suicide Research Outline",
+        "lifecycle": "archived",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "5",
+        "legacy_media_files": "0",
+        "body_bytes": "277993",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": "archived",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "male-suicide",
       "path": "data/md/male-suicide",
       "source_tree_sha": "e680c4210c6e1bfd8f0281d605b30ff8d355147e",
-      "state": "untriaged"
+      "state": "held-legacy-blocked",
+      "legacy": {
+        "title": "Male Suicide in the United States Since 2000",
+        "lifecycle": "review",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "38228",
+        "local_link_or_image_count": "0",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "review",
+        "queue_work_state": "blocked"
+      }
     },
     {
       "slug": "marx-engels-manifesto-analysis",
       "path": "data/md/marx-engels-manifesto-analysis",
       "source_tree_sha": "199629e0a0717b82de83b226dd6f17d2142de89f",
-      "state": "untriaged"
+      "state": "excluded-legacy-archived",
+      "legacy": {
+        "title": "Marx Engels Manifesto Analysis",
+        "lifecycle": "archived",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "61060",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": "archived",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "marx-engels",
       "path": "data/md/marx-engels",
       "source_tree_sha": "9684bcfcc4299783669aaed652e402c960011c10",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'Before “Scientific Socialism”: Marx, Engels, and the Communist Manifesto'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "research-essay",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "22190",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "marxism-bibliography",
       "path": "data/md/marxism-bibliography",
       "source_tree_sha": "56053cad77735843696fe7f0b6ab9d520f7def47",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Comprehensive Marxist Literature (1840--2025)",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "research",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "200335",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "marxism-evolution",
       "path": "data/md/marxism-evolution",
       "source_tree_sha": "58dcf6042ee6726e6106601453b5589f43039211",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Evolution of Marxism",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "essay",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "407429",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "marxism-research-clarifications",
       "path": "data/md/marxism-research-clarifications",
       "source_tree_sha": "e9fd8aee7a469f51e565610d4780138ee3f117bf",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Marxism Research Clarifications",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "392729",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "mass-and-indiscriminate-immigration-as-indirect-corporate-welfare",
       "path": "data/md/mass-and-indiscriminate-immigration-as-indirect-corporate-welfare",
       "source_tree_sha": "e504dddd17176f29d6ac039ac848780c38b13a2d",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Mass and Indiscriminate Immigration as Indirect Corporate Welfare",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "1",
+        "legacy_media_files": "0",
+        "body_bytes": "48052",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "matrix-culture",
       "path": "data/md/matrix-culture",
       "source_tree_sha": "c7561bffe0a7474c8880ee74eba1d19d7a455c68",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Matrix as Cultural Technology",
+        "lifecycle": "stable",
+        "draft": "false",
+        "type": "essay",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "189465",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "mauler",
       "path": "data/md/mauler",
       "source_tree_sha": "93f745d029e23a3a577fcba503a7d25bf1d8ce75",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Ad Hoc \"Maulerian School of Film Criticism\"",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "185582",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "maxwells-equations-a-human-centered-historical-and-scientific-analysis",
       "path": "data/md/maxwells-equations-a-human-centered-historical-and-scientific-analysis",
       "source_tree_sha": "c1c7b5ee6f14ef0192f603597cdb48815231c987",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'The Light in the Field: Maxwell, Faraday, and the Making of Electromagnetism'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "24059",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "meme-culture-and-borderer-right-style-a-research-report",
       "path": "data/md/meme-culture-and-borderer-right-style-a-research-report",
       "source_tree_sha": "f90785e8b5e1805f67a2648c8b63f8e4efe6d501",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "Meme Culture and the “Borderer-Right” Style Hypothesis",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "24937",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "moby-dick-as-yankee-self-aggrandizement-and-self-indictment",
       "path": "data/md/moby-dick-as-yankee-self-aggrandizement-and-self-indictment",
       "source_tree_sha": "21ed7c6593118cc162424992c3c064c0ccfdc73e",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'The Yankee Leviathan: Grandeur and Self-Indictment in Moby-Dick'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "27397",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "modern-progressive-marxism",
       "path": "data/md/modern-progressive-marxism",
       "source_tree_sha": "188989b1383b1bde98bb1c0160cb8b091cc5461f",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Formalizing the Connection Between Modern Progressive Politics and Marxism",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "2",
+        "body_bytes": "54396",
+        "local_link_or_image_count": "2",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "nations-right-wing-critique",
       "path": "data/md/nations-right-wing-critique",
       "source_tree_sha": "f229da7cd9f6e666a999b1bb82f9934a46f13b60",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Nation's Right-Wing Critique",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "3",
+        "legacy_media_files": "0",
+        "body_bytes": "39090",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "neural-networks",
       "path": "data/md/neural-networks",
       "source_tree_sha": "5b265b5742eff535aac221820bcacb110c76f7f0",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "History of Neural Networks in Computing (1940s--2026)",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "250301",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "nietzche-math-critique",
       "path": "data/md/nietzche-math-critique",
       "source_tree_sha": "82a6e6e0589a049724b6ea83401da686d7234737",
-      "state": "untriaged"
+      "state": "excluded-legacy-archived",
+      "legacy": {
+        "title": "Dead Symbols and their Worship",
+        "lifecycle": "archived",
+        "draft": "true",
+        "type": "essay",
+        "editorial_profile": "stylized",
+        "voice": "nietzschean",
+        "duplicate_review": "not-applicable",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "67089",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "archived",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "number-theory-from-euler",
       "path": "data/md/number-theory-from-euler",
       "source_tree_sha": "fe6cfda70e61487c179d0a2b9971a8bf75d81d0e",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Number Theory from Euler to Today",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "97202",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "obj-vs-sub",
       "path": "data/md/obj-vs-sub",
       "source_tree_sha": "e5c82e19f59226ad825f47f24b9bb8fd3fbfa59a",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "'Objectivity vs. Subjectivity: Philosophical Debate and Implications'",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "68675",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "operators-social-history",
       "path": "data/md/operators-social-history",
       "source_tree_sha": "ff8cb8766efd2d746617f11644532f6cba7ffdfb",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "A Social History of \"Operators\" in Mathematics",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "143174",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "piketty-liberal-pmc-critique",
       "path": "data/md/piketty-liberal-pmc-critique",
       "source_tree_sha": "59a8cf9686312deca5e9a3be0d8e8337b78858c1",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "'Piketty and the Liberal PMC: A Critique'",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "1",
+        "legacy_media_files": "0",
+        "body_bytes": "54476",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "prestige-economy-of-knowledge-in-early-modern-europe-c-1100-c-1850",
       "path": "data/md/prestige-economy-of-knowledge-in-early-modern-europe-c-1100-c-1850",
       "source_tree_sha": "27a472fbedc7d86bc769a91cedab23b610c03c2d",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'What Knowledge Was Worth: Office, Patronage, and Technical Power in Europe, c.1100–1850'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "36278",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "proudhon-mutualism-report",
       "path": "data/md/proudhon-mutualism-report",
       "source_tree_sha": "447a0d85cdeecf635699c7d17ce8f2bbcae103c9",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'Proudhon’s Mutualism: Property, Reciprocity, and Mutual Credit'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "32009",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "puritan-moral-psychology",
       "path": "data/md/puritan-moral-psychology",
       "source_tree_sha": "c670cb00554076f9b8408597a460e32c2d88228c",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "Puritan Moral Psychology and the Genealogy of American Progressivism",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "32195",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti",
       "path": "data/md/rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti",
       "source_tree_sha": "1b68cf50a5b10becfd2dc67808a05df6c46c2a4d",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Rebel-PMC Paradox_ Symbolic Rebellion and Professional-Managerial Embeddedness in Left‑Liberal Insti",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "61632",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "report-elite-discourse-and-structural-critique",
       "path": "data/md/report-elite-discourse-and-structural-critique",
       "source_tree_sha": "1f10f301570f55c2d872c5f1588324a468b3b35c",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Elite Discourse and Structural Critique",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "8563",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "republican-administrations-as-the-enforcers-of-u-s-imperial-policy",
       "path": "data/md/republican-administrations-as-the-enforcers-of-u-s-imperial-policy",
       "source_tree_sha": "e41d1084ad18252627b555c91c88d06cf2e0dcad",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Republican Administrations as the Enforcers of U.S. Imperial Policy",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "42811",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "republicans-as-moderating-opposition-without-a-rival-order",
       "path": "data/md/republicans-as-moderating-opposition-without-a-rival-order",
       "source_tree_sha": "80615efa601e72e9fa85cc288e94b0d370ff9bc3",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "Republicans as Moderating Opposition Without a Rival Order",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "20965",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "savonius-wind-turbines-comprehensive-design-diy-guide",
       "path": "data/md/savonius-wind-turbines-comprehensive-design-diy-guide",
       "source_tree_sha": "1b45b327e6e771966d5acef5925f4826465f7e7d",
-      "state": "untriaged"
+      "state": "held-legacy-blocked",
+      "legacy": {
+        "title": "Savonius Wind Turbines – Comprehensive Design & DIY Guide",
+        "lifecycle": "review",
+        "draft": "true",
+        "type": "guide",
+        "editorial_profile": "technical",
+        "voice": "instructional",
+        "duplicate_review": "pending",
+        "has_changelog": "true",
+        "asset_files": "1",
+        "legacy_media_files": "0",
+        "body_bytes": "26524",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": "review",
+        "queue_work_state": "blocked"
+      }
     },
     {
       "slug": "selective-freudian-explanations-in-political-and-media-discourse",
       "path": "data/md/selective-freudian-explanations-in-political-and-media-discourse",
       "source_tree_sha": "da5e6d7425ec3e29a7b849a80d00abec666a523a",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "Selective Freudian Explanations in Political and Media Discourse",
+        "lifecycle": "ready",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "8603",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "ready",
+        "queue_work_state": "in-progress"
+      }
     },
     {
       "slug": "structure-and-layout-of-the-cryptocurrency-ecosystem",
       "path": "data/md/structure-and-layout-of-the-cryptocurrency-ecosystem",
       "source_tree_sha": "c4705ed6f860f4ac88a0ed013e8357ab72633147",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Structure and Layout of the Cryptocurrency Ecosystem",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "55486",
+        "local_link_or_image_count": "0",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "structure-and-sources-of-american-law",
       "path": "data/md/structure-and-sources-of-american-law",
       "source_tree_sha": "e4365be8f0ceb647c6da56e45e0c1ace606caed6",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Structure and Sources of American Law",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "45594",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "symbolic-post-masculinity",
       "path": "data/md/symbolic-post-masculinity",
       "source_tree_sha": "0b5af6705084c17b7cc292ea9d7a8a6c7727ba42",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Symbolic Post-Masculinity",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "1",
+        "legacy_media_files": "0",
+        "body_bytes": "43035",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "taylor",
       "path": "data/md/taylor",
       "source_tree_sha": "9b14c0438307b554fcd2fe7835b392a6cec0281b",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "'Taylor Lorenz: Controversy and Media Ethics (Annotated Bibliography)'",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "bibliography",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "287147",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "testing-the-hypothesis-that-culture-is-parasitic-on-unsatisfied-human-needs",
       "path": "data/md/testing-the-hypothesis-that-culture-is-parasitic-on-unsatisfied-human-needs",
       "source_tree_sha": "4d18c16f4ff62df70e1ef84826422c1bce79625d",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'The Hungry Mirror: Culture and Unmet Human Need'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "21438",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "the-carousel-of-right-wing-resistance-in-the-united-states",
       "path": "data/md/the-carousel-of-right-wing-resistance-in-the-united-states",
       "source_tree_sha": "1d6f92973523868c6d7ce359173f55e682836792",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Carousel of Right-Wing Resistance in the United States",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "56705",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "the-economy-of-non-bitcoin-cryptocurrencies",
       "path": "data/md/the-economy-of-non-bitcoin-cryptocurrencies",
       "source_tree_sha": "5ef224941233bd112dcba773a71f6f54d22f4ab0",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Economy of Non-Bitcoin Cryptocurrencies",
+        "lifecycle": "draft",
+        "draft": "true",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "46123",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "the-female-shadow",
       "path": "data/md/the-female-shadow",
       "source_tree_sha": "61e0c9cbf573389860e471d6fee66d9da6f047ab",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Female Shadow",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "3",
+        "body_bytes": "77699",
+        "local_link_or_image_count": "3",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "the-u-s-post-world-war-ii-boom-1945-1975",
       "path": "data/md/the-u-s-post-world-war-ii-boom-1945-1975",
       "source_tree_sha": "f06c237731c3b1465e4d9eaf4681948ed12ae1b0",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'The American High Tide: The Postwar Boom and Its Breaking Point, 1945–1975'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "31849",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "topology",
       "path": "data/md/topology",
       "source_tree_sha": "d657f647b2e3c202fa98cb6e3bb9cceae172645d",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Topology",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "article",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "147333",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "tyler-and-jews",
       "path": "data/md/tyler-and-jews",
       "source_tree_sha": "9d0416d2228c85f6a3cce5ea41fc56031ff9cc9d",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Tyler and Jews",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "41050",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "type-theory-history",
       "path": "data/md/type-theory-history",
       "source_tree_sha": "271064dd685ffde427f97f44e17c02aa61d1c718",
-      "state": "untriaged"
+      "state": "candidate-simple-import",
+      "legacy": {
+        "title": "'From Paradox to Proof: The History of Type Theory'",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "13843",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "united-states-of-empire",
       "path": "data/md/united-states-of-empire",
       "source_tree_sha": "fcae730c66f9df5d2df46da52745f36d579c0ccd",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The United States of Empire",
+        "lifecycle": "published",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "academic",
+        "voice": "neutral",
+        "duplicate_review": "reviewed",
+        "has_changelog": "true",
+        "asset_files": "2",
+        "legacy_media_files": "0",
+        "body_bytes": "13122",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "mechanical_flags": "[]",
+        "queue_lifecycle": "published",
+        "queue_work_state": "done-for-now"
+      }
     },
     {
       "slug": "when-subverted-masculinity-boomerangs-into-underdog-masculinity",
       "path": "data/md/when-subverted-masculinity-boomerangs-into-underdog-masculinity",
       "source_tree_sha": "f94539611b1b24fb30a6a974df16c0be5caae3e7",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "When “Subverted Masculinity” Boomerangs into “Underdog Masculinity”",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "72464",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "yankee-courts-and-legal-bias",
       "path": "data/md/yankee-courts-and-legal-bias",
       "source_tree_sha": "7425c3a129b1ea43bf6d50b53bca4305231392e6",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Yankee Courts and Legal Bias",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "29387",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "yankee-left",
       "path": "data/md/yankee-left",
       "source_tree_sha": "73a8a593a1ec67d635b52310ee1b0b117ba40219",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "The Yankee Left",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "50301",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     },
     {
       "slug": "yankee-white-supremacy",
       "path": "data/md/yankee-white-supremacy",
       "source_tree_sha": "97075ad7ae0c55ce576771e4d3dc28a73519d784",
-      "state": "untriaged"
+      "state": "pending-review",
+      "legacy": {
+        "title": "Yankee White Supremacy",
+        "lifecycle": "complete",
+        "draft": "false",
+        "type": "report",
+        "editorial_profile": "null",
+        "voice": "null",
+        "duplicate_review": "null",
+        "has_changelog": "false",
+        "asset_files": "0",
+        "legacy_media_files": "0",
+        "body_bytes": "40418",
+        "local_link_or_image_count": "0",
+        "risk_hints": "[]",
+        "queue_lifecycle": null,
+        "queue_work_state": null
+      }
     }
-  ]
+  ],
+  "reconciliation": {
+    "date": "2026-12-12",
+    "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
+    "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
+    "counts": {
+      "pending-review": 79,
+      "excluded-legacy-archived": 10,
+      "imported-provisional": 2,
+      "candidate-simple-import": 21,
+      "held-legacy-blocked": 3
+    },
+    "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation."
+  }
 }

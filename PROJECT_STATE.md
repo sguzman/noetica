@@ -1,7 +1,5 @@
 # Continuation state — 2026-12-12
 
-C00 foundation prepared. First queue entry RQ-0001 is the owner-requested Dune/OCD literary interpretation; three title-derived follow-up candidates are explicitly unassessed, not recovered author proposals. Inventory is pinned to a9134946bc2cbccaff76187f1ce0e8b35dab83ea and contains 115 directory candidates. No article bodies, private concepts or legacy changes in this foundation.
+C00 committed and verified. C01 batch 01 reconciled 115 source packages, imported two text-only eligible legacy packages as provisional living works, and grounded RQ-0002 plus two new research candidates in legacy text. See migration/BATCH_LOG.md and articles/catalog.json. RQ-0001 remains first priority. No private content or legacy repo changes.
 
-Next: verify this commit and Pages source/deployment; inspect legacy editorial queue and source metadata, locate explicit article ideas/outlines, reconcile inventory and import first eligible batch. Establish a Nix-managed publication build and automated structural checks; no claims of completed research or verified site yet. Private concept review later requires a private durable location and owner approval of public payloads. Marginalia disposition deferred. Preserve repository LICENSE and existing .gitignore.
-
-Human action: none for C01; eventual approval of private concept releases and legacy-site disposition. Do not change Pages settings without need and authorization.
+Next: verify destination content and package completeness, then C03 minimal Nix-managed publication pipeline with clear draft/provenance labels, structural validation and Pages deployment verification. Continue C01 batches after this; review held/archived packages without lifting restrictions. Private concept review and Marginalia decision remain deferred. Human action: none now. No claim-level review, source rights recheck, or site deployment verification completed.

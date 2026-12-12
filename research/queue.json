@@ -34,15 +34,25 @@
       "kind": "living-article",
       "title": "What would count as evidence against a linguistic theory in the age of language models?",
       "origin": {
-        "kind": "proposed-extension-from-public-legacy-titles",
+        "kind": "legacy-text-derived-extension",
         "paths": [
           "data/md/a-post-chomskyan-theory-of-language-in-the-age-of-llms",
           "data/md/how-llms-challenge-chomskyan-assumptions-analytical-report"
         ],
-        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea"
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "evidence": [
+          {
+            "path": "data/md/a-post-chomskyan-theory-of-language-in-the-age-of-llms/main.md",
+            "section": "A concrete experimental protocol; Falsifiers for the post-Chomskyan program"
+          },
+          {
+            "path": "data/md/how-llms-challenge-chomskyan-assumptions-analytical-report/main.md",
+            "section": "A better standard: adversarial learnability experiments"
+          }
+        ]
       },
       "epistemic_status": "unassessed",
-      "next_action": "Read both articles; resolve overlap and distinguish competence, learnability and empirical predictions."
+      "next_action": "Design a preregisterable experiment comparing child-scale generic and structured learners on a defined linguistic phenomenon; specify discriminating predictions and failure criteria before training."
     },
     {
       "id": "RQ-0003",
@@ -77,6 +87,36 @@
       },
       "epistemic_status": "unassessed",
       "next_action": "Read existing arguments; separate textual interpretation, historical evidence and psychological inference."
+    },
+    {
+      "id": "RQ-0005",
+      "priority": 5,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "What does a proof assistant guarantee? A comparison of type-theoretic judgments and trusted computation",
+      "origin": {
+        "kind": "legacy-text-derived-extension",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/type-theory-history/main.md",
+        "section": "Conclusion; Mathematical and engineering consequences"
+      },
+      "epistemic_status": "unassessed",
+      "next_action": "Bound the question to explicit kernels, axioms, definitional equality and trusted execution; compare concrete systems with primary documentation."
+    },
+    {
+      "id": "RQ-0006",
+      "priority": 6,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "From mechanical analogy to field theory: what counts as explanatory progress in electromagnetism?",
+      "origin": {
+        "kind": "legacy-text-derived-extension",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/maxwells-equations-a-human-centered-historical-and-scientific-analysis/main.md",
+        "section": "From mechanical analogy to dynamical field theory; What was actually unified"
+      },
+      "epistemic_status": "unassessed",
+      "next_action": "Compare primary texts and historical scholarship; distinguish mathematical equivalence, physical ontology and empirical prediction."
     }
   ]
 }

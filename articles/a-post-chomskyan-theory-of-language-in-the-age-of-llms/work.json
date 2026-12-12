@@ -1,0 +1,33 @@
+{
+  "id": "ART-0001",
+  "slug": "a-post-chomskyan-theory-of-language-in-the-age-of-llms",
+  "title": "Language Under Constraint: A Post-Chomskyan Theory for the LLM Era",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "unassessed-by-noetica",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/a-post-chomskyan-theory-of-language-in-the-age-of-llms",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "083ffec238876a8d035d99ae4156d296c18a829c"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "3eee2a94d7af253337a1b3aa4f7b200e9f44b7ef"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "git_blob_sha": "cb5505ceba8a7002510937432491b94ae6004033"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
+  "imported": "2026-12-12",
+  "revision": "0.1.0",
+  "body": "legacy/main.md",
+  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
+  "next_action": "Check source fidelity and bibliography; establish Noetica working version and claim ledger."
+}
