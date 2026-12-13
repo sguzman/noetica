@@ -219,3 +219,7 @@ Full Markdown, metadata and Org-mode sources inspected. Org-mode and Markdown bo
 ## ART-0046 cross-project boundary
 
 CI passed (49054716014). Cross-referenced Zetesis ZET-0001, confirmed paused with owner authorization limited to intake and archive listing. Added explicit statement that Noetica's editorial import does not resume research. No Zetesis files changed; no research activated.
+
+## Cross-project boundary — The Tragedy of Formalism
+
+The legacy manuscript maps directly to Zetesis ZET-0002 (paused; historical intake/archive listing only; no research execution authorized). Its existing record already preserves preliminary mathematical errors/counterexamples. ZET-0072 is adjacent coefficient-dynamics research; its bounded Campaign A is concluded and further work is unauthorized. No mathematical audit, research, or promotion performed in Noetica. The manuscript remains held pending explicit owner resumption of the relevant work.

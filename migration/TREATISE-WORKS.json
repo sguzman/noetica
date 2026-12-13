@@ -129,9 +129,25 @@
         "RQ-0035",
         "RQ-0025"
       ],
-      "disposition": "cross-project-review-required",
-      "reason": "Historical claims and proposed polynomial iteration machinery require mathematical review; compare Zetesis and related formal research before deciding canonical home.",
-      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+      "disposition": "held-cross-project-parked",
+      "reason": "Direct match to paused ZET-0002. Its owner authorization is historical intake and archive listing only; preliminary mathematical errors and counterexamples already exist there. ZET-0072 is adjacent and its bounded campaign is concluded. No Noetica mathematical review, research execution, or promotion while these boundaries remain.",
+      "inspection": "Full manuscript reviewed for cross-project identity and source scope; mathematical assessment deferred to the existing parked ZET-0002 record.",
+      "related_projects": [
+        {
+          "repository": "sguzman/zetesis",
+          "problem_id": "ZET-0002",
+          "status": "paused",
+          "owner_authorization": "historical-intake-and-archive-only",
+          "note": "Direct cross-project match for the original iterated-function-algebra question. Preliminary errors and counterexamples are already preserved there; no research execution authorized."
+        },
+        {
+          "repository": "sguzman/zetesis",
+          "problem_id": "ZET-0072",
+          "status": "concluded",
+          "owner_authorization": "bounded-Campaign-A-complete; no further campaign authorized",
+          "note": "Adjacent coefficient-dynamics work, not the same question. Broader tracks remain parked."
+        }
+      ]
     },
     {
       "slug": "death-by-manager",
