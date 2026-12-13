@@ -1,0 +1,149 @@
+---
+abstract: 'An analysis of the thesis that liberalism is inherently unstable and tends to generate pressure for broader equality, assessing whether this leftward drift necessarily culminates in socialism or Marxism.'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Politics
+- History
+- Political Theory
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-06-03'
+description: 'An evaluation of whether liberalism''s egalitarian promises inherently lead to socialism, concluding that while liberalism generates leftward pressure, its internal structures usually steer this into social democracy or reformism rather than revolution.'
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:liberalism-equality-and-the-leftward-drift-thesis
+isCJKLanguage: false
+keywords:
+- Liberalism, Equality, and the Leftward Drift Thesis
+- Political Theory
+- History
+- Philosophy
+- Marxism
+- Social Democracy
+- Politics
+- Equality
+lang: en
+language: English
+lastmod: '2026-06-03'
+layout: ''
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+license: CC0-1.0
+linkTitle: Liberalism, Equality, and the Leftward Drift Thesis
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-06-03'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:liberalism-equality-and-the-leftward-drift-thesis
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Liberalism, Equality, and the Leftward Drift Thesis
+  notes: ''
+  number: '111'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Liberalism, Equality, and the Leftward Drift Thesis
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '111'
+report-number: '111'
+report-year: '2026'
+report_no: 111
+report_number: 111
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 111
+series-title: Marginalia Reports
+series_number: 111
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: liberalism-equality-and-the-leftward-drift-thesis
+status: complete
+subject:
+- Politics
+- History
+subjects:
+- Politics
+- History
+subtitle: ''
+summary: 'An evaluation of whether liberalism''s egalitarian promises inherently lead to socialism, concluding that while liberalism generates leftward pressure, its internal structures usually steer this into social democracy or reformism rather than revolution.'
+tags:
+- liberalism-equality-and-the-leftward-drift-thesis
+- political-theory
+- philosophy
+- history
+- politics
+title: Liberalism, Equality, and the Leftward Drift Thesis
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

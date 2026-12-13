@@ -2696,6 +2696,57 @@
         "ART-0068"
       ],
       "next_action": "Audit Indian and Algerian historical sources and McKinley's order; inspect Resolution 2625, Nicaragua and historical occupation law; verify both illustrations against original collection records before reuse."
+    },
+    {
+      "id": "ART-0076",
+      "slug": "liberalism-equality-and-the-leftward-drift-thesis",
+      "title": "Liberalism, Equality, and the Leftward Drift Thesis",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional-political-theory-comparison; inherited-source-leads; historical-frequency-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/liberalism-equality-and-the-leftward-drift-thesis",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "935ff643736df950a0dda6f5f69294f5d62fb7a4"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "6257c88f9849e5a5820a8a36f09ecf3210b3d136"
+          }
+        ],
+        "excluded_assets": [
+          {
+            "name": "media/media/rId36.png",
+            "git_blob_sha": "565688b0a288cb3306a6ee32defe433c75cb1ca3",
+            "size_bytes": 24493,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited mechanism diagram; underlying visual and reproduction provenance not independently verified. Textual pathway table substituted."
+          },
+          {
+            "name": "media/media/rId45.png",
+            "git_blob_sha": "29d210e696f37012a59dc3fe0996140a55b4d592",
+            "size_bytes": 14657,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited timeline diagram; visual and reproduction provenance not independently verified. Historical comparison table substituted."
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; both diagram rights and provenance independently unverified.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Inherited narrative and bibliography screened; three propositions, three liberal variants, five pathways, eight historical comparison leads and six stabilizers retained. Two diagrams replaced by narrative-derived portable tables; no visual inspection or independent source audit. Two related manuscripts have zero six-token shingle overlap.",
+      "related_articles": [
+        "ART-0018",
+        "ART-0027"
+      ],
+      "next_action": "Audit primary texts and historical cases; operationalize competing transition hypotheses and comparative sampling; independently verify the two original diagrams before any visual reuse."
     }
   ]
 }

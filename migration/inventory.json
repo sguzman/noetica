@@ -3286,7 +3286,7 @@
       "slug": "liberalism-equality-and-the-leftward-drift-thesis",
       "path": "data/md/liberalism-equality-and-the-leftward-drift-thesis",
       "source_tree_sha": "799632f25d73926ebc7de88d77af332f59655c90",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Liberalism, Equality, and the Leftward Drift Thesis",
         "lifecycle": "complete",
@@ -3312,7 +3312,7 @@
       },
       "intake": {
         "cohort": "media-conversion",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -3320,8 +3320,56 @@
           "assign register and readiness; record limits",
           "asset provenance and relative link/render validation",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "Bounded political-theory reconstruction; two diagram exclusions and portable narrative-derived tables.",
+        "next": "Audit primary texts and historical cases; operationalize competing transition hypotheses and comparative sampling; independently verify the two original diagrams before any visual reuse.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "935ff643736df950a0dda6f5f69294f5d62fb7a4",
+            "size_bytes": 49521
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "6257c88f9849e5a5820a8a36f09ecf3210b3d136",
+            "size_bytes": 3611
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Political theory and comparative historical framework",
+          "limitations": "No new external audit or visual inspection; frequency claims unvalidated.",
+          "excluded_assets": [
+            {
+              "name": "media/media/rId36.png",
+              "git_blob_sha": "565688b0a288cb3306a6ee32defe433c75cb1ca3",
+              "size_bytes": 24493,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited mechanism diagram; underlying visual and reproduction provenance not independently verified. Textual pathway table substituted."
+            },
+            {
+              "name": "media/media/rId45.png",
+              "git_blob_sha": "29d210e696f37012a59dc3fe0996140a55b4d592",
+              "size_bytes": 14657,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited timeline diagram; visual and reproduction provenance not independently verified. Historical comparison table substituted."
+            }
+          ],
+          "related_source_shingle_jaccard": [
+            {
+              "id": "ART-0018",
+              "jaccard": 0
+            },
+            {
+              "id": "ART-0027",
+              "jaccard": 0
+            }
+          ]
+        }
+      },
+      "noetica_id": "ART-0076"
     },
     {
       "slug": "liberalism-social-disembedding-and-managed-dependency",
@@ -5729,9 +5777,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 69,
+      "imported-provisional": 70,
       "excluded-legacy-archived": 10,
-      "pending-review": 30,
+      "pending-review": 29,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5742,7 +5790,7 @@
         "reviewed-text": 5,
         "reviewed-media": 2,
         "high-scrutiny": 0,
-        "media-conversion": 4,
+        "media-conversion": 3,
         "long-form": 22,
         "draft-recovery": 4,
         "standard-text": 13

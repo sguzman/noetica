@@ -359,3 +359,7 @@ ART-0074 imports Taylor Lorenz and the Ethics of Internet-Culture Journalism as 
 ## C01 media-conversion import 01 — ART-0075
 
 ART-0075 imports Civilizing Injustice? Colonial Conquest and Moral Pretexts; three historical cases and four normative concerns retained; four indexed HTML records checked. Corrected Charter exceptions, R2P scope and historical legal distinctions; both images source-only, absolute paths and raw timeline removed. Full historical/legal and image rights audit pending. Catalog 75; queue 165; pending 30, media-conversion 4. ART-0074 CI passed.
+
+## C01 media-conversion import 02 — ART-0076
+
+ART-0076 imports Liberalism, Equality, and the Leftward Drift Thesis; three propositions, three variants, five pathways, eight historical leads and six stabilizers retained. Both diagrams source-only; portable narrative-derived tables substituted. No new external audit or visual inspection. Two related manuscripts textually distinct. Catalog 76; queue 165; pending 29, media-conversion 3.
