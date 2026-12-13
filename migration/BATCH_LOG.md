@@ -303,3 +303,7 @@ C01 high-scrutiny reconciliation 15: Kern County and the Cannabis Legal Environm
 ## C01 high-scrutiny import 16 — ART-0064
 
 ART-0064 imports Migration Regimes and Indirect Employer Subsidies; six conditional mechanisms retained, employer benefit distinguished from subsidy, explicit counterfactuals and falsifiers added. Targeted indexed National Academies, ILO and Bracero study records checked. Unverified coefficients/current law removed; one diagram retained source-only with hash. Related source shingle Jaccard 0.00000, 0.00121. Catalog 64; queue 165; pending 41, high-scrutiny 10. Prior duplicate-reconciliation CI passed.
+
+## C01 high-scrutiny import 17 — ART-0065
+
+ART-0065 imports Symbolic Post-Masculinity as a conditional status-signaling hypothesis. Three response modes and four hypotheses retained; compensatory signaling distinguished from performativity; economic trends do not establish behavior. Two PubMed abstracts and two indexed scholarly records checked. Unverified numerical claims removed; one illustration source-only. Companion underdog manuscript shingle Jaccard 0.00008. Catalog 65; queue 165; pending 40, high-scrutiny 9. ART-0064 CI passed.

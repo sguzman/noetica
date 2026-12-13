@@ -2256,6 +2256,49 @@
         "ART-0057"
       ],
       "next_action": "Audit study-level estimates and current program rules; pre-register counterfactuals, outcomes and falsifiers; compare permit mobility reforms and fiscal incidence without assuming employer rents."
+    },
+    {
+      "id": "ART-0065",
+      "slug": "symbolic-post-masculinity",
+      "title": "Symbolic Post-Masculinity",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "conditional-sociological-hypothesis; limited-abstract-and-record-checks; causal-bridge-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/symbolic-post-masculinity",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "b110cd8fa58d16ac1251e843c7adf65cef3febc1"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "4a6ed5571d934561e02b6c224ffb562b55714b33"
+          }
+        ],
+        "excluded_assets": [
+          {
+            "name": "assets/media/rId29.png",
+            "git_blob_sha": "71efe22fce83b85920c974f61c2077bc789dc7ee",
+            "size_bytes": 401933,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited image with absolute local path; not republished pending provenance review."
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed; illustration excluded.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Inherited body and metadata inspected in sections. Two PubMed abstracts and two indexed scholarly records checked. Retains conditional mechanism, three response modes and four hypotheses; removes unverified trend estimates, universal causal claims and unsupported case inferences. Companion underdog manuscript six-word shingle Jaccard 0.00008.",
+      "related_articles": [
+        "ART-0048"
+      ],
+      "next_action": "Audit full primary studies and original theoretical sources; validate measures of recognition and symbolic expression; distinguish causal mechanisms from economic trends and platform incentives."
     }
   ]
 }
