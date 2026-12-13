@@ -1,0 +1,33 @@
+{
+  "id": "ART-0056",
+  "slug": "federal-legal-landscape",
+  "title": "California Cannabis Business Regulation: Federal, State and Local Layers (December 2026)",
+  "source_title": "Federal Legal Landscape",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "dated-legal-overview; federal-rescheduling-partial; local-permitting-varies; not-legal-advice",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/federal-legal-landscape",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "12c06ca292a376cfa344a05bac71a8a3a623faf8"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "0e52ff0222e8046f24226d3530da1112100e057b"
+      }
+    ]
+  },
+  "source_date_note": "Inherited report dated 2026-01-31 and converted 2026-04-20; this edition updates the legal status through 2026-12-12.",
+  "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Full inherited Markdown and metadata inspected. Current DEA medical-marijuana Schedule III rule and separate broader rescheduling hearing, 26 USC 280E, FinCEN FIN-2026-G001 (which supersedes 2014 guidance), California DCC licensing portals and 2026 regulations, SB1064, CDTFA cannabis excise rates and Kern County Planning's current local page checked. No parcel-specific legal determination or legal/tax advice.",
+  "next_action": "Refresh when DEA's broader rescheduling proceeding resolves, DCC implements the SB1064 combined-activities license, IRS issues guidance on 280E after the limited Schedule III rule, or California/local ordinances change. Do not use this article to determine a specific business's legality."
+}

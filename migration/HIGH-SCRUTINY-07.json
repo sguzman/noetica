@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/federal-legal-landscape",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "12c06ca292a376cfa344a05bac71a8a3a623faf8"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "0e52ff0222e8046f24226d3530da1112100e057b"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0056",
+  "checked_on": "2026-12-12",
+  "findings": [
+    {
+      "claim": "All marijuana remains Schedule I and no change is in effect.",
+      "disposition": "outdated-and-corrected",
+      "note": "April 2026 final rule moved qualifying FDA-approved and state-licensed medical products to Schedule III; broader marijuana rescheduling remains pending."
+    },
+    {
+      "claim": "The broader DEA rescheduling proposal became final in 2026.",
+      "disposition": "rejected",
+      "note": "DEA's current regulatory page shows a separate hearing process for the remainder of marijuana; no final broader rule as of Dec12."
+    },
+    {
+      "claim": "Section 280E applies uniformly to all state-licensed cannabis businesses.",
+      "disposition": "qualified",
+      "note": "26 USC 280E text applies to trafficking in Schedule I or II; the limited medical Schedule III rule creates a product/activity distinction. No conclusion on mixed operations; no post-rule IRS guidance located."
+    },
+    {
+      "claim": "FinCEN 2014 guidance remains current and SARs are required solely because a customer is a marijuana business.",
+      "disposition": "superseded-and-corrected",
+      "note": "FIN-2026-G001 issued Dec10 supersedes/replaces 2014 guidance; SAR not required solely because of marijuana-related activity, though ordinary BSA SAR criteria remain."
+    },
+    {
+      "claim": "California's combined-activities license is already available in the DCC public portal.",
+      "disposition": "qualified",
+      "note": "SB1064 requires DCC to establish it, but current public DCC guidance still says multiple licenses may be required and directs applicants to separate systems. Distinguish existing microbusiness license."
+    },
+    {
+      "claim": "California cannabis excise tax is 19 percent.",
+      "disposition": "outdated-and-corrected",
+      "note": "15% effective Oct1 2025; 19% applied only July1-Sept30 2025; rate adjustment delayed until FY2028-29."
+    },
+    {
+      "claim": "Kern County local rules permit commercial cannabis activity.",
+      "disposition": "corrected",
+      "note": "Kern County Planning page reviewed Dec5 2026 states all commercial cannabis activities are banned under County jurisdiction; incorporated cities are separate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEA Marijuana Rescheduling Regulatory Actions",
+      "url": "https://www.dea.gov/marijuana-rescheduling-regulatory-actions"
+    },
+    {
+      "title": "Federal Register 91 FR 22714",
+      "url": "https://www.federalregister.gov/documents/2026/04/28/2026-08964/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products"
+    },
+    {
+      "title": "26 USC 280E",
+      "url": "https://uscode.house.gov/us/usc/119-134/t26/s280E/"
+    },
+    {
+      "title": "FinCEN FIN-2026-G001",
+      "url": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf"
+    },
+    {
+      "title": "California DCC License Types",
+      "url": "https://www.cannabis.ca.gov/applicants/license-types/"
+    },
+    {
+      "title": "California DCC Access License Portals",
+      "url": "https://www.cannabis.ca.gov/applicants/access-license-portals/"
+    },
+    {
+      "title": "California SB1064",
+      "url": "https://www.cannabis.ca.gov/cannabis-laws/laws-and-regulations/2024-signed-and-vetoed-legislation/"
+    },
+    {
+      "title": "California DCC Regulations January 2026",
+      "url": "https://cdn.cannabis.ca.gov/wp-content/uploads/sites/2/2026/01/dcc_regulations_01012026.pdf"
+    },
+    {
+      "title": "CDTFA Cannabis Tax Rates",
+      "url": "https://cdtfa.ca.gov/taxes-and-fees/special-taxes-and-fees-tax-rates/"
+    },
+    {
+      "title": "Kern County Cannabis Land Use Ordinance",
+      "url": "https://kernplanning.com/cannabis-land-use-ordinance/"
+    }
+  ],
+  "limitations": [
+    "No parcel-specific local zoning determination.",
+    "No business-specific legal or tax analysis.",
+    "No post-rule IRS guidance resolving 280E for mixed medical/adult-use operations was located.",
+    "DEA broader rescheduling remains pending and may change.",
+    "DCC combined-activities license implementation not shown in current public portal."
+  ]
+}

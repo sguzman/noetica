@@ -1,0 +1,149 @@
+---
+abstract: 'Under federal law, cannabis (marijuana) remains a **Schedule I** controlled substance. The
+  DEA confirms that marijuana has “no currently accepted medical use” and remains illegal to cultivate[\[1\]](https://www.dea.gov/sites/default/files/2020-06/Marijuana-Cannabis-2020_0.pdf#:~:text=What%20is%20its%20legal%20status,Food%20and%20Drug).
+  Although DOJ proposed re-scheduling marijuana from I to III (as of May 2024)[\[2\]](https://www.federalregister.gov/documents/2024/05/21/2024-11137/schedules-of-controlled-substances-rescheduling-of-marijuana#:~:text=SUMMARY%3A),
+  no change is in effect, so cultivation is **still prohibited** by the Controlled Substances Act. Consequently,
+  licensed growers face federal enforcement risk: in theory DEA or DOJ could raid or prosecute operations
+  that violate fed…'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Law
+- United States Law
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-01-31'
+description: Under federal law, cannabis (marijuana) remains a **Schedule I** controlled substance. The
+  DEA confirms that marijuana has “no currently accepted medical use” and remains illegal to cultivate[\[1\]](https://www.dea.gov/sites/default/files/…
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:federal-legal-landscape
+isCJKLanguage: false
+keywords:
+- Federal Legal Landscape
+- Law
+- United States Law
+- Law of the United States
+lang: en
+language: English
+lastmod: '2026-01-31'
+layout: ''
+library_of_congress_classification:
+  class: KF
+  description: United States law, courts, legal doctrine, and legal institutions.
+  label: Law of the United States
+license: CC0-1.0
+linkTitle: Federal Legal Landscape
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-01-31'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general legal reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: Federal Legal Landscape.docx
+    tool: pandoc 3.6
+  discipline: law
+  domain: law
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:federal-legal-landscape
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Federal Legal Landscape
+  notes: ''
+  number: 009
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: united states law
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Federal Legal Landscape
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: 009
+report-number: 009
+report-year: '2026'
+report_no: 9
+report_number: 9
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 9
+series-title: Marginalia Reports
+series_number: 9
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: federal-legal-landscape
+status: complete
+subject:
+- Law
+- United States law
+subjects:
+- Law
+- United States law
+subtitle: ''
+summary: Under federal law, cannabis (marijuana) remains a **Schedule I** controlled substance. The DEA
+  confirms that marijuana has “no currently accepted medical use” and remains illegal to cultivate[\[1\]](https://www.dea.gov/sites/default/files/…
+tags:
+- federal-legal-landscape
+- law
+- united-states-law
+title: Federal Legal Landscape
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

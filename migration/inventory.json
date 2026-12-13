@@ -1711,7 +1711,7 @@
       "slug": "federal-legal-landscape",
       "path": "data/md/federal-legal-landscape",
       "source_tree_sha": "f1ec0c8856827da8e61d60c056c5fa592afcfb41",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Federal Legal Landscape",
         "lifecycle": "complete",
@@ -1740,7 +1740,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -1748,7 +1748,28 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny cannabis legal overview updated through 2026-12-12. Corrected April 2026 limited Schedule III medical-product rule vs pending broader rescheduling; updated 26 USC 280E statutory scope; replaced superseded FinCEN 2014 guidance with FIN-2026-G001 issued Dec10; refreshed DCC license/combined-activities status, CDTFA 15% excise rate and Kern County Planning's current commercial ban. No legal or tax advice.",
+        "next": "Refresh after DEA broader rescheduling, DCC combined-activities license implementation, IRS 280E guidance or local ordinance changes; no parcel/business legal determination.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "12c06ca292a376cfa344a05bac71a8a3a623faf8",
+            "size_bytes": 47152
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "0e52ff0222e8046f24226d3530da1112100e057b",
+            "size_bytes": 3881
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Dated federal/state/local cannabis legal framework through 2026-12-12; educational only.",
+          "limitations": "No parcel-specific legal determination, individual tax advice, or business compliance audit; broader DEA rescheduling pending."
+        }
       }
     },
     {
@@ -5165,9 +5186,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 49,
+      "imported-provisional": 50,
       "excluded-legacy-archived": 10,
-      "pending-review": 52,
+      "pending-review": 51,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
@@ -5177,7 +5198,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 21,
+        "high-scrutiny": 20,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

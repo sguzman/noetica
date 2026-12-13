@@ -259,3 +259,7 @@ Inherited desalination plant design/construction report reframed as conceptual p
 ## C01 high-scrutiny import 06 — ART-0054 and ART-0055
 
 Two distinct electric-motor manuscripts imported as complementary conceptual overviews. Source comparison (six-word shingles) found no meaningful text duplication. ART-0054 covers principles, motor families and safety; ART-0055 covers BLDC aerial-propulsion and axial-flux hub-motor integration archetypes. Removed original sizing, BOM, winding, manufacturing, wiring and unvalidated performance details. Checked IEC 60034-1:2026, IEC 60034-2-1:2024, IEC 61800-5-1:2022 and UL 1004-1 scope. No electromagnetic, thermal, mechanical, electrical or prototype validation. Inventory imported-provisional 49, pending-review 52; high-scrutiny 21. Catalog 55; queue 165.
+
+## C01 high-scrutiny import 07 — ART-0056
+
+Updated cannabis legal landscape through 2026-12-12. Corrected limited Schedule III rule for qualifying medical products vs pending broader DEA rescheduling; updated 26 USC 280E scope; replaced superseded FinCEN 2014 guidance with FIN-2026-G001 (Dec10), which no longer requires SAR solely for marijuana-related activity; refreshed DCC licensing and SB1064 combined-license status, 15% excise tax and Kern County Planning's current commercial ban. No parcel-specific or business-specific legal/tax advice. CC0 declared; no assets/inherited changelog. Inventory imported-provisional 50, pending-review 51; high-scrutiny 20. Catalog 56; queue 165.

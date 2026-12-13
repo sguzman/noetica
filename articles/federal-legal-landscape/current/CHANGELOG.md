@@ -1,0 +1,12 @@
+# Noetica editorial history
+
+## 0.2.0 — 2026-12-12
+
+- Preserved inherited Markdown and metadata byte-for-byte; no inherited changelog or assets were present in the pinned package.
+- Replaced the blanket statement that all marijuana remains Schedule I with the April 2026 limited Schedule III rule for qualifying FDA-approved and state-licensed medical products, while distinguishing the still-pending broader rescheduling proceeding.
+- Updated Section 280E to its statutory text (Schedule I/II) and flagged unresolved application questions for mixed operations and newly covered Schedule III medical products; no taxpayer-specific conclusion.
+- Replaced the superseded FinCEN 2014 marijuana-banking guidance with FIN-2026-G001, issued December 10, 2026; clarified that a SAR is not required solely because a customer engages in marijuana-related activity.
+- Updated California DCC license categories, clarified the difference between the SB 1064 combined-activities license requirement and the existing microbusiness license, and noted that the current public licensing portals still direct applicants to separate systems.
+- Updated California cannabis excise tax to 15% effective October 1, 2025; distinguished the temporary 19% period.
+- Updated Kern County local status from the County Planning page reviewed December 5, 2026; clarified that incorporated cities have separate local authority.
+- Educational overview only; no parcel-specific or business-specific legal/tax analysis.
