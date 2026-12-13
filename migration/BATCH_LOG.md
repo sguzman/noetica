@@ -271,3 +271,7 @@ Reframed Formalizing the Elite Xenophilia Hypothesis as a provisional, non-essen
 ## C01 high-scrutiny import 09 — ART-0058
 
 Consolidated two near-identical HasanAbi popularity reports (six-word shingle Jaccard 0.99948) into one historical 2018–2025 case study; second retained as alternate provenance. Removed stale/undated metrics, self-selected audience demographics, weakly sourced allegations, unsupported platform-bias and controversy-causes-growth claims. Distinguishes attention, participation, agenda-setting and persuasion. No current metrics, representative survey, income estimate or enforcement audit. Both source packages CC0; no assets/inherited changelog. Inventory imported-provisional 52, pending-review 49, consolidated-alternate 2; high-scrutiny 17. Catalog 58; queue 165.
+
+## C01 high-scrutiny import 10 — ART-0059
+
+Inherited highway-engineering report reframed as conceptual civil-engineering/design-governance overview. Removed unvalidated universal CBR/modulus thresholds, pavement layer thicknesses, compaction percentages, crown/cross-slope values, lime dosage, mix prescriptions and construction instructions. Clarified paving does not itself create a highway; added functional classification, traffic safety, drainage, environmental review and lifecycle governance. FHWA pavement/gravel-road/AASHO references retained. No site-specific engineering. CC0 declared; cover.png absent. Inventory imported-provisional 53, pending-review 48; high-scrutiny 16. Catalog 59; queue 165.

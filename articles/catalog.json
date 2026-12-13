@@ -2023,6 +2023,39 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Two inherited reports were compared and found to be near-identical (six-word shingle Jaccard 0.99948); the longer/newer 'hasan' report is canonical and the other is retained as an alternate. Current edition removes undated/outdated metrics, self-selected audience demographics, unsupported platform-bias claims, causal claims linking controversy to growth and weakly sourced characterizations. No current popularity data collected.",
       "next_action": "If updated beyond 2025, rebuild all metrics from timestamped TwitchTracker, SullyGnome and StreamsCharts observations; define each measure, avoid treating followers as unique viewers, and require representative audience or official platform data for demographic and enforcement claims."
+    },
+    {
+      "id": "ART-0059",
+      "slug": "highway-engineering",
+      "title": "From Dirt Track to Durable Highway: Engineering Principles and Design Governance",
+      "source_title": "From Dirt Track to Durable Highway — Engineering, Material Science and Historic Precedent",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "conceptual-civil-engineering-overview; no-site-specific-design-or-construction-specification",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/highway-engineering",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "2afbf7a8039a677e624be21b64b25e62ab854abc"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "c3efe44c5a3f7df0662a1cc874447de46d0c8943"
+          }
+        ]
+      },
+      "source_date_note": "Inherited report dated 2026-02-12; current edition is a safety-scoped conceptual review dated 2026-12-12.",
+      "rights": "CC0-1.0 declared in inherited metadata; no external cover asset or diagram imported; independent rights review not performed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Full inherited Markdown and metadata inspected. Retained FHWA pavement, gravel-road and AASHO Road Test references; removed unvalidated universal CBR/modulus thresholds, layer thickness, compaction percentages, crown/cross-slope values, lime dosage, mix-design prescriptions and construction instructions. No geotechnical investigation, traffic analysis, hydrologic model, pavement design, safety audit or construction quality review performed.",
+      "next_action": "No project-specific specifications. Any real road upgrade requires qualified geotechnical, pavement, drainage, traffic and safety engineering, current state-DOT/AASHTO criteria, environmental review, permitting and independent QA."
     }
   ]
 }

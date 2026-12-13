@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/highway-engineering",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "2afbf7a8039a677e624be21b64b25e62ab854abc"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "c3efe44c5a3f7df0662a1cc874447de46d0c8943"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0059",
+  "checked_on": "2026-12-12",
+  "risk_disposition": "Conceptual civil-engineering overview only; all generic construction specifications and unvalidated numeric prescriptions removed.",
+  "findings": [
+    {
+      "claim": "A dirt or gravel road can be converted to a high-speed highway by applying a generic pavement recipe.",
+      "disposition": "rejected",
+      "note": "Functional classification, traffic, access, geometry, safety, terrain and jurisdictional criteria determine facility design; paving alone does not create a highway."
+    },
+    {
+      "claim": "Generic CBR/resilient-modulus thresholds define adequate subgrade everywhere.",
+      "disposition": "removed",
+      "note": "Geotechnical parameters and acceptance criteria depend on soils, traffic, climate, design method and agency standards."
+    },
+    {
+      "claim": "Base thickness, compaction percentage, crown/cross-slope and lime dosage are universal.",
+      "disposition": "removed",
+      "note": "These are project-specific design and construction criteria; not reproduced as instructions."
+    },
+    {
+      "claim": "A single surface material is best for all roads.",
+      "disposition": "rejected",
+      "note": "Asphalt, concrete, composite and lower-cost treatments have different lifecycle and site-specific trade-offs."
+    },
+    {
+      "claim": "Road safety follows automatically from pavement quality.",
+      "disposition": "rejected",
+      "note": "Geometric design, sight distance, access, roadside safety, traffic control, work zones and vulnerable road users require separate evaluation."
+    },
+    {
+      "claim": "The inherited cover image is available for reuse.",
+      "disposition": "not-imported",
+      "note": "Metadata references cover.png but the pinned package contains no corresponding media file."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FHWA Gravel Roads Construction and Maintenance Guide",
+      "url": "https://www.ndltap.org/events/conference/downloads/2022-strength-and-safety.pdf"
+    },
+    {
+      "title": "FHWA Geotechnical Aspects of Pavements Reference Manual",
+      "url": "https://highways.dot.gov/media/1351"
+    },
+    {
+      "title": "FHWA Bases and Subbases for Concrete Pavement",
+      "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif16005.pdf"
+    },
+    {
+      "title": "FHWA Measuring and Specifying Pavement Smoothness",
+      "url": "https://www.fhwa.dot.gov/pavement/pubs/hif16032.pdf"
+    },
+    {
+      "title": "FHWA AASHO Road Test",
+      "url": "https://highways.dot.gov/highway-history/interstate-system/50th-anniversary/aasho-road-test"
+    },
+    {
+      "title": "FHWA MUTCD",
+      "url": "https://mutcd.fhwa.dot.gov/"
+    },
+    {
+      "title": "EPA Gravel Roads Maintenance and Design Manual",
+      "url": "https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_appd_0.pdf"
+    }
+  ],
+  "limitations": [
+    "No site-specific geotechnical or hydrologic analysis.",
+    "No traffic, geometric or road-safety design.",
+    "No pavement or material mix design.",
+    "No environmental review or permitting assessment.",
+    "No construction quality or maintenance inspection.",
+    "No cover asset available in pinned source."
+  ]
+}

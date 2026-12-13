@@ -2157,7 +2157,7 @@
       "slug": "highway-engineering",
       "path": "data/md/highway-engineering",
       "source_tree_sha": "121376ba32f20f4c5c2c47557e0fd9e45dadfc67",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "From Dirt Track to Durable Highway",
         "lifecycle": "published",
@@ -2184,7 +2184,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2193,7 +2193,28 @@
           "asset provenance and relative link/render validation",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny highway engineering report reframed as conceptual civil-engineering and design-governance overview. Removed unvalidated universal CBR/modulus thresholds, layer thickness, compaction percentages, crown/cross-slope values, lime dosage, mix-design prescriptions and construction instructions. Clarified paving is not equivalent to highway conversion; added safety, drainage, environment and lifecycle gates. No site-specific design.",
+        "next": "No project specifications; any real road upgrade requires qualified geotechnical, pavement, drainage, traffic and safety engineering, current DOT/AASHTO criteria, environmental review, permitting and independent QA.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "2afbf7a8039a677e624be21b64b25e62ab854abc",
+            "size_bytes": 67792
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "c3efe44c5a3f7df0662a1cc874447de46d0c8943",
+            "size_bytes": 4848
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Conceptual highway engineering principles and design governance; not a construction specification.",
+          "limitations": "No site-specific geotechnical, traffic, hydrologic, pavement, safety, environmental or construction QA validation; cover asset missing."
+        }
       }
     },
     {
@@ -5237,9 +5258,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 52,
+      "imported-provisional": 53,
       "excluded-legacy-archived": 10,
-      "pending-review": 49,
+      "pending-review": 48,
       "consolidated-alternate": 2,
       "held-legacy-blocked": 3
     },
@@ -5249,7 +5270,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 17,
+        "high-scrutiny": 16,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,
