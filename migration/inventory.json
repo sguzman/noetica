@@ -1246,7 +1246,7 @@
       "slug": "darrieus-vawt-design-construction-1-10-kw",
       "path": "data/md/darrieus-vawt-design-construction-1-10-kw",
       "source_tree_sha": "bcdbc7ca5926cf51468a661c06dd3c8b704ca5ac",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Darrieus VAWT Design & Construction (1–10 kW)",
         "lifecycle": "complete",
@@ -1276,7 +1276,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -1285,7 +1285,28 @@
           "asset provenance and relative link/render validation",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny engineering report transformed into a conceptual design/safety-validation overview only. Original construction sequence, dimensions, BOM, cost estimates, wiring/grid-tie instructions and unvalidated calculations excluded from current edition; source preserved. IEC 61400-2, UL 6142 Ed2, ACP 101-1/SWCC and DOE certification guidance checked. No engineering validation performed.",
+        "next": "Do not add construction instructions or promote beyond conceptual review without qualified independent aerodynamic, structural, mechanical and electrical engineering, site-specific analysis and appropriate certification.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "3436e81048c3821713a9a2f15f4135d2a1abe575",
+            "size_bytes": 42523
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "5b17be67f067a75bb6d332b6602151c875616517",
+            "size_bytes": 4113
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Conceptual Darrieus VAWT design considerations and safety-validation framework only; no build guide.",
+          "limitations": "No calculations, design validation, prototype testing or certification; source build instructions remain unverified and are not endorsed."
+        }
       }
     },
     {
@@ -5081,9 +5102,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 45,
+      "imported-provisional": 46,
       "excluded-legacy-archived": 10,
-      "pending-review": 56,
+      "pending-review": 55,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
@@ -5093,7 +5114,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 25,
+        "high-scrutiny": 24,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

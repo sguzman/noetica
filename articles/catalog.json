@@ -1765,6 +1765,39 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Full inherited Markdown and metadata inspected. 2026 IRS parameters and Public Law 119-21 provisions, FY2026 Treasury Combined Statement, Treasury FY2027 tax-expenditure estimates, CBO 2023 distribution, IRS TY2022 tax-gap estimate, BEA Q3 2026 state/local receipts and California FY2026-27 budget estimates checked against official sources. Removed volatile tariff-surcharge claims and corrected data vintages. General educational overview only.",
       "next_action": "Before any mature status, verify future IRS/FTB parameter releases and the next CBO, Treasury, BEA and California budget data vintages; keep clear distinction between actual receipts, estimates and statutory parameters."
+    },
+    {
+      "id": "ART-0052",
+      "slug": "darrieus-vawt-design-construction-1-10-kw",
+      "title": "Darrieus Vertical-Axis Wind Turbines: Design Considerations and Safety Validation",
+      "source_title": "Darrieus VAWT Design & Construction (1–10 kW)",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "conceptual-engineering-review-only; inherited-build-plan-unvalidated-and-excluded",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/darrieus-vawt-design-construction-1-10-kw",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "3436e81048c3821713a9a2f15f4135d2a1abe575"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "5b17be67f067a75bb6d332b6602151c875616517"
+          }
+        ]
+      },
+      "source_date_note": "Inherited report dated 2026-04-04; the current edition is a safety-scoped conceptual review dated 2026-12-12.",
+      "rights": "CC0-1.0 declared in inherited metadata; no external diagrams or assets imported; independent rights review not performed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Full inherited Markdown and metadata inspected. IEC 61400-2, UL 6142 Edition 2, DOE Small Wind Guidebook, DOE testing/certification guidance and SWCC certification scope checked. No structural calculations, FEA, fatigue analysis, prototype tests, electrical design review or certification performed. Original build plan, dimensions, BOM and example calculations deliberately excluded from the editable edition.",
+      "next_action": "No construction or commissioning instructions. Any practical turbine requires qualified aerodynamic, structural, mechanical and electrical engineering, site-specific analysis, certified testing, permits and utility approval. Do not promote beyond conceptual review without independent professional validation."
     }
   ]
 }

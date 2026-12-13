@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/darrieus-vawt-design-construction-1-10-kw",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "3436e81048c3821713a9a2f15f4135d2a1abe575"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "5b17be67f067a75bb6d332b6602151c875616517"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0052",
+  "checked_on": "2026-12-12",
+  "risk_disposition": "Construction-ready claims removed; current edition is conceptual only. Original unsafe/unvalidated construction material remains immutable in source for provenance and is explicitly not endorsed.",
+  "findings": [
+    {
+      "claim": "The inherited report provides a safe general 1–10 kW design.",
+      "disposition": "rejected",
+      "note": "A power range does not define one machine; design is site-, load-, geometry-, standard- and certification-specific."
+    },
+    {
+      "claim": "Published Cp and TSR values can be applied as generic design targets.",
+      "disposition": "qualified",
+      "note": "Values are configuration- and test-condition-specific; no generic performance guarantee retained."
+    },
+    {
+      "claim": "A generic safety factor above 1.5–2 and basic FEA recommendation establish adequate structural integrity.",
+      "disposition": "removed",
+      "note": "No site-specific load cases, material allowables, fatigue calculations, joint design or independent structural review supplied."
+    },
+    {
+      "claim": "The inherited example dimensions, power calculations, BOM and DIY build sequence are ready to use.",
+      "disposition": "excluded-from-current-edition",
+      "note": "No independent validation; not reproduced as construction instructions."
+    },
+    {
+      "claim": "UL 6142 certifies the complete turbine structure and installation.",
+      "disposition": "corrected",
+      "note": "UL 6142 Ed2 covers small wind systems and electrical subassemblies but expressly excludes mechanical/structural integrity and verification of safe mechanical control limits."
+    },
+    {
+      "claim": "A small wind turbine certification necessarily includes tower/foundation and electrical safety.",
+      "disposition": "corrected",
+      "note": "SWCC says its turbine certification does not include tower/foundation or electrical safety; separate requirements apply."
+    },
+    {
+      "claim": "Grid connection is a simple inverter and wiring task.",
+      "disposition": "rejected",
+      "note": "Grid-interactive installations require certified equipment, local electrical codes, utility interconnection and inspection."
+    },
+    {
+      "claim": "The inherited image reference points to an available asset.",
+      "disposition": "removed",
+      "note": "The source uses an absolute local path and its package contains no image files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "IEC 61400-2:2013",
+      "url": "https://webstore.iec.ch/en/publication/5433"
+    },
+    {
+      "title": "UL 6142 Edition 2",
+      "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL6142_2_S_20251211"
+    },
+    {
+      "title": "SWCC certification scope",
+      "url": "https://smallwindcertification.org/consumer-resources/"
+    },
+    {
+      "title": "DOE Small Wind Guidebook",
+      "url": "https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook"
+    },
+    {
+      "title": "DOE Wind Testing and Certification",
+      "url": "https://www.energy.gov/cmei/systems/wind-testing-and-certification"
+    },
+    {
+      "title": "PNNL Small Wind Turbine Certifications",
+      "url": "https://www.pnnl.gov/distributed-wind/technology-update/small-wind-turbine-certifications"
+    }
+  ],
+  "limitations": [
+    "No engineering calculations or independent design review.",
+    "No CFD/FEA or fatigue validation.",
+    "No prototype, electrical or grid-interconnection testing.",
+    "No certification or permitting assessment.",
+    "Current article is not a construction or commissioning guide."
+  ]
+}
