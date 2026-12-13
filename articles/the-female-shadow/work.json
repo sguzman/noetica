@@ -1,0 +1,58 @@
+{
+  "id": "ART-0069",
+  "slug": "the-female-shadow",
+  "title": "The Female Shadow",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "interpretive-framework; inherited-evidence-not-independently-audited; non-diagnostic",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/the-female-shadow",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "372732700eb71d9c4b178c917a868c3e8eb72c6b"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "a353f3f76a509586a5e996fe8417012337edf540"
+      }
+    ],
+    "excluded_assets": [
+      {
+        "name": "media/media/rId37.png",
+        "git_blob_sha": "cd5e81cb591384ecdf3e574e8d0cc0057d63fadd",
+        "size_bytes": 33818,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Inherited rendered diagram; provenance not independently verified."
+      },
+      {
+        "name": "media/media/rId51.png",
+        "git_blob_sha": "07e834aee5f0dcbcf72b522f5b8541b4e1d30e4a",
+        "size_bytes": 36955,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Inherited rendered diagram; provenance not independently verified."
+      },
+      {
+        "name": "media/media/rId69.png",
+        "git_blob_sha": "d9f564d1d098260bbfcce8b20d3e5aaad6e8a23b",
+        "size_bytes": 38608,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Inherited rendered diagram; provenance not independently verified."
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed; three diagrams excluded.",
+  "imported": "2026-12-13",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Inherited analytical sections and metadata inspected. Seven behavioral clusters and four formation pathways retained; separates observable behavior from motive, diagnosis and population inference. Ten case leads remain in legacy only pending source-level audit. No independent external source checks performed. Companion ART-0065 source shingle Jaccard 0.00000.",
+  "related_articles": [
+    "ART-0065",
+    "ART-0066"
+  ],
+  "next_action": "Audit primary psychological studies and case records independently; validate component measures and competing hypotheses; retain clinical and non-essentialist boundaries."
+}

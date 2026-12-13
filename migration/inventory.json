@@ -4966,7 +4966,7 @@
       "slug": "the-female-shadow",
       "path": "data/md/the-female-shadow",
       "source_tree_sha": "61e0c9cbf573389860e471d6fee66d9da6f047ab",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "The Female Shadow",
         "lifecycle": "complete",
@@ -4992,7 +4992,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -5001,8 +5001,54 @@
           "asset provenance and relative link/render validation",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "Interpretive framework retained; public case and clinical claims bounded pending primary-source audit.",
+        "next": "Audit primary psychological studies and case records independently; validate component measures and competing hypotheses; retain clinical and non-essentialist boundaries.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "372732700eb71d9c4b178c917a868c3e8eb72c6b",
+            "size_bytes": 77699
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "a353f3f76a509586a5e996fe8417012337edf540",
+            "size_bytes": 3384
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Non-diagnostic interpretive framework",
+          "limitations": "Inherited analytical sections inspected; external records and bibliography not independently audited.",
+          "excluded_assets": [
+            {
+              "name": "media/media/rId37.png",
+              "git_blob_sha": "cd5e81cb591384ecdf3e574e8d0cc0057d63fadd",
+              "size_bytes": 33818,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited rendered diagram; provenance not independently verified."
+            },
+            {
+              "name": "media/media/rId51.png",
+              "git_blob_sha": "07e834aee5f0dcbcf72b522f5b8541b4e1d30e4a",
+              "size_bytes": 36955,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited rendered diagram; provenance not independently verified."
+            },
+            {
+              "name": "media/media/rId69.png",
+              "git_blob_sha": "d9f564d1d098260bbfcce8b20d3e5aaad6e8a23b",
+              "size_bytes": 38608,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited rendered diagram; provenance not independently verified."
+            }
+          ],
+          "related_source_shingle_jaccard": 0
+        }
+      },
+      "noetica_id": "ART-0069"
     },
     {
       "slug": "the-u-s-post-world-war-ii-boom-1945-1975",
@@ -5503,9 +5549,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 62,
+      "imported-provisional": 63,
       "excluded-legacy-archived": 10,
-      "pending-review": 37,
+      "pending-review": 36,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5515,7 +5561,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 6,
+        "high-scrutiny": 5,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

@@ -1,0 +1,159 @@
+---
+abstract: This report analyzes "the female shadow" as a Jungian and interdisciplinary analytic lens rather
+  than a clinical diagnosis, examining how patriarchal socialization, benevolent sexism, and role expectations
+  shape disowned aspects of personality into indirect, morally coded, or relational forms.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Politics
+- History
+- Political Theory
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-06-02'
+description: An interdisciplinary analysis of the "female shadow," tracing how disowned aggression, envy,
+  and dominance are routed through feminine-role socialization.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:the-female-shadow
+isCJKLanguage: false
+keywords:
+- The Female Shadow
+- Politics
+- History
+- Political Theory
+- Political science (General)
+- Psychology
+- Jungian Psychology
+- Relational Aggression
+- Gender Roles
+- Sociology
+lang: en
+language: English
+lastmod: '2026-06-02'
+layout: ''
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+license: CC0-1.0
+linkTitle: The Female Shadow
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-06-02'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:the-female-shadow
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: The Female Shadow
+  notes: ''
+  number: '108'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: The Female Shadow
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '108'
+report-number: '108'
+report-year: '2026'
+report_no: 108
+report_number: 108
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 108
+series-title: Marginalia Reports
+series_number: 108
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: the-female-shadow
+status: complete
+subject:
+- Politics
+- History
+subjects:
+- Politics
+- History
+subtitle: ''
+summary: An interdisciplinary analysis of the "female shadow," tracing how disowned aggression, envy,
+  and dominance are routed through feminine-role socialization and institutional incentives into covert
+  or moralized behaviors.
+tags:
+- the-female-shadow
+- politics
+- history
+- political-theory
+- psychology
+- jungian-analysis
+- gender-studies
+- sociology
+title: The Female Shadow
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...
