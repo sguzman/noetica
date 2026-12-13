@@ -15,7 +15,7 @@
   "counts": {
     "reviewed-text": 5,
     "reviewed-media": 2,
-    "high-scrutiny": 12,
+    "high-scrutiny": 11,
     "media-conversion": 5,
     "long-form": 22,
     "draft-recovery": 4,
@@ -43,7 +43,6 @@
       "description": "Title-based and census-flag routing for allegations, identity-related claims, legal/financial currency, engineering safety or similar higher-stakes topics; no findings implied.",
       "items": [
         "jewish-political-activism",
-        "kern-weed",
         "labor-competition-and-intergroup-tension-between-african-americans-and-mexican-and-latino-workers-in",
         "land-rooted-ethno",
         "mass-and-indiscriminate-immigration-as-indirect-corporate-welfare",

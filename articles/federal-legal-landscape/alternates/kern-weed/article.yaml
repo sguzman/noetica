@@ -1,0 +1,188 @@
+---
+abstract: A practical legal and compliance overview of cannabis cultivation as it relates to (1) continuing
+  federal prohibition under the Controlled Substances Act, (2) California’s statewide licensing regime
+  administered by the Department of Cannabis Control (DCC), and (3) local control in Kern County and its
+  cities. The article summarizes key constraints that shape feasibility - including Schedule I status,
+  280E tax treatment, banking friction, licensing categories, local authorization prerequisites, track-and-trace
+  (METRC) obligations, security and recordkeeping rules, CEQA and environmental compliance, and enforcement
+  exposure - with special emphasis on Kern County’s local prohibition of commercial activity and the limited,
+  city-specific exceptions elsewhere in the county.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Law
+- Public Policy
+- Cannabis
+- California
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: kern-county-cannabis-legal-environment
+date: '2026-02-12'
+description: Federal, California, and Kern County rules that determine whether (and where) cannabis cultivation
+  can be licensed, financed, permitted, and operated - with an emphasis on local bans and compliance realities.
+draft: false
+edition: '1'
+epub-chapter-level: 1
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: cover.png
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: gva:kern-county-cannabis-legal-environment
+isCJKLanguage: false
+keywords:
+- Kern County
+- California
+- cannabis
+- marijuana
+- cultivation
+- Controlled Substances Act
+- Schedule I
+- DEA
+- DOJ
+- IRS 280E
+- FinCEN
+- banking
+- California Department of Cannabis Control
+- DCC
+- local authorization
+- Conditional Use Permit
+- CUP
+- zoning
+- METRC
+- track-and-trace
+- CEQA
+- State Water Board
+- pesticides
+- security
+- recordkeeping
+lang: en-US
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: KF
+  description: United States law, courts, legal doctrine, and legal institutions.
+  label: Law of the United States
+license: CC0-1.0
+linkTitle: Kern County and the Cannabis Legal Environment
+markup: ''
+number-sections: false
+outputs: []
+plate_id: gva-plate-kern-cannabis-legal-environment
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: Sources
+report:
+  false: KERN-001
+  audience: general legal reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: law
+  domain: law
+  emphasis: ''
+  focus: ''
+  id: gva:kern-county-cannabis-legal-environment
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Kern County and the Cannabis Legal Environment
+  notes: ''
+  number: '033'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: Federal, California, and Kern County constraints on licensing, permitting, and operations
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: united states law
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Kern County and the Cannabis Legal Environment
+  type: article
+  version: '1'
+  year: 2026
+report-no: '033'
+report-number: '033'
+report-year: '2026'
+report_no: 33
+report_number: 33
+report_year: 2026
+resources: []
+revision: '1'
+rights: CC0 1.0 Universal (Public Domain Dedication)
+series: Marginalia Reports
+series-number: 33
+series-title: Marginalia Reports
+series_number: 33
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: kern-county-cannabis-legal-environment
+status: published
+subject:
+- Cannabis regulation
+- California local government
+- Land use and zoning
+- Environmental compliance
+- Tax and banking constraints
+subjects:
+- Cannabis regulation
+- California local government
+- Land use and zoning
+- Environmental compliance
+- Tax and banking constraints
+subtitle: Federal, California, and Kern County constraints on licensing, permitting, and operations
+summary: Federal, California, and Kern County rules that determine whether (and where) cannabis cultivation
+  can be licensed, financed, permitted, and operated - with an emphasis on local bans and compliance realities.
+tags:
+- kern-county
+- california
+- cannabis-law
+- local-control
+- zoning
+- ceqa
+- metrc
+- 280e
+- banking
+- compliance
+title: Kern County and the Cannabis Legal Environment
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: article
+url: ''
+weight: 0
+...

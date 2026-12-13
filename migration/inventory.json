@@ -2788,7 +2788,7 @@
       "slug": "kern-weed",
       "path": "data/md/kern-weed",
       "source_tree_sha": "d15d7a5c803527f1be8307de7f924391b4479590",
-      "state": "pending-review",
+      "state": "consolidated-alternate",
       "legacy": {
         "title": "Kern County and the Cannabis Legal Environment",
         "lifecycle": "published",
@@ -2814,7 +2814,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "consolidated-alternate",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2822,8 +2822,32 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "All Unicode letter/number token sequences and extracted URL sequences match exactly; raw Markdown bytes differ. Different title, date and formatting; no separately established substantive content.",
+        "next": "Retain as alternate provenance; no separate publication. Refresh canonical legal survey when independently warranted.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "8fdee16a73b519ea11037694d3a492b9a85470db",
+            "size_bytes": 48451
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "2c19494afbb154437437cd2030cf5ede3dc6a010",
+            "size_bytes": 4780
+          }
+        ],
+        "disposition": {
+          "canonical_slug": "federal-legal-landscape",
+          "canonical_id": "ART-0056",
+          "comparison": "All Unicode letter/number token sequences and extracted URL sequences match exactly; raw Markdown bytes differ. Different title, date and formatting; no separately established substantive content.",
+          "originals_preserved": true,
+          "cover": "Metadata references cover.png; absent in pinned tree."
+        }
+      },
+      "noetica_id": "ART-0056"
     },
     {
       "slug": "labor-competition-and-intergroup-tension-between-african-americans-and-mexican-and-latino-workers-in",
@@ -5345,8 +5369,8 @@
     "counts": {
       "imported-provisional": 57,
       "excluded-legacy-archived": 10,
-      "pending-review": 43,
-      "consolidated-alternate": 2,
+      "pending-review": 42,
+      "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation.",
@@ -5355,7 +5379,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 12,
+        "high-scrutiny": 11,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

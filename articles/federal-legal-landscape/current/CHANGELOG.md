@@ -10,3 +10,7 @@
 - Updated California cannabis excise tax to 15% effective October 1, 2025; distinguished the temporary 19% period.
 - Updated Kern County local status from the County Planning page reviewed December 5, 2026; clarified that incorporated cities have separate local authority.
 - Educational overview only; no parcel-specific or business-specific legal/tax analysis.
+
+## Provenance reconciliation — 2026-12-12
+
+Added the alternate Kern County source package; normalized word/number and URL sequences match the canonical legacy manuscript. No change to current edition or legal findings.

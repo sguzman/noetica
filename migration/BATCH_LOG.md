@@ -295,3 +295,7 @@ Recounted 115 item records: 56 imported-provisional, 44 pending-review, 2 consol
 ## C01 high-scrutiny import 14 — ART-0063
 
 ART-0063 imports Structure and Sources of American Law as a bounded institutional survey; distinguishes jurisdiction, validity, applicability and precedent, recognizes tribal sovereignty, qualifies Erie and post-Chevron doctrines, removes mismatched links and raw diagrams. Two official explanatory pages directly inspected; four indexed records checked; no comprehensive current-law or primary-case audit. Catalog 63; queue 165; pending 43, high-scrutiny 12.
+
+## C01 high-scrutiny reconciliation 15 — ART-0056 alternate
+
+C01 high-scrutiny reconciliation 15: Kern County and the Cannabis Legal Environment consolidated under ART-0056. Normalized letter/number token and URL sequences match exactly; raw bytes differ. Both source files preserved; referenced cover absent from pinned tree. No change to current article text or legal findings; no fresh legal audit. Catalog 63; queue 165; pending 42, high-scrutiny 11, consolidated alternates 3. ART-0063 CI passed.
