@@ -220,6 +220,29 @@ class RevisionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Invalid Treatises source filename"):
             records(self.root)
 
+    def test_treatises_tex_source_link(self):
+        self.treatises()
+        p = self.pkg / "legacy/index.tex"
+        p.write_text(r"\\section{Example} Original LaTeX source.")
+        self.work["source"]["files"].append({"name":"index.tex","source_name":"src/index.tex",
+            "git_blob_sha":blob_sha(p)})
+        self.save()
+        records(self.root)
+        render_article(self.root,self.root/"out",self.work)
+        page = (self.root/"out/articles/example/index.html").read_text()
+        self.assertIn("Original LaTeX source", page)
+        self.assertIn("blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/data/done/example/src/index.tex", page)
+
+    def test_treatises_tex_path_escape(self):
+        self.treatises()
+        p = self.pkg / "legacy/index.tex"
+        p.write_text("LaTeX source")
+        self.work["source"]["files"].append({"name":"index.tex","source_name":"../index.tex",
+            "git_blob_sha":blob_sha(p)})
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Invalid Treatises source filename"):
+            records(self.root)
+
     def test_native_render(self):
         self.native()
         self.save()

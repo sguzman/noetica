@@ -227,3 +227,7 @@ The legacy manuscript maps directly to Zetesis ZET-0002 (paused; historical inta
 ## ART-0046 catalog consistency repair
 
 CI 49054837513 failed after a follow-up cross-project metadata edit because the catalog mirror was not updated with articles/truth-as-process/work.json. All 25 tests passed; build validator correctly caught drift. Updated catalog to exactly match work.json. The subsequent commit's run is also checked; no research activated.
+
+## Treatises editorial import 04 — ART-0047
+
+Full Markdown, metadata and TeX source inspected. Original text and metadata hashes preserved; TeX title page date 2023-06-24 conflicts with Markdown metadata 2026-02-11. The generated PDF was not imported. Reconstructed as a hypothesis about delegated discretion and accountability; Coase, Berle–Means, Jensen–Meckling and OSI sources checked. Rejected unsupported class-wide and ideological generalizations, corrected open-source commercial-use claim, replaced privacy abolition with institutional transparency plus privacy/due-process protections. Related ART-0036/0039 linked; RQ-0069/0090/0111 remain unactivated. Validator extended for exact `src/index.tex` provenance and source link; two tests added (CI pending). Catalog 47, queue 165.

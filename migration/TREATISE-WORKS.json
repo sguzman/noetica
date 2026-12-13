@@ -171,9 +171,24 @@
         "RQ-0090",
         "RQ-0111"
       ],
-      "disposition": "substantive-revision-required",
+      "disposition": "imported-provisional",
       "reason": "Polemical class-wide generalizations require evidence and narrower scope; distinguish organizational mechanisms from blanket judgments; compare managerial and Rebel-PMC articles.",
-      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+      "inspection": "metadata and targeted text excerpts; not a full claim audit",
+      "work_id": "ART-0047",
+      "review": "Full Markdown, metadata and LaTeX source inspected; bibliographic/abstract/official-definition-level sources checked; polemical and privacy-erasing claims narrowed or rejected; no empirical comparison or independent review.",
+      "excluded_generated_assets": [
+        {
+          "path": "data/done/death-by-manager/build/death-by-manager/death-by-manager.pdf",
+          "blob": "7792147db091ecbdb0e69d28bc02173fa6ab53ad",
+          "bytes": 67582,
+          "reason": "Generated PDF not imported; editable text and original LaTeX retained instead."
+        }
+      ],
+      "source_date_note": "The TeX title page dates the manuscript 2023-06-24; accompanying Markdown metadata dates the package 2026-02-11. Their exact version chronology is not independently established.",
+      "related_articles": [
+        "ART-0036",
+        "ART-0039"
+      ]
     },
     {
       "slug": "aggression-as-iteration-rate",
@@ -207,8 +222,8 @@
     "candidate_for_editorial_import": 0,
     "formal_correction_required": 0,
     "cross_project_review_required": 1,
-    "substantive_revision_required": 2,
-    "imported_provisional": 3
+    "substantive_revision_required": 1,
+    "imported_provisional": 4
   },
-  "next": "Cross-project review of The Tragedy of Formalism (iterated-function-algebra), then substantive revision candidates Death by Manager and Aggression as Iteration Rate."
+  "next": "Screen Aggression as Iteration Rate for construct validity, genetic-determinism risk and empirical-evidence requirements; do not activate it as a research campaign."
 }

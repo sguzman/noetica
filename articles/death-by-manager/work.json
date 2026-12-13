@@ -1,0 +1,48 @@
+{
+  "id": "ART-0047",
+  "slug": "death-by-manager",
+  "title": "Death by Manager",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "managerial-discretion-hypothesis; class-wide-and-historical-claims-unverified",
+  "source": {
+    "repository": "sguzman/articles",
+    "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+    "path": "data/done/death-by-manager",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "source_name": "output/death-by-manager.md",
+        "git_blob_sha": "39a95ac29ff078396d4006b4c8f40515dcde5464"
+      },
+      {
+        "name": "article.yaml",
+        "source_name": "articles.yaml",
+        "git_blob_sha": "5eba44a6d4a182d308af0ea225800734a35587fd"
+      },
+      {
+        "name": "index.tex",
+        "source_name": "src/index.tex",
+        "git_blob_sha": "91facf2978d2d105f19d77a8e3c5e2d30af34f39"
+      }
+    ]
+  },
+  "source_date_note": "The TeX title page dates the manuscript 2023-06-24; accompanying Markdown metadata dates the package 2026-02-11. Their exact version chronology is not independently established.",
+  "rights": "CC0-1.0 declared in inherited metadata; source contains no extended third-party quotations; independent rights review not performed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Full inherited Markdown and LaTeX source and metadata inspected. Berle–Means, Coase, Jensen–Meckling and the Open Source Definition checked at catalog/abstract/official-definition level. AI-assisted conceptual reconstruction; no empirical comparative study or comprehensive literature review.",
+  "related_articles": [
+    "ART-0036",
+    "ART-0039"
+  ],
+  "related_queue": [
+    "RQ-0069",
+    "RQ-0090",
+    "RQ-0111"
+  ],
+  "next_action": "Do not activate related queue proposals. A future bounded study would need an operational definition of managerial discretion, identifiable decision rights, evidence of accountability and recourse, and counterexamples showing productive coordination."
+}

@@ -92,12 +92,12 @@ def records(root):
             name = f["name"]
             allowed_names = {"main.md", "article.yaml", "CHANGELOG.md"}
             if treatises:
-                allowed_names.add(f"{slug}.org")
+                allowed_names.update({f"{slug}.org", "index.tex"})
             require(name in allowed_names, "Unexpected immutable text filename")
             require(name not in names, "Duplicate source filename")
             if treatises:
                 allowed = {"main.md": {f"{slug}.md", f"output/{slug}.md"}, "article.yaml": {"articles.yaml"},
-                       f"{slug}.org": {f"{slug}.org"}}
+                       f"{slug}.org": {f"{slug}.org"}, "index.tex": {"src/index.tex"}}
                 require(f.get("source_name") in allowed.get(name, set()), "Invalid Treatises source filename")
             else:
                 require("source_name" not in f, "Unexpected legacy source filename mapping")
@@ -211,8 +211,8 @@ def render_article(root, out, w):
         f'<p>Alternate conversion: <a href="https://github.com/{esc(a["repository"])}/tree/{esc(a["commit"])}/{esc(a["path"])}">{esc(a["slug"])}</a> · {esc(a["review"])}</p>'
         for a in src.get("alternates", []))
     source_format_links = "".join(
-        f'<p>Original Org-mode source: <a href="https://github.com/{esc(src["repository"])}/blob/{esc(src["commit"])}/{esc(src["path"])}/{esc(f["source_name"])}">{esc(f["source_name"])}</a></p>'
-        for f in src["files"] if f.get("source_name", "").endswith(".org"))
+        f'<p>Original {"Org-mode" if f["source_name"].endswith(".org") else "LaTeX"} source: <a href="https://github.com/{esc(src["repository"])}/blob/{esc(src["commit"])}/{esc(src["path"])}/{esc(f["source_name"])}">{esc(f["source_name"])}</a></p>'
+        for f in src["files"] if f.get("source_name", "").endswith((".org", ".tex")))
     if src.get("history", "present") == "present":
         changes = MD.render((pkg / "legacy/CHANGELOG.md").read_text(encoding="utf-8"))
     else:
