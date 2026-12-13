@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/formalizing-the-elite-xenophilia-hypothesis",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "a7133660705a1186a99d893758236aa8ee9a9977"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "9159f4fd838d1f9997681fad0f2f09d28bb9f10b"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0057",
+  "checked_on": "2026-12-12",
+  "findings": [
+    {
+      "claim": "Elite xenophilia is an established, unitary social-science construct.",
+      "disposition": "reframed",
+      "note": "Inherited label is provisional and value-laden; current edition operationalizes preferences, actors, policy instruments and outcomes."
+    },
+    {
+      "claim": "Elites are a unified actor with a common preference for outsiders.",
+      "disposition": "rejected",
+      "note": "Disaggregates state executives, parties, employers, courts, bureaucracies and civil-society organizations; their interests may conflict."
+    },
+    {
+      "claim": "Migrants or migrant-origin populations are a homogeneous outsider bloc.",
+      "disposition": "rejected",
+      "note": "Distinguishes temporary workers, permanent residents, refugees, asylum seekers, naturalized citizens and descendants."
+    },
+    {
+      "claim": "Observed migration policy or demographic change proves intent to weaken an incumbent majority.",
+      "disposition": "rejected",
+      "note": "Separates descriptive divergence, instrumental support, structural mechanisms, intentional strategy and spiteful intent; strongest claims require direct evidence and counterfactuals."
+    },
+    {
+      "claim": "Six country cases establish one common motive and causal mechanism.",
+      "disposition": "qualified",
+      "note": "Cases are historically and institutionally distinct; retained as research prompts, not controlled comparisons."
+    },
+    {
+      "claim": "The original cross-country quantitative table supports direct comparison.",
+      "disposition": "removed",
+      "note": "It mixed foreign-born shares, migrant background, refugee registration, naturalization and parliamentary representation across different years and definitions."
+    },
+    {
+      "claim": "Immigrant incorporation necessarily produces permanent ethnic blocs and grievance politics.",
+      "disposition": "qualified",
+      "note": "Political incorporation can produce organizations and representation, but assimilation, intermarriage and cross-cutting coalitions are plausible alternatives."
+    }
+  ],
+  "limitations": [
+    "No exhaustive source-by-source citation audit.",
+    "No independent verification of every demographic/electoral statistic.",
+    "No causal inference or evidence of coordinated elite motive established.",
+    "Comparative cases are not a controlled dataset."
+  ]
+}
