@@ -2981,6 +2981,42 @@
         "ART-0031"
       ],
       "next_action": "Audit inherited mathematical examples and historical citations against primary sources; recover missing sections only if an actual source is found or new drafting is authorized; review math rendering."
+    },
+    {
+      "id": "ART-0082",
+      "slug": "analysis-semantics",
+      "title": "The Semantics of “Analysis” in Mathematics: Newton to the Present",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional-historical-semantic-survey; inherited-published-status-unverified; targeted-corrections",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/analysis-semantics",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "5065be51f1e6b4072bb15261404f9a634ee893da"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "db145c680995a417af2575916ea29f382d603eef"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party quotations and cover provenance not independently audited; referenced cover not listed in pinned inventory.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Bounded section-level screening of timeline, chronological narrative, glossary, profiles, method atlas, textbooks, institutions and bibliography. Five related pinned texts distinct; seven indexed source records checked. Corrected Newton and Bolzano chronology and qualified Cauchy–Weierstrass narrative; first SIAM volume dated 1970. No independent full corpus, primary-text or quantitative institutional audit.",
+      "related_articles": [
+        "ART-0081",
+        "ART-0031"
+      ],
+      "next_action": "Audit original-language usages and chronology against dated primary passages; validate bibliography, claims about institutional diffusion, pedagogy and national traditions; resolve referenced cover provenance."
     }
   ]
 }

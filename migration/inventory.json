@@ -514,7 +514,7 @@
       "slug": "analysis-semantics",
       "path": "data/md/analysis-semantics",
       "source_tree_sha": "2982e0e871326529f543973d19ff5218a0b61e48",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "The Semantics of \"Analysis\" in Mathematics",
         "lifecycle": "published",
@@ -539,7 +539,7 @@
       },
       "intake": {
         "cohort": "long-form",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -547,8 +547,90 @@
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
-        ]
-      }
+        ],
+        "reason": "Bounded semantic-historical reconstruction preserving thematic dossiers and inherited metadata.",
+        "next": "Audit original-language usages and chronology against dated primary passages; validate bibliography, claims about institutional diffusion, pedagogy and national traditions; resolve referenced cover provenance.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "5065be51f1e6b4072bb15261404f9a634ee893da",
+            "size_bytes": 230311
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "db145c680995a417af2575916ea29f382d603eef",
+            "size_bytes": 4370
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Semantic history, timeline, glossary, prosopography, methods, curricula and institutions",
+          "limitations": "Bounded section-level screening of timeline, chronological narrative, glossary, profiles, method atlas, textbooks, institutions and bibliography. Five related pinned texts distinct; seven indexed source records checked. Corrected Newton and Bolzano chronology and qualified Cauchy–Weierstrass narrative; first SIAM volume dated 1970. No independent full corpus, primary-text or quantitative institutional audit.",
+          "excluded_assets": [],
+          "related_source_shingle_jaccard": [
+            {
+              "slug": "algebra-evolution",
+              "jaccard": 0.000050150451354062184
+            },
+            {
+              "slug": "a-history-of-functional-analysis",
+              "jaccard": 0.0001619608054850726
+            },
+            {
+              "slug": "geometry-semantics",
+              "jaccard": 0.00007502325720973501
+            },
+            {
+              "slug": "topology",
+              "jaccard": 0.00017268547499298465
+            },
+            {
+              "slug": "number-theory-from-euler",
+              "jaccard": 0.0001927153594141453
+            }
+          ],
+          "targeted_sources": [
+            {
+              "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?AddBasket=MS%2F81%2F4&id=MS%2F81%2F4&src=CalmView.Catalog",
+              "scope": "Newton composition/publication dates",
+              "depth": "indexed HTML record"
+            },
+            {
+              "url": "https://academic.oup.com/mit-press-scholarship-online/book/29426/chapter-abstract/245154252",
+              "scope": "Newton's changing analysis and synthesis",
+              "depth": "indexed HTML record"
+            },
+            {
+              "url": "https://scholarlycommons.pacific.edu/euler-works/101/",
+              "scope": "Euler 1748 bibliographic record",
+              "depth": "indexed HTML record"
+            },
+            {
+              "url": "https://plato.stanford.edu/entries/continuity/",
+              "scope": "continuity and infinitesimals historical distinctions",
+              "depth": "indexed HTML record"
+            },
+            {
+              "url": "https://www.jstage.jst.go.jp/article/jhsj/48/251/48_142/_article/-char/en",
+              "scope": "Cauchy/Weierstrass terminology",
+              "depth": "indexed HTML record"
+            },
+            {
+              "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bolzano/",
+              "scope": "Bolzano 1817",
+              "depth": "indexed HTML record"
+            },
+            {
+              "url": "https://epubs.siam.org/toc/sjmaah/1/1",
+              "scope": "first SIAM journal volume 1970",
+              "depth": "indexed HTML record"
+            }
+          ]
+        }
+      },
+      "noetica_id": "ART-0082"
     },
     {
       "slug": "brickmaking-history-materials-processes-and-production-planning",
@@ -6010,9 +6092,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 75,
+      "imported-provisional": 76,
       "excluded-legacy-archived": 10,
-      "pending-review": 24,
+      "pending-review": 23,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -6024,7 +6106,7 @@
         "reviewed-media": 2,
         "high-scrutiny": 0,
         "media-conversion": 0,
-        "long-form": 20,
+        "long-form": 19,
         "draft-recovery": 4,
         "standard-text": 13
       },

@@ -383,3 +383,7 @@ ART-0080 imports Chartists & Radical Republicans, 1840–1865: Franchise, Social
 ## C01 long-form import 02 — ART-0081
 
 ART-0081 imports The Evolution and Frontiers of Algebra; five historical eras, eight conceptual families and six application studies retained. Four targeted source records checked; Gauss chronology, finite simple group classification, Hopf taxonomy and geometric Langlands scope corrected. Missing promised chapters disclosed; six distinct related source comparisons. Both source blob hashes matched. Catalog 81; queue 165; pending 24 (20 long-form, 4 draft-recovery). ART-0080 and algebra screening CI passed. Full mathematical and bibliography audit outstanding. Next: analysis-semantics.
+
+## C01 long-form import 03 — ART-0082
+
+ART-0082 imports The Semantics of Analysis in Mathematics: Newton to the Present. Nine timeline periods, glossary, prosopography, twelve methods, textbook and institutional dossiers retained. Seven indexed historical records checked; Newton/Bolzano dates, Cauchy–Weierstrass terminology and SIAM first volume corrected. Five related source comparisons distinct; two source hashes matched. Cover reference absent from pinned inventory; no image copied. Catalog 82; queue 165; pending 23 (19 long-form, 4 draft-recovery). ART-0081 CI last observed in progress. Full corpus, primary-source and bibliography audit outstanding. Next: category-theory-research-scope.

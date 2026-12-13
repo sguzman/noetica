@@ -1,0 +1,188 @@
+---
+abstract: A historical and conceptual survey of what mathematicians have meant by "analysis" from the
+  Newton–Leibniz era to the present. The essay traces how analysis shifted from a general method of discovery
+  contrasted with synthesis into a distinct discipline centered on limits, continuity, infinite processes,
+  and the continuum. It follows key semantic pivots driven by calculus, the rise of the function concept,
+  the 19th-century program of rigor (Cauchy, Weierstrass), and later expansions into complex, Fourier,
+  functional, and modern applied/abstract analysis, highlighting how boundaries with algebra, geometry,
+  topology, probability, and computation repeatedly blurred and re-formed.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Mathematics
+- History of Mathematics
+- Mathematical Analysis
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-02-12'
+description: A long-form historical account of the changing meaning of "analysis" in mathematics—from
+  analysis vs. synthesis to calculus, rigor, and the modern theory of continuous phenomena.
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: cover.png
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: analysis-semantics
+isCJKLanguage: false
+keywords:
+- analysis
+- mathematical analysis
+- analysis vs synthesis
+- calculus
+- infinitesimals
+- limits
+- continuity
+- convergence
+- rigor
+- epsilon-delta
+- function
+- differential equations
+- power series
+- real analysis
+- complex analysis
+- Fourier analysis
+- measure theory
+- functional analysis
+- topology
+- Newton
+- Leibniz
+- Euler
+- Cauchy
+- Weierstrass
+- Hilbert
+- Bourbaki
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: QA
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Mathematics
+  primary: QA300
+license: CC0-1.0
+linkTitle: The Semantics of "Analysis" in Mathematics
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: mathematics
+  domain: mathematics
+  emphasis: ''
+  focus: ''
+  id: analysis-semantics
+  intent: ''
+  is_report: true
+  kind: analytical report
+  level: ''
+  method: ''
+  methods: []
+  name: The Semantics of "Analysis" in Mathematics
+  notes: ''
+  number: '016'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: Newton → Present (Europe & the United States)
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: mathematical history and theory
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: The Semantics of "Analysis" in Mathematics
+  type: article
+  version: '1'
+  year: 2026
+report-no: '016'
+report-number: '016'
+report-year: '2026'
+report_no: 16
+report_number: 16
+report_year: 2026
+resources: []
+revision: '1'
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 16
+series-title: Marginalia Reports
+series_number: 16
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: analysis-semantics
+status: published
+subject:
+- Mathematics
+- Philosophy of Mathematics
+- History of Mathematics
+- Mathematical Analysis
+subjects:
+- Mathematics
+- History of Mathematics
+- Mathematical Analysis
+- Foundations and Rigor
+subtitle: Newton → Present (Europe & the United States)
+summary: A long-form historical account of the changing meaning of "analysis" in mathematics—from analysis
+  vs. synthesis to calculus, rigor, and the modern theory of continuous phenomena.
+tags:
+- analysis
+- semantics
+- history
+- math-history
+- calculus
+- rigor
+- continuum
+- limits
+- Newton
+- Leibniz
+- Euler
+- Cauchy
+- Weierstrass
+title: The Semantics of "Analysis" in Mathematics
+toc: true
+toc-depth: 3
+toc-title: Table of Contents
+translationKey: ''
+type: article
+url: ''
+weight: 0
+...

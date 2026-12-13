@@ -17,7 +17,7 @@
     "reviewed-media": 2,
     "high-scrutiny": 0,
     "media-conversion": 0,
-    "long-form": 20,
+    "long-form": 19,
     "draft-recovery": 4,
     "standard-text": 13
   },
@@ -50,7 +50,6 @@
     "long-form": {
       "description": "Unreviewed text over 100,000 source bytes; section-wise review and duplicate comparison.",
       "items": [
-        "analysis-semantics",
         "category-theory-research-scope",
         "category-theory",
         "chip-industry",
