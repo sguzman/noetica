@@ -375,3 +375,7 @@ ART-0078 imports A Conservative Critique of Nationalism: Localism, Borders, and 
 ## C01 media-conversion import 05 — ART-0079
 
 ART-0079 imports Piketty and Managerial Rent Extraction: Executive Pay, Governance, and Inequality; four mechanisms, seven case leads, five policy families retained. Scope narrowed to actual compensation evidence; incompatible measurements, legal chronology and cross-country claims withheld. Chart source-only; absolute paths and raw diagram removed. No new external audit or visual inspection. Two related sources textually distinct. Media-conversion cohort complete (5/5); catalog 79; queue 165; pending 26 (22 long-form, 4 draft-recovery). ART-0078 CI passed.
+
+## C01 long-form import 01 — ART-0080
+
+ART-0080 imports Chartists & Radical Republicans, 1840–1865: Franchise, Socialism, and the Limits of Alliance. Six profiles, five source leads, five comparative dimensions retained; disputed attribution and chronology flagged rather than asserted; cover source-only. Bounded section-wise review, full source audit outstanding. Catalog 80; queue 165; pending 25 (21 long-form, 4 draft-recovery). ART-0079 CI passed.

@@ -2902,6 +2902,50 @@
         "ART-0039"
       ],
       "next_action": "Audit Piketty's relevant passages and cited compensation studies; harmonize historical CEO-pay series; verify dated corporate and legal records; evaluate rival models and independently verify chart data and rights."
+    },
+    {
+      "id": "ART-0080",
+      "slug": "4chartist",
+      "title": "Chartists & Radical Republicans, 1840–1865: Franchise, Socialism, and the Limits of Alliance",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional-historical-comparison; inherited-draft; primary-source-attributions-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/4chartist",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "c8a0809e3cf3069fd5a768eaeae67ec3f27216cb"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "1b47c033647267e6408c17e92d10a93cf6a1cac9"
+          }
+        ],
+        "excluded_assets": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "2d64c77b148259146575a2321dce563ee1b7e0cc",
+            "size_bytes": 1945502,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited cover illustration; authorship, visual contents and reproduction rights not independently verified."
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; cover rights independently unverified.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Section-wise bounded screening of timeline, profiles, annotations, analysis, press reception and selected bibliography; not full sentence-level audit. Retained six profiles and five source leads; flagged inconsistent convention dates, Jones chronology and disputed Bright attribution. Two related source texts distinct. Cover source-only.",
+      "related_articles": [
+        "ART-0032",
+        "ART-0033"
+      ],
+      "next_action": "Complete primary-source quotation, speaker, chronology and bibliography audit; verify convention dates and Bright attribution; evaluate comparative coalition thesis and cover provenance."
     }
   ]
 }
