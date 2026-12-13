@@ -79,6 +79,19 @@
       "new_candidates": 26,
       "related": 0,
       "held": 4
+    },
+    {
+      "id": 6,
+      "date": "2026-12-12",
+      "range": [
+        161,
+        193
+      ],
+      "reviewed": 33,
+      "previously_queued": 5,
+      "new_candidates": 19,
+      "related": 4,
+      "held": 5
     }
   ],
   "entries": [
@@ -987,10 +1000,107 @@
       "batch": 5
     },
     {
+      "line": 161,
+      "disposition": "candidate",
+      "queue_id": "RQ-0147",
+      "batch": 6
+    },
+    {
+      "line": 162,
+      "disposition": "candidate",
+      "queue_id": "RQ-0148",
+      "batch": 6
+    },
+    {
+      "line": 163,
+      "disposition": "candidate",
+      "queue_id": "RQ-0149",
+      "batch": 6
+    },
+    {
+      "line": 164,
+      "disposition": "candidate",
+      "queue_id": "RQ-0150",
+      "batch": 6
+    },
+    {
+      "line": 165,
+      "disposition": "candidate",
+      "queue_id": "RQ-0151",
+      "batch": 6
+    },
+    {
+      "line": 166,
+      "disposition": "candidate",
+      "queue_id": "RQ-0152",
+      "batch": 6
+    },
+    {
+      "line": 167,
+      "disposition": "candidate",
+      "queue_id": "RQ-0153",
+      "batch": 6
+    },
+    {
+      "line": 168,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Sensitive trait and identity association; requires clear operational definitions, evidence design and non-stigmatizing framing before promotion.",
+      "batch": 6
+    },
+    {
+      "line": 169,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Underspecified clinical construct; distinguish personality traits, diagnostic criteria and ordinary preferences before defining a research question.",
+      "batch": 6
+    },
+    {
+      "line": 170,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Speculative group-level prediction with clinical labeling; clarify testable social dynamics without essentializing or treating clinical labels as collective identities.",
+      "batch": 6
+    },
+    {
+      "line": 171,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Undefined topological metaphor and psychological construct; recover formal definitions before assigning scope.",
+      "batch": 6
+    },
+    {
+      "line": 172,
+      "disposition": "candidate",
+      "queue_id": "RQ-0154",
+      "batch": 6
+    },
+    {
+      "line": 173,
+      "disposition": "candidate",
+      "queue_id": "RQ-0155",
+      "batch": 6
+    },
+    {
+      "line": 174,
+      "disposition": "candidate",
+      "queue_id": "RQ-0156",
+      "batch": 6
+    },
+    {
       "line": 175,
       "disposition": "candidate",
       "queue_id": "RQ-0022",
       "batch": 0
+    },
+    {
+      "line": 176,
+      "disposition": "candidate",
+      "queue_id": "RQ-0157",
+      "batch": 6
+    },
+    {
+      "line": 177,
+      "disposition": "related-to-existing",
+      "queue_id": "RQ-0094",
+      "reason": "Broad charisma-theory proposal overlaps existing charisma and social-influence research; retain as scope extension, not a confirmed duplicate.",
+      "batch": 6
     },
     {
       "line": 178,
@@ -999,10 +1109,72 @@
       "batch": 0
     },
     {
+      "line": 179,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Oversimplified sensory modality contrast; clarify stimulus model and physiological assumptions before promotion.",
+      "batch": 6
+    },
+    {
+      "line": 180,
+      "disposition": "candidate",
+      "queue_id": "RQ-0158",
+      "batch": 6
+    },
+    {
+      "line": 181,
+      "disposition": "candidate",
+      "queue_id": "RQ-0159",
+      "batch": 6
+    },
+    {
+      "line": 182,
+      "disposition": "candidate",
+      "queue_id": "RQ-0160",
+      "batch": 6
+    },
+    {
+      "line": 183,
+      "disposition": "candidate",
+      "queue_id": "RQ-0161",
+      "batch": 6
+    },
+    {
       "line": 184,
       "disposition": "candidate",
       "queue_id": "RQ-0023",
       "batch": 0
+    },
+    {
+      "line": 185,
+      "disposition": "candidate",
+      "queue_id": "RQ-0162",
+      "batch": 6
+    },
+    {
+      "line": 186,
+      "disposition": "candidate",
+      "queue_id": "RQ-0163",
+      "batch": 6
+    },
+    {
+      "line": 187,
+      "disposition": "candidate",
+      "queue_id": "RQ-0164",
+      "batch": 6
+    },
+    {
+      "line": 188,
+      "disposition": "related-to-existing",
+      "queue_id": "RQ-0022",
+      "reason": "Proposed pragmatic reception and register transmission mechanism extends the existing register theory; clarify terminology before separate promotion.",
+      "batch": 6
+    },
+    {
+      "line": 189,
+      "disposition": "related-to-existing",
+      "queue_id": "RQ-0024",
+      "reason": "Related proposal concerning scope discipline as a possible marker of intellectual maturity; define maturity and avoid circular assessment.",
+      "batch": 6
     },
     {
       "line": 190,
@@ -1011,20 +1183,33 @@
       "batch": 0
     },
     {
+      "line": 191,
+      "disposition": "candidate",
+      "queue_id": "RQ-0165",
+      "batch": 6
+    },
+    {
       "line": 192,
       "disposition": "candidate",
       "queue_id": "RQ-0026",
       "batch": 0
+    },
+    {
+      "line": 193,
+      "disposition": "related-to-existing",
+      "queue_id": "RQ-0026",
+      "reason": "Related formal extension involving commutative institutional improvement operators; specify state space and composition before separate promotion.",
+      "batch": 6
     }
   ],
   "counts": {
-    "candidate": 126,
-    "held-for-clarification-or-screening": 25,
-    "related-to-existing": 4
+    "candidate": 145,
+    "held-for-clarification-or-screening": 30,
+    "related-to-existing": 8
   },
-  "untriaged_unchecked": 28,
+  "untriaged_unchecked": 0,
   "next": {
-    "start_line": 161,
-    "method": "Continue bounded line-by-line triage, skip existing dispositions; compare against queue and catalog. Cross-project overlap checks remain prerequisites to activation."
+    "start_line": null,
+    "method": "Unchecked Treatises checklist triage complete. Inspect public drafts and completed article inventory against the catalog, preserve rights and screening gates, and perform cross-project overlap checks before activation."
   }
 }

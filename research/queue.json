@@ -3231,6 +3231,424 @@
       },
       "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
       "next_action": "Distinguish post-Marxist traditions from the proposed normative institutional design; compare RQ-0061 only where scope overlaps."
+    },
+    {
+      "id": "RQ-0147",
+      "priority": 147,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Marxist critiques and the potential transformation of liberal institutions",
+      "disciplines": [
+        "political theory",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 161,
+        "original_title": "Marxism as the ideology that will consume liberalism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish historical predictions from normative arguments; compare coexistence, institutional transformation and competing accounts of liberal persistence."
+    },
+    {
+      "id": "RQ-0148",
+      "priority": 148,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Elite currents within Marxist political traditions",
+      "disciplines": [
+        "political sociology",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 162,
+        "original_title": "Elite Marxism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define elite status and compare documented intellectual, organizational and class positions; distinguish this from claims about all Marxists."
+    },
+    {
+      "id": "RQ-0149",
+      "priority": 149,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Asymmetric social norms in internet discourse: a game-theoretic semiotics",
+      "disciplines": [
+        "semiotics",
+        "game theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 163,
+        "original_title": "\"Simp for thee but not for me\": A study in game theoritical semiotics"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify the signaling game, audience, payoff assumptions and asymmetry; examine contextual uses of the original internet expression without assuming motives."
+    },
+    {
+      "id": "RQ-0150",
+      "priority": 150,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Abstract game theory and the limits of domain-independent models",
+      "disciplines": [
+        "mathematics",
+        "game theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 164,
+        "original_title": "Abstract game theory"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify the proposed abstraction and compare standard strategic, extensive-form and other mathematical frameworks before claiming novelty."
+    },
+    {
+      "id": "RQ-0151",
+      "priority": 151,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Game-theoretic models of academic competition",
+      "disciplines": [
+        "game theory",
+        "sociology of science"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 165,
+        "original_title": "Game theory applied to Academia Arena"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify academic actors, incentives, information and institutional constraints; distinguish illustrative games from empirically calibrated models."
+    },
+    {
+      "id": "RQ-0152",
+      "priority": 152,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Psychoticism and creative processes: a construct-sensitive review",
+      "disciplines": [
+        "psychology",
+        "creativity studies"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 166,
+        "original_title": "Psychoticism and the creative process"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish personality-scale psychoticism from psychosis and clinical diagnoses; review measurement, confounding and mixed findings without romanticizing illness."
+    },
+    {
+      "id": "RQ-0153",
+      "priority": 153,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Psychoticism and neuroticism as psychological constructs",
+      "disciplines": [
+        "psychology",
+        "psychometrics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 167,
+        "original_title": "Pscyhoticism and Neuroticism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare operational definitions, scale validity and competing personality models; distinguish trait measures from diagnoses."
+    },
+    {
+      "id": "RQ-0154",
+      "priority": 154,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Elite chauvinism as a proposed sociological concept",
+      "disciplines": [
+        "political sociology",
+        "social psychology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 172,
+        "original_title": "Elite chaunvanism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define the concept and distinguish status prejudice, class distinction and institutional exclusion; compare RQ-0041 and RQ-0116."
+    },
+    {
+      "id": "RQ-0155",
+      "priority": 155,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Linguistic markers of elite-status polemic",
+      "disciplines": [
+        "linguistics",
+        "discourse analysis"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 173,
+        "original_title": "Elite Chauvanistic Register #1"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Recover the proposed register's defining features using documented examples; distinguish analytical taxonomy from endorsement or attribution of speaker identity."
+    },
+    {
+      "id": "RQ-0156",
+      "priority": 156,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Dramatic polemical registers in discourse",
+      "disciplines": [
+        "linguistics",
+        "rhetoric"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 174,
+        "original_title": "Histrionic Polemic Register #1"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define rhetorical features and compare with RQ-0073; avoid inferring personality disorders from stylistic features."
+    },
+    {
+      "id": "RQ-0157",
+      "priority": 157,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "A pragmatic taxonomy of linguistic communication",
+      "disciplines": [
+        "linguistics",
+        "pragmatics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 176,
+        "original_title": "Linguistic Pragmatic Taxonomy"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define classification dimensions and compare speech-act, register and discourse frameworks; distinguish taxonomy from RQ-0022's explanatory theory."
+    },
+    {
+      "id": "RQ-0158",
+      "priority": 158,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Analytic language structure and operational meaning",
+      "disciplines": [
+        "linguistics",
+        "semantics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 180,
+        "original_title": "Analytic languages as rendering words to be more operational"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify analytic language typology and the proposed operational property; test against cross-linguistic examples rather than assuming greater expressiveness."
+    },
+    {
+      "id": "RQ-0159",
+      "priority": 159,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Satire as anti-humor: a conceptual distinction",
+      "disciplines": [
+        "aesthetics",
+        "humor studies"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 181,
+        "original_title": "Satire as anti-humor"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define the proposed anti-humor mechanism and compare satire, irony and incongruity; distinguish from RQ-0074's political function."
+    },
+    {
+      "id": "RQ-0160",
+      "priority": 160,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Psychoanalytic interpretation and the risk of epistemic paternalism",
+      "disciplines": [
+        "philosophy of psychology",
+        "epistemology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 182,
+        "original_title": "Psychoanalysis as applied Psychological Chauvinism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify the proposed chauvinism concept; distinguish legitimate interpretation from unfalsifiable attribution and compare the legacy selective-Freudian-explanations article."
+    },
+    {
+      "id": "RQ-0161",
+      "priority": 161,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Forecasting downstream consequences of politically infeasible programs",
+      "disciplines": [
+        "political science",
+        "policy analysis"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 183,
+        "original_title": "Success is their downfall: Forecasting downstream consequences of political unfeasible programs"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify feasibility criteria, implementation mechanisms and outcomes; compare RQ-0057 and test against successful as well as failed programs."
+    },
+    {
+      "id": "RQ-0162",
+      "priority": 162,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Common nouns as anonymous entities in formal semantics",
+      "disciplines": [
+        "linguistics",
+        "formal semantics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 185,
+        "original_title": "Common nouns as anonymous entities"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify whether anonymity means variable binding, type membership or reference; compare common-noun semantics with RQ-0023's proper-name proposal."
+    },
+    {
+      "id": "RQ-0163",
+      "priority": 163,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Nomadic intellectualism: mobility across intellectual domains",
+      "disciplines": [
+        "epistemology",
+        "sociology of knowledge"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 186,
+        "original_title": "Nomadic Intellectualism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define the proposed style of inquiry and compare interdisciplinary breadth, expertise and methodological continuity."
+    },
+    {
+      "id": "RQ-0164",
+      "priority": 164,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Sedentary intellectualism: sustained inquiry within a domain",
+      "disciplines": [
+        "epistemology",
+        "sociology of knowledge"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 187,
+        "original_title": "Sedentary Intellectualism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define the proposed counterpart to nomadic intellectualism and compare specialization, cumulative knowledge and opportunity costs."
+    },
+    {
+      "id": "RQ-0165",
+      "priority": 165,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Casus belli as a metaphor for cultural conflict mobilization",
+      "disciplines": [
+        "political sociology",
+        "discourse analysis"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 191,
+        "original_title": "Culture warriors: In search of casus belli"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Examine documented triggering events and grievance framing; distinguish rhetorical analogies from actual causes of armed conflict and compare RQ-0078."
     }
   ]
 }
