@@ -1,0 +1,34 @@
+{
+  "id": "ART-0049",
+  "slug": "history-of-quantitative-finance",
+  "title": "A History of Quantitative Finance",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "historical-survey-with-primary-source-corrections; no-current-market-claims",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/history-of-quantitative-finance",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "d9a6c03d1242e11f6acf4b9917f0a07f21fc4805"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "02a78195724206d9500e953bfd238904401178fa"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Full inherited Markdown and metadata inspected. Foundational academic papers and official reports checked, including Bachelier, Markowitz, Sharpe, Black–Scholes, Fama, Ross, Engle, Bollerslev, Fama–French, Brady Report, President's Working Group LTCM report, SEC/CFTC Flash Crash report, SEC Knight Capital order, Volcker Rule and Regulation SCI. Unsupported private performance, HFT market-share, generic infrastructure and broad regulatory claims removed or qualified. Historical-only scope; no investment advice.",
+  "related_articles": [
+    "ART-0024"
+  ],
+  "next_action": "Complete a claim-by-claim citation audit and browser/rights QA before any mature/publication status. Keep the survey historical; do not add current performance, investment recommendations or unverified firm claims."
+}

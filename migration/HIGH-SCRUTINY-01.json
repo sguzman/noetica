@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/history-of-quantitative-finance",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "d9a6c03d1242e11f6acf4b9917f0a07f21fc4805"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "02a78195724206d9500e953bfd238904401178fa"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0049",
+  "checked_on": "2026-12-12",
+  "risk_disposition": "Historical-only scope; original time-sensitive finance/market risk flag retained as a source flag but bounded by removal of current market claims, live performance and recommendations.",
+  "findings": [
+    {
+      "claim": "Bachelier 1900 was the first origin of all quantitative finance.",
+      "disposition": "qualified",
+      "note": "Described as a canonical early mathematical treatment, not the sole origin."
+    },
+    {
+      "claim": "Medallion achieved 60–70% annualized net returns over decades.",
+      "disposition": "removed",
+      "note": "Private fund performance not publicly verified by the cited Wikipedia source."
+    },
+    {
+      "claim": "HFT accounts for roughly 50% of U.S. equity volume.",
+      "disposition": "removed",
+      "note": "Stale estimate from secondary financial media; no period-specific official series established."
+    },
+    {
+      "claim": "Quant firms typically maintain petabyte-scale warehouses and share a standard technology stack.",
+      "disposition": "removed",
+      "note": "Broad private-firm infrastructure generalization unsupported by the cited source."
+    },
+    {
+      "claim": "The 1987 crash was caused by program trading/portfolio insurance.",
+      "disposition": "qualified",
+      "note": "Brady/SEC review discusses portfolio insurance and trading dynamics as contributors, not a sole sufficient cause."
+    },
+    {
+      "claim": "LTCM received a $3.6B Fed bailout and lost $4.6B.",
+      "disposition": "replaced",
+      "note": "Use President's Working Group figures: 28:1 balance-sheet leverage at end-1997, $1.5T notional OTC derivatives at end-1998, private-sector recapitalization with NY Fed convening."
+    },
+    {
+      "claim": "The 2010 Flash Crash was caused by HFT.",
+      "disposition": "qualified",
+      "note": "Use joint SEC-CFTC staff report; avoid monocausal attribution."
+    },
+    {
+      "claim": "HFT front-runs slower orders as a general practice.",
+      "disposition": "removed",
+      "note": "Conflates speed/market-structure advantages with a specific legal category; no broad allegation retained."
+    },
+    {
+      "claim": "Volcker Rule, MiFID II and Regulation SCI are generic quant-trading controls.",
+      "disposition": "rejected",
+      "note": "Volcker addresses specified banking-entity proprietary trading/covered-fund activity; Regulation SCI applies to specified market infrastructure systems. MiFID II omitted from this edition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bachelier, Théorie de la spéculation (1900)",
+      "url": "https://cs.uwaterloo.ca/~y328yu/classics/Bachelier00.pdf"
+    },
+    {
+      "title": "Markowitz, Portfolio Selection (1952)",
+      "url": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x"
+    },
+    {
+      "title": "Sharpe, Capital Asset Prices (1964)",
+      "url": "https://doi.org/10.1111/j.1540-6261.1964.tb02865.x"
+    },
+    {
+      "title": "Black and Scholes (1973)",
+      "url": "https://doi.org/10.1086/260062"
+    },
+    {
+      "title": "Fama, Efficient Capital Markets (1970)",
+      "url": "https://doi.org/10.1111/j.1540-6261.1970.tb00518.x"
+    },
+    {
+      "title": "Ross, Arbitrage Theory of Capital Asset Pricing (1976)",
+      "url": "https://doi.org/10.1016/0022-0531(76)90046-6"
+    },
+    {
+      "title": "Engle ARCH (1982)",
+      "url": "https://www.dpye.iimas.unam.mx/ramses/Engle1982.pdf"
+    },
+    {
+      "title": "Bollerslev GARCH (1986)",
+      "url": "https://doi.org/10.1016/0304-4076(86)90063-1"
+    },
+    {
+      "title": "Fama and French common risk factors (1993)",
+      "url": "https://doi.org/10.1016/0304-405X(93)90023-5"
+    },
+    {
+      "title": "Brady Report (1988)",
+      "url": "https://sechistorical.org/digital-archive/the-october-1987-market-break-report-by-sec-division-of-market-regulation/"
+    },
+    {
+      "title": "President's Working Group LTCM report (1999)",
+      "url": "https://www.cftc.gov/sites/default/files/tm/tmhedgefundreport.htm"
+    },
+    {
+      "title": "SEC-CFTC Flash Crash staff report",
+      "url": "https://www.cftc.gov/MarketReports/StaffReportonMay6MarketEvents/staffreport050610marketevents.html"
+    },
+    {
+      "title": "SEC Knight Capital action (2013)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2013-222"
+    },
+    {
+      "title": "Federal Reserve Volcker Rule overview",
+      "url": "https://www.federalreserve.gov/supervisionreg/volcker-rule.htm"
+    },
+    {
+      "title": "SEC Regulation SCI",
+      "url": "https://www.sec.gov/rules-regulations/2015/12/regulation-systems-compliance-integrity"
+    }
+  ],
+  "limitations": [
+    "No full audit of every secondary source in the inherited draft.",
+    "No current market data or live strategy-performance claims.",
+    "No investment recommendations.",
+    "Browser rendering and independent rights QA remain pending."
+  ]
+}

@@ -2043,7 +2043,7 @@
       "slug": "history-of-quantitative-finance",
       "path": "data/md/history-of-quantitative-finance",
       "source_tree_sha": "b8caf62b388de25326be9317387355780b06312f",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "A History of Quantitative Finance",
         "lifecycle": "draft",
@@ -2071,7 +2071,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2079,7 +2079,28 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "Historical quantitative-finance survey. Primary academic milestones and official crisis/regulatory reports checked; weak private-performance and market-share claims removed; raw diagram converted to a timeline table; current regulatory scope clarified. No live market advice.",
+        "next": "Complete claim-by-claim citation audit and browser/rights QA before any mature status; maintain historical-only scope.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "d9a6c03d1242e11f6acf4b9917f0a07f21fc4805",
+            "size_bytes": 51902
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "02a78195724206d9500e953bfd238904401178fa",
+            "size_bytes": 4258
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Historical reconstruction with primary-source chronology, official crisis/regulatory sources, removed unverifiable performance and market-share claims, scoped regulation, and converted raw diagram.",
+          "limitations": "Not exhaustive; full claim-by-claim audit of every secondary source and public browser/rights QA remain pending."
+        }
       }
     },
     {
@@ -5020,9 +5041,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 42,
+      "imported-provisional": 43,
       "excluded-legacy-archived": 10,
-      "pending-review": 59,
+      "pending-review": 58,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
@@ -5032,7 +5053,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 28,
+        "high-scrutiny": 27,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,
