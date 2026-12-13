@@ -1,0 +1,36 @@
+{
+  "id": "ART-0054",
+  "slug": "electric-motor-design-principles-types-and-practices",
+  "title": "Electric Motors: Principles, Types and Safety Considerations",
+  "source_title": "Electric Motor Design: Principles, Types, and Practices",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "conceptual-engineering-overview; no validated motor-specification-or-build-guide",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/electric-motor-design-principles-types-and-practices",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "9af1b73438e5f287db3facf4041b856e593a1a17"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "6e67c34d4587233cc30f20de70720ec77212a328"
+      }
+    ]
+  },
+  "source_date_note": "Inherited report dated 2026-03-18; current edition dated 2026-12-12.",
+  "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Full inherited Markdown and metadata inspected. IEC 60034-1:2026, IEC 60034-2-1:2024, IEC 61800-5-1:2022 and UL 1004-1 scope checked. Original sizing example, BOM, detailed manufacturing and wiring prescriptions removed. No electromagnetic, thermal, mechanical, electrical or prototype validation performed.",
+  "related_articles": [
+    "ART-0055"
+  ],
+  "next_action": "No build specifications. Any practical motor design requires application-specific electromagnetic, thermal, mechanical and electrical engineering, safety review, testing and applicable certification."
+}

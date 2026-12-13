@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "title": "IEC 60034-1:2026",
+      "url": "https://webstore.iec.ch/en/publication/89961"
+    },
+    {
+      "title": "IEC 60034-2-1:2024",
+      "url": "https://webstore.iec.ch/en/publication/67756"
+    },
+    {
+      "title": "IEC 61800-5-1:2022",
+      "url": "https://mycatalogo.ceinorme.it/iec/item/iec_112292?sso=y"
+    },
+    {
+      "title": "UL 1004-1",
+      "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL1004-1"
+    }
+  ],
+  "noetica_work_ids": [
+    "ART-0054",
+    "ART-0055"
+  ],
+  "checked_on": "2026-12-12",
+  "comparison": {
+    "method": "six-word shingle Jaccard over normalized source Markdown",
+    "similarity": 0.00096,
+    "decision": "Distinct complementary manuscripts, not duplicates. First is a broad motor principles/types/practices survey; second contains two applied conceptual archetypes (aerial BLDC and axial-flux hub motor). Retain as separate cross-linked works."
+  },
+  "risk_disposition": "Both editable editions are conceptual engineering overviews only; no construction, winding, electrical wiring, component sizing or validated design specifications.",
+  "findings": [
+    {
+      "claim": "Inherited sizing examples and component lists are ready to use as motor specifications.",
+      "disposition": "excluded-from-current-editions",
+      "note": "No independent electromagnetic, thermal, mechanical or electrical validation."
+    },
+    {
+      "claim": "The inherited manufacturing and winding details constitute a safe build guide.",
+      "disposition": "excluded-from-current-editions",
+      "note": "Detailed build instructions and wiring prescriptions are not reproduced."
+    },
+    {
+      "claim": "A motor's nominal rating or efficiency value validates the complete application.",
+      "disposition": "rejected",
+      "note": "Motor, drive, load, cooling, controls and installation must be assessed as an integrated system."
+    },
+    {
+      "claim": "UL 1004-1 or IEC 60034 alone certifies all aspects of an application.",
+      "disposition": "qualified",
+      "note": "Standards have defined scopes; drive-system, application, installation and jurisdiction-specific requirements may also apply."
+    },
+    {
+      "claim": "The BLDC aerial propulsion and axial-flux hub motor examples are validated designs.",
+      "disposition": "rejected",
+      "note": "They are retained as conceptual archetypes only; no prototype, rotor containment, thermal, vehicle or flight testing performed."
+    }
+  ],
+  "limitations": [
+    "No electromagnetic design or motor sizing.",
+    "No thermal, mechanical, fatigue or electrical validation.",
+    "No prototype testing, rotor containment, vehicle or flight validation.",
+    "No independent certification or application-specific code review."
+  ]
+}

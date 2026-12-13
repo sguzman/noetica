@@ -255,3 +255,7 @@ Inherited Darrieus VAWT 1–10 kW report reframed as conceptual design/safety-va
 ## C01 high-scrutiny import 05 — ART-0053
 
 Inherited desalination plant design/construction report reframed as conceptual process/environmental/public-health overview. Removed inherited sizing, operating pressures, chemical dosing, equipment selections, construction sequence, costs and unvalidated calculations. Checked WHO 2026 drinking-water guidelines, WHO desalination guidance, California Ocean Plan desalination provisions and EPA NPDES permit principles. No site-specific engineering, mass/energy balance, chemical hazard, environmental, permit or commissioning review. CC0 declared; no assets/inherited changelog. Inventory imported-provisional 47, pending-review 54; high-scrutiny 23. Catalog 53; queue 165.
+
+## C01 high-scrutiny import 06 — ART-0054 and ART-0055
+
+Two distinct electric-motor manuscripts imported as complementary conceptual overviews. Source comparison (six-word shingles) found no meaningful text duplication. ART-0054 covers principles, motor families and safety; ART-0055 covers BLDC aerial-propulsion and axial-flux hub-motor integration archetypes. Removed original sizing, BOM, winding, manufacturing, wiring and unvalidated performance details. Checked IEC 60034-1:2026, IEC 60034-2-1:2024, IEC 61800-5-1:2022 and UL 1004-1 scope. No electromagnetic, thermal, mechanical, electrical or prototype validation. Inventory imported-provisional 49, pending-review 52; high-scrutiny 21. Catalog 55; queue 165.

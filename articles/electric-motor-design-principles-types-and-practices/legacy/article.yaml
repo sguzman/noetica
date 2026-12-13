@@ -1,0 +1,151 @@
+---
+abstract: '**Executive Summary:** Electric motors – devices that convert electrical energy to mechanical
+  torque – are ubiquitous in modern engineering. Their history stretches from Faraday’s 1821 demonstration
+  of electromagnetic rotation[\[1\]](https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/faraday-motor-1821/#:~:text=Self,current%20produces%20a%20magnetic%20field)
+  through Tesla’s 1888 AC induction motor patents[\[2\]](https://spectrum.ieee.org/may-1888-tesla-files-his-patents-for-electric-motor#:~:text=It%20fell%20to%20Edison%E2%80%99s%20former,the%20requisite%20AC%20transformers%20and)
+  to today’s high-efficiency drives. Designing a custom motor requires understanding electromagnetic fundamentals,
+  machine types, performance trade-offs, materials, control electroni…'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Engineering
+- Technology
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-04-04'
+description: '**Executive Summary:** Electric motors – devices that convert electrical energy to mechanical
+  torque – are ubiquitous in modern engineering. Their history stretches from Faraday’s 1821 demonstration
+  of electromagnetic rotation[\[1\]](https…'
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:electric-motor-design-principles-types-and-practices
+isCJKLanguage: false
+keywords:
+- Electric Motor Design_ Principles, Types, and Practices
+- Engineering
+- Technology
+- Electrical engineering
+lang: en
+language: English
+lastmod: '2026-04-04'
+layout: ''
+library_of_congress_classification:
+  class: TK
+  description: Electrical engineering, motors, electromagnetism, and power systems.
+  label: Electrical engineering
+license: CC0-1.0
+linkTitle: Electric Motor Design_ Principles, Types, and Practices
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-04-04'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: technically curious general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: Electric Motor Design_ Principles, Types, and Practices.docx
+    tool: pandoc 3.6
+  discipline: engineering
+  domain: engineering
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:electric-motor-design-principles-types-and-practices
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Electric Motor Design_ Principles, Types, and Practices
+  notes: ''
+  number: 082
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: applied design and technology
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Electric Motor Design_ Principles, Types, and Practices
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: 082
+report-number: 082
+report-year: '2026'
+report_no: 82
+report_number: 82
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 82
+series-title: Marginalia Reports
+series_number: 82
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: electric-motor-design-principles-types-and-practices
+status: complete
+subject:
+- Engineering
+- Technology
+subjects:
+- Engineering
+- Technology
+subtitle: ''
+summary: '**Executive Summary:** Electric motors – devices that convert electrical energy to mechanical
+  torque – are ubiquitous in modern engineering. Their history stretches from Faraday’s 1821 demonstration
+  of electromagnetic rotation[\[1\]](https…'
+tags:
+- electric-motor-design-principles-types-and-practices
+- engineering
+- technology
+title: Electric Motor Design_ Principles, Types, and Practices
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

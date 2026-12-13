@@ -1404,7 +1404,7 @@
       "slug": "electric-motor-design-principles-types-and-practices",
       "path": "data/md/electric-motor-design-principles-types-and-practices",
       "source_tree_sha": "eff3993b5841ea9c8c1478fe802a63e8e421ab1e",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Electric Motor Design_ Principles, Types, and Practices",
         "lifecycle": "complete",
@@ -1434,7 +1434,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -1443,14 +1443,35 @@
           "asset provenance and relative link/render validation",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny motor-design overview converted to a conceptual principles/types/safety article. Removed sizing example, component prescriptions, BOM, detailed manufacturing and wiring; checked IEC 60034-1:2026, IEC 60034-2-1:2024, IEC 61800-5-1:2022 and UL 1004-1 scope. No design validation.",
+        "next": "No build specifications; any practical design requires application-specific engineering, safety review, testing and applicable certification.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "9af1b73438e5f287db3facf4041b856e593a1a17",
+            "size_bytes": 48136
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "6e67c34d4587233cc30f20de70720ec77212a328",
+            "size_bytes": 4246
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Conceptual engineering overview only; no validated motor specification or construction guide.",
+          "limitations": "No electromagnetic, thermal, mechanical, electrical or prototype validation."
+        }
       }
     },
     {
       "slug": "electric-motors-v2",
       "path": "data/md/electric-motors-v2",
       "source_tree_sha": "db51c929116dabb0631ac3e0f86c6f8b4581404c",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'Electric Motors: Design, Control, Manufacturing, and Future Trends'",
         "lifecycle": "complete",
@@ -1479,7 +1500,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -1487,7 +1508,28 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny motor case-study report converted to conceptual BLDC aerial-propulsion and axial-flux hub-motor integration review. Removed dimensions, winding details, electrical settings, BOM and unverified performance/cost claims; cross-linked companion principles article. No prototype or system validation.",
+        "next": "Keep case studies conceptual; do not add build specifications without independent engineering, rotor containment, thermal/electrical validation and application certification.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "ab9dc0a78eeb1d3f956c7726f7fcf48c3ea6bd2a",
+            "size_bytes": 49158
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "4bc722f58cfe246adaaea5037555363729ad6c73",
+            "size_bytes": 4280
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Conceptual engineering overview only; no validated motor specification or construction guide.",
+          "limitations": "No electromagnetic, thermal, mechanical, electrical or prototype validation."
+        }
       }
     },
     {
@@ -5123,9 +5165,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 47,
+      "imported-provisional": 49,
       "excluded-legacy-archived": 10,
-      "pending-review": 54,
+      "pending-review": 52,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
@@ -5135,7 +5177,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 23,
+        "high-scrutiny": 21,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

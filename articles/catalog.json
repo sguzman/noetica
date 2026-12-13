@@ -1831,6 +1831,78 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Full inherited Markdown and metadata inspected. WHO 2026 drinking-water guidelines, WHO desalination-specific health guidance, California Ocean Plan desalination provisions and U.S. EPA NPDES requirements checked. No plant sizing, process calculations, chemical dosing, pressure-vessel design, construction sequence, cost validation, environmental assessment or public-health certification performed.",
       "next_action": "No construction, process-control or chemical-dosing instructions. Any real project requires site-specific process engineering, water-quality risk assessment, environmental review, qualified professional design, permitting, commissioning and independent operational validation."
+    },
+    {
+      "id": "ART-0054",
+      "slug": "electric-motor-design-principles-types-and-practices",
+      "title": "Electric Motors: Principles, Types and Safety Considerations",
+      "source_title": "Electric Motor Design: Principles, Types, and Practices",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "conceptual-engineering-overview; no validated motor-specification-or-build-guide",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/electric-motor-design-principles-types-and-practices",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "9af1b73438e5f287db3facf4041b856e593a1a17"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "6e67c34d4587233cc30f20de70720ec77212a328"
+          }
+        ]
+      },
+      "source_date_note": "Inherited report dated 2026-03-18; current edition dated 2026-12-12.",
+      "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Full inherited Markdown and metadata inspected. IEC 60034-1:2026, IEC 60034-2-1:2024, IEC 61800-5-1:2022 and UL 1004-1 scope checked. Original sizing example, BOM, detailed manufacturing and wiring prescriptions removed. No electromagnetic, thermal, mechanical, electrical or prototype validation performed.",
+      "related_articles": [
+        "ART-0055"
+      ],
+      "next_action": "No build specifications. Any practical motor design requires application-specific electromagnetic, thermal, mechanical and electrical engineering, safety review, testing and applicable certification."
+    },
+    {
+      "id": "ART-0055",
+      "slug": "electric-motors-v2",
+      "title": "Electric Motor Design: Applied Case Studies and Integration",
+      "source_title": "Electric Motors: Design, Control, Manufacturing, and Future Trends",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "conceptual-case-studies-only; no validated-motor-designs-or-build-guide",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/electric-motors-v2",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "ab9dc0a78eeb1d3f956c7726f7fcf48c3ea6bd2a"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "4bc722f58cfe246adaaea5037555363729ad6c73"
+          }
+        ]
+      },
+      "source_date_note": "Inherited report dated 2026-04-20; current edition dated 2026-12-12.",
+      "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Full inherited Markdown and metadata inspected. Case-study-specific dimensions, winding details, current/voltage values, BOM and unverified performance claims removed. IEC 60034 and IEC 61800-5-1 scope checked. No prototypes, thermal analysis, rotor-containment testing or certification performed.",
+      "related_articles": [
+        "ART-0054"
+      ],
+      "next_action": "Treat BLDC drone and axial-flux hub motor examples as conceptual archetypes only; do not add construction details without independent engineering review, rotor containment and electrical/thermal validation."
     }
   ]
 }

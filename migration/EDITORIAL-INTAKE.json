@@ -15,7 +15,7 @@
   "counts": {
     "reviewed-text": 5,
     "reviewed-media": 2,
-    "high-scrutiny": 23,
+    "high-scrutiny": 21,
     "media-conversion": 5,
     "long-form": 22,
     "draft-recovery": 4,
@@ -42,8 +42,6 @@
     "high-scrutiny": {
       "description": "Title-based and census-flag routing for allegations, identity-related claims, legal/financial currency, engineering safety or similar higher-stakes topics; no findings implied.",
       "items": [
-        "electric-motor-design-principles-types-and-practices",
-        "electric-motors-v2",
         "federal-legal-landscape",
         "formalizing-the-elite-xenophilia-hypothesis",
         "hasan",
