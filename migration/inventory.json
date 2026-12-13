@@ -4830,7 +4830,7 @@
       "slug": "taylor",
       "path": "data/md/taylor",
       "source_tree_sha": "9b14c0438307b554fcd2fe7835b392a6cec0281b",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'Taylor Lorenz: Controversy and Media Ethics (Annotated Bibliography)'",
         "lifecycle": "complete",
@@ -4865,7 +4865,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "partial-section-screening",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -4875,8 +4875,40 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ],
-        "screening_record": "migration/TAYLOR-SCREENING.json"
-      }
+        "screening_record": "migration/TAYLOR-SCREENING.json",
+        "reason": "Bounded ethics framework; no adjudication of personal allegations or asserted original empirical analysis.",
+        "next": "Audit the dated original articles and corrections; review historical ethics-code versions and newsroom standards; validate or discard asserted sentiment research; complete source-by-source and privacy review.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "00971cbde985ea86dd4ccec3311fdc26f6e0fdff",
+            "size_bytes": 287147
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "44b2a58d4cf3936c7f8adb3bcfb38e2c69144aab",
+            "size_bytes": 3796
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Media ethics and case ledger",
+          "limitations": "Partial section screening; indexed records only; full citation, privacy and reproducibility audit pending. Cover source-only.",
+          "related_source_shingle_jaccard": [
+            {
+              "id": "ART-0072",
+              "jaccard": 0
+            },
+            {
+              "id": "ART-0040",
+              "jaccard": 0.00007709307704168166
+            }
+          ]
+        }
+      },
+      "noetica_id": "ART-0074"
     },
     {
       "slug": "testing-the-hypothesis-that-culture-is-parasitic-on-unsatisfied-human-needs",
@@ -5658,9 +5690,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 67,
+      "imported-provisional": 68,
       "excluded-legacy-archived": 10,
-      "pending-review": 32,
+      "pending-review": 31,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5670,7 +5702,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 1,
+        "high-scrutiny": 0,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

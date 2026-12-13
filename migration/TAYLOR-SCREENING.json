@@ -29,7 +29,7 @@
     ],
     "rights_declared": "CC0-1.0"
   },
-  "stage": "partial-section-screening",
+  "stage": "bounded-provisional-import",
   "section_index": [
     {
       "heading": "# Executive Summary",
@@ -151,7 +151,11 @@
     "Methodology, career and controversy section openings",
     "Reception and trust section openings",
     "Two comparative case openings",
-    "Conclusion opening and bibliography tail"
+    "Conclusion opening and bibliography tail",
+    "Methodology section",
+    "Selected extended controversy narratives and harassment section",
+    "Contact pattern and sensitive URL regex checks (limited, not comprehensive)",
+    "Indexed correction records"
   ],
   "findings": [
     "Metadata labels the package an annotated bibliography; body is a lengthy case-analysis report with a bibliography.",
@@ -178,6 +182,14 @@
     {
       "url": "https://www.mediaite.com/media/news/washington-post-defends-taylor-lorenz-in-statement-highlighting-news-value-of-naming-libs-of-tiktok-creator/",
       "scope": "Contemporaneous report of editor's defense; not independent adjudication of privacy claims."
+    },
+    {
+      "url": "https://www.washingtonpost.com/opinions/2022/06/10/washington-post-taylor-lorenz-correction-editor-mistake/?chead=true",
+      "scope": "Correction controversy and disputed individual editorial responsibility"
+    },
+    {
+      "url": "https://www.thewrap.com/washington-post-taylor-lorenz-column-youtubers/",
+      "scope": "Contemporaneous reporting on corrections"
     }
   ],
   "related_comparisons": [
@@ -191,10 +203,11 @@
     }
   ],
   "remaining": [
-    "Read remaining controversy narratives and methodology sections; check for private identifying details before copying source.",
-    "Verify correction records and distinguish asserted research from documented research.",
-    "Assess remaining bibliography and determine bounded publication disposition."
+    "Full sentence-level and privacy audit",
+    "Original article version and correction ledger",
+    "Reproducibility verification and source-level bibliography audit"
   ],
-  "disposition": "pending-review",
-  "next_action": "Continue section-wise screening at methodology and controversy narratives; decide whether a provisional media ethics framework can be published without unverified personal allegations."
+  "disposition": "imported-provisional",
+  "next_action": "Audit the dated original articles and corrections; review historical ethics-code versions and newsroom standards; validate or discard asserted sentiment research; complete source-by-source and privacy review.",
+  "work_id": "ART-0074"
 }

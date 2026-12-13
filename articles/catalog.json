@@ -2601,6 +2601,51 @@
         "ART-0039"
       ],
       "next_action": "Complete full-text and citation-level audit; authenticate or exclude the Ohio narrative; reconcile quantitative evidence; pre-register comparisons and falsification tests."
+    },
+    {
+      "id": "ART-0074",
+      "slug": "taylor",
+      "title": "Taylor Lorenz and the Ethics of Internet-Culture Journalism",
+      "source_title": "Taylor Lorenz: Controversy and Media Ethics (Annotated Bibliography)",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional-media-ethics-framework; partial-section-screening; empirical-claims-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/taylor",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "00971cbde985ea86dd4ccec3311fdc26f6e0fdff"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "44b2a58d4cf3936c7f8adb3bcfb38e2c69144aab"
+          }
+        ],
+        "excluded_assets": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "1f467a08a67b2a376473a5d0c1400643e4fed2fa",
+            "size_bytes": 1721671,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Image provenance and rights not independently verified."
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; cover image rights and third-party rights not independently verified.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Two partial section-screening passes; indexed source checks establish ethical principles, article attribution, reported editorial defense and correction controversy. Unverified personal allegations, identifying details of a reportedly young user, and nonreproducible empirical claims excluded from current edition. Full source and privacy audit pending; cover source-only.",
+      "related_articles": [
+        "ART-0040",
+        "ART-0072"
+      ],
+      "next_action": "Audit the dated original articles and corrections; review historical ethics-code versions and newsroom standards; validate or discard asserted sentiment research; complete source-by-source and privacy review."
     }
   ]
 }

@@ -351,3 +351,7 @@ ART-0073 imports Land-Rooted Regional Cultures, Institutional Norms, and Politic
 ## High-scrutiny long-form screening — taylor
 
 2026-12-13: Final high-scrutiny package taylor partial screening recorded in migration/TAYLOR-SCREENING.json. Metadata/body genre mismatch, attribution and privacy risks identified; four targeted indexed records checked, two related manuscripts compared, cover rights unresolved. Full narrative and privacy review pending; no import or catalog/queue changes. ART-0073 CI passed (49131324615).
+
+## C01 high-scrutiny import 26 — ART-0074
+
+ART-0074 imports Taylor Lorenz and the Ethics of Internet-Culture Journalism as a bounded provisional ethics framework after two partial screening passes. Indexed attribution and correction checks; no adjudication of personal allegations or replication of asserted empirical analysis. Cover retained source-only. High-scrutiny cohort exhausted (0 pending); remaining cohorts 5 media-conversion, 22 long-form, 4 draft-recovery. Catalog 74; queue 165; pending 31. Full source/privacy audit outstanding. Prior screening CI passed (49132624946).
