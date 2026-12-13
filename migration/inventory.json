@@ -572,7 +572,7 @@
       "slug": "cesar-chavez-after-the-allegations",
       "path": "data/md/cesar-chavez-after-the-allegations",
       "source_tree_sha": "cff066b3c52c49e65ca310fb6393ac83fb859d60",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Cesar Chavez After the Allegations",
         "lifecycle": "draft",
@@ -599,7 +599,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -607,7 +607,26 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny historical report updated through 2026-12-12. Allegations, public statements, civil complaints and adjudicated findings are explicitly separated; September and December litigation and Huerta's October death added; selected official commemoration actions verified; collective farmworker history expanded using NPS sources. Underlying Kern case files not directly available online.",
+        "next": "Update only on verified court or official institutional developments; before mature status, verify each retained commemorative action and recheck case docket summaries.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "2e36d59009e7afd9c59db4616dc5b6af1cd0e9c3"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "a3e7c861eb90c510ff7ce5d0d7df86ee63ad0148"
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Historical public-memory analysis updated through 2026-12-12; allegations attributed, civil claims pending, no legal findings asserted.",
+          "limitations": "Underlying Kern County case files not directly inspected; no independent verification of alleged conduct or organizational liability; selected commemorative actions only."
+        }
       }
     },
     {
@@ -5041,9 +5060,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 43,
+      "imported-provisional": 44,
       "excluded-legacy-archived": 10,
-      "pending-review": 58,
+      "pending-review": 57,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
@@ -5053,7 +5072,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 27,
+        "high-scrutiny": 26,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

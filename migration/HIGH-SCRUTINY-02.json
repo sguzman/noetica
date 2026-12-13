@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/cesar-chavez-after-the-allegations",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "2e36d59009e7afd9c59db4616dc5b6af1cd0e9c3"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "a3e7c861eb90c510ff7ce5d0d7df86ee63ad0148"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0050",
+  "checked_on": "2026-12-12",
+  "time_scope": "Through 2026-12-12",
+  "findings": [
+    {
+      "claim": "The March 2026 investigative reporting established all allegations as fact.",
+      "disposition": "softened",
+      "note": "Describe what NYT reported about interviews and records; do not independently label allegations proven. The underlying records are not all public."
+    },
+    {
+      "claim": "The allegations were highly credible and heavily corroborated.",
+      "disposition": "removed-as-editorial-conclusion",
+      "note": "The inherited report's conclusion exceeded what this editorial review could independently verify."
+    },
+    {
+      "claim": "No civil proceedings existed.",
+      "disposition": "outdated-and-corrected",
+      "note": "One lawsuit was reported in September 2026; two further civil complaints were reported in December 2026."
+    },
+    {
+      "claim": "December complaints prove abuse or organizational concealment.",
+      "disposition": "rejected",
+      "note": "They are civil allegations, not adjudicated findings. LA Times said it had not independently verified the allegations in those complaints."
+    },
+    {
+      "claim": "Huerta remains available as a public witness.",
+      "disposition": "updated",
+      "note": "Dolores Huerta died October 28, 2026, age 96; her prior public statement remains part of the record."
+    },
+    {
+      "claim": "The public honor reversal is complete and nationwide.",
+      "disposition": "qualified",
+      "note": "Selected official actions are recorded; some changes are final and others remain in process. No exhaustive national inventory claimed."
+    },
+    {
+      "claim": "The farmworker movement can be narrated primarily through Chávez.",
+      "disposition": "expanded",
+      "note": "NPS records Filipino-led AWOC strike under Larry Itliong before NFWA joined; UFW formed from the merger."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NYT March investigation",
+      "url": "https://www.nytimes.com/2026/03/18/us/cesar-chavez-sexual-abuse-allegations-ufw.html"
+    },
+    {
+      "title": "NYT September lawsuit report",
+      "url": "https://www.nytimes.com/2026/09/09/us/cesar-chavez-lawsuit.html"
+    },
+    {
+      "title": "AP December lawsuits report",
+      "url": "https://apnews.com/article/21812f3cc9eb51ef690694f5594efb8b"
+    },
+    {
+      "title": "LA Times December lawsuits report",
+      "url": "https://www.latimes.com/california/story/2026-12-09/cesar-chavez-lawsuits-allegations"
+    },
+    {
+      "title": "AP Huerta obituary",
+      "url": "https://apnews.com/article/255fd49a5346475dbace4a74994b2c62"
+    },
+    {
+      "title": "Kern Superior Court records access",
+      "url": "https://www.kern.courts.ca.gov/self-help/court-records"
+    },
+    {
+      "title": "NPS Filipino Community Hall",
+      "url": "https://home.nps.gov/places/000/filipino-hall.htm"
+    },
+    {
+      "title": "California Farmworkers Day official letter",
+      "url": "https://www.cde.ca.gov/NR/el/le/yr26ltr0326b.asp"
+    },
+    {
+      "title": "LA Ordinance 188896",
+      "url": "https://cityclerk.lacity.org/onlinedocs/2026/26-0405-S1_ord_188896_4-1-26.pdf"
+    },
+    {
+      "title": "San Diego official renaming",
+      "url": "https://www.sandiego.gov/sites/default/files/2026-04/2026-04-21-city-of-san-diego-renames-march-31-holiday-as-farmworkers-day.pdf"
+    },
+    {
+      "title": "Phoenix official renaming process",
+      "url": "https://www.phoenix.gov/newsroom/city-manager-news/city-of-phoenix-begins-implementation-of-council-direction-on-ce.html"
+    }
+  ],
+  "limitations": [
+    "Underlying Kern County complaint files were not directly inspected; the court states case files are not available online.",
+    "No independent verification of alleged conduct or organizational liability.",
+    "No exhaustive national inventory of renamed/retained honors.",
+    "Legal status and institutional responses may change."
+  ]
+}
