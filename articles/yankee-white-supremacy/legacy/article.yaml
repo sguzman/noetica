@@ -1,0 +1,156 @@
+---
+abstract: 'We define **Managerial Yankee White Supremacy** as a paternalistic ideology in which (Northern)
+  white elites disclaim overt racism but claim a unique moral and administrative role in “uplifting” other
+  races. In practice they frame racial hierarchy as benevolent stewardship: using humanitarian rhetoric
+  to justify control, denying agency to subordinated groups, and exempting themselves from critiques of
+  racism. We test four hypotheses: (H1) use of altruistic rhetoric over racial language, (H2) condemnation
+  of *others’* racism while self-exempt, (H3) portrayal of nonwhites as incapable without guidance, and
+  (H4) centering the white actor’s virtue. Historical evidence from Reconstruction through the 21st century
+  supports many elements of this pattern. For example, Reconstruction-era bureaucra…'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Politics
+- History
+- Political Theory
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-02-27'
+description: We define **Managerial Yankee White Supremacy** as a paternalistic ideology in which (Northern)
+  white elites disclaim overt racism but claim a unique moral and administrative role in “uplifting” other
+  races. In practice they frame racial h…
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:yankee-white-supremacy
+isCJKLanguage: false
+keywords:
+- Yankee White Supremacy
+- Politics
+- History
+- Political Theory
+- Political science (General)
+lang: en
+language: English
+lastmod: '2026-02-27'
+layout: ''
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+license: CC0-1.0
+linkTitle: Yankee White Supremacy
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-02-27'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: yankee-white-supremacy.docx
+    tool: pandoc 3.6
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:yankee-white-supremacy
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Yankee White Supremacy
+  notes: ''
+  number: '054'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Yankee White Supremacy
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '054'
+report-number: '054'
+report-year: '2026'
+report_no: 54
+report_number: 54
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 54
+series-title: Marginalia Reports
+series_number: 54
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: yankee-white-supremacy
+status: complete
+subject:
+- Politics
+- History
+subjects:
+- Politics
+- History
+subtitle: ''
+summary: We define **Managerial Yankee White Supremacy** as a paternalistic ideology in which (Northern)
+  white elites disclaim overt racism but claim a unique moral and administrative role in “uplifting” other
+  races. In practice they frame racial h…
+tags:
+- yankee-white-supremacy
+- politics
+- history
+- political-theory
+title: Yankee White Supremacy
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

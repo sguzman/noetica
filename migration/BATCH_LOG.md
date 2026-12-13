@@ -315,3 +315,7 @@ ART-0066 imports the underdog masculinity media-reception hypothesis; six case l
 ## C01 high-scrutiny import 19 — ART-0067
 
 ART-0067 imports Judicial Outcomes and Entrenched Interests; 15 combined case leads retained, institutional outcomes distinguished from causal bias, unverified percentages and motives removed. Targeted web records for NBER 34643, Harvard Law Review and Canadian Heller summary checked. No full opinion/study audit. Related ART-0041 shingle Jaccard 0.00044. Catalog 67; queue 165; pending 38, high-scrutiny 7. ART-0066 CI passed.
+
+## C01 high-scrutiny import 20 — ART-0068
+
+ART-0068 imports Managerial Paternalism and Racial Hierarchy; four hypotheses retained, historical distinctions and counterevidence recorded. Truman address inspected; two NARA indexed records and proclamation transcription checked; Smithsonian unavailable. No full archival audit. Related Yankee Left shingle Jaccard 0.00011. Catalog 68; queue 165; pending 37, high-scrutiny 6. ART-0067 CI passed.

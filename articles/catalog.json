@@ -2370,6 +2370,43 @@
         "ART-0063"
       ],
       "next_action": "Audit primary holdings and subsequent treatment, reproduce study coding and denominators, build balanced case universe and test resource, doctrine and selection mechanisms."
+    },
+    {
+      "id": "ART-0068",
+      "slug": "yankee-white-supremacy",
+      "title": "Managerial Paternalism and Racial Hierarchy",
+      "source_title": "Yankee White Supremacy",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "conditional-historical-institutional-hypothesis; targeted-source-checks; generalization-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/yankee-white-supremacy",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "371f0b8470d30866d8a426061bd5b5c8cad8d876"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "6ba092d2d50a4f82942b126ed71c703a663f7177"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Full inherited body and metadata inspected. Truman address inspected; two NARA indexed records and proclamation transcription checked. Smithsonian source inaccessible. Four hypotheses retained; distinguishes assistance, paternalism and racial hierarchy, includes counterevidence in Truman address, and removes unsupported collective motive claims. Related Yankee Left source shingle Jaccard 0.00011.",
+      "related_articles": [
+        "ART-0039",
+        "ART-0041",
+        "ART-0067"
+      ],
+      "next_action": "Audit institutional archives and affected-community accounts; compare governance and decision rights across matched cases; test four hypotheses independently and assess regional specificity."
     }
   ]
 }

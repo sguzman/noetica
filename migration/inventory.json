@@ -5437,7 +5437,7 @@
       "slug": "yankee-white-supremacy",
       "path": "data/md/yankee-white-supremacy",
       "source_tree_sha": "97075ad7ae0c55ce576771e4d3dc28a73519d784",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Yankee White Supremacy",
         "lifecycle": "complete",
@@ -5463,7 +5463,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -5471,8 +5471,31 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "Four institutional hypotheses retained; historical evidence bounded and alternative interpretations recorded.",
+        "next": "Audit institutional archives and affected-community accounts; compare governance and decision rights across matched cases; test four hypotheses independently and assess regional specificity.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "371f0b8470d30866d8a426061bd5b5c8cad8d876",
+            "size_bytes": 40418
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "6ba092d2d50a4f82942b126ed71c703a663f7177",
+            "size_bytes": 3968
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Conditional historical institutional hypothesis",
+          "limitations": "Targeted text/index checks only; Smithsonian unavailable; archival and recipient-outcome audits pending.",
+          "related_source_shingle_jaccard": 0.00010699764605178686
+        }
+      },
+      "noetica_id": "ART-0068"
     }
   ],
   "reconciliation": {
@@ -5480,9 +5503,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 61,
+      "imported-provisional": 62,
       "excluded-legacy-archived": 10,
-      "pending-review": 38,
+      "pending-review": 37,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5492,7 +5515,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 7,
+        "high-scrutiny": 6,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,
