@@ -2491,7 +2491,7 @@
       "slug": "in-house-vertical-farms",
       "path": "data/md/in-house-vertical-farms",
       "source_tree_sha": "830b8385261e078ac6e1902c9af36ac15eccfd1c",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "In-House Vertical Farms",
         "lifecycle": "complete",
@@ -2521,7 +2521,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2530,7 +2530,28 @@
           "asset provenance and relative link/render validation",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny vertical-farm report reframed as a dated Westbrook case study in economics and operational risk. Updated with current company statements, WGME June 25 2026 (CEO-reported ~2% capacity, six employees), Press Herald Sep22 2026 (C-PACE foreclosure complaint dismissed after debt current) and Maine Public Jan12 2026 (separate broker-fee allegation disputed by company). Distinguishes targets from actual output; removes unvalidated CAPEX/OPEX, BOM, nutrient recipes, environmental-control/electrical settings, construction and operational SOPs.",
+        "next": "For investment/public funding/operational decisions obtain audited financials, verified production and sales, energy/water intensity, customer contracts, food-safety records and current debt/court documents; do not treat targets as achieved output.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "7a00feb06806b6e492f12659d248a4ec854bcc4b",
+            "size_bytes": 53949
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "a4a006ca3912387af28d794d01dacd03c7fc133b",
+            "size_bytes": 3891
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Historical case study of Vertical Harvest Westbrook's vertical-farming economics and operational ramp as of Dec12 2026.",
+          "limitations": "No audited financials, verified production, energy/water intensity, food-safety audit or independent lifecycle assessment; no operating instructions."
+        }
       }
     },
     {
@@ -5279,9 +5300,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 54,
+      "imported-provisional": 55,
       "excluded-legacy-archived": 10,
-      "pending-review": 47,
+      "pending-review": 46,
       "consolidated-alternate": 2,
       "held-legacy-blocked": 3
     },
@@ -5291,7 +5312,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 15,
+        "high-scrutiny": 14,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

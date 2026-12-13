@@ -279,3 +279,7 @@ Inherited highway-engineering report reframed as conceptual civil-engineering/de
 ## C01 high-scrutiny import 11 — ART-0060
 
 Reframed Hitler ideology timeline as critical history of Nazi ideology and its political implementation. Distinguishes retrospective Mein Kampf account from contemporary evidence (Gemlich letter 1919); replaces weak online citations with USHMM and established historiography; removes psychological speculation and extended propaganda quotations. No attack-specific operational details or casualty counts. Specialist review of early Vienna and continuity thesis pending. CC0 declared; no cover asset/inherited changelog. Inventory imported-provisional 54, pending-review 47; high-scrutiny 15. Catalog 60; queue 165.
+
+## C01 high-scrutiny import 12 — ART-0061
+
+Inherited vertical-farm report reframed as a dated Westbrook case study in economics and operational risk. Updated company target (~3M lb/yr) vs actual production; WGME June25 2026 reports CEO statement ~2% capacity/six employees; Press Herald Sep22 reports C-PACE foreclosure complaint dismissed after debt current; Maine Public Jan12 reports separate broker-fee allegations disputed by company. Removes unvalidated financial projections, BOM, nutrient recipes, environmental-control/electrical settings, construction and operating SOPs. No audited financials, production totals, energy/water intensity or lifecycle validation. CC0 declared; no usable assets. Inventory imported-provisional 55, pending-review 46; high-scrutiny 14. Catalog 61; queue 165.

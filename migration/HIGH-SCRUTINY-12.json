@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/in-house-vertical-farms",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "7a00feb06806b6e492f12659d248a4ec854bcc4b"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "a4a006ca3912387af28d794d01dacd03c7fc133b"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0061",
+  "checked_on": "2026-12-12",
+  "findings": [
+    {
+      "claim": "The Westbrook farm's announced output is its actual production.",
+      "disposition": "corrected",
+      "note": "The company's website describes an expected 3-million-pound annual output; actual production totals were not located."
+    },
+    {
+      "claim": "The Westbrook facility is fully operational at its planned scale.",
+      "disposition": "corrected",
+      "note": "WGME reported the CEO's June 2026 statement that the farm was at approximately 2% capacity with six employees; the company website still describes production ramp-up."
+    },
+    {
+      "claim": "A foreclosure complaint proves the farm is insolvent or closed.",
+      "disposition": "rejected",
+      "note": "The Press Herald reported the complaint was dismissed in September 2026 after the lender confirmed the C-PACE debt current; the company said it was operating and delivering weekly."
+    },
+    {
+      "claim": "The separate broker-fee lawsuit establishes wrongdoing.",
+      "disposition": "rejected",
+      "note": "Maine Public reported allegations by the broker and the company's denial; merits and outcome not adjudicated in this review."
+    },
+    {
+      "claim": "Vertical farming is inherently lower-cost or lower-carbon than field/greenhouse production.",
+      "disposition": "rejected",
+      "note": "Requires consistent lifecycle boundary, energy mix, utilization, saleable yield, distribution and crop comparisons; no Westbrook intensity dataset located."
+    },
+    {
+      "claim": "The inherited technical appendices are validated operating instructions.",
+      "disposition": "excluded-from-current-edition",
+      "note": "Nutrient formulas, environmental-control settings, electrical specs, construction plans, BOM and pro forma financial models were not independently validated and are not reproduced."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vertical Harvest About Us",
+      "url": "https://verticalharvestfarms.com/about-us/"
+    },
+    {
+      "title": "Vertical Harvest Get Involved",
+      "url": "https://verticalharvestfarms.com/get-involved/"
+    },
+    {
+      "title": "WGME June 25, 2026",
+      "url": "https://wgme.com/newsletter-daily/despite-high-expectations-vertical-harvest-says-westbrook-project-remains-in-early-stages"
+    },
+    {
+      "title": "Portland Press Herald September 22, 2026",
+      "url": "https://www.pressherald.com/2026/09/22/foreclosure-complaint-against-vertical-harvest-dismissed-after-indoor-farm-makes-payment/"
+    },
+    {
+      "title": "Maine Public January 12, 2026",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-01-12/westbrook-indoor-farm-faces-lawsuit-over-unpaid-broker-fees"
+    }
+  ],
+  "limitations": [
+    "No audited financial statements.",
+    "No verified annual production or utilization series.",
+    "No energy/water per kilogram or independent lifecycle assessment.",
+    "No food-safety audit or customer contract verification.",
+    "No independent legal review of reported disputes.",
+    "No detailed design or operating instructions."
+  ]
+}
