@@ -1607,6 +1607,530 @@
       },
       "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
       "next_action": "Clarify the original authoritarianism metaphor; distinguish rule-governed inference, pedagogical authority and unjustified convention; relate RQ-0044."
+    },
+    {
+      "id": "RQ-0073",
+      "priority": 73,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Dramatic emotional expression as cultural practice",
+      "disciplines": [
+        "cultural sociology",
+        "rhetoric"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 71,
+        "original_title": "Histrionics as cultural praxis"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define observable rhetorical practices rather than psychiatric labels; compare contexts and audience reception."
+    },
+    {
+      "id": "RQ-0074",
+      "priority": 74,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Satire as an instrument of political polemic",
+      "disciplines": [
+        "literary criticism",
+        "media studies"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 72,
+        "original_title": "Satire is no more: satire as naked, unabashed continuation of polemics by histrionic means"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare satire that functions primarily as humor, critique or partisan persuasion; test the proposed historical shift against counterexamples."
+    },
+    {
+      "id": "RQ-0075",
+      "priority": 75,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Political topologies and institutional capture",
+      "disciplines": [
+        "political theory",
+        "network analysis"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 73,
+        "original_title": "Political topologies and the politics of institutional capture"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify whether topology is formal or metaphorical; define institutional influence, capture and evidence of change; compare ART-0028 and ART-0039."
+    },
+    {
+      "id": "RQ-0076",
+      "priority": 76,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Public subsidies, private advantage and distributive asymmetry",
+      "disciplines": [
+        "political economy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 74,
+        "original_title": "\"Socialism for the rich\": Understanding the micro-phenomena of socialism by subsidy"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define subsidy categories, incidence and beneficiaries; distinguish a rhetorical analogy to socialism from actual ownership structures."
+    },
+    {
+      "id": "RQ-0077",
+      "priority": 77,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Fascism in doctrine and institutional practice",
+      "disciplines": [
+        "political history",
+        "political theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 75,
+        "original_title": "Fascism by practice vs Fascism by theory"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare specified historical movements and scholarly definitions; distinguish ideological claims, enacted policies and contested classifications."
+    },
+    {
+      "id": "RQ-0078",
+      "priority": 78,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Grievance mobilization as political practice",
+      "disciplines": [
+        "political sociology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 76,
+        "original_title": "Grievance mongering as political praxis"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Study documented framing of grievances, mobilization and outcomes without presuming grievances are manufactured or illegitimate."
+    },
+    {
+      "id": "RQ-0079",
+      "priority": 79,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Producer-facing and consumer-facing markets",
+      "disciplines": [
+        "economics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 78,
+        "original_title": "Producer Market vs. Consumer Market"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define transaction roles and market boundaries; compare intermediate goods, final demand and mixed markets."
+    },
+    {
+      "id": "RQ-0080",
+      "priority": 80,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Market classification by participant roles and audiences",
+      "disciplines": [
+        "economics",
+        "institutional design"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 79,
+        "original_title": "Markets defined by their audience"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify alternative classifications based on buyers, sellers and intended users; compare the producer/consumer distinction in RQ-0080 without presuming equivalence."
+    },
+    {
+      "id": "RQ-0081",
+      "priority": 81,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Marxist approaches to mathematics and mathematical practice",
+      "disciplines": [
+        "intellectual history",
+        "philosophy of mathematics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 80,
+        "original_title": "Marxist Mathematics"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish mathematical results from philosophical and sociological interpretations; identify historical sources before evaluating claims."
+    },
+    {
+      "id": "RQ-0082",
+      "priority": 82,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Technology as a form of culture",
+      "disciplines": [
+        "anthropology",
+        "history of technology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 83,
+        "original_title": "Technology as culture"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare technologies as artifacts, learned practices and institutions; specify how material and symbolic dimensions interact."
+    },
+    {
+      "id": "RQ-0083",
+      "priority": 83,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Technology as compensation for biological limitations",
+      "disciplines": [
+        "philosophy of technology",
+        "anthropology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 84,
+        "original_title": "Technology as gap-filling of phenotype"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify examples of augmentation and compensation; distinguish biological capacities from social needs and avoid genetic determinism."
+    },
+    {
+      "id": "RQ-0084",
+      "priority": 84,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Cultural technologies and the organization of collective practice",
+      "disciplines": [
+        "anthropology",
+        "media studies"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 85,
+        "original_title": "Cultural technologies"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define cultural technology through concrete examples and distinguish it from technology-as-culture and ordinary institutional practices."
+    },
+    {
+      "id": "RQ-0085",
+      "priority": 85,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Consent, procreation and the ethics of coming into existence",
+      "disciplines": [
+        "ethics",
+        "political philosophy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 86,
+        "original_title": "Birth should be voluntary"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify the normative meaning of voluntary birth and distinguish prospective consent from impossible retrospective consent; compare reproductive autonomy and competing ethical arguments."
+    },
+    {
+      "id": "RQ-0086",
+      "priority": 86,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Institutional design, cultural change and formal indeterminacy",
+      "disciplines": [
+        "philosophy",
+        "institutional design"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 87,
+        "original_title": "Cultural progression as formal indeterminism by design"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify whether indeterminacy means underdetermination, stochastic behavior or discretionary choice; test whether a formal model is useful."
+    },
+    {
+      "id": "RQ-0087",
+      "priority": 87,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Working-class aristocracy as a sociological and historical concept",
+      "disciplines": [
+        "labor history",
+        "sociology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 89,
+        "original_title": "Working Class Aristocracy"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish labor aristocracy, status hierarchy and occupational elites; investigate historical usage and counterexamples."
+    },
+    {
+      "id": "RQ-0088",
+      "priority": 88,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Socialist pluralism and institutional diversity",
+      "disciplines": [
+        "political theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 90,
+        "original_title": "Socialist Pluralism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare competing socialist traditions and mechanisms for pluralism, disagreement and accountability."
+    },
+    {
+      "id": "RQ-0089",
+      "priority": 89,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Elite and working-class currents of progressivism",
+      "disciplines": [
+        "political sociology",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 91,
+        "original_title": "Elite Progressivism vs. Proletarian Progressivism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define class and policy orientation independently; compare documented organizations and constituencies rather than assuming homogeneous camps."
+    },
+    {
+      "id": "RQ-0090",
+      "priority": 90,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Managerial authority and the rent-seeking hypothesis",
+      "disciplines": [
+        "political economy",
+        "organizational sociology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 93,
+        "original_title": "Managerialism as Formalized Rent Seeking"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define economic rents, managerial contributions and institutional incentives; distinguish productive coordination from extraction; compare RQ-0069."
+    },
+    {
+      "id": "RQ-0091",
+      "priority": 91,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Modular models of cognition and consciousness",
+      "disciplines": [
+        "cognitive science",
+        "philosophy of mind"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 94,
+        "original_title": "brain layout as computation modules and consciousness as another module"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish anatomical organization, functional modularity and computational abstraction; assess consciousness theories without assuming a discrete consciousness module."
+    },
+    {
+      "id": "RQ-0092",
+      "priority": 92,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "The expansion of subjectivity in twentieth-century intellectual culture",
+      "disciplines": [
+        "intellectual history",
+        "philosophy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 95,
+        "original_title": "Growth of the subjective world in the 20th century"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define subjectivity through documented texts, practices and institutions; distinguish changes in conceptual vocabulary from changes in subjective experience."
+    },
+    {
+      "id": "RQ-0093",
+      "priority": 93,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Monarchical authority and historical concepts of totalitarianism",
+      "disciplines": [
+        "political history",
+        "political theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 96,
+        "original_title": "Monarchism as totalitarianism in a subjective-dry world"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify the original metaphor concerning subjectivity; avoid anachronistically equating monarchy with twentieth-century totalitarian regimes."
+    },
+    {
+      "id": "RQ-0094",
+      "priority": 94,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Charisma, assertiveness and resource-dependent social influence",
+      "disciplines": [
+        "social psychology",
+        "sociology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 98,
+        "original_title": "Charisma as resource-specific aggression"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify the proposed aggression metaphor; distinguish coercion, assertiveness and social attraction; compare RQ-0031 without activating that paused proposal."
+    },
+    {
+      "id": "RQ-0095",
+      "priority": 95,
+      "status": "candidate",
+      "kind": "concept",
+      "title": "Myth-at-hand: a proposed extension of Heidegger's conceptual vocabulary",
+      "disciplines": [
+        "philosophy",
+        "phenomenology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 99,
+        "original_title": "Heidegger's Ready-to-hand vs. present-at-hand Concept Extended with Myth-at-Hand"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define the proposed new term and its relation to RQ-0051; explicitly distinguish original conceptual invention from Heidegger's own terminology."
+    },
+    {
+      "id": "RQ-0096",
+      "priority": 96,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Anti-cheat systems and adversarial interface design",
+      "disciplines": [
+        "computer science",
+        "game studies"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 100,
+        "original_title": "Anti-cheat software and adversarial interfaces"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Study threat models, trust boundaries, usability and privacy trade-offs; keep scope defensive and compare existing software research before activation."
     }
   ]
 }

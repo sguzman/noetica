@@ -199,3 +199,7 @@ Pinned public checklist lines 11–40 dispositioned. 18 new candidates, 1 relate
 ## Treatises harvest 02
 
 Batch 26 and 27 CI passed. Lines 41–70 dispositioned, 22 candidates, six holds, two previously queued. Queue 72; 66/183 unchecked entries dispositioned, 117 untriaged. No research activated. Harvest CI pending.
+
+## Treatises harvest 03
+
+Lines 71–100 dispositioned, 24 candidates and six holds. Queue 96; 96/183 unchecked entries dispositioned, 87 untriaged. No research activated. Harvest CI pending.

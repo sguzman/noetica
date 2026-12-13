@@ -15,3 +15,7 @@ Pinned checklist lines 11–40 reviewed: 4 already queued, 18 new candidates (RQ
 ## Treatise harvest checkpoint 02
 
 Lines 41–70 dispositioned: 22 new candidates RQ-0051–RQ-0072, six held, two previously queued. Cumulative 66/183 unchecked entries dispositioned; 117 remain. Scope distinctions against queue and relevant catalog titles are preliminary, not full cross-project deduplication. No research activated.
+
+## Treatise harvest checkpoint 03
+
+Lines 71–100 dispositioned: 24 new candidates RQ-0073–RQ-0096 and six held. Cumulative 96/183 unchecked entries dispositioned; 87 remain. Related proposals on market participants, cultural technologies and political classification retain separate tentative scopes; full cross-project deduplication remains pending. No research activated.

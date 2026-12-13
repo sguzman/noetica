@@ -40,6 +40,19 @@
       "new_candidates": 22,
       "related": 0,
       "held": 6
+    },
+    {
+      "id": 3,
+      "date": "2026-12-12",
+      "range": [
+        71,
+        100
+      ],
+      "reviewed": 30,
+      "previously_queued": 0,
+      "new_candidates": 24,
+      "related": 0,
+      "held": 6
     }
   ],
   "entries": [
@@ -405,6 +418,186 @@
       "batch": 2
     },
     {
+      "line": 71,
+      "disposition": "candidate",
+      "queue_id": "RQ-0073",
+      "batch": 3
+    },
+    {
+      "line": 72,
+      "disposition": "candidate",
+      "queue_id": "RQ-0074",
+      "batch": 3
+    },
+    {
+      "line": 73,
+      "disposition": "candidate",
+      "queue_id": "RQ-0075",
+      "batch": 3
+    },
+    {
+      "line": 74,
+      "disposition": "candidate",
+      "queue_id": "RQ-0076",
+      "batch": 3
+    },
+    {
+      "line": 75,
+      "disposition": "candidate",
+      "queue_id": "RQ-0077",
+      "batch": 3
+    },
+    {
+      "line": 76,
+      "disposition": "candidate",
+      "queue_id": "RQ-0078",
+      "batch": 3
+    },
+    {
+      "line": 77,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Undefined human-chauvinism concept; clarify whether the intended subject is anthropocentrism, speciesism or another phenomenon.",
+      "batch": 3
+    },
+    {
+      "line": 78,
+      "disposition": "candidate",
+      "queue_id": "RQ-0079",
+      "batch": 3
+    },
+    {
+      "line": 79,
+      "disposition": "candidate",
+      "queue_id": "RQ-0080",
+      "batch": 3
+    },
+    {
+      "line": 80,
+      "disposition": "candidate",
+      "queue_id": "RQ-0081",
+      "batch": 3
+    },
+    {
+      "line": 81,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Unspecified population-genetic mechanism; requires a formal model and evidence before scientific claims or public promotion.",
+      "batch": 3
+    },
+    {
+      "line": 82,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Ambiguous phenotype-based account of culture; requires construct clarification and review of biological versus social explanations.",
+      "batch": 3
+    },
+    {
+      "line": 83,
+      "disposition": "candidate",
+      "queue_id": "RQ-0082",
+      "batch": 3
+    },
+    {
+      "line": 84,
+      "disposition": "candidate",
+      "queue_id": "RQ-0083",
+      "batch": 3
+    },
+    {
+      "line": 85,
+      "disposition": "candidate",
+      "queue_id": "RQ-0084",
+      "batch": 3
+    },
+    {
+      "line": 86,
+      "disposition": "candidate",
+      "queue_id": "RQ-0085",
+      "batch": 3
+    },
+    {
+      "line": 87,
+      "disposition": "candidate",
+      "queue_id": "RQ-0086",
+      "batch": 3
+    },
+    {
+      "line": 88,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Undefined normative categories; clarify proposed bounds and distinct feminist traditions before assigning scope.",
+      "batch": 3
+    },
+    {
+      "line": 89,
+      "disposition": "candidate",
+      "queue_id": "RQ-0087",
+      "batch": 3
+    },
+    {
+      "line": 90,
+      "disposition": "candidate",
+      "queue_id": "RQ-0088",
+      "batch": 3
+    },
+    {
+      "line": 91,
+      "disposition": "candidate",
+      "queue_id": "RQ-0089",
+      "batch": 3
+    },
+    {
+      "line": 92,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Potentially overbroad equivalence between managerial elitism and fascism; clarify intended classification criteria and relation to line 75 before promotion.",
+      "batch": 3
+    },
+    {
+      "line": 93,
+      "disposition": "candidate",
+      "queue_id": "RQ-0090",
+      "batch": 3
+    },
+    {
+      "line": 94,
+      "disposition": "candidate",
+      "queue_id": "RQ-0091",
+      "batch": 3
+    },
+    {
+      "line": 95,
+      "disposition": "candidate",
+      "queue_id": "RQ-0092",
+      "batch": 3
+    },
+    {
+      "line": 96,
+      "disposition": "candidate",
+      "queue_id": "RQ-0093",
+      "batch": 3
+    },
+    {
+      "line": 97,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Sweeping historical assertion about subjective experience; distinguish conceptual history from claims about the existence of minds before promotion.",
+      "batch": 3
+    },
+    {
+      "line": 98,
+      "disposition": "candidate",
+      "queue_id": "RQ-0094",
+      "batch": 3
+    },
+    {
+      "line": 99,
+      "disposition": "candidate",
+      "queue_id": "RQ-0095",
+      "batch": 3
+    },
+    {
+      "line": 100,
+      "disposition": "candidate",
+      "queue_id": "RQ-0096",
+      "batch": 3
+    },
+    {
       "line": 103,
       "disposition": "candidate",
       "queue_id": "RQ-0021",
@@ -442,13 +635,13 @@
     }
   ],
   "counts": {
-    "candidate": 52,
-    "held-for-clarification-or-screening": 13,
+    "candidate": 76,
+    "held-for-clarification-or-screening": 19,
     "related-to-existing": 1
   },
-  "untriaged_unchecked": 117,
+  "untriaged_unchecked": 87,
   "next": {
-    "start_line": 71,
+    "start_line": 101,
     "method": "Continue bounded line-by-line triage, skip existing dispositions; compare against queue and catalog. Cross-project overlap checks remain prerequisites to activation."
   }
 }
