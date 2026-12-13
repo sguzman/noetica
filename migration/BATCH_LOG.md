@@ -311,3 +311,7 @@ ART-0065 imports Symbolic Post-Masculinity as a conditional status-signaling hyp
 ## C01 high-scrutiny import 18 — ART-0066
 
 ART-0066 imports the underdog masculinity media-reception hypothesis; six case leads, ten coding categories and five hypotheses retained. Distinguishes reach, empathy, aspiration and endorsement. Four indexed scholarly records checked; no fresh script inspection or audience measurement. Removes mismatched citation links, raw diagrams, unverified metrics and scope-question residue. Catalog 66; queue 165; pending 39, high-scrutiny 8. ART-0065 CI passed.
+
+## C01 high-scrutiny import 19 — ART-0067
+
+ART-0067 imports Judicial Outcomes and Entrenched Interests; 15 combined case leads retained, institutional outcomes distinguished from causal bias, unverified percentages and motives removed. Targeted web records for NBER 34643, Harvard Law Review and Canadian Heller summary checked. No full opinion/study audit. Related ART-0041 shingle Jaccard 0.00044. Catalog 67; queue 165; pending 38, high-scrutiny 7. ART-0066 CI passed.

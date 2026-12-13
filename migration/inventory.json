@@ -5270,7 +5270,7 @@
       "slug": "yankee-courts-and-legal-bias",
       "path": "data/md/yankee-courts-and-legal-bias",
       "source_tree_sha": "7425c3a129b1ea43bf6d50b53bca4305231392e6",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Yankee Courts and Legal Bias",
         "lifecycle": "complete",
@@ -5296,7 +5296,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -5304,8 +5304,31 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "Institutional hypothesis retained; separates outcomes and causal bias, defines balanced research design and bounds historical case leads.",
+        "next": "Audit primary holdings and subsequent treatment, reproduce study coding and denominators, build balanced case universe and test resource, doctrine and selection mechanisms.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "8a8dad16a84a218422e7886b25d9622779157207",
+            "size_bytes": 29387
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "4c9afba8dd55385e1bca1ad1b079f5043ea8ade0",
+            "size_bytes": 3971
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Conditional judicial outcomes framework",
+          "limitations": "Targeted indexed checks only; full study and opinion audits pending.",
+          "related_source_shingle_jaccard": 0.00044355732978487467
+        }
+      },
+      "noetica_id": "ART-0067"
     },
     {
       "slug": "yankee-left",
@@ -5457,9 +5480,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 60,
+      "imported-provisional": 61,
       "excluded-legacy-archived": 10,
-      "pending-review": 39,
+      "pending-review": 38,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5469,7 +5492,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 8,
+        "high-scrutiny": 7,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

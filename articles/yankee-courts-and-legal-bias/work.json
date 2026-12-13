@@ -1,0 +1,37 @@
+{
+  "id": "ART-0067",
+  "slug": "yankee-courts-and-legal-bias",
+  "title": "Judicial Outcomes and Entrenched Interests",
+  "source_title": "Yankee Courts and Legal Bias",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "conditional-institutional-hypothesis; targeted-indexed-source-checks; causal-bias-unestablished",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/yankee-courts-and-legal-bias",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "8a8dad16a84a218422e7886b25d9622779157207"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "4c9afba8dd55385e1bca1ad1b079f5043ea8ade0"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
+  "imported": "2026-12-13",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Inherited body and metadata inspected. Targeted web records checked for NBER 34643, Harvard Law Review pro-business paradox and Canadian Heller summary. Retained 15 combined table/timeline case leads and additional research locators; removed unverified percentages and unsupported prevalence/motive claims. No full primary-opinion or study audit. Related ART-0041 source shingle Jaccard 0.00044.",
+  "related_articles": [
+    "ART-0039",
+    "ART-0041",
+    "ART-0063"
+  ],
+  "next_action": "Audit primary holdings and subsequent treatment, reproduce study coding and denominators, build balanced case universe and test resource, doctrine and selection mechanisms."
+}

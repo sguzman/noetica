@@ -1,0 +1,150 @@
+---
+abstract: A growing body of evidence suggests that judicial outcomes often favor entrenched or elite interests
+  (the “establishment” or “pro-yankee” side) over underdog challengers. Landmark U.S. Supreme Court cases
+  across history routinely vindicate business, property, and government powers at the expense of labor,
+  individuals, or progressive aims. For example, early cases like *Dartmouth College v. Woodward* (1819)
+  and *Lochner v. New York* (1905) protected corporate charters and struck down labor regulations[\[1\]](https://supreme.justia.com/cases/federal/us/17/518/#:~:text=The%20charter%20granted%20by%20the,not%20dissolved%20by%20the%20Revolution)[\[2\]](https://constitutioncenter.org/the-constitution/supreme-court-case-library/lochner-v-new-york#:~:text=vis,legitimate%20health%20or%20safety%20o…
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Law
+- United States Law
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-03-21'
+description: A growing body of evidence suggests that judicial outcomes often favor entrenched or elite
+  interests (the “establishment” or “pro-yankee” side) over underdog challengers. Landmark U.S. Supreme
+  Court cases across history routinely vindicate…
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:yankee-courts-and-legal-bias
+isCJKLanguage: false
+keywords:
+- Yankee Courts and Legal Bias
+- Law
+- United States Law
+- Law of the United States
+lang: en
+language: English
+lastmod: '2026-03-21'
+layout: ''
+library_of_congress_classification:
+  class: KF
+  description: United States law, courts, legal doctrine, and legal institutions.
+  label: Law of the United States
+license: CC0-1.0
+linkTitle: Yankee Courts and Legal Bias
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-03-21'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general legal reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: yankee-courts-and-legal-bias.docx
+    tool: pandoc 3.6
+  discipline: law
+  domain: law
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:yankee-courts-and-legal-bias
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Yankee Courts and Legal Bias
+  notes: ''
+  number: '076'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: united states law
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Yankee Courts and Legal Bias
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '076'
+report-number: '076'
+report-year: '2026'
+report_no: 76
+report_number: 76
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 76
+series-title: Marginalia Reports
+series_number: 76
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: yankee-courts-and-legal-bias
+status: complete
+subject:
+- Law
+- United States law
+subjects:
+- Law
+- United States law
+subtitle: ''
+summary: A growing body of evidence suggests that judicial outcomes often favor entrenched or elite interests
+  (the “establishment” or “pro-yankee” side) over underdog challengers. Landmark U.S. Supreme Court cases
+  across history routinely vindicate…
+tags:
+- yankee-courts-and-legal-bias
+- law
+- united-states-law
+title: Yankee Courts and Legal Bias
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...
