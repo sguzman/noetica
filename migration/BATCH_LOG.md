@@ -291,3 +291,7 @@ Layered architecture retained; targeted indexed Bitcoin/Ethereum and SEC records
 ## C01 inventory accounting correction
 
 Recounted 115 item records: 56 imported-provisional, 44 pending-review, 2 consolidated-alternate, 10 excluded-legacy-archived, 3 held-legacy-blocked. Earlier rolling pending summaries were overstated by one; preserve them as historical reports. Pending cohort counts independently reconcile to 44 (13 high-scrutiny, 5 media conversion, 22 long-form, 4 draft recovery). No item state, source text, catalog entry or research queue item changed. ART-0062 push CI succeeded. Catalog 62; queue 165.
+
+## C01 high-scrutiny import 14 — ART-0063
+
+ART-0063 imports Structure and Sources of American Law as a bounded institutional survey; distinguishes jurisdiction, validity, applicability and precedent, recognizes tribal sovereignty, qualifies Erie and post-Chevron doctrines, removes mismatched links and raw diagrams. Two official explanatory pages directly inspected; four indexed records checked; no comprehensive current-law or primary-case audit. Catalog 63; queue 165; pending 43, high-scrutiny 12.

@@ -1,0 +1,68 @@
+# Structure and Sources of American Law
+
+## Scope and thesis
+
+American law is a system of overlapping legal authorities rather than one universally ordered ladder. A useful account distinguishes jurisdiction (who may decide), validity (who may make a rule and under what constraints), applicability (which rule governs this issue), and precedent (whose interpretation binds a tribunal). This is an introductory institutional survey, not a comprehensive statement of current law or advice for a particular dispute.
+
+## Architecture of authority
+
+The federal Constitution establishes and limits federal power, allocates functions among branches, and makes valid federal law supreme over contrary state law. Federal supremacy does not give federal courts unlimited subject-matter jurisdiction or Congress a general police power. States retain broad governing authority subject to federal constitutional and statutory constraints. Federally recognized tribal nations retain inherent powers of self-government subject to distinctive federal-law limitations; they are not merely subdivisions of states. Territorial law and the District of Columbia require additional treatment outside this survey.
+
+| Source | Typical function | Important qualification |
+|---|---|---|
+| Constitution | Constitutes and limits government | Interpretation depends on applicable precedent |
+| Statutes | Enacted legislative rules | Must comply with superior law and constitutional authority |
+| Treaties | International commitments | Domestic enforceability and implementation differ |
+| Regulations | Rules made under delegated authority | Scope and required procedures matter |
+| Executive instruments | Direction and exercise of executive authority | Authority may be constitutional or statutory; not unlimited |
+| Judicial decisions | Resolve disputes and articulate controlling interpretations | Binding force depends on court hierarchy, issue and jurisdiction |
+| Administrative orders | Resolve matters within agency authority | Party-specific effect and precedential status differ |
+| Local ordinances | Exercise state-derived or constitutionally recognized local authority | Home rule and preemption vary |
+| Private instruments | Organize legal relationships | Enforceability depends on applicable mandatory law |
+
+Federal common law survives in limited domains, not as a general substitute for state law. State common law plays a major role in private-law disputes. Contracts and bylaws are not sovereign enactments; public law determines their legal effect.
+
+## Conflict resolution
+
+A claim that one rule outranks another is incomplete unless both rules apply to the relevant matter. Express, field and conflict preemption describe ways in which valid federal law can displace state law. Anti-commandeering is a separate constitutional constraint on directing state legislatures or officials. The doctrines should not be conflated.
+
+Treaties present another distinction: international obligation is not identical to domestic judicial enforceability. Self-executing treaty provisions and federal statutes can conflict; the later-in-time doctrine addresses domestic effect, subject to constitutional limits and interpretive qualifications. A domestic statute does not necessarily eliminate international responsibility.
+
+In a federal diversity case, *Erie Railroad Co. v. Tompkins* (1938) rejects general federal common law; applicable state substantive law and federal procedural rules interact. The Rules Enabling Act, 28 U.S.C. § 2072, constrains federal procedural rulemaking. *Klaxon Co. v. Stentor Electric Manufacturing Co.* (1941) generally requires use of the forum state's choice-of-law rules in diversity cases. Transfers and other specialized contexts may complicate the analysis.
+
+Vertical precedent binds lower courts on controlling questions within the relevant judicial hierarchy. Horizontal precedent concerns a court's treatment of its own decisions. Neither is adequately represented by a single rank assigned to all judicial opinions.
+
+## Institutions, procedure and review
+
+Congress enacts statutes, establishes administrative bodies and delegates authority subject to constitutional limits. The President exercises executive powers; *Youngstown Sheet & Tube Co. v. Sawyer* (1952) illustrates the importance of the relationship between executive action and congressional authority. Agencies make rules and decide matters under enabling law. Courts adjudicate disputes within their jurisdiction.
+
+The Administrative Procedure Act distinguishes rulemaking, adjudication and judicial review. Sections 553–557 and 701–706 of title 5 provide important starting points, but exemptions, special statutory procedures, finality and reviewability must be considered. Not every agency document creates a binding obligation. A standard of review is not a source of substantive jurisdiction.
+
+*Loper Bright Enterprises v. Raimondo* (2024) overruled *Chevron* statutory-interpretation deference. Courts independently interpret statutes; agency expertise can inform interpretation, and lawful delegations of discretion remain possible. The decision does not automatically reopen earlier judgments that relied on Chevron. *Kisor v. Wilkie* (2019) concerns the distinct, constrained doctrine governing interpretations of an agency's own regulations. Neither decision resolves every question of administrative discretion or judicial remedy.
+
+## Representative state comparison
+
+The inherited comparison is retained as a set of research entry points, not a ranking of local autonomy or an exhaustive survey.
+
+| State | Constitutional issue to investigate | Official entry point |
+|---|---|---|
+| California | Article XI, charter-city municipal affairs and statewide concerns; Article I privacy | [Legislative Information](https://leginfo.legislature.ca.gov/) |
+| New York | Article IX home rule and implementing statutes | [State constitution, Article IX](https://www.nysenate.gov/legislation/laws/CNS/A9S2) |
+| Texas | Article XI home-rule cities; limits imposed by general law | [Constitution and statutes](https://statutes.capitol.texas.gov/) |
+| Florida | Article VIII local government; Article I privacy | [State constitution](https://www.flsenate.gov/laws/constitution) |
+
+Each example requires checking current text, implementing statutes and controlling decisions before making a concrete claim. Only the New York provision received a targeted indexed check in this revision.
+
+## A research framework
+
+For a particular legal question, identify the relevant governments and forum, the source and its effective version, the authority and procedure for its adoption, applicable conflict doctrines, binding interpretations and available review. These are dimensions of analysis rather than a mandatory chronological decision tree. Jurisdiction, remedies, limitations and procedural posture may be threshold issues.
+
+## Sources and limitations
+
+Directly inspected: [Federal Judicial Center, Erie Railroad Co. v. Tompkins](https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/erie-railroad-co-v-tompkins); [Bureau of Indian Affairs, frequently asked questions](https://www.bia.gov/frequently-asked-questions). The latter is an introductory description, not an exhaustive jurisdictional authority.
+
+Targeted indexed records: [Constitution Annotated 2024 supplement, agency interpretation](https://constitution.congress.gov/static/files/GPO-CONAN-2024-SUPP.pdf#page=53), [anti-commandeering](https://constitution.congress.gov/static/files/GPO-CONAN-2024-SUPP.pdf#page=266), [tribal jurisdiction](https://constitution.congress.gov/static/files/GPO-CONAN-2024-SUPP.pdf#page=65), and [New York Article IX § 2](https://www.nysenate.gov/legislation/laws/CNS/A9S2). These are limited checks, not comprehensive reading of the underlying opinions.
+
+Primary-source leads requiring further inspection: [United States Code](https://uscode.house.gov/), [GovInfo](https://www.govinfo.gov/), [Federal Register](https://www.federalregister.gov/), [eCFR](https://www.ecfr.gov/), and the official state portals above. Consult the authoritative edition and subsequent amendments; the eCFR is an editorial compilation. Case names and statutory provisions retained from the original are research locators, not a completed citator audit.
+
+This working draft does not establish the current status of every doctrine through December 2026. Full case-law validation, treaty doctrine, tribal and territorial jurisdiction, state-specific comparisons, and subsequent administrative-law developments remain open editorial tasks.
