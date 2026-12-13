@@ -2659,6 +2659,578 @@
       },
       "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
       "next_action": "Define adversarial, noisy and competitive environments separately; specify models and evidence for robustness claims."
+    },
+    {
+      "id": "RQ-0121",
+      "priority": 121,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Purchasing power from producer and consumer perspectives",
+      "disciplines": [
+        "economics",
+        "measurement theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 131,
+        "original_title": "Producer purchasing power vs consumer purchasing power"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify whose purchasing power is measured and which price baskets and incomes enter; distinguish this from RQ-0079."
+    },
+    {
+      "id": "RQ-0122",
+      "priority": 122,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Producer and consumer inflation: divergence and transmission",
+      "disciplines": [
+        "economics",
+        "economic statistics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 132,
+        "original_title": "Producer inflation vs consumer inflation"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare producer and consumer price indices, coverage, weighting and transmission lags; distinguish measurement differences from causal hypotheses."
+    },
+    {
+      "id": "RQ-0123",
+      "priority": 123,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Headlines as starting points for systematic research",
+      "disciplines": [
+        "research methodology",
+        "information science"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 133,
+        "original_title": "Research by headlines"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Design a source-discovery workflow that checks full articles, primary records, selection bias and headline framing rather than treating headlines as evidence."
+    },
+    {
+      "id": "RQ-0124",
+      "priority": 124,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Entry-based research and incremental knowledge organization",
+      "disciplines": [
+        "research methodology",
+        "information science"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 134,
+        "original_title": "Research by entries"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify what counts as an entry; compare indexed, modular inquiry with question-led literature review and document synthesis."
+    },
+    {
+      "id": "RQ-0125",
+      "priority": 125,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Fascism and socialism: a proposed competitive relationship",
+      "disciplines": [
+        "political theory",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 136,
+        "original_title": "Fascism as a competitive species of negative socialism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define the original negative-socialism metaphor and test it against distinct historical doctrines and institutions; compare RQ-0077 and avoid asserting equivalence."
+    },
+    {
+      "id": "RQ-0126",
+      "priority": 126,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Post-leftist political economy beyond conventional socialism and capitalism",
+      "disciplines": [
+        "political theory",
+        "political economy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 138,
+        "original_title": "Post-Leftism: Beyond socialism and capitalism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish documented post-left traditions from the proposed new synthesis; specify institutional alternatives and criteria of comparison."
+    },
+    {
+      "id": "RQ-0127",
+      "priority": 127,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Iterative speculation as an intellectual method",
+      "disciplines": [
+        "epistemology",
+        "research methodology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 139,
+        "original_title": "Iterative speculation"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Formalize cycles of conjecture, criticism and revision; distinguish productive exploration from self-reinforcing speculation."
+    },
+    {
+      "id": "RQ-0128",
+      "priority": 128,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "The speculative horizon as a limit on conjectural inquiry",
+      "disciplines": [
+        "epistemology",
+        "philosophy of science"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 140,
+        "original_title": "Speculative horizon"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define the proposed horizon in relation to available evidence, model assumptions and forecast limits; compare related iterative-speculation proposals."
+    },
+    {
+      "id": "RQ-0129",
+      "priority": 129,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Truth regimes: institutions, knowledge and epistemic authority",
+      "disciplines": [
+        "epistemology",
+        "sociology of knowledge"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 141,
+        "original_title": "Truth regimes"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish the proposed concept from established uses of truth regimes, including Foucault; specify institutional and epistemic dimensions."
+    },
+    {
+      "id": "RQ-0130",
+      "priority": 130,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "The entrenchment of truth regimes",
+      "disciplines": [
+        "sociology of knowledge",
+        "institutional theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 142,
+        "original_title": "Truth regime entrenchment"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify mechanisms of stabilization, incentives and correction; compare persistence of justified consensus with institutional lock-in."
+    },
+    {
+      "id": "RQ-0131",
+      "priority": 131,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Truth regimes as configurations of schools of thought",
+      "disciplines": [
+        "intellectual history",
+        "sociology of knowledge"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 143,
+        "original_title": "Truth regime as an amalgamation of schools of thought"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Model relationships among intellectual schools without assuming uniformity; distinguish overlapping membership, methods and institutional influence."
+    },
+    {
+      "id": "RQ-0132",
+      "priority": 132,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Intellectual inquiry beyond fixed schools of thought",
+      "disciplines": [
+        "epistemology",
+        "research methodology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 144,
+        "original_title": "De-schooling truth regimes"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify the proposed de-schooling concept; compare interdisciplinary synthesis with the benefits and costs of disciplinary specialization."
+    },
+    {
+      "id": "RQ-0133",
+      "priority": 133,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Organismal life as a continuation of ontogeny",
+      "disciplines": [
+        "developmental biology",
+        "philosophy of biology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 145,
+        "original_title": "Life of the organism as extension of ontogeny"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define ontogeny across the lifespan and distinguish development, maintenance, plasticity and aging; assess whether the proposal adds explanatory value."
+    },
+    {
+      "id": "RQ-0134",
+      "priority": 134,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Dependent types for array-index safety",
+      "disciplines": [
+        "type theory",
+        "software verification"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 146,
+        "original_title": "Dependent type theory for safety: create array index type from array + Length type"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Formalize length-indexed arrays and finite index types; compare existing dependent-type techniques and demonstrate the precise safety property before claiming novelty."
+    },
+    {
+      "id": "RQ-0135",
+      "priority": 135,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Incremental adoption of granular type safety",
+      "disciplines": [
+        "type theory",
+        "software engineering"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 147,
+        "original_title": "Granular type theory: enabling granular type safety incrementally"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define incremental refinement of guarantees and compare refinement types, gradual typing and dependent typing; identify explicit trust boundaries."
+    },
+    {
+      "id": "RQ-0136",
+      "priority": 136,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Structural abstractions in functional programming",
+      "disciplines": [
+        "programming languages",
+        "type theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 149,
+        "original_title": "Structural-fication of functional programming"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify the proposed structural-fication concept; compare algebraic data types, compositional interfaces and categorical abstractions."
+    },
+    {
+      "id": "RQ-0137",
+      "priority": 137,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Modern functional programming in historical and conceptual perspective",
+      "disciplines": [
+        "programming languages",
+        "history of computing"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 150,
+        "original_title": "Modern functional programming as a species of functional programming"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define criteria for functional programming and compare historical paradigms with contemporary languages without assuming a single lineage."
+    },
+    {
+      "id": "RQ-0138",
+      "priority": 138,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "A comparative study of mathematical structure from sets to Hilbert spaces",
+      "disciplines": [
+        "mathematics",
+        "philosophy of mathematics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 151,
+        "original_title": "Study of imposing structure on sets as Structure theory: from sets to hilbert spaces"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify the hierarchy of additional structures and structure-preserving maps; compare algebraic, topological and analytic examples with existing frameworks."
+    },
+    {
+      "id": "RQ-0139",
+      "priority": 139,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Numerical objects as evidence of computational processes",
+      "disciplines": [
+        "philosophy of mathematics",
+        "theory of computation"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 152,
+        "original_title": "Numbers as evidence of computation"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify whether a number encodes a computation, a witness or an output; distinguish representability from evidence of an actual computational history."
+    },
+    {
+      "id": "RQ-0140",
+      "priority": 140,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Reality as a computational substrate for consciousness",
+      "disciplines": [
+        "philosophy of mind",
+        "philosophy of computation"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 153,
+        "original_title": "Reality as the computation layer of consciousness"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define the substrate metaphor and distinguish computational theories of mind, physicalism and speculative metaphysical claims; compare RQ-0091."
+    },
+    {
+      "id": "RQ-0141",
+      "priority": 141,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Decentralized socialist institutional models",
+      "disciplines": [
+        "political economy",
+        "political theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 154,
+        "original_title": "Decentralized Socialism"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare cooperative, federated and decentralized allocation arrangements; specify governance and coordination mechanisms and compare RQ-0088."
+    },
+    {
+      "id": "RQ-0142",
+      "priority": 142,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Representing chemical dynamics through lambda-calculus models",
+      "disciplines": [
+        "theory of computation",
+        "computational chemistry"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 155,
+        "original_title": "Modeling chemical dynamics with lambda calculus"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define state transitions and reaction semantics; compare process calculi, reaction networks and lambda-calculus encodings without asserting physical equivalence."
+    },
+    {
+      "id": "RQ-0143",
+      "priority": 143,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Representing chemical structure through lambda-calculus models",
+      "disciplines": [
+        "theory of computation",
+        "computational chemistry"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 156,
+        "original_title": "Modeling chemical structure with lambda calculus"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify molecular graph representations, binding and equivalence; compare conventional graph encodings and distinguish structural representation from reaction dynamics."
+    },
+    {
+      "id": "RQ-0144",
+      "priority": 144,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Cellular automata as models of chemical reactions",
+      "disciplines": [
+        "computational chemistry",
+        "complex systems"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 157,
+        "original_title": "Modeling chemical reactions with game of life"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish Conway's Game of Life from reaction-specific cellular automata; define the target reaction and assess representational versus predictive adequacy."
+    },
+    {
+      "id": "RQ-0145",
+      "priority": 145,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "The topology of computation",
+      "disciplines": [
+        "theory of computation",
+        "mathematics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 159,
+        "original_title": "The topology of computation"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify whether the intended topology concerns state spaces, computational processes or topological semantics; compare existing mathematical frameworks."
+    },
+    {
+      "id": "RQ-0146",
+      "priority": 146,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Post-Marxist conceptions of utopian institutions",
+      "disciplines": [
+        "political theory",
+        "utopian studies"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 160,
+        "original_title": "The post-Marxist utopia"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish post-Marxist traditions from the proposed normative institutional design; compare RQ-0061 only where scope overlaps."
     }
   ]
 }
