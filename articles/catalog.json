@@ -2531,6 +2531,38 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Inherited body and metadata inspected. Five historical periods and institutional participation channels retained; targeted Pew survey and FEC indexed checks. Corrected UDP chronology; removed unverified financial and population figures, unsupported identity attributions and collective influence inferences. Full archival and financial audit pending.",
       "next_action": "Audit the five historical periods against primary records; reconcile survey definitions and historical estimates; verify committee-specific financial records and distinguish participation from causal influence."
+    },
+    {
+      "id": "ART-0072",
+      "slug": "tyler-and-jews",
+      "title": "Media Framing and Municipal Accountability: The Lakewood Controversy",
+      "source_title": "Tyler and Jews",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional-media-analysis-framework; original-video-uninspected; claims-unadjudicated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/tyler-and-jews",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "626d634f686a83ef2b02984a8f332a50eb15255e"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "5140a65f48390e7e760921c2446bb94f1ee2ac3a"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Inherited analytical sections and metadata inspected; seven sections retained as bounded research framework. No independent video, court, policy or polling audit. Unverified allegations and audience conclusions not republished as findings; communications recommendations not activated.",
+      "next_action": "Obtain the complete original video and transcript; construct a claim ledger against dated court, municipal and state records; audit polling and policy sources independently."
     }
   ]
 }

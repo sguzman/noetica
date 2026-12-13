@@ -335,3 +335,7 @@ ART-0070 imports Labor Competition and Intergroup Tension in U.S. Labor Markets;
 ## C01 high-scrutiny import 23 — ART-0071
 
 ART-0071 imports Jewish Political Activism in the United States (1880–2025); five periods retained, distinguishes institutional advocacy from population-level inference. Pew survey and FEC indexed records checked; UDP registration chronology corrected; unverified financial estimates omitted. Referenced cover absent from pinned tree. Full archival/financial audit pending. Catalog 71; queue 165; pending 34, high-scrutiny 3. ART-0070 CI passed.
+
+## C01 high-scrutiny import 24 — ART-0072
+
+ART-0072 imports Media Framing and Municipal Accountability: The Lakewood Controversy as a provisional seven-section research framework. Original video and external records uninspected; allegations and audience conclusions not adjudicated. No communications campaign activated. Catalog 72; queue 165; pending 33, high-scrutiny 2. ART-0071 CI passed.

@@ -5173,7 +5173,7 @@
       "slug": "tyler-and-jews",
       "path": "data/md/tyler-and-jews",
       "source_tree_sha": "9d0416d2228c85f6a3cce5ea41fc56031ff9cc9d",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Tyler and Jews",
         "lifecycle": "complete",
@@ -5200,7 +5200,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -5208,8 +5208,30 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "Seven analytical sections reconstructed as a research framework; original video and primary records required before adjudication.",
+        "next": "Obtain the complete original video and transcript; construct a claim ledger against dated court, municipal and state records; audit polling and policy sources independently.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "626d634f686a83ef2b02984a8f332a50eb15255e",
+            "size_bytes": 41050
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "5140a65f48390e7e760921c2446bb94f1ee2ac3a",
+            "size_bytes": 3884
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Media framing and municipal accountability framework",
+          "limitations": "No independent external checks or original video inspection; no operational campaign authorized."
+        }
+      },
+      "noetica_id": "ART-0072"
     },
     {
       "slug": "type-theory-history",
@@ -5594,9 +5616,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 65,
+      "imported-provisional": 66,
       "excluded-legacy-archived": 10,
-      "pending-review": 34,
+      "pending-review": 33,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5606,7 +5628,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 3,
+        "high-scrutiny": 2,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,
