@@ -211,3 +211,7 @@ Full inherited Markdown and metadata reviewed. Original two blobs retained with 
 ## Treatises editorial import 02 — ART-0045
 
 ART-0044 CI passed (49053112017). Full inherited text and metadata reviewed; exact originals retained. Distinguishes bibliographic identity, purpose-relative semantic equivalence, fixed-universe constraint intersection and order-dependent natural language. Formalizations conditional; no literature audit or novelty claim. Catalog 45, queue 165. Both screened import candidates exhausted. CI pending. Next: Truth as Process formal correction screening.
+
+## Treatises editorial import 03 — ART-0046
+
+Full Markdown, metadata and Org-mode sources inspected. Org-mode and Markdown body text are exactly equal after format-specific heading and whitespace normalization; Org header dates 2021-11-22 while Markdown metadata dates 2026-02-11. All three source blobs preserved and linked. Halting sketch corrected to a semidecision monitor with time-indexed bounded observations; initial negative becomes “not yet.” CAP theorem analogy narrowed using Gilbert–Lynch 2002 and 2012; safety/liveness distinguished from truth. Catalog 46, queue 165. Validator extended for exact slug-matched Org-mode provenance and two regression tests added. CI pending.

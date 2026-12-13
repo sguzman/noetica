@@ -197,6 +197,29 @@ class RevisionTests(unittest.TestCase):
         self.save()
         records(self.root)
 
+    def test_treatises_org_source_link(self):
+        self.treatises()
+        p = self.pkg / "legacy/example.org"
+        p.write_text("* Example\\n\\nOriginal Org-mode source.")
+        self.work["source"]["files"].append({"name":"example.org","source_name":"example.org",
+            "git_blob_sha":blob_sha(p)})
+        self.save()
+        records(self.root)
+        render_article(self.root,self.root/"out",self.work)
+        page = (self.root/"out/articles/example/index.html").read_text()
+        self.assertIn("Original Org-mode source", page)
+        self.assertIn("blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/data/done/example/example.org", page)
+
+    def test_treatises_org_path_escape(self):
+        self.treatises()
+        p = self.pkg / "legacy/example.org"
+        p.write_text("Org source")
+        self.work["source"]["files"].append({"name":"example.org","source_name":"../example.org",
+            "git_blob_sha":blob_sha(p)})
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Invalid Treatises source filename"):
+            records(self.root)
+
     def test_native_render(self):
         self.native()
         self.save()

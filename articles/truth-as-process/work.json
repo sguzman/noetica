@@ -1,0 +1,39 @@
+{
+  "id": "ART-0046",
+  "slug": "truth-as-process",
+  "title": "Truth as Process",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "halting-procedure-corrected-to-semidecision; process-epistemology-provisional",
+  "source": {
+    "repository": "sguzman/articles",
+    "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+    "path": "data/done/truth-as-process",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "source_name": "output/truth-as-process.md",
+        "git_blob_sha": "e4950b990fb401d9bb8d002e8e403df0ada274a7"
+      },
+      {
+        "name": "article.yaml",
+        "source_name": "articles.yaml",
+        "git_blob_sha": "2fcb651d0b5caa7fc1eace2c24908ecf31ef74ec"
+      },
+      {
+        "name": "truth-as-process.org",
+        "source_name": "truth-as-process.org",
+        "git_blob_sha": "33ef49b7320461e9e591d03f9c67b177d94344b4"
+      }
+    ]
+  },
+  "source_date_note": "The Markdown metadata dates the rendered manuscript 2026-02-11; the content-equivalent Org-mode source header dates 2021-11-22. Both text bodies are exactly equal after format-specific heading and whitespace normalization; chronology and conversion history are not independently established.",
+  "rights": "CC0-1.0 declared in inherited metadata; no extended third-party quotations in reviewed body; independent rights review not performed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Full Markdown and Org-mode sources and metadata inspected. Halting-problem and CAP claims checked against Neil Immerman's Stanford Encyclopedia entry and Gilbert–Lynch primary/clarifying papers. AI-assisted formal correction; no independent peer review or proof-assistant verification.",
+  "next_action": "Develop the proposed process-sensitive epistemology by distinguishing object-level truth, time-indexed observation, epistemic warrant and output policy; compare with temporal logic, computability, verification and distributed-systems literature. Do not claim a solution to the halting problem."
+}

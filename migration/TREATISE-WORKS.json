@@ -31,9 +31,18 @@
         "RQ-0025",
         "RQ-0129"
       ],
-      "disposition": "formal-correction-required",
+      "disposition": "imported-provisional",
       "reason": "The default negative output while a computation runs is not a decision of nonhalting. Reframe as semidecision or a time-indexed observation, not a solution to the halting problem.",
-      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+      "inspection": "metadata and targeted text excerpts; not a full claim audit",
+      "work_id": "ART-0046",
+      "review": "Full Markdown, metadata and Org-mode inspected; external computability and CAP references checked; halting claim corrected to semidecision; no independent proof-assistant review.",
+      "alternate_format": {
+        "path": "data/done/truth-as-process/truth-as-process.org",
+        "blob": "33ef49b7320461e9e591d03f9c67b177d94344b4",
+        "source_date": "2021-11-22",
+        "normalized_body_identical_to_markdown": true,
+        "chronology": "unverified"
+      }
     },
     {
       "slug": "what-is-an-inclusive-institution",
@@ -173,10 +182,10 @@
     "completed_folder_packages": 6,
     "checked_entries": 6,
     "candidate_for_editorial_import": 0,
-    "formal_correction_required": 1,
+    "formal_correction_required": 0,
     "cross_project_review_required": 1,
     "substantive_revision_required": 2,
-    "imported_provisional": 2
+    "imported_provisional": 3
   },
-  "next": "Screen Truth as Process for formal correction and editable import; distinguish semidecision and time-indexed observation from a total halting decider."
+  "next": "Cross-project review of The Tragedy of Formalism (iterated-function-algebra), then substantive revision candidates Death by Manager and Aggression as Iteration Rate."
 }
