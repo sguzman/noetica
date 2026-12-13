@@ -1,0 +1,31 @@
+{
+  "id": "ART-0071",
+  "slug": "jewish-political-activism",
+  "title": "Jewish Political Activism in the United States (1880–2025)",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional-historical-survey; targeted-survey-and-fec-checks; archival-audit-pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/jewish-political-activism",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "9a013054b97273e58afb13a99b2329b84407da75"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "4dfe0a79bdf80f57bb883045c19c057c3f3b9fbe"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed. Referenced cover.png absent from pinned tree.",
+  "imported": "2026-12-13",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Inherited body and metadata inspected. Five historical periods and institutional participation channels retained; targeted Pew survey and FEC indexed checks. Corrected UDP chronology; removed unverified financial and population figures, unsupported identity attributions and collective influence inferences. Full archival and financial audit pending.",
+  "next_action": "Audit the five historical periods against primary records; reconcile survey definitions and historical estimates; verify committee-specific financial records and distinguish participation from causal influence."
+}

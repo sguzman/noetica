@@ -331,3 +331,7 @@ ART-0069 imports The Female Shadow; seven behavioral clusters and four formation
 ## C01 high-scrutiny import 22 — ART-0070
 
 ART-0070 imports Labor Competition and Intergroup Tension in U.S. Labor Markets; five cases and four mechanisms retained. Three targeted indexed-text checks; full quantitative and archival audit pending. Distinguishes composition, displacement, wage effects and perceived competition. ART-0064 source shingle Jaccard 0.00034. Catalog 70; queue 165; pending 35, high-scrutiny 4. Corrective CI f5ff29c passed (run 49124819584).
+
+## C01 high-scrutiny import 23 — ART-0071
+
+ART-0071 imports Jewish Political Activism in the United States (1880–2025); five periods retained, distinguishes institutional advocacy from population-level inference. Pew survey and FEC indexed records checked; UDP registration chronology corrected; unverified financial estimates omitted. Referenced cover absent from pinned tree. Full archival/financial audit pending. Catalog 71; queue 165; pending 34, high-scrutiny 3. ART-0070 CI passed.
