@@ -1,0 +1,165 @@
+---
+abstract: A structured overview of Adolf Hitler's ideological worldview from its early formation in Vienna
+  and the aftermath of World War I through its consolidation in the Nazi movement and catastrophic implementation
+  in power. The essay traces the continuity of core tenets (racial nationalism, antisemitism, anti-Marxism,
+  Führerprinzip, and expansionist Lebensraum) while noting tactical adaptations in rhetoric, coalition-building,
+  and timing as conditions changed from agitator politics to dictatorship and total war.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- history
+- political-ideology
+- fascism
+- nazism
+- germany
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: gva-hitlers-ideology-1907-1945
+date: '2026-02-12'
+description: An analytical timeline-style essay on the formation, core components, and historical continuity
+  of Adolf Hitler's ideology from 1907 to 1945.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: cover.png
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: gva:hitlers-ideology-1907-1945
+isCJKLanguage: false
+keywords:
+- Adolf Hitler
+- Nazism
+- National Socialism
+- ideology
+- antisemitism
+- racial nationalism
+- Führerprinzip
+- Lebensraum
+- Weimar Republic
+- World War II
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: DD256.5
+  description: Politics, political history, social theory, and public debate.
+  label: Germany -- history -- 1933-1945; national socialism
+license: CC0-1.0
+linkTitle: Adolf Hitler's Ideology from Origins to Demise (1907--1945)
+markup: ''
+number-sections: false
+outputs: []
+plate_id: gva-hitlers-ideology-1907-1945
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: Gold, Velvet and Ashes Essays
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: gva:hitlers-ideology-1907-1945
+  intent: ''
+  is_report: true
+  kind: essay
+  level: ''
+  method: ''
+  methods: []
+  name: Adolf Hitler's Ideology from Origins to Demise (1907--1945)
+  notes: ''
+  number: 028
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: Continuity and tactical adaptation from Vienna to 1945
+  scope_years: ''
+  series:
+    number: 1
+    title: Ideology Notes
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Adolf Hitler's Ideology from Origins to Demise (1907--1945)
+  type: article
+  version: '1'
+  year: 2026
+report-no: 028
+report-number: 028
+report-year: '2026'
+report_no: 28
+report_number: 28
+report_year: 2026
+resources: []
+revision: '1'
+rights: CC0-1.0
+series:
+  number: 1
+  title: Ideology Notes
+series-number: 28
+series-title: Ideology Notes
+series_number: 28
+series_title: Ideology Notes
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: hitlers-ideology-1907-1945
+status: published
+subject: Hitler's ideology (1907--1945)
+subjects:
+- Hitler, Adolf, 1889-1945 -- political and social views
+- National socialism -- ideology
+- Germany -- history -- 1933-1945
+- Antisemitism -- Europe -- history -- 20th century
+- Fascism -- Germany
+subtitle: Continuity and tactical adaptation from Vienna to 1945
+summary: An analytical timeline-style essay on the formation, core components, and historical continuity
+  of Adolf Hitler's ideology from 1907 to 1945.
+tags:
+- hitler
+- nazism
+- fascism
+- ideology
+- germany
+- wwii
+title: Adolf Hitler's Ideology from Origins to Demise (1907--1945)
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: article
+url: ''
+weight: 0
+...

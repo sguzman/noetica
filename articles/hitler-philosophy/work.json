@@ -1,0 +1,33 @@
+{
+  "id": "ART-0060",
+  "slug": "hitler-philosophy",
+  "title": "Nazi Ideology and Its Political Development: A Critical Historical Overview (1907–1945)",
+  "source_title": "Adolf Hitler's Ideology from Origins to Demise (1907--1945)",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "critical-historical-synthesis; sources-weighted; no-psychological-speculation",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/hitler-philosophy",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "2e19f4ebaee1b4edd52f1caf2e5e4120eb5ba616"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "b65b16f486a5d155f5480b44f38f6b26189100b0"
+      }
+    ]
+  },
+  "source_date_note": "Inherited report dated 2026-02-12; current edition is a critical historical reconstruction dated 2026-12-12.",
+  "rights": "CC0-1.0 declared in inherited metadata; no cover asset or third-party images imported; independent rights review not performed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Full inherited Markdown and metadata inspected. Replaced reliance on Wikipedia, Wikiquote and unsourced retrospective claims with US Holocaust Memorial Museum historical materials and established historiography. Distinguished Hitler's retrospective autobiography from contemporary documentary evidence. No psychological speculation, propaganda reproduction, attack-specific operational detail or casualty counts included.",
+  "next_action": "Complete historiographical review of the early Vienna period and the continuity/adaptation thesis; verify the full reference list and add specialist scholarship before mature status."
+}

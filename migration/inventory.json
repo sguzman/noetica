@@ -2324,7 +2324,7 @@
       "slug": "hitler-philosophy",
       "path": "data/md/hitler-philosophy",
       "source_tree_sha": "629fff64f2a79207ed8e8db7cb9768269acd3423",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Adolf Hitler's Ideology from Origins to Demise (1907--1945)",
         "lifecycle": "published",
@@ -2349,7 +2349,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2357,7 +2357,28 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny historical article reframed as a critical history of Nazi ideology and its political implementation. Distinguishes retrospective autobiography from contemporary evidence; replaces weak citations with USHMM and established historiography; avoids psychological speculation and extended propaganda quotations. No attack-specific operational details or casualty counts.",
+        "next": "Complete specialist historiographical review of the early Vienna period and continuity/adaptation thesis; verify all references before mature status.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "2e19f4ebaee1b4edd52f1caf2e5e4120eb5ba616",
+            "size_bytes": 47553
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "b65b16f486a5d155f5480b44f38f6b26189100b0",
+            "size_bytes": 4061
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Critical historical overview of Nazi ideology and its political implementation, 1907–1945.",
+          "limitations": "No full specialist historiographical review; early Vienna account and continuity thesis need further review."
+        }
       }
     },
     {
@@ -5258,9 +5279,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 53,
+      "imported-provisional": 54,
       "excluded-legacy-archived": 10,
-      "pending-review": 48,
+      "pending-review": 47,
       "consolidated-alternate": 2,
       "held-legacy-blocked": 3
     },
@@ -5270,7 +5291,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 16,
+        "high-scrutiny": 15,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

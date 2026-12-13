@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/hitler-philosophy",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "2e19f4ebaee1b4edd52f1caf2e5e4120eb5ba616"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "b65b16f486a5d155f5480b44f38f6b26189100b0"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0060",
+  "checked_on": "2026-12-12",
+  "findings": [
+    {
+      "claim": "Hitler's retrospective account of his Vienna years establishes a definitive moment of ideological conversion.",
+      "disposition": "qualified",
+      "note": "Mein Kampf is retrospective and propagandistic; contemporary documentation is limited. The 1919 Gemlich letter is firmer evidence of explicit racial antisemitism."
+    },
+    {
+      "claim": "Nazism is a coherent philosophical system.",
+      "disposition": "reframed",
+      "note": "The article treats it as a political ideology and movement combining racial antisemitism, ultranationalism, authoritarianism, anti-Marxism and expansionism."
+    },
+    {
+      "claim": "Nazi ideology was only tactical rhetoric and changed opportunistically.",
+      "disposition": "rejected",
+      "note": "Core ideological commitments persisted while rhetoric, administrative practice and tactics adapted to circumstances."
+    },
+    {
+      "claim": "Nazi regime consolidation was ordinary state-building.",
+      "disposition": "rejected",
+      "note": "Reframed as dictatorship and institutional capture, emphasizing coercion, racial exclusion and persecution."
+    },
+    {
+      "claim": "The source's weak online quotations and secondary references are sufficient for a historical synthesis.",
+      "disposition": "replaced",
+      "note": "Current article uses USHMM historical materials and established scholarly historiography; further specialist review remains."
+    }
+  ],
+  "limitations": [
+    "No full historiographical review of every disputed issue.",
+    "Early Vienna period remains contested and needs specialist review.",
+    "Continuity/adaptation thesis needs further scholarly cross-check.",
+    "No attack-specific operational detail or casualty counts included."
+  ]
+}

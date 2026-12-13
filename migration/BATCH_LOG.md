@@ -275,3 +275,7 @@ Consolidated two near-identical HasanAbi popularity reports (six-word shingle Ja
 ## C01 high-scrutiny import 10 — ART-0059
 
 Inherited highway-engineering report reframed as conceptual civil-engineering/design-governance overview. Removed unvalidated universal CBR/modulus thresholds, pavement layer thicknesses, compaction percentages, crown/cross-slope values, lime dosage, mix prescriptions and construction instructions. Clarified paving does not itself create a highway; added functional classification, traffic safety, drainage, environmental review and lifecycle governance. FHWA pavement/gravel-road/AASHO references retained. No site-specific engineering. CC0 declared; cover.png absent. Inventory imported-provisional 53, pending-review 48; high-scrutiny 16. Catalog 59; queue 165.
+
+## C01 high-scrutiny import 11 — ART-0060
+
+Reframed Hitler ideology timeline as critical history of Nazi ideology and its political implementation. Distinguishes retrospective Mein Kampf account from contemporary evidence (Gemlich letter 1919); replaces weak online citations with USHMM and established historiography; removes psychological speculation and extended propaganda quotations. No attack-specific operational details or casualty counts. Specialist review of early Vienna and continuity thesis pending. CC0 declared; no cover asset/inherited changelog. Inventory imported-provisional 54, pending-review 47; high-scrutiny 15. Catalog 60; queue 165.
