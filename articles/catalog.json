@@ -2465,6 +2465,41 @@
         "ART-0066"
       ],
       "next_action": "Audit primary psychological studies and case records independently; validate component measures and competing hypotheses; retain clinical and non-essentialist boundaries."
+    },
+    {
+      "id": "ART-0070",
+      "slug": "labor-competition-and-intergroup-tension-between-african-americans-and-mexican-and-latino-workers-in",
+      "title": "Labor Competition and Intergroup Tension in U.S. Labor Markets",
+      "source_title": "Labor Competition and Intergroup Tension Between African Americans and Mexican and Latino Workers in US Labor Markets",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "historical-case-framework; targeted-indexed-checks; causal-displacement-unestablished",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/labor-competition-and-intergroup-tension-between-african-americans-and-mexican-and-latino-workers-in",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "ffa977f003f168cf35a7169fbe66b34552dc3912"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "6607418c2951c242fc27fb9e3cb3c00a2615d124"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Inherited analytical sections and metadata inspected. Five cases and four mechanisms retained; targeted indexed checks for Stuesse/Helton, Encyclopedia of Arkansas and HRW. Distinguishes composition, displacement, wage effects and perceived competition. Full quantitative and archival audit pending. ART-0064 source shingle Jaccard 0.00034.",
+      "related_articles": [
+        "ART-0064"
+      ],
+      "next_action": "Audit all five primary case literatures, reconcile occupational definitions and denominators, distinguish displacement from composition and demand changes, and examine cross-group organizing."
     }
   ]
 }

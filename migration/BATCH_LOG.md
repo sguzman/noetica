@@ -327,3 +327,7 @@ ART-0069 imports The Female Shadow; seven behavioral clusters and four formation
 ## C01 validation recovery — ART-0069
 
 2026-12-13: ART-0069 site CI failed after 27 unit tests passed: the validator accepted assets/media and root images but not the actual inherited media/media layout. Narrowly extended the excluded-asset allowlist to include media/media; added regression coverage for valid exclusions, body references, unexpected copied assets, and traversal. No article, source hashes, catalog, queue or inventory changes. Fresh CI pending.
+
+## C01 high-scrutiny import 22 — ART-0070
+
+ART-0070 imports Labor Competition and Intergroup Tension in U.S. Labor Markets; five cases and four mechanisms retained. Three targeted indexed-text checks; full quantitative and archival audit pending. Distinguishes composition, displacement, wage effects and perceived competition. ART-0064 source shingle Jaccard 0.00034. Catalog 70; queue 165; pending 35, high-scrutiny 4. Corrective CI f5ff29c passed (run 49124819584).

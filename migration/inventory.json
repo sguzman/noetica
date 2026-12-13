@@ -2853,7 +2853,7 @@
       "slug": "labor-competition-and-intergroup-tension-between-african-americans-and-mexican-and-latino-workers-in",
       "path": "data/md/labor-competition-and-intergroup-tension-between-african-americans-and-mexican-and-latino-workers-in",
       "source_tree_sha": "29324e8c859bcde5a789164d05c9b8d770acf7d5",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Labor Competition and Intergroup Tension Between African Americans and Mexican and Latino Workers in",
         "lifecycle": "complete",
@@ -2879,7 +2879,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2887,8 +2887,31 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "Five historical cases and employer-centered mechanisms reconstructed with bounded claims.",
+        "next": "Audit all five primary case literatures, reconcile occupational definitions and denominators, distinguish displacement from composition and demand changes, and examine cross-group organizing.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "ffa977f003f168cf35a7169fbe66b34552dc3912",
+            "size_bytes": 55835
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "6607418c2951c242fc27fb9e3cb3c00a2615d124",
+            "size_bytes": 3740
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Historical labor-market case framework",
+          "limitations": "Three indexed-text checks; full quantitative and archival audit pending.",
+          "related_source_shingle_jaccard": 0.00034226063147086507
+        }
+      },
+      "noetica_id": "ART-0070"
     },
     {
       "slug": "land-rooted-ethno",
@@ -5549,9 +5572,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 63,
+      "imported-provisional": 64,
       "excluded-legacy-archived": 10,
-      "pending-review": 36,
+      "pending-review": 35,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5561,7 +5584,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 5,
+        "high-scrutiny": 4,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,
