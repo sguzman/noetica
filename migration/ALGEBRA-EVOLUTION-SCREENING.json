@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "slug": "algebra-evolution",
+  "stage": "partial-screening",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "body": {
+      "path": "data/md/algebra-evolution/main.md",
+      "git_blob_sha": "6c677296f91e238b4801b2d1a1f86d7f28fffd47",
+      "inventory_bytes": 248850,
+      "lines": 637
+    },
+    "metadata": {
+      "path": "data/md/algebra-evolution/article.yaml",
+      "git_blob_sha": "c3027f6f4003133e98c7cbeff5f693e0a24b0da1",
+      "license_declared": "CC0-1.0",
+      "status": "draft",
+      "date": "2026-02-12"
+    }
+  },
+  "inspection": {
+    "depth": "metadata, heading census, opening historiography, selected terminology/chronology passages, ending and bibliography boundary; not complete line-by-line review",
+    "body_sections": [
+      {
+        "heading": "Executive Summary",
+        "lines": [
+          3,
+          10
+        ]
+      },
+      {
+        "heading": "Introduction",
+        "lines": [
+          11,
+          24
+        ]
+      },
+      {
+        "heading": "Historiographical & Contextual Review",
+        "lines": [
+          25,
+          54
+        ]
+      },
+      {
+        "heading": "Chronological Development of Algebra",
+        "lines": [
+          55,
+          190
+        ],
+        "subsections": 5
+      },
+      {
+        "heading": "Core Subfields & Their Objects",
+        "lines": [
+          191,
+          323
+        ],
+        "subsections": 7
+      },
+      {
+        "heading": "Applications and Interdisciplinary Reach",
+        "lines": [
+          324,
+          473
+        ],
+        "subsections": 6
+      }
+    ],
+    "references_start_line": 474,
+    "url_occurrences": 430,
+    "findings": [
+      "Introduction promises dedicated philosophy, pedagogy, institutional sociology, foundational comparison and future sections; actual numbered body terminates at section 6. Preserve covered material; explicitly identify missing dedicated treatments rather than claim a complete survey.",
+      "Section 5.4 groups Hopf algebras with non-associative structures; ordinary Hopf algebras have associative multiplication and coassociative comultiplication. Separate these from Lie and Jordan algebra taxonomy.",
+      "Line 39 attaches the first proof of the fundamental theorem of algebra to discussion of Disquisitiones Arithmeticae; distinguish Gauss's 1799 dissertation from his 1801 number theory book, and qualify historical proof priority. Ensure statement excludes constant polynomials.",
+      "Line 45 claims finite simple group classification finished in 1980; distinguish initial announced completion, subsequent gap repairs, and later expository project.",
+      "Do not inherit claims of direct consultation of primary texts or bibliometric databases without independent evidence. References include mismatched or secondary links; targeted verification needed.",
+      "Escaped math and visibly corrupted molecular formulas require reconstruction rather than verbatim current-edition rendering."
+    ]
+  },
+  "duplicate_review": {
+    "status": "pending",
+    "candidate_catalog_match": "ART-0031 (Number Theory from Euler to the Twenty-First Century); related scope, not yet compared",
+    "other_pending_cohorts": [
+      "category-theory",
+      "category-theory-research-scope",
+      "homological-algebra",
+      "matrix-culture",
+      "linear-algebra-history-report"
+    ]
+  },
+  "next": [
+    "Inspect section bodies 4–6 in manageable slices; review exact mathematical claims, examples and source associations.",
+    "Compare pinned texts of plausible duplicate candidates before importing.",
+    "Perform targeted historical and mathematical source verification; write bounded reconstruction with explicit gaps, preserve legacy source bytes and update catalog/inventory/intake/state together."
+  ],
+  "disposition": "pending-review",
+  "catalog_count": 80,
+  "research_queue_count": 165,
+  "limitations": "No fresh external source verification, byte-level hash recomputation, full duplicate comparison, publication, or article promotion performed in this screening."
+}
