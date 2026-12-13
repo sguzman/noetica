@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/articles",
+    "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+    "checklist": "notes/treatise.md",
+    "checklist_blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13"
+  },
+  "date": "2026-12-12",
+  "policy": "Source-only inventory; no manuscript text or personal details republished. Text sources inspected; generated PDFs not opened. No article or queue changes. Root repository license is Unlicense, but draft-specific and third-party rights not verified.",
+  "entries": [
+    {
+      "slug": "anti-society-and-its-malcontents",
+      "title": "Anti-Society and its Malcontents",
+      "disposition": "held-for-screening",
+      "related_queue": [
+        "RQ-0078",
+        "RQ-0075",
+        "RQ-0148"
+      ],
+      "reason": "Abstract and largely empty outline; sweeping covert-coordination allegations need documented actors and evidence. Do not promote or reproduce raw claims.",
+      "exact_catalog_slug_or_title_match": [],
+      "files": [
+        {
+          "path": "data/drafts/anti-society-and-its-malcontents/anti-society-and-its-malcontents.pdf",
+          "blob": "fe483044b9361b1090523362750e51f0458ff447",
+          "bytes": 80900,
+          "role": "generated-binary-uninspected"
+        },
+        {
+          "path": "data/drafts/anti-society-and-its-malcontents/anti-society-and-its-malcontents.tex",
+          "blob": "2f591a663e45de9aa36bb99aa300192a18203090",
+          "bytes": 2719,
+          "role": "text-source"
+        }
+      ]
+    },
+    {
+      "slug": "evolution-and-you",
+      "title": "Treatise on Evolution",
+      "disposition": "held-for-screening",
+      "related_queue": [],
+      "reason": "Two unrelated bodies: evolutionary outline under a misleading filename contains unsupported and harmful population-selection prescriptions; hold. The ambiguity file is a near-duplicate of A Praxis for Ambiguity with identical whitespace-normalized document body.",
+      "exact_catalog_slug_or_title_match": [],
+      "files": [
+        {
+          "path": "data/drafts/evolution-and-you/dealing_with_ambiguity.tex",
+          "blob": "2c8987d621fd09063b948fda5a975424644577dc",
+          "bytes": 8511,
+          "role": "text-source"
+        },
+        {
+          "path": "data/drafts/evolution-and-you/misery_of_students.tex",
+          "blob": "ed4e7a16e5c953246a92c92e2fc1b915a0753e31",
+          "bytes": 2086,
+          "role": "text-source"
+        }
+      ]
+    },
+    {
+      "slug": "left-is-relative",
+      "title": "Truth as Process",
+      "disposition": "alternate-of-completed-work",
+      "related_queue": [
+        "RQ-0035",
+        "RQ-0025"
+      ],
+      "reason": "Actual title, section sequence and prose match the completed Truth as Process family, not the folder name or PDF metadata title. Retain alternate source; no new work.",
+      "exact_catalog_slug_or_title_match": [],
+      "files": [
+        {
+          "path": "data/drafts/left-is-relative/truth-as-process.pdf",
+          "blob": "944cf27c209acfe4d92a3629621c0e22f0574923",
+          "bytes": 158259,
+          "role": "generated-binary-uninspected"
+        },
+        {
+          "path": "data/drafts/left-is-relative/truth-as-process.tex",
+          "blob": "380bf54da48717f081961ae285735de5d0d7aa14",
+          "bytes": 16345,
+          "role": "text-source"
+        }
+      ]
+    },
+    {
+      "slug": "material-theory",
+      "title": "Material Theory",
+      "disposition": "outline-only",
+      "related_queue": [
+        "RQ-0138"
+      ],
+      "reason": "Misleading misery_of_students filename; actual title and headings describe a broad proposed theory of material structures, resources and reduction. No substantive argument; clarify framework before development.",
+      "exact_catalog_slug_or_title_match": [],
+      "files": [
+        {
+          "path": "data/drafts/material-theory/misery_of_students.pdf",
+          "blob": "53a6b3e115b683b10e7f94170a22b30e59d66d73",
+          "bytes": 122472,
+          "role": "generated-binary-uninspected"
+        },
+        {
+          "path": "data/drafts/material-theory/misery_of_students.tex",
+          "blob": "d91dbc32b7cfc221861acfc42533439a62dd0294",
+          "bytes": 2116,
+          "role": "text-source"
+        }
+      ]
+    },
+    {
+      "slug": "misery-of-students",
+      "title": "Treatise on the Misery of our Students",
+      "disposition": "outline-only",
+      "related_queue": [
+        "RQ-0057"
+      ],
+      "reason": "Distinct educational well-being outline; proposes sources of student discontent and a misery index. Require validated measures, non-stigmatizing treatment of individual differences and ethical data collection.",
+      "exact_catalog_slug_or_title_match": [],
+      "files": [
+        {
+          "path": "data/drafts/misery-of-students/misery_of_students.pdf",
+          "blob": "0f4ef6941cb216758cd88f5a631faa29b6426cde",
+          "bytes": 104150,
+          "role": "generated-binary-uninspected"
+        },
+        {
+          "path": "data/drafts/misery-of-students/misery_of_students.tex",
+          "blob": "5d565a94bf7d590c633ab9b0e7773c01855d33e1",
+          "bytes": 3504,
+          "role": "text-source"
+        }
+      ]
+    },
+    {
+      "slug": "praxis-for-ambiguity",
+      "title": "A Praxis for Ambiguity",
+      "disposition": "outline-only",
+      "related_queue": [
+        "RQ-0038",
+        "RQ-0040"
+      ],
+      "reason": "Three byte-identical TeX copies, plus same document body in evolution-and-you. Original outline proposes rigor as ambiguity reduction; remainder is LaTeX tutorial boilerplate with unverified rights; retain locators only.",
+      "exact_catalog_slug_or_title_match": [],
+      "files": [
+        {
+          "path": "data/drafts/praxis-for-ambiguity/literary/praxis-for-ambiguity.tex",
+          "blob": "93910304a3a345165404fe94c9fd0984bd85c6f1",
+          "bytes": 8505,
+          "role": "text-source"
+        },
+        {
+          "path": "data/drafts/praxis-for-ambiguity/simple/praxis-for-ambiguity - Copy.tex",
+          "blob": "93910304a3a345165404fe94c9fd0984bd85c6f1",
+          "bytes": 8505,
+          "role": "text-source"
+        },
+        {
+          "path": "data/drafts/praxis-for-ambiguity/simple/praxis-for-ambiguity.simple.tex",
+          "blob": "93910304a3a345165404fe94c9fd0984bd85c6f1",
+          "bytes": 8505,
+          "role": "text-source"
+        }
+      ]
+    },
+    {
+      "slug": "que-es-matematica",
+      "title": "Qué es Matemática",
+      "disposition": "cross-project-review-required",
+      "related_queue": [
+        "RQ-0043",
+        "RQ-0138"
+      ],
+      "reason": "Spanish stylized prologue and affine iteration sketch; preserve language and voice, check recurrence indexing and a=1 case, compare polynomial iteration projects. Third-party epigraphs require rights review.",
+      "exact_catalog_slug_or_title_match": [],
+      "files": [
+        {
+          "path": "data/drafts/que-es-matematica/que-es-matematica.pdf",
+          "blob": "e135ffe5bc1673d778eb7521845ef308612c5fae",
+          "bytes": 192883,
+          "role": "generated-binary-uninspected"
+        },
+        {
+          "path": "data/drafts/que-es-matematica/que-es-matematica.tex",
+          "blob": "d0f0adc95e478b5a4d30f40ebd4d966850d8973e",
+          "bytes": 5708,
+          "role": "text-source"
+        }
+      ]
+    },
+    {
+      "slug": "the-genius-of-symbols",
+      "title": "The Genius of Symbols",
+      "disposition": "metadata-only",
+      "related_queue": [
+        "RQ-0038"
+      ],
+      "reason": "Org file has title, categories and an empty Introduction, not a manuscript. Editor lock artifact excluded; do not copy contact data.",
+      "exact_catalog_slug_or_title_match": [],
+      "files": [
+        {
+          "path": "data/drafts/the-genius-of-symbols/.#the-genius-of-symbols.org",
+          "blob": "821a61514a52792f789dcb801377580d4883be8b",
+          "bytes": 41,
+          "role": "editor-artifact-excluded"
+        },
+        {
+          "path": "data/drafts/the-genius-of-symbols/the-genius-of-symbols.org",
+          "blob": "0c12b08d9b6765ecec9717faca1bd5f5f9cc7f23",
+          "bytes": 183,
+          "role": "text-source"
+        }
+      ]
+    },
+    {
+      "slug": "the-utopia-within",
+      "title": "The Utopia Within",
+      "disposition": "candidate-for-substantive-revision",
+      "related_queue": [
+        "RQ-0061",
+        "RQ-0026",
+        "RQ-0053"
+      ],
+      "reason": "Partially developed essay proposes voluntary, peaceful, consensual, competitive and truthful utopian efforts and recursive construction. Several sections empty; resolve tensions between noncoercion and punitive institutional invalidation, formal closure metaphor, and evidence/quotation issues before import.",
+      "exact_catalog_slug_or_title_match": [],
+      "files": [
+        {
+          "path": "data/drafts/the-utopia-within/Tectonic.toml",
+          "blob": "918da156407aaa757186b23a7f2f3f6fbe1f6b22",
+          "bytes": 151,
+          "role": "build-config-uninspected"
+        },
+        {
+          "path": "data/drafts/the-utopia-within/build/default/default.pdf",
+          "blob": "037019ed087ef3b218af5efd1d3a3e8190eca667",
+          "bytes": 46513,
+          "role": "generated-binary-uninspected"
+        },
+        {
+          "path": "data/drafts/the-utopia-within/build/the-utopia-within/the-utopia-within.pdf",
+          "blob": "258597d462e478cca9d5434ad5454efea66efb72",
+          "bytes": 46517,
+          "role": "generated-binary-uninspected"
+        },
+        {
+          "path": "data/drafts/the-utopia-within/src/_postamble.tex",
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "bytes": 0,
+          "role": "empty-support-file"
+        },
+        {
+          "path": "data/drafts/the-utopia-within/src/_preamble.tex",
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "bytes": 0,
+          "role": "empty-support-file"
+        },
+        {
+          "path": "data/drafts/the-utopia-within/src/index.tex",
+          "blob": "04762a1c28745e3bac4d4fdc990ffbab3db20115",
+          "bytes": 11788,
+          "role": "text-source"
+        }
+      ]
+    }
+  ],
+  "duplicate_evidence": [
+    {
+      "group": "ambiguity",
+      "exact_blob": "93910304a3a345165404fe94c9fd0984bd85c6f1",
+      "exact_copies": 3,
+      "alternate_blob": "2c8987d621fd09063b948fda5a975424644577dc",
+      "comparison": "Whitespace-normalized content from begin-document through end-document identical; title/preamble differ.",
+      "canonical_locator": "data/drafts/praxis-for-ambiguity/literary/praxis-for-ambiguity.tex"
+    },
+    {
+      "group": "truth-as-process",
+      "draft_blob": "380bf54da48717f081961ae285735de5d0d7aa14",
+      "completed_markdown_blob": "e4950b990fb401d9bb8d002e8e403df0ada274a7",
+      "comparison": "Same title, section sequence and opening/closing prose; normalized six-word shingle Jaccard 0.8067 versus Markdown and 0.8444 versus Org, including markup and metadata. Related version, not byte-identical."
+    }
+  ],
+  "counts": {
+    "packages": 9,
+    "files": 23,
+    "text_source_files": 12,
+    "generated_binaries": 7
+  },
+  "next": "Review the two screened completed-folder import candidates individually, starting with What Is an Inclusive Institution?; preserve original source, check rights and claims, and use editable legacy schema."
+}

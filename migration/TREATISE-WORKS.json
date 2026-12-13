@@ -173,5 +173,5 @@
     "cross_project_review_required": 1,
     "substantive_revision_required": 2
   },
-  "next": "Inventory nine data/drafts packages, check body-level duplicates and mislabeled files, then return to screened import candidates."
+  "next": "Review the two screened completed-folder import candidates individually, starting with What Is an Inclusive Institution?; preserve original source, check rights and claims, and use editable legacy schema."
 }
