@@ -2939,7 +2939,7 @@
       "slug": "land-rooted-ethno",
       "path": "data/md/land-rooted-ethno",
       "source_tree_sha": "b30e3a66657e6a6cc48200b8a0d5e2cd2926076e",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Land-Rooted Regional Ethnocultures, Elite Cultural Standardization, and Persistent Right Dissidence",
         "lifecycle": "published",
@@ -2964,7 +2964,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "partial-section-screening",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2974,8 +2974,48 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ],
-        "screening_record": "migration/LAND-ROOTED-ETHNO-SCREENING.json"
-      }
+        "screening_record": "migration/LAND-ROOTED-ETHNO-SCREENING.json",
+        "reason": "Bounded theoretical reconstruction after two section-screening passes; explicit unresolved evidence.",
+        "next": "Complete full-text and citation-level audit; authenticate or exclude the Ohio narrative; reconcile quantitative evidence; pre-register comparisons and falsification tests.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "f501c7c5a30a9d20429106ff137a00ba27f78021",
+            "size_bytes": 283540
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "6ea7207b21b317f150ddb0a5e36813a55c58b243",
+            "size_bytes": 5352
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Theoretical research framework",
+          "limitations": "Partial section screening; not full text or citation audit. Ohio narrative unverified. Four targeted external records checked.",
+          "related_source_shingle_jaccard": [
+            {
+              "id": "ART-0019",
+              "jaccard": 0
+            },
+            {
+              "id": "ART-0016",
+              "jaccard": 0.0000558752863608426
+            },
+            {
+              "id": "ART-0036",
+              "jaccard": 0
+            },
+            {
+              "id": "ART-0039",
+              "jaccard": 0.00005227118289686896
+            }
+          ]
+        }
+      },
+      "noetica_id": "ART-0073"
     },
     {
       "slug": "lawyers-institutions-and-moral-order-in-the-yankee-nation-folkways-lens",
@@ -5617,9 +5657,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 66,
+      "imported-provisional": 67,
       "excluded-legacy-archived": 10,
-      "pending-review": 33,
+      "pending-review": 32,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5629,7 +5669,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 2,
+        "high-scrutiny": 1,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

@@ -343,3 +343,7 @@ ART-0072 imports Media Framing and Municipal Accountability: The Lakewood Contro
 ## High-scrutiny long-form screening — land-rooted-ethno
 
 2026-12-13: land-rooted-ethno preliminary screening: pinned body 283540 bytes, metadata 5352 bytes; only two source blobs, referenced cover absent. Executive summary, operational definitions, framework openings, competing-explanation headings, portions of causal narrative and falsification section inspected. Eight literature frameworks, six rival explanations, six explicit falsification tests; full case-level and bibliography review not completed. Remains pending-review; no promotion or new empirical claims. Next: inspect remaining case and evidence sections, compare overlap with prior regional/elite-culture manuscripts, then determine provisional reconstruction scope. ART-0072 CI passed (49130138315).
+
+## C01 high-scrutiny import 25 — ART-0073
+
+ART-0073 imports Land-Rooted Regional Cultures, Institutional Norms, and Political Dissidence as bounded theoretical reconstruction after two screening passes. Six constructs, eight frameworks, five case dispositions, six rivals, six falsification tests retained. Unidentified Ohio case excluded from evidence, inherited confidence ratings removed, four targeted external records checked, four related sources distinct. Full sentence-level and citation audit remains pending. Catalog 73; queue 165; pending 32, high-scrutiny 1.

@@ -1,0 +1,38 @@
+{
+  "id": "ART-0073",
+  "slug": "land-rooted-ethno",
+  "title": "Land-Rooted Regional Cultures, Institutional Norms, and Political Dissidence",
+  "source_title": "Land-Rooted Regional Ethnocultures, Elite Cultural Standardization, and Persistent Right Dissidence",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional-theoretical-reconstruction; partial-section-screening; causal-model-unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/land-rooted-ethno",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "f501c7c5a30a9d20429106ff137a00ba27f78021"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "6ea7207b21b317f150ddb0a5e36813a55c58b243"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed. Referenced cover absent.",
+  "imported": "2026-12-13",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Major section screening over two iterations; not full sentence-level review. Six constructs, eight frameworks, five case dispositions, six rivals and six falsification tests retained. Unidentified Ohio case excluded from evidence; confidence ratings removed. Four targeted external records checked; full audit pending. Four related source shingle comparisons distinct.",
+  "related_articles": [
+    "ART-0019",
+    "ART-0016",
+    "ART-0036",
+    "ART-0039"
+  ],
+  "next_action": "Complete full-text and citation-level audit; authenticate or exclude the Ohio narrative; reconcile quantitative evidence; pre-register comparisons and falsification tests."
+}

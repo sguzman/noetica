@@ -1,0 +1,195 @@
+---
+abstract: This essay argues that some multi-generational, place-attached rural regional cultures (e.g.,
+  Appalachia / the Upland South) function like durable “land-rooted” ethnocultures with tight kinship,
+  church-centered institutions, and honor-and-loyalty moral codes. It then analyzes how modern national
+  elites (media, universities, corporations, federal agencies, and tech platforms) increasingly standardize
+  a single prestige culture via professional gatekeeping, HR compliance regimes, curricula, and content
+  policy. The resulting mismatch is experienced by many traditional rural communities as cultural domination
+  and status displacement, producing institutional distrust and fueling recurring right-wing dissidence
+  (from mainstream conservatism to populist revolt and fringe radicalization). The piece maps competing
+  explanatory frameworks, proposes operational definitions and measurable indicators, and emphasizes falsifiable
+  predictions alongside alternative hypotheses.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- politics
+- sociology
+- political psychology
+- culture
+- regionalism
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: land-rooted-ethnos
+date: '2026-02-12'
+description: A theory-driven synthesis on land-rooted rural ethnocultures and the rise of persistent right
+  dissidence under elite cultural standardization, with operational definitions, competing frameworks,
+  and testable implications.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: cover.png
+expiryDate: ''
+format: article
+headless: false
+highlight-style: tango
+identifier: land-rooted-ethnos
+isCJKLanguage: false
+keywords:
+- ethnoculture
+- regional identity
+- Appalachia
+- Upland South
+- rural sociology
+- culture of honor
+- kinship networks
+- evangelicalism
+- elite institutions
+- professional-managerial class
+- cultural standardization
+- status threat
+- rural consciousness
+- institutional distrust
+- populism
+- right-wing dissidence
+- radicalization
+- culture war
+- social movement theory
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+  notes: Provisional classification for an interdisciplinary essay on U.S. rural political culture, status
+    politics, and institutional conflict.
+  primary: HN
+  secondary:
+  - JK
+  - E
+license: CC0-1.0
+linkTitle: Land-Rooted Regional Ethnocultures, Elite Cultural Standardization, and Persistent Right Dissidence
+markup: ''
+number-sections: true
+outputs: []
+plate_id: gva.land-rooted-ethnos.2026-02-12
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: land-rooted-ethnos
+  intent: ''
+  is_report: false
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Land-Rooted Regional Ethnocultures, Elite Cultural Standardization, and Persistent Right Dissidence
+  notes: ''
+  number: '034'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: Place-based identity, prestige norms, and the mechanisms of recurring right backlash
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Land-Rooted Regional Ethnocultures, Elite Cultural Standardization, and Persistent Right Dissidence
+  type: research-essay
+  version: r1
+  year: 2026
+report-no: '034'
+report-number: '034'
+report-year: '2026'
+report_no: 34
+report_number: 34
+report_year: 2026
+resources: []
+revision: r1
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 34
+series-title: Marginalia Reports
+series_number: 34
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: land-rooted-ethnos
+status: published
+subject:
+- U.S. political culture
+- rural identity
+- elite-mass conflict
+- status politics
+- institutional trust
+subjects:
+- rural sociology
+- Appalachian studies
+- social identity theory
+- social movement theory
+- political resentment
+- culture war dynamics
+subtitle: Place-based identity, prestige norms, and the mechanisms of recurring right backlash
+summary: A theory-driven synthesis on land-rooted rural ethnocultures and the rise of persistent right
+  dissidence under elite cultural standardization, with operational definitions, competing frameworks,
+  and testable implications.
+tags:
+- appalachia
+- rural
+- identity
+- status-threat
+- resentment
+- institutions
+- pmc
+- culture-war
+- populism
+- dissidence
+- operationalization
+- falsifiable-claims
+title: Land-Rooted Regional Ethnocultures, Elite Cultural Standardization, and Persistent Right Dissidence
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: research-essay
+url: ''
+weight: 0
+...

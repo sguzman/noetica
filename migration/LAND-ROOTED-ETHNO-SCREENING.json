@@ -21,7 +21,7 @@
     "rights_declared": "CC0-1.0",
     "referenced_cover": "absent"
   },
-  "stage": "partial-section-screening",
+  "stage": "bounded-provisional-import",
   "section_index": [
     {
       "heading": "# Land-Rooted Regional Ethnocultures, Elite Cultural Standardization, and Persistent Right Dissidence",
@@ -135,14 +135,56 @@
     "Eight framework openings",
     "Six competing-explanation headings; first three partially inspected",
     "Causal model portions",
-    "Falsification tests"
+    "Falsification tests",
+    "Quantitative evidence narrative and five case narratives",
+    "Movement ecology section",
+    "Six rival-explanation openings",
+    "Causal model ending and uncertainties",
+    "Bibliography and research-plan opening",
+    "Argument map and confidence table portions"
   ],
   "remaining": [
-    "Complete section-by-section evidence and case review",
-    "Complete causal-model and rival-explanation review",
-    "Argument map, confidence table, bibliography, research plan",
-    "Duplicate comparison and source audit"
+    "Full sentence-level inspection and citation audit",
+    "Authenticate Ohio case or retain exclusion",
+    "Quantitative replication and archival case validation"
   ],
-  "disposition": "pending-review",
-  "next_action": "Continue section-wise inspection from quantitative and qualitative evidence sections; preserve all source bytes."
+  "disposition": "imported-provisional",
+  "next_action": "Complete full-text and citation-level audit; authenticate or exclude the Ohio narrative; reconcile quantitative evidence; pre-register comparisons and falsification tests.",
+  "work_id": "ART-0073",
+  "related_comparisons": [
+    {
+      "id": "ART-0019",
+      "jaccard": 0
+    },
+    {
+      "id": "ART-0016",
+      "jaccard": 0.0000558752863608426
+    },
+    {
+      "id": "ART-0036",
+      "jaccard": 0
+    },
+    {
+      "id": "ART-0039",
+      "jaccard": 0.00005227118289686896
+    }
+  ],
+  "targeted_checks": [
+    {
+      "source": "Cramer publisher summary",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/P/bo22879533.html"
+    },
+    {
+      "source": "Mutz indexed record",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5948965/"
+    },
+    {
+      "source": "Morgan indexed critique",
+      "url": "https://journals.sagepub.com/doi/10.1177/2378023118788217"
+    },
+    {
+      "source": "Kennedy selected majority and dissent passages",
+      "url": "https://www.law.cornell.edu/supremecourt/text/21-418"
+    }
+  ]
 }
