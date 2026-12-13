@@ -208,12 +208,28 @@
       "rights": "CC0-1.0 declared in article metadata; third-party quotations not independently reviewed",
       "exact_catalog_slug_or_title_match": [],
       "related_queue": [
-        "RQ-0094",
-        "RQ-0120"
+        "RQ-0094"
       ],
-      "disposition": "substantive-revision-required",
+      "disposition": "imported-provisional",
       "reason": "Separate mathematical sketch of competing impulses from unsupported genetic determinism and broad biological claims; require empirical and construct review.",
-      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+      "inspection": "metadata and targeted text excerpts; not a full claim audit",
+      "work_id": "ART-0048",
+      "review": "Full inherited Markdown, metadata and LaTeX inspected; aggression construct, heritability, phenotype and gene-environment claims reviewed against peer-reviewed reviews and NHGRI/MedlinePlus definitions; no empirical model validation.",
+      "source_title_discrepancy": "The TeX title page uses the title “Aggression as Behavioral Iteration” and date 2023-06-29; the Markdown metadata title is “Aggression as Iteration Rate” and dates the package 2026-02-11. Version and title chronology are unresolved.",
+      "excluded_generated_assets": [
+        {
+          "path": "data/done/aggression-as-iteration-rate/build/aggression-as-iteration-rate/aggression-as-iteration-rate.pdf",
+          "blob": "d95c46ff7e542510834766983088481fcb9b987b",
+          "bytes": 66942,
+          "reason": "Generated PDF not imported; editable Markdown and original LaTeX retained."
+        },
+        {
+          "path": "data/done/aggression-as-iteration-rate/build/default/default.pdf",
+          "blob": "e78f466b530b99537fe314b3b33d92670cd658b7",
+          "bytes": 66945,
+          "reason": "Duplicate/default generated PDF not imported."
+        }
+      ]
     }
   ],
   "counts": {
@@ -222,8 +238,8 @@
     "candidate_for_editorial_import": 0,
     "formal_correction_required": 0,
     "cross_project_review_required": 1,
-    "substantive_revision_required": 1,
-    "imported_provisional": 4
+    "substantive_revision_required": 0,
+    "imported_provisional": 5
   },
-  "next": "Screen Aggression as Iteration Rate for construct validity, genetic-determinism risk and empirical-evidence requirements; do not activate it as a research campaign."
+  "next": "No completed-folder Treatises package remains eligible for immediate import. One math manuscript remains held at parked ZET-0002; proceed to remaining legacy cohorts and C01 idea harvest, while scheduling human browser/rights QA for provisional imports."
 }

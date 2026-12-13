@@ -1622,6 +1622,49 @@
         "RQ-0111"
       ],
       "next_action": "Do not activate related queue proposals. A future bounded study would need an operational definition of managerial discretion, identifiable decision rights, evidence of accountability and recourse, and counterexamples showing productive coordination."
+    },
+    {
+      "id": "ART-0048",
+      "slug": "aggression-as-iteration-rate",
+      "title": "Behavioral Impulses and Strategic Persistence",
+      "source_title": "Aggression as Iteration Rate",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "conceptual-scaffold-unvalidated; aggression-construct-and-genetic-claims-corrected",
+      "source": {
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "data/done/aggression-as-iteration-rate",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "source_name": "output/aggression-as-iteration-rate.md",
+            "git_blob_sha": "d49eed6e8706f4d0afdc8ce29072077080f624f5"
+          },
+          {
+            "name": "article.yaml",
+            "source_name": "articles.yaml",
+            "git_blob_sha": "c9ea917e3372f73e9dcd6e846032499adb64d28f"
+          },
+          {
+            "name": "index.tex",
+            "source_name": "src/index.tex",
+            "git_blob_sha": "6ba97ae349ad3f2036b307e8ee1b03a21d9d3f38"
+          }
+        ]
+      },
+      "source_date_note": "The TeX title page uses the title “Aggression as Behavioral Iteration” and date 2023-06-29; the Markdown metadata title is “Aggression as Iteration Rate” and dates the package 2026-02-11. Version and title chronology are unresolved.",
+      "rights": "CC0-1.0 declared in inherited metadata; inherited public-domain epigraphs not reproduced in the current edition; independent rights review not performed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Full inherited Markdown, metadata and LaTeX source inspected. Aggression definitions, heritability, phenotype and gene-environment claims checked against peer-reviewed reviews and NHGRI/MedlinePlus sources. AI-assisted conceptual reconstruction; no empirical model validation or comprehensive literature review.",
+      "related_queue": [
+        "RQ-0094"
+      ],
+      "next_action": "Do not activate RQ-0094. A future model must operationalize latent motivational variables, distinguish relative weights from choice probabilities, specify action and strategy-switching rules, and test them against suitable data. Keep aggression separate from non-harmful strategic persistence."
     }
   ]
 }
