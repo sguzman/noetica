@@ -145,6 +145,10 @@ The distinction between a proposition, its finite observations and the policy us
 - Gilbert, Seth, and Nancy Lynch. “Brewer's Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services.” *ACM SIGACT News* 33, no. 2 (2002): 51–59. [https://doi.org/10.1145/564585.564601](https://doi.org/10.1145/564585.564601).
 - Gilbert, Seth, and Nancy Lynch. “Perspectives on the CAP Theorem.” *Computer* 45, no. 2 (2012): 30–36. [https://doi.org/10.1109/MC.2011.389](https://doi.org/10.1109/MC.2011.389).
 
+## Related research record
+
+The historical mathematical question is separately registered as [ZET-0001 — Truth as Process](https://github.com/sguzman/zetesis/tree/main/problems/ZET-0001) in the Zetesis problem archive. Its current status is paused; the registry records intake and archive listing only, with no research execution authorized. This Noetica article is an editorial reconstruction, not a resumption of that investigation. Any future formalization or experimental work must be separately authorized and coordinated with the Zetesis record.
+
 ## Editorial provenance
 
 This is an AI-assisted editorial reconstruction of the inherited essay. The original Markdown and its content-equivalent Org-mode source are preserved separately with their original Git blob hashes. The corrected halting-problem account and distinctions concerning CAP are supported by the references above. The broader process-sensitive epistemology remains a proposal, not an established theory. No proof-assistant verification, independent peer review or comprehensive literature review has been performed.

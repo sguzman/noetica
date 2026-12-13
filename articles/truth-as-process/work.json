@@ -35,5 +35,12 @@
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
   "review": "Full Markdown and Org-mode sources and metadata inspected. Halting-problem and CAP claims checked against Neil Immerman's Stanford Encyclopedia entry and Gilbert–Lynch primary/clarifying papers. AI-assisted formal correction; no independent peer review or proof-assistant verification.",
-  "next_action": "Develop the proposed process-sensitive epistemology by distinguishing object-level truth, time-indexed observation, epistemic warrant and output policy; compare with temporal logic, computability, verification and distributed-systems literature. Do not claim a solution to the halting problem."
+  "next_action": "No research execution is authorized under related ZET-0001. Any future formalization or experiment requires explicit owner authorization and coordination with Zetesis. Within Noetica, continue editorial review of remaining legacy manuscripts.",
+  "related_project": {
+    "repository": "sguzman/zetesis",
+    "problem_id": "ZET-0001",
+    "status": "paused",
+    "owner_authorization": "intake-and-archive-listing-only",
+    "note": "No research execution authorized; Noetica import is editorial only."
+  }
 }

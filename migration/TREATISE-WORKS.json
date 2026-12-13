@@ -35,13 +35,20 @@
       "reason": "The default negative output while a computation runs is not a decision of nonhalting. Reframe as semidecision or a time-indexed observation, not a solution to the halting problem.",
       "inspection": "metadata and targeted text excerpts; not a full claim audit",
       "work_id": "ART-0046",
-      "review": "Full Markdown, metadata and Org-mode inspected; external computability and CAP references checked; halting claim corrected to semidecision; no independent proof-assistant review.",
+      "review": "Full Markdown, metadata and Org-mode inspected; external computability and CAP references checked; halting claim corrected to semidecision; no independent proof-assistant review. Related ZET-0001 is explicitly parked; no research execution activated.",
       "alternate_format": {
         "path": "data/done/truth-as-process/truth-as-process.org",
         "blob": "33ef49b7320461e9e591d03f9c67b177d94344b4",
         "source_date": "2021-11-22",
         "normalized_body_identical_to_markdown": true,
         "chronology": "unverified"
+      },
+      "related_project": {
+        "repository": "sguzman/zetesis",
+        "problem_id": "ZET-0001",
+        "status": "paused",
+        "owner_authorization": "intake-and-archive-listing-only",
+        "note": "No research execution authorized; Noetica import is editorial only."
       }
     },
     {

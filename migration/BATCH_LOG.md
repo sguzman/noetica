@@ -215,3 +215,7 @@ ART-0044 CI passed (49053112017). Full inherited text and metadata reviewed; exa
 ## Treatises editorial import 03 — ART-0046
 
 Full Markdown, metadata and Org-mode sources inspected. Org-mode and Markdown body text are exactly equal after format-specific heading and whitespace normalization; Org header dates 2021-11-22 while Markdown metadata dates 2026-02-11. All three source blobs preserved and linked. Halting sketch corrected to a semidecision monitor with time-indexed bounded observations; initial negative becomes “not yet.” CAP theorem analogy narrowed using Gilbert–Lynch 2002 and 2012; safety/liveness distinguished from truth. Catalog 46, queue 165. Validator extended for exact slug-matched Org-mode provenance and two regression tests added. CI pending.
+
+## ART-0046 cross-project boundary
+
+CI passed (49054716014). Cross-referenced Zetesis ZET-0001, confirmed paused with owner authorization limited to intake and archive listing. Added explicit statement that Noetica's editorial import does not resume research. No Zetesis files changed; no research activated.
