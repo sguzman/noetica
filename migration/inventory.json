@@ -1776,7 +1776,7 @@
       "slug": "formalizing-the-elite-xenophilia-hypothesis",
       "path": "data/md/formalizing-the-elite-xenophilia-hypothesis",
       "source_tree_sha": "52e20cfbafdccecd7b203c31393a90d8c3a989f1",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Formalizing the Elite Xenophilia Hypothesis",
         "lifecycle": "complete",
@@ -1803,7 +1803,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -1812,7 +1812,28 @@
           "asset provenance and relative link/render validation",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny social-science hypothesis reframed non-essentialistically. Retains nested variants and comparative case prompts but treats 'elite xenophilia' as an inherited, provisional label; disaggregates elites and migrant populations; removes non-comparable demographic/electoral table and broken diagram; strong spite/anti-majority motive claims explicitly unproven. No exhaustive source audit.",
+        "next": "Build a case-by-case primary-source evidence matrix for motives, policy instruments, outcomes and counterfactuals; verify demographic/electoral data before stronger causal claims.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "a7133660705a1186a99d893758236aa8ee9a9977",
+            "size_bytes": 46133
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "9159f4fd838d1f9997681fad0f2f09d28bb9f10b",
+            "size_bytes": 4779
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Provisional comparative framework on elite preferences, migration policy and political incorporation.",
+          "limitations": "No unified elite motive or causal effect established; case studies not controlled comparisons; citations and statistics require further primary-source audit."
+        }
       }
     },
     {
@@ -5186,9 +5207,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 50,
+      "imported-provisional": 51,
       "excluded-legacy-archived": 10,
-      "pending-review": 51,
+      "pending-review": 50,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
@@ -5198,7 +5219,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 20,
+        "high-scrutiny": 19,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

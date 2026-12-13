@@ -263,3 +263,7 @@ Two distinct electric-motor manuscripts imported as complementary conceptual ove
 ## C01 high-scrutiny import 07 — ART-0056
 
 Updated cannabis legal landscape through 2026-12-12. Corrected limited Schedule III rule for qualifying medical products vs pending broader DEA rescheduling; updated 26 USC 280E scope; replaced superseded FinCEN 2014 guidance with FIN-2026-G001 (Dec10), which no longer requires SAR solely for marijuana-related activity; refreshed DCC licensing and SB1064 combined-license status, 15% excise tax and Kern County Planning's current commercial ban. No parcel-specific or business-specific legal/tax advice. CC0 declared; no assets/inherited changelog. Inventory imported-provisional 50, pending-review 51; high-scrutiny 20. Catalog 56; queue 165.
+
+## C01 high-scrutiny import 08 — ART-0057
+
+Reframed Formalizing the Elite Xenophilia Hypothesis as a provisional, non-essentialist framework on elite preferences, migration policy and political incorporation. Replaced loaded “native majority/outsider” categories with institutional and legal-status terms; disaggregated actors and motives; removed non-comparable cross-country statistics and broken diagram; strong spite/anti-majority motive claims explicitly unproven. Comparative cases retained as prompts, not controlled comparisons. No exhaustive citation audit or causal inference. CC0 declared; no usable diagram asset/inherited changelog. Inventory imported-provisional 51, pending-review 50; high-scrutiny 19. Catalog 57; queue 165.

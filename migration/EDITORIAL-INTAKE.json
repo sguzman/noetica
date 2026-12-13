@@ -15,7 +15,7 @@
   "counts": {
     "reviewed-text": 5,
     "reviewed-media": 2,
-    "high-scrutiny": 20,
+    "high-scrutiny": 19,
     "media-conversion": 5,
     "long-form": 22,
     "draft-recovery": 4,
@@ -42,7 +42,6 @@
     "high-scrutiny": {
       "description": "Title-based and census-flag routing for allegations, identity-related claims, legal/financial currency, engineering safety or similar higher-stakes topics; no findings implied.",
       "items": [
-        "formalizing-the-elite-xenophilia-hypothesis",
         "hasan",
         "hasanabi-popularity-analysis",
         "highway-engineering",

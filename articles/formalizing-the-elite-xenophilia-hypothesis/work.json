@@ -1,0 +1,33 @@
+{
+  "id": "ART-0057",
+  "slug": "formalizing-the-elite-xenophilia-hypothesis",
+  "title": "Elite Preferences, Migration Policy and Political Incorporation: A Testable Framework",
+  "source_title": "Formalizing the Elite Xenophilia Hypothesis",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional-comparative-framework; causal-intent-claims-unproven; non-essentialist-operationalization",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/formalizing-the-elite-xenophilia-hypothesis",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "a7133660705a1186a99d893758236aa8ee9a9977"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "9159f4fd838d1f9997681fad0f2f09d28bb9f10b"
+      }
+    ]
+  },
+  "source_date_note": "Inherited report dated 2026-01-31 and converted 2026-04-20; current edition is a conceptual and evidentiary reframing dated 2026-12-12.",
+  "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Full inherited Markdown and metadata inspected. Reframed the loaded term 'elite xenophilia' as a provisional label, disaggregated elite actors and migrant populations, removed non-comparable cross-national numerical snapshot and broken diagram, and downgraded strong anti-majority motive claims. The current edition preserves historical case prompts but does not independently reverify every statistic or establish causal effects.",
+  "next_action": "Build a case-by-case primary-source evidence matrix for stated motives, policy instruments, migration outcomes and political incorporation; verify demographic/electoral statistics and counterfactuals before any stronger causal claim."
+}
