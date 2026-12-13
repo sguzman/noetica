@@ -363,3 +363,7 @@ ART-0075 imports Civilizing Injustice? Colonial Conquest and Moral Pretexts; thr
 ## C01 media-conversion import 02 — ART-0076
 
 ART-0076 imports Liberalism, Equality, and the Leftward Drift Thesis; three propositions, three variants, five pathways, eight historical leads and six stabilizers retained. Both diagrams source-only; portable narrative-derived tables substituted. No new external audit or visual inspection. Two related manuscripts textually distinct. Catalog 76; queue 165; pending 29, media-conversion 3.
+
+## C01 media-conversion import 03 — ART-0077
+
+ART-0077 imports Formalizing the Connection Between Modern Progressive Politics and Marxism; five markers, five mechanisms, seven case leads and eight policy families retained; three-marker threshold unvalidated. Two diagrams source-only with narrative-derived substitutes; tracking parameters omitted in current text. No new source audit. Two related manuscripts textually distinct. Catalog 77; queue 165; pending 28, media-conversion 2. ART-0076 CI passed.

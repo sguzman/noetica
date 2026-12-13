@@ -1,0 +1,51 @@
+{
+  "id": "ART-0077",
+  "slug": "modern-progressive-marxism",
+  "title": "Formalizing the Connection Between Modern Progressive Politics and Marxism",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional-comparative-genealogy; inherited-source-leads; causal-and-quantitative-claims-unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/modern-progressive-marxism",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "161c8a8f229f4a838f87364b607ef0656bfd9f44"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "51770949b36165bd1497d475c6087cb84c21fb9f"
+      }
+    ],
+    "excluded_assets": [
+      {
+        "name": "media/media/rId32.png",
+        "git_blob_sha": "a2e452cae2aa2f5a00bcfca48b382c17a3c5ed15",
+        "size_bytes": 21768,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Mechanism diagram; original visual and rights not independently verified. Narrative-derived table substituted."
+      },
+      {
+        "name": "media/media/rId41.png",
+        "git_blob_sha": "ce783792fd2121c107e79e05c5319a68d460af76",
+        "size_bytes": 15053,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Timeline diagram; original visual and rights not independently verified. Narrative-derived historical comparison substituted."
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; diagram and third-party rights independently unverified.",
+  "imported": "2026-12-13",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Inherited narrative and reference list inspected; five evidence markers, five mechanisms, seven case leads and eight policy families retained. Inherited three-marker threshold treated as unvalidated heuristic; quantitative claims withheld. Two diagrams source-only, narrative-derived tables substituted. No new external audit or visual inspection. Related source comparisons distinct.",
+  "related_articles": [
+    "ART-0076",
+    "ART-0035"
+  ],
+  "next_action": "Audit dated party programs, organizational histories and primary texts; reconstruct harmonized labor and welfare indicators; compare alternative genealogies and negative cases; independently verify both diagram assets before reuse."
+}

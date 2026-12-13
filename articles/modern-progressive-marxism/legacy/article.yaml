@@ -1,0 +1,157 @@
+---
+abstract: This report argues that modern progressive politics is a mediated descendant of Marxist and
+  Marx-adjacent socialist traditions. The connection is formalizable through genealogical inheritance
+  and selective adaptation, evidenced by institutional continuities in labor organizations, welfare-state
+  policies, and rhetorical frameworks surrounding class power, redistribution, and anti-monopoly politics.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Political Theory
+- History
+- Socialism
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-06-01'
+description: An analysis formalizing the genealogical and institutional connection between modern progressive
+  politics and Marxist or socialist traditions.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:modern-progressive-marxism
+isCJKLanguage: false
+keywords:
+- Formalizing the Connection Between Modern Progressive Politics and Marxism
+- Political Theory
+- History
+- Socialism
+- Socialism. Communism. Anarchism
+- Progressivism
+- Social Democracy
+- Welfare State
+lang: en
+language: English
+lastmod: '2026-06-01'
+layout: ''
+library_of_congress_classification:
+  class: HX
+  description: Socialism, communism, anarchism, and related intellectual history.
+  label: Socialism. Communism. Anarchism
+license: CC0-1.0
+linkTitle: Formalizing the Connection Between Modern Progressive Politics and Marxism
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-06-01'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political theory
+  domain: political theory
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:modern-progressive-marxism
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Formalizing the Connection Between Modern Progressive Politics and Marxism
+  notes: ''
+  number: '105'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: socialist and radical thought
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Formalizing the Connection Between Modern Progressive Politics and Marxism
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '105'
+report-number: '105'
+report-year: '2026'
+report_no: 105
+report_number: 105
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 105
+series-title: Marginalia Reports
+series_number: 105
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: modern-progressive-marxism
+status: complete
+subject:
+- Political theory
+- Socialism
+subjects:
+- Political theory
+- Socialism
+subtitle: ''
+summary: This report argues that modern progressive politics is a mediated descendant of Marxist and Marx-adjacent
+  socialist traditions, examining continuity through labor organizations, welfare-state policies, and
+  political economy.
+tags:
+- modern-progressive-marxism
+- political-theory
+- history
+- socialism
+- progressivism
+- social-democracy
+- welfare-state
+title: Formalizing the Connection Between Modern Progressive Politics and Marxism
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

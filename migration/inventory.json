@@ -3911,7 +3911,7 @@
       "slug": "modern-progressive-marxism",
       "path": "data/md/modern-progressive-marxism",
       "source_tree_sha": "188989b1383b1bde98bb1c0160cb8b091cc5461f",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Formalizing the Connection Between Modern Progressive Politics and Marxism",
         "lifecycle": "complete",
@@ -3938,7 +3938,7 @@
       },
       "intake": {
         "cohort": "media-conversion",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -3946,8 +3946,56 @@
           "assign register and readiness; record limits",
           "asset provenance and relative link/render validation",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "Bounded comparative genealogy; portable narrative-derived diagram replacements; unsupported quantification withheld.",
+        "next": "Audit dated party programs, organizational histories and primary texts; reconstruct harmonized labor and welfare indicators; compare alternative genealogies and negative cases; independently verify both diagram assets before reuse.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "161c8a8f229f4a838f87364b607ef0656bfd9f44",
+            "size_bytes": 54396
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "51770949b36165bd1497d475c6087cb84c21fb9f",
+            "size_bytes": 3807
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Comparative intellectual and institutional genealogy",
+          "limitations": "No new external audit or visual inspection; threshold and empirical claims unvalidated.",
+          "excluded_assets": [
+            {
+              "name": "media/media/rId32.png",
+              "git_blob_sha": "a2e452cae2aa2f5a00bcfca48b382c17a3c5ed15",
+              "size_bytes": 21768,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Mechanism diagram; original visual and rights not independently verified. Narrative-derived table substituted."
+            },
+            {
+              "name": "media/media/rId41.png",
+              "git_blob_sha": "ce783792fd2121c107e79e05c5319a68d460af76",
+              "size_bytes": 15053,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Timeline diagram; original visual and rights not independently verified. Narrative-derived historical comparison substituted."
+            }
+          ],
+          "related_source_shingle_jaccard": [
+            {
+              "id": "ART-0076",
+              "jaccard": 0.00045130426933838794
+            },
+            {
+              "id": "ART-0035",
+              "jaccard": 0.00018438277864847423
+            }
+          ]
+        }
+      },
+      "noetica_id": "ART-0077"
     },
     {
       "slug": "nations-right-wing-critique",
@@ -5777,9 +5825,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 70,
+      "imported-provisional": 71,
       "excluded-legacy-archived": 10,
-      "pending-review": 29,
+      "pending-review": 28,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5790,7 +5838,7 @@
         "reviewed-text": 5,
         "reviewed-media": 2,
         "high-scrutiny": 0,
-        "media-conversion": 3,
+        "media-conversion": 2,
         "long-form": 22,
         "draft-recovery": 4,
         "standard-text": 13
