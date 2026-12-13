@@ -1,0 +1,57 @@
+{
+  "id": "ART-0083",
+  "slug": "category-theory",
+  "title": "Category Theory: Origins, Invention, and Early Reception (1935–1965)",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional-historical-conceptual-survey; inherited-complete-status-unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/category-theory",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "b373f1905b089673055bda7d06a4c00c082cd48b"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "44694a4f436e51b0438749246282d8c7f814eedd"
+      }
+    ],
+    "excluded_assets": [],
+    "alternates": [
+      {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/category-theory-research-scope",
+        "slug": "category-theory-research-scope",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "6350d1e42a9f558045f725f641858c9441e9db44"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "a9135fd33d55daf4376671b1c953ef4e2961dc9b"
+          }
+        ],
+        "relationship": "alternate-conversion",
+        "review": "Normalized six-token shingle Jaccard 0.9949388443694643 after URL removal. All 388 ordered URL occurrences match. Of 492 corresponding lines, normalized letter/number tokens differ only on title line 1 and notation lines 87 and 93 (prime notation). No substantive difference identified; original files are not byte-identical."
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in both inherited metadata files; third-party quotation and illustration rights not independently audited.",
+  "imported": "2026-12-13",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Bounded section-level reconstruction of twelve-section historical survey and alternate comparison. Four indexed source records checked (Stacks bibliography, Stanford Encyclopedia, nLab Tôhoku, archived Stanford bibliography); no full primary paper or bibliographic audit. Unverified publication metrics, figure-dependent claims, anecdotal attributions and disciplinary adoption rankings withheld. Four original source blobs preserved; later, descriptive title chosen as canonical.",
+  "related_articles": [
+    "ART-0081",
+    "ART-0082"
+  ],
+  "next_action": "Audit dated primary-paper passages, founder biographies, attribution and reception claims; reconstruct charts only from reproducible data; verify mathematical examples and bibliography."
+}

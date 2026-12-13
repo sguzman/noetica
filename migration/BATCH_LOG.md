@@ -387,3 +387,7 @@ ART-0081 imports The Evolution and Frontiers of Algebra; five historical eras, e
 ## C01 long-form import 03 — ART-0082
 
 ART-0082 imports The Semantics of Analysis in Mathematics: Newton to the Present. Nine timeline periods, glossary, prosopography, twelve methods, textbook and institutional dossiers retained. Seven indexed historical records checked; Newton/Bolzano dates, Cauchy–Weierstrass terminology and SIAM first volume corrected. Five related source comparisons distinct; two source hashes matched. Cover reference absent from pinned inventory; no image copied. Catalog 82; queue 165; pending 23 (19 long-form, 4 draft-recovery). ART-0081 CI last observed in progress. Full corpus, primary-source and bibliography audit outstanding. Next: category-theory-research-scope.
+
+## C01 long-form import 04 — ART-0083 and alternate
+
+ART-0083 consolidates Category Theory Research Scope and Category Theory: Origins, Invention, and Early Reception (1935–1965). Canonical later-dated descriptive title; twelve thematic sections retained. Six-token shingle Jaccard 0.99494; all 388 ordered URLs match; normalized differences restricted to title and two prime-notation lines. Four original blob hashes matched. Four indexed historical records checked; unverified bibliometric figures, anecdotes and adoption rankings withheld. Catalog 83; queue 165; pending 21 (17 long-form, 4 draft-recovery); consolidated alternates 4. Prior ART-0082 CI last observed pending. Next: chip-industry.

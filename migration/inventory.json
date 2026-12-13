@@ -661,7 +661,7 @@
       "slug": "category-theory-research-scope",
       "path": "data/md/category-theory-research-scope",
       "source_tree_sha": "09d765c78b0ea1002f57701150159d837efdbd6e",
-      "state": "pending-review",
+      "state": "consolidated-alternate",
       "legacy": {
         "title": "Category Theory Research Scope",
         "lifecycle": "complete",
@@ -687,7 +687,7 @@
       },
       "intake": {
         "cohort": "long-form",
-        "stage": "unreviewed-routing",
+        "stage": "consolidated-provenance",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -695,14 +695,37 @@
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
-        ]
-      }
+        ],
+        "reason": "Near-identical alternate conversion; not a separate work.",
+        "next": "Retain originals under canonical ART-0083; no separate import.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "6350d1e42a9f558045f725f641858c9441e9db44",
+            "size_bytes": 200613
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "a9135fd33d55daf4376671b1c953ef4e2961dc9b",
+            "size_bytes": 4055
+          }
+        ],
+        "disposition": {
+          "canonical_slug": "category-theory",
+          "canonical_id": "ART-0083",
+          "comparison": "Normalized six-token shingle Jaccard 0.9949388443694643 after URL removal. All 388 ordered URL occurrences match. Of 492 corresponding lines, normalized letter/number tokens differ only on title line 1 and notation lines 87 and 93 (prime notation). No substantive difference identified; original files are not byte-identical.",
+          "originals_preserved": true
+        }
+      },
+      "noetica_id": "ART-0083"
     },
     {
       "slug": "category-theory",
       "path": "data/md/category-theory",
       "source_tree_sha": "b660816b3ac6fa9c69e0a57039d25f69d364d5e6",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'Category Theory: Origins, Invention, and Early Reception (1935-1965)'",
         "lifecycle": "complete",
@@ -728,7 +751,7 @@
       },
       "intake": {
         "cohort": "long-form",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -736,8 +759,32 @@
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
-        ]
-      }
+        ],
+        "reason": "Bounded historical reconstruction; later title and scope metadata selected as canonical.",
+        "next": "Audit dated primary-paper passages, founder biographies, attribution and reception claims; reconstruct charts only from reproducible data; verify mathematical examples and bibliography.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "b373f1905b089673055bda7d06a4c00c082cd48b",
+            "size_bytes": 199252
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "44694a4f436e51b0438749246282d8c7f814eedd",
+            "size_bytes": 4462
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Twelve-section history of category theory",
+          "limitations": "Bounded section-level reconstruction of twelve-section historical survey and alternate comparison. Four indexed source records checked (Stacks bibliography, Stanford Encyclopedia, nLab Tôhoku, archived Stanford bibliography); no full primary paper or bibliographic audit. Unverified publication metrics, figure-dependent claims, anecdotal attributions and disciplinary adoption rankings withheld. Four original source blobs preserved; later, descriptive title chosen as canonical.",
+          "excluded_assets": [],
+          "alternate_comparison": "Normalized six-token shingle Jaccard 0.9949388443694643 after URL removal. All 388 ordered URL occurrences match. Of 492 corresponding lines, normalized letter/number tokens differ only on title line 1 and notation lines 87 and 93 (prime notation). No substantive difference identified; original files are not byte-identical."
+        }
+      },
+      "noetica_id": "ART-0083"
     },
     {
       "slug": "cesar-chavez-after-the-allegations",
@@ -6092,10 +6139,10 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 76,
+      "imported-provisional": 77,
       "excluded-legacy-archived": 10,
-      "pending-review": 23,
-      "consolidated-alternate": 3,
+      "pending-review": 21,
+      "consolidated-alternate": 4,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation.",
@@ -6106,7 +6153,7 @@
         "reviewed-media": 2,
         "high-scrutiny": 0,
         "media-conversion": 0,
-        "long-form": 19,
+        "long-form": 17,
         "draft-recovery": 4,
         "standard-text": 13
       },

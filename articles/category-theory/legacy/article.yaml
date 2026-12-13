@@ -1,0 +1,170 @@
+---
+abstract: A historical and conceptual survey of category theory from its precursors in 1930s structural
+  mathematics to its invention in the 1940s by Eilenberg and Mac Lane, and its consolidation through the
+  mid-1960s. The report explains why “naturality” and functorial thinking mattered in algebraic topology,
+  how categories, functors, and natural transformations reframed structure, and how later figures (notably
+  Grothendieck and Lawvere) helped establish categorical methods as a central language in modern mathematics.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Mathematics
+- History of Mathematics
+- Foundations
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: gva-category-theory-origins-1935-1965
+date: '2026-02-12'
+description: A historically grounded overview of category theory’s origins (1935–1965), from the foundations
+  crisis and structuralism to Eilenberg–Mac Lane’s definitions and later expansion via Grothendieck and
+  Lawvere.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: article
+headless: false
+highlight-style: tango
+identifier: gva:category-theory-origins-1935-1965:v1
+isCJKLanguage: false
+keywords:
+- category theory
+- functor
+- natural transformation
+- algebraic topology
+- structuralism
+- foundations of mathematics
+- Eilenberg
+- Mac Lane
+- Grothendieck
+- Lawvere
+- history of mathematics
+- 1935-1965
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: QA
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Mathematics
+license: CC0-1.0
+linkTitle: 'Category Theory: Origins, Invention, and Early Reception (1935-1965)'
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: Bibliography
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: mathematics
+  domain: mathematics
+  emphasis: ''
+  focus:
+  - intellectual precursors (structuralism, foundations debates)
+  - founding definitions (categories, functors, natural transformations)
+  - early reception and spread
+  - mid-century consolidation (Grothendieck, Lawvere)
+  id: gva:category-theory-origins-1935-1965:v1
+  intent: ''
+  is_report: true
+  kind: historical survey
+  level: ''
+  method: ''
+  methods: []
+  name: 'Category Theory: Origins, Invention, and Early Reception (1935-1965)'
+  notes: ''
+  number: '017'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: Origins, invention, and early reception (1935-1965)
+  scope_years: 1935-1965
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: category theory
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: 'Category Theory: Origins, Invention, and Early Reception (1935-1965)'
+  type: article
+  version: '1'
+  year: 2026
+report-no: '017'
+report-number: '017'
+report-year: '2026'
+report_no: 17
+report_number: 17
+report_year: 2026
+resources: []
+revision: '1'
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 17
+series-title: Marginalia Reports
+series_number: 17
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: category-theory-origins-1935-1965
+status: complete
+subject:
+- Category theory
+- Foundations of mathematics
+- History of mathematics
+subjects:
+- Category theory -- History -- 20th century
+- Mathematics -- Philosophy
+- Algebraic topology -- History
+- Structuralism (Philosophy of mathematics)
+subtitle: Origins, invention, and early reception (1935-1965)
+summary: A historically grounded overview of category theory’s origins (1935–1965), from the foundations
+  crisis and structuralism to Eilenberg–Mac Lane’s definitions and later expansion via Grothendieck and
+  Lawvere.
+tags:
+- math
+- category-theory
+- history
+- math-history
+- foundations
+- algebraic-topology
+- structuralism
+title: 'Category Theory: Origins, Invention, and Early Reception (1935-1965)'
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: article
+url: ''
+weight: 0
+...

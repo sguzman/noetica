@@ -1,0 +1,150 @@
+---
+abstract: '**1. Executive Summary** Category theory emerged in the 1940s as a revolutionary framework
+  to unify and abstract mathematical structures. It was introduced by Samuel Eilenberg and Saunders Mac
+  Lane in their work on algebraic topology, notably the 1945 paper *“General Theory of Natural Equivalences”*[\[1\]](https://plato.stanford.edu/entries/category-theory/#:~:text=Categories%2C%20functors%2C%20natural%20transformations%2C%20limits,Peirce%2C%20but%20redefining%20it)[\[2\]](https://people.math.osu.edu/cogdell.1/6112-Eilenberg&MacLane-www.pdf#:~:text=19451%20GENERAL%20THEORY%20OF%20NATURAL,defined%20in%20the%20next%20chapter).
+  **Category theory** provided a new language centered on *objects* and *morphisms* (structure-preserving
+  maps) instead of set membership, allowing mathematicians to id…'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Mathematics
+- History of Mathematics
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-01-25'
+description: '**1. Executive Summary** Category theory emerged in the 1940s as a revolutionary framework
+  to unify and abstract mathematical structures. It was introduced by Samuel Eilenberg and Saunders Mac
+  Lane in their work on algebraic topology, nota…'
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:category-theory-research-scope
+isCJKLanguage: false
+keywords:
+- Category Theory Research Scope
+- Mathematics
+- History of Mathematics
+lang: en
+language: English
+lastmod: '2026-01-25'
+layout: ''
+library_of_congress_classification:
+  class: QA
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Mathematics
+license: CC0-1.0
+linkTitle: Category Theory Research Scope
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-01-25'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: Category Theory Research Scope.docx
+    tool: pandoc 3.6
+  discipline: mathematics
+  domain: mathematics
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:category-theory-research-scope
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Category Theory Research Scope
+  notes: ''
+  number: '002'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: mathematical history and theory
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Category Theory Research Scope
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '002'
+report-number: '002'
+report-year: '2026'
+report_no: 2
+report_number: 2
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 2
+series-title: Marginalia Reports
+series_number: 2
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: category-theory-research-scope
+status: complete
+subject:
+- Mathematics
+- History of mathematics
+subjects:
+- Mathematics
+- History of mathematics
+subtitle: ''
+summary: '**1. Executive Summary** Category theory emerged in the 1940s as a revolutionary framework to
+  unify and abstract mathematical structures. It was introduced by Samuel Eilenberg and Saunders Mac Lane
+  in their work on algebraic topology, nota…'
+tags:
+- category-theory-research-scope
+- mathematics
+- history-of-mathematics
+- math-history
+title: Category Theory Research Scope
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...
