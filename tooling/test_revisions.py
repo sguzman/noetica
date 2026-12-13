@@ -118,6 +118,33 @@ class RevisionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Excluded asset unexpectedly present"):
             records(self.root)
 
+
+    def test_nested_media_exclusion(self):
+        self.editable()
+        name = "media/media/rId37.png"
+        self.work["source"]["excluded_assets"] = [{"name":name,"git_blob_sha":"b"*40,
+            "size_bytes":123,"disposition":"source-only-unverified-rights","reason":"Unverified fixture"}]
+        self.save()
+        records(self.root)
+        (self.pkg/"current/main.md").write_text("![Excluded](" + name + ")")
+        with self.assertRaisesRegex(ValueError,"Body references excluded asset"):
+            records(self.root)
+        (self.pkg/"current/main.md").write_text("Revised body.")
+        p = self.pkg/"legacy"/name
+        p.parent.mkdir(parents=True)
+        p.write_bytes(b"not authorized")
+        with self.assertRaisesRegex(ValueError,"Excluded asset unexpectedly present"):
+            records(self.root)
+
+    def test_excluded_asset_traversal_rejected(self):
+        self.editable()
+        self.work["source"]["excluded_assets"] = [{"name":"media/media/../outside.png",
+            "git_blob_sha":"b"*40,"size_bytes":123,
+            "disposition":"source-only-unverified-rights","reason":"Unverified fixture"}]
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Invalid excluded asset path"):
+            records(self.root)
+
     def test_path_escape(self):
         self.work["body"] = "../outside.md"
         self.save()

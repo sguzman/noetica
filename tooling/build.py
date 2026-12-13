@@ -114,7 +114,7 @@ def records(root):
             require(work["body"] == "current/main.md", "Missing editorial revision for history-less legacy package")
         for asset in source.get("excluded_assets", []):
             name = asset["name"]
-            require(re.fullmatch(r"(?:assets/media/[A-Za-z0-9_.-]+|[A-Za-z0-9_-]+\.(?:png|jpe?g|webp|gif|svg|tiff?|bmp|avif))", name, re.I),
+            require(re.fullmatch(r"(?:(?:assets/media|media/media)/[A-Za-z0-9_.-]+|[A-Za-z0-9_-]+\.(?:png|jpe?g|webp|gif|svg|tiff?|bmp|avif))", name, re.I),
                     "Invalid excluded asset path")
             require(name not in names, "Duplicate or conflicting asset disposition")
             names.add(name)

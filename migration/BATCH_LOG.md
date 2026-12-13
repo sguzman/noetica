@@ -323,3 +323,7 @@ ART-0068 imports Managerial Paternalism and Racial Hierarchy; four hypotheses re
 ## C01 high-scrutiny import 21 — ART-0069
 
 ART-0069 imports The Female Shadow; seven behavioral clusters and four formation pathways retained; separates observed conduct from inferred motive and diagnosis. Ten inherited case leads remain in legacy pending independent audit; three diagrams source-only. No independent external source checks performed. Companion shingle Jaccard 0.00000. Catalog 69; queue 165; pending 36, high-scrutiny 5. ART-0068 CI passed.
+
+## C01 validation recovery — ART-0069
+
+2026-12-13: ART-0069 site CI failed after 27 unit tests passed: the validator accepted assets/media and root images but not the actual inherited media/media layout. Narrowly extended the excluded-asset allowlist to include media/media; added regression coverage for valid exclusions, body references, unexpected copied assets, and traversal. No article, source hashes, catalog, queue or inventory changes. Fresh CI pending.
