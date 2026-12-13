@@ -2964,7 +2964,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "partial-section-screening",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2973,7 +2973,8 @@
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
-        ]
+        ],
+        "screening_record": "migration/LAND-ROOTED-ETHNO-SCREENING.json"
       }
     },
     {

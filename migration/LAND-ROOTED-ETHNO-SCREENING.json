@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "slug": "land-rooted-ethno",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/land-rooted-ethno",
+    "tree_sha": "b30e3a66657e6a6cc48200b8a0d5e2cd2926076e",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "f501c7c5a30a9d20429106ff137a00ba27f78021",
+        "size_bytes": 283540
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "6ea7207b21b317f150ddb0a5e36813a55c58b243",
+        "size_bytes": 5352
+      }
+    ],
+    "rights_declared": "CC0-1.0",
+    "referenced_cover": "absent"
+  },
+  "stage": "partial-section-screening",
+  "section_index": [
+    {
+      "heading": "# Land-Rooted Regional Ethnocultures, Elite Cultural Standardization, and Persistent Right Dissidence",
+      "start": 0
+    },
+    {
+      "heading": "## Executive Summary",
+      "start": 103
+    },
+    {
+      "heading": "## Definitions and Operationalization",
+      "start": 7204
+    },
+    {
+      "heading": "## Literature Map: Competing Frameworks",
+      "start": 33567
+    },
+    {
+      "heading": "### Social Identity, Status Politics, and Respect",
+      "start": 33804
+    },
+    {
+      "heading": "### Social Movement Theory (Political Opportunities, Resources, Framing)",
+      "start": 38945
+    },
+    {
+      "heading": "### Rural Sociology and Appalachian Studies",
+      "start": 44603
+    },
+    {
+      "heading": "### Cultural Capital and Prestige Systems",
+      "start": 53172
+    },
+    {
+      "heading": "### Moral Entrepreneurship and Norm Enforcement",
+      "start": 59054
+    },
+    {
+      "heading": "### Populism and Anti-Elite Ideology",
+      "start": 66407
+    },
+    {
+      "heading": "### Media Ecology and Outrage Incentives",
+      "start": 73240
+    },
+    {
+      "heading": "### \"Internal Colonization\" and Center-Periphery Governance",
+      "start": 80641
+    },
+    {
+      "heading": "## Triangulating Evidence: Quantitative Trends, Case Studies, and Movement Ecology",
+      "start": 89586
+    },
+    {
+      "heading": "### A) Quantitative Indicators and Trends",
+      "start": 89743
+    },
+    {
+      "heading": "### B) Qualitative Case Studies of Elite Norm Enforcement and Backlash",
+      "start": 99874
+    },
+    {
+      "heading": "### C) Movement Ecology and Co-optation: Institutions of the Left vs Right",
+      "start": 126858
+    },
+    {
+      "heading": "## Competing Explanations (Steelman Arguments)",
+      "start": 141521
+    },
+    {
+      "heading": "## Causal Model: From Structural Conditions to Dissidence Outcomes",
+      "start": 179329
+    },
+    {
+      "heading": "## Falsification Tests: What Would Challenge the Thesis",
+      "start": 197178
+    },
+    {
+      "heading": "## Deliverables",
+      "start": 205543
+    },
+    {
+      "heading": "### 1. Executive Summary (Key Findings in 10 Bullet Points)",
+      "start": 205560
+    },
+    {
+      "heading": "### 2. Main Report",
+      "start": 216409
+    },
+    {
+      "heading": "### 3. Argument Map",
+      "start": 216727
+    },
+    {
+      "heading": "### 4. Confidence Table (Assessment of Claims/Evidence Strength)",
+      "start": 235397
+    },
+    {
+      "heading": "### 5. Annotated Bibliography (Grouped by Topic)",
+      "start": 246288
+    },
+    {
+      "heading": "### 6. Next-Step Research Plan",
+      "start": 257229
+    }
+  ],
+  "offset_unit": "JavaScript UTF-16 code units",
+  "reviewed": [
+    "Executive summary",
+    "Operational definitions (link-stripped text)",
+    "Eight framework openings",
+    "Six competing-explanation headings; first three partially inspected",
+    "Causal model portions",
+    "Falsification tests"
+  ],
+  "remaining": [
+    "Complete section-by-section evidence and case review",
+    "Complete causal-model and rival-explanation review",
+    "Argument map, confidence table, bibliography, research plan",
+    "Duplicate comparison and source audit"
+  ],
+  "disposition": "pending-review",
+  "next_action": "Continue section-wise inspection from quantitative and qualitative evidence sections; preserve all source bytes."
+}
