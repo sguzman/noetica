@@ -57,9 +57,11 @@
         "RQ-0065",
         "RQ-0076"
       ],
-      "disposition": "candidate-for-editorial-import",
+      "disposition": "imported-provisional",
       "reason": "Distinct normative essay on alignment of institutional rhetoric, administrative capacity and accountability; preserve voice and flag unsupported generalizations.",
-      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+      "inspection": "metadata and targeted text excerpts; not a full claim audit",
+      "work_id": "ART-0044",
+      "review": "Full Markdown and metadata inspected; normative reconstruction, no external evidence or independent review."
     },
     {
       "slug": "what-is-in-a-book",
@@ -168,10 +170,11 @@
   "counts": {
     "completed_folder_packages": 6,
     "checked_entries": 6,
-    "candidate_for_editorial_import": 2,
+    "candidate_for_editorial_import": 1,
     "formal_correction_required": 1,
     "cross_project_review_required": 1,
-    "substantive_revision_required": 2
+    "substantive_revision_required": 2,
+    "imported_provisional": 1
   },
-  "next": "Review the two screened completed-folder import candidates individually, starting with What Is an Inclusive Institution?; preserve original source, check rights and claims, and use editable legacy schema."
+  "next": "Review What Is in a Book? for editable legacy import."
 }

@@ -1,0 +1,33 @@
+{
+  "id": "ART-0044",
+  "slug": "what-is-an-inclusive-institution",
+  "title": "What Is an Inclusive Institution?",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "normative-argument-unvalidated",
+  "source": {
+    "repository": "sguzman/articles",
+    "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+    "path": "data/done/what-is-an-inclusive-institution",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "source_name": "what-is-an-inclusive-institution.md",
+        "git_blob_sha": "4ed5ead4c575a11c4bdf7384aa6236b67167cb54"
+      },
+      {
+        "name": "article.yaml",
+        "source_name": "articles.yaml",
+        "git_blob_sha": "4918ee9c4e6da712fe9bf50abaf2884de33774c1"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; no external quotations in reviewed body; independent rights review not performed.",
+  "imported": "2026-12-12",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Full inherited Markdown inspected; AI-assisted normative reconstruction and preliminary claim classification, no empirical literature review or independent validation.",
+  "next_action": "Define inclusion with affected communities, distinguish enforceable obligations from aspirational commitments, examine documented institutional cases and counterexamples, and compare related queue proposals."
+}

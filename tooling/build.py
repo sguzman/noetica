@@ -77,14 +77,26 @@ def records(root):
             native_queue[qid] = work["id"]
             continue
         require("kind" not in source, "Unknown source kind")
-        require(source["repository"] == "sguzman/ai-research-reports", "Unapproved source")
+        require(source["repository"] in {"sguzman/ai-research-reports", "sguzman/articles"}, "Unapproved source")
         require(re.fullmatch(r"[0-9a-f]{40}", source["commit"]), "Unpinned source")
-        require(source["path"] == f"data/md/{slug}", "Unexpected source path")
+        treatises = source["repository"] == "sguzman/articles"
+        if treatises:
+            require(source["commit"] == "c264c26cdfbeb55fbaa230ab47a3875710cee183", "Unapproved Treatises snapshot")
+            require(source["path"] == f"data/done/{slug}", "Unexpected Treatises source path")
+            require(source.get("history") == "absent-at-pinned-source", "Unexpected Treatises history")
+            require(not source.get("alternates"), "Treatises alternates require separate validation")
+        else:
+            require(source["path"] == f"data/md/{slug}", "Unexpected source path")
         names = set()
         for f in source["files"]:
             name = f["name"]
             require(name in {"main.md", "article.yaml", "CHANGELOG.md"}, "Unexpected immutable text filename")
             require(name not in names, "Duplicate source filename")
+            if treatises:
+                allowed = {"main.md": {f"{slug}.md", f"output/{slug}.md"}, "article.yaml": {"articles.yaml"}}
+                require(f.get("source_name") in allowed.get(name, set()), "Invalid Treatises source filename")
+            else:
+                require("source_name" not in f, "Unexpected legacy source filename mapping")
             names.add(name)
             path = inside(pkg / "legacy", name)
             require(path.is_file() and blob_sha(path) == f["git_blob_sha"],

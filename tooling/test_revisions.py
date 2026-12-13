@@ -162,6 +162,41 @@ class RevisionTests(unittest.TestCase):
             {"id":"RQ-0001","title":"Example research","status":status,"priority":1,
              "next_action":"Review","epistemic_status":"Provisional","work_id":work_id}]}))
 
+    def treatises(self):
+        self.editable()
+        self.absent()
+        self.work["source"].update(repository="sguzman/articles",
+            commit="c264c26cdfbeb55fbaa230ab47a3875710cee183", path="data/done/example")
+        for f in self.work["source"]["files"]:
+            f["source_name"] = {"main.md":"example.md", "article.yaml":"articles.yaml"}[f["name"]]
+
+    def test_treatises_source(self):
+        self.treatises()
+        self.save()
+        records(self.root)
+        render_article(self.root,self.root/"out",self.work)
+        self.assertIn("sguzman/articles/tree/",(self.root/"out/articles/example/index.html").read_text())
+
+    def test_treatises_path_escape(self):
+        self.treatises()
+        self.work["source"]["files"][0]["source_name"] = "../example.md"
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Invalid Treatises source filename"):
+            records(self.root)
+
+    def test_treatises_unapproved_snapshot(self):
+        self.treatises()
+        self.work["source"]["commit"] = "b"*40
+        self.save()
+        with self.assertRaisesRegex(ValueError,"Unapproved Treatises snapshot"):
+            records(self.root)
+
+    def test_treatises_generated_markdown(self):
+        self.treatises()
+        self.work["source"]["files"][0]["source_name"] = "output/example.md"
+        self.save()
+        records(self.root)
+
     def test_native_render(self):
         self.native()
         self.save()
