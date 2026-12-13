@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "slug": "algebra-evolution",
-  "stage": "partial-screening",
+  "stage": "provisional-import",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -20,7 +20,7 @@
     }
   },
   "inspection": {
-    "depth": "metadata, heading census, opening historiography, selected terminology/chronology passages, ending and bibliography boundary; not complete line-by-line review",
+    "depth": "Bounded section-wise reconstruction from heading census and selected passages. Five historical eras, eight conceptual families (including linear algebra), six application studies. Six related pinned texts compared; four targeted external records checked (three HTML pages opened, one indexed encyclopedia record). Missing promised sections disclosed; no full mathematical proof, historical citation, or bibliography audit.",
     "body_sections": [
       {
         "heading": "Executive Summary",
@@ -80,23 +80,58 @@
     ]
   },
   "duplicate_review": {
-    "status": "pending",
-    "candidate_catalog_match": "ART-0031 (Number Theory from Euler to the Twenty-First Century); related scope, not yet compared",
-    "other_pending_cohorts": [
-      "category-theory",
-      "category-theory-research-scope",
-      "homological-algebra",
-      "matrix-culture",
-      "linear-algebra-history-report"
+    "status": "compared",
+    "method": "normalized six-token shingle sets; URLs removed; Jaccard",
+    "comparisons": [
+      {
+        "slug": "number-theory-from-euler",
+        "jaccard": 0.0003159474474079145
+      },
+      {
+        "slug": "category-theory",
+        "jaccard": 0.0001416029453412631
+      },
+      {
+        "slug": "category-theory-research-scope",
+        "jaccard": 0.00014164879193816017
+      },
+      {
+        "slug": "homological-algebra",
+        "jaccard": 0.0002492566809692524
+      },
+      {
+        "slug": "matrix-culture",
+        "jaccard": 0.00011583682452651698
+      },
+      {
+        "slug": "linear-algebra-history-report",
+        "jaccard": 0.00009429810775130446
+      }
     ]
   },
   "next": [
-    "Inspect section bodies 4–6 in manageable slices; review exact mathematical claims, examples and source associations.",
-    "Compare pinned texts of plausible duplicate candidates before importing.",
-    "Perform targeted historical and mathematical source verification; write bounded reconstruction with explicit gaps, preserve legacy source bytes and update catalog/inventory/intake/state together."
+    "Audit inherited mathematical examples and historical citations against primary sources; recover missing sections only if an actual source is found or new drafting is authorized; review math rendering."
   ],
-  "disposition": "pending-review",
-  "catalog_count": 80,
+  "disposition": "imported-provisional",
+  "catalog_count": 81,
   "research_queue_count": 165,
-  "limitations": "No fresh external source verification, byte-level hash recomputation, full duplicate comparison, publication, or article promotion performed in this screening."
+  "limitations": "Bounded section-wise reconstruction from heading census and selected passages. Five historical eras, eight conceptual families (including linear algebra), six application studies. Six related pinned texts compared; four targeted external records checked (three HTML pages opened, one indexed encyclopedia record). Missing promised sections disclosed; no full mathematical proof, historical citation, or bibliography audit.",
+  "targeted_sources": [
+    {
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Fund_theorem_of_algebra/",
+      "depth": "HTML opened"
+    },
+    {
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Aschbacher_books/",
+      "depth": "HTML opened"
+    },
+    {
+      "url": "https://encyclopediaofmath.org/wiki/Hopf_algebra",
+      "depth": "indexed record"
+    },
+    {
+      "url": "https://people.mpim-bonn.mpg.de/gaitsgde/GLC/",
+      "depth": "HTML opened"
+    }
+  ]
 }

@@ -376,7 +376,7 @@
       "slug": "algebra-evolution",
       "path": "data/md/algebra-evolution",
       "source_tree_sha": "d4c96f8569d0edd21065ebbe094a3978379bf496",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "The Evolution and Frontiers of Algebra",
         "lifecycle": "draft",
@@ -401,7 +401,7 @@
       },
       "intake": {
         "cohort": "long-form",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -409,8 +409,56 @@
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
-        ]
-      }
+        ],
+        "reason": "Bounded mathematical and historical survey reconstruction; missing promised chapters disclosed.",
+        "next": "Audit inherited mathematical examples and historical citations against primary sources; recover missing sections only if an actual source is found or new drafting is authorized; review math rendering.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "6c677296f91e238b4801b2d1a1f86d7f28fffd47",
+            "size_bytes": 248850
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "c3027f6f4003133e98c7cbeff5f693e0a24b0da1"
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "History, conceptual taxonomy and six application studies",
+          "limitations": "Bounded section-wise reconstruction from heading census and selected passages. Five historical eras, eight conceptual families (including linear algebra), six application studies. Six related pinned texts compared; four targeted external records checked (three HTML pages opened, one indexed encyclopedia record). Missing promised sections disclosed; no full mathematical proof, historical citation, or bibliography audit.",
+          "excluded_assets": [],
+          "related_source_shingle_jaccard": [
+            {
+              "slug": "number-theory-from-euler",
+              "jaccard": 0.0003159474474079145
+            },
+            {
+              "slug": "category-theory",
+              "jaccard": 0.0001416029453412631
+            },
+            {
+              "slug": "category-theory-research-scope",
+              "jaccard": 0.00014164879193816017
+            },
+            {
+              "slug": "homological-algebra",
+              "jaccard": 0.0002492566809692524
+            },
+            {
+              "slug": "matrix-culture",
+              "jaccard": 0.00011583682452651698
+            },
+            {
+              "slug": "linear-algebra-history-report",
+              "jaccard": 0.00009429810775130446
+            }
+          ]
+        }
+      },
+      "noetica_id": "ART-0081"
     },
     {
       "slug": "american-conservatism",
@@ -5962,9 +6010,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 74,
+      "imported-provisional": 75,
       "excluded-legacy-archived": 10,
-      "pending-review": 25,
+      "pending-review": 24,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5976,7 +6024,7 @@
         "reviewed-media": 2,
         "high-scrutiny": 0,
         "media-conversion": 0,
-        "long-form": 21,
+        "long-form": 20,
         "draft-recovery": 4,
         "standard-text": 13
       },

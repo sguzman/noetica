@@ -2946,6 +2946,41 @@
         "ART-0033"
       ],
       "next_action": "Complete primary-source quotation, speaker, chronology and bibliography audit; verify convention dates and Bright attribution; evaluate comparative coalition thesis and cover provenance."
+    },
+    {
+      "id": "ART-0081",
+      "slug": "algebra-evolution",
+      "title": "The Evolution and Frontiers of Algebra",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional-mathematical-historical-survey; inherited-incomplete-draft; targeted-corrections",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/algebra-evolution",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "6c677296f91e238b4801b2d1a1f86d7f28fffd47"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "c3027f6f4003133e98c7cbeff5f693e0a24b0da1"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party quotations and reference rights not independently audited.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Bounded section-wise reconstruction from heading census and selected passages. Five historical eras, eight conceptual families (including linear algebra), six application studies. Six related pinned texts compared; four targeted external records checked (three HTML pages opened, one indexed encyclopedia record). Missing promised sections disclosed; no full mathematical proof, historical citation, or bibliography audit.",
+      "related_articles": [
+        "ART-0031"
+      ],
+      "next_action": "Audit inherited mathematical examples and historical citations against primary sources; recover missing sections only if an actual source is found or new drafting is authorized; review math rendering."
     }
   ]
 }

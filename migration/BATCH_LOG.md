@@ -379,3 +379,7 @@ ART-0079 imports Piketty and Managerial Rent Extraction: Executive Pay, Governan
 ## C01 long-form import 01 — ART-0080
 
 ART-0080 imports Chartists & Radical Republicans, 1840–1865: Franchise, Socialism, and the Limits of Alliance. Six profiles, five source leads, five comparative dimensions retained; disputed attribution and chronology flagged rather than asserted; cover source-only. Bounded section-wise review, full source audit outstanding. Catalog 80; queue 165; pending 25 (21 long-form, 4 draft-recovery). ART-0079 CI passed.
+
+## C01 long-form import 02 — ART-0081
+
+ART-0081 imports The Evolution and Frontiers of Algebra; five historical eras, eight conceptual families and six application studies retained. Four targeted source records checked; Gauss chronology, finite simple group classification, Hopf taxonomy and geometric Langlands scope corrected. Missing promised chapters disclosed; six distinct related source comparisons. Both source blob hashes matched. Catalog 81; queue 165; pending 24 (20 long-form, 4 draft-recovery). ART-0080 and algebra screening CI passed. Full mathematical and bibliography audit outstanding. Next: analysis-semantics.
