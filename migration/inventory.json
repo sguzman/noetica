@@ -1313,7 +1313,7 @@
       "slug": "desalination-plant-design-and-construction",
       "path": "data/md/desalination-plant-design-and-construction",
       "source_tree_sha": "3a7075b45e2d445f4c7b409c5a95105e872665e7",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Desalination Plant Design and Construction",
         "lifecycle": "complete",
@@ -1343,7 +1343,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -1351,7 +1351,28 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny desalination plant report transformed into conceptual process/environmental/public-health overview only. Removed inherited sizing, pressure/chemical operating details, equipment selection, construction sequence, cost estimates and unvalidated calculations. WHO 2026 drinking-water guidance, WHO desalination guidance, California Ocean Plan provisions and EPA NPDES permit principles checked. No plant-specific engineering or safety validation performed.",
+        "next": "Do not add plant sizing, chemical dosing, process-control or construction instructions without qualified site-specific engineering, public-health and environmental review, permits and independent validation.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "9a617b379f482693b72d214467bc1697914b6199",
+            "size_bytes": 63410
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "b01d87587b00d42644c54453c4133f1d6a0b8093",
+            "size_bytes": 4096
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Conceptual desalination process, environmental, public-health and validation overview only.",
+          "limitations": "No site-specific engineering, mass/energy balance, chemical hazard assessment, environmental impact assessment, permit determination or commissioning review."
+        }
       }
     },
     {
@@ -5102,9 +5123,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 46,
+      "imported-provisional": 47,
       "excluded-legacy-archived": 10,
-      "pending-review": 55,
+      "pending-review": 54,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
@@ -5114,7 +5135,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 24,
+        "high-scrutiny": 23,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

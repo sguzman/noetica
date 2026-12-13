@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/desalination-plant-design-and-construction",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "9a617b379f482693b72d214467bc1697914b6199"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "b01d87587b00d42644c54453c4133f1d6a0b8093"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0053",
+  "checked_on": "2026-12-12",
+  "risk_disposition": "Current edition is conceptual only; no plant design, operating procedure, chemical dosing or construction instructions. Original unvalidated technical details preserved only in immutable source.",
+  "findings": [
+    {
+      "claim": "A generic process flow or example calculation establishes a viable plant design.",
+      "disposition": "rejected",
+      "note": "Site-specific feedwater, product-water targets, energy, intake, brine, permitting and operations determine design."
+    },
+    {
+      "claim": "Generic energy, recovery and cost figures can be used as plant design targets.",
+      "disposition": "removed",
+      "note": "These values are configuration-, site- and system-boundary-dependent; source examples not independently validated."
+    },
+    {
+      "claim": "Chemical dosing and process-control values can be transferred across plants.",
+      "disposition": "excluded-from-current-edition",
+      "note": "No chemical recipes, operating pressures, membrane sizing or process-control setpoints retained."
+    },
+    {
+      "claim": "Brine disposal is a simple outlet decision.",
+      "disposition": "corrected",
+      "note": "California Ocean Plan provisions require site/design/technology mitigation, receiving-water protection, monitoring and reporting; permits are site-specific."
+    },
+    {
+      "claim": "Product-water quality is established by desalination alone.",
+      "disposition": "corrected",
+      "note": "WHO guidance addresses source-water, treatment, blending, post-treatment, microbial/chemical risks and surveillance from source to consumer."
+    },
+    {
+      "claim": "Any point-source discharge can proceed without a tailored permit.",
+      "disposition": "corrected",
+      "note": "EPA explains NPDES permits specify discharge limits, monitoring and reporting under the Clean Water Act; authorized state and federal roles vary."
+    },
+    {
+      "claim": "The inherited cost and construction plan are validated.",
+      "disposition": "rejected",
+      "note": "No independent engineering, environmental, public-health or economic validation performed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WHO Safe Drinking-water from Desalination",
+      "url": "https://www.who.int/publications/i/item/WHO-HSE-WSH-11.03"
+    },
+    {
+      "title": "WHO Guidelines for Drinking-water Quality, 2026 addenda",
+      "url": "https://www.who.int/publications/i/item/9789240121225"
+    },
+    {
+      "title": "California Ocean Plan Desalination Provisions",
+      "url": "https://www.waterboards.ca.gov/water_issues/programs/ocean/desalination/"
+    },
+    {
+      "title": "California Water Board Resolution 2015-0033",
+      "url": "https://www.waterboards.ca.gov/board_decisions/adopted_orders/resolutions/2015/rs2015_0033.pdf"
+    },
+    {
+      "title": "EPA NPDES Permit Basics",
+      "url": "https://www.epa.gov/npdes/npdes-permit-basics"
+    },
+    {
+      "title": "EPA About NPDES",
+      "url": "https://www.epa.gov/npdes/about-npdes"
+    }
+  ],
+  "limitations": [
+    "No site-specific process design or sizing.",
+    "No pressure-system or chemical hazard analysis.",
+    "No mass/energy balance or performance verification.",
+    "No environmental impact assessment or permit determination.",
+    "No drinking-water validation or commissioning review.",
+    "No construction or operating instructions."
+  ]
+}

@@ -251,3 +251,7 @@ Updated U.S. tax structure overview through 2026-12-12. Replaced FY2025 receipts
 ## C01 high-scrutiny import 04 — ART-0052
 
 Inherited Darrieus VAWT 1–10 kW report reframed as conceptual design/safety-validation overview only. Excluded original construction sequence, dimensions, BOM, costs, wiring/grid-tie instructions and unvalidated calculations from current edition; preserved original source. Removed broken absolute image path. Checked IEC 61400-2, UL 6142 Ed2, ACP 101-1/SWCC and DOE certification guidance; clarified UL 6142 and SWCC scope limitations. No engineering validation, CFD/FEA, prototype testing or certification. CC0 declared; no assets/inherited changelog. Inventory imported-provisional 46, pending-review 55; high-scrutiny 24. Catalog 52; queue 165.
+
+## C01 high-scrutiny import 05 — ART-0053
+
+Inherited desalination plant design/construction report reframed as conceptual process/environmental/public-health overview. Removed inherited sizing, operating pressures, chemical dosing, equipment selections, construction sequence, costs and unvalidated calculations. Checked WHO 2026 drinking-water guidelines, WHO desalination guidance, California Ocean Plan desalination provisions and EPA NPDES permit principles. No site-specific engineering, mass/energy balance, chemical hazard, environmental, permit or commissioning review. CC0 declared; no assets/inherited changelog. Inventory imported-provisional 47, pending-review 54; high-scrutiny 23. Catalog 53; queue 165.
