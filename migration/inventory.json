@@ -4001,7 +4001,7 @@
       "slug": "nations-right-wing-critique",
       "path": "data/md/nations-right-wing-critique",
       "source_tree_sha": "f229da7cd9f6e666a999b1bb82f9934a46f13b60",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Nation's Right-Wing Critique",
         "lifecycle": "complete",
@@ -4029,7 +4029,7 @@
       },
       "intake": {
         "cohort": "media-conversion",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -4037,8 +4037,63 @@
           "assign register and readiness; record limits",
           "asset provenance and relative link/render validation",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "Bounded political-theory comparison; three map exclusions and narrative-based diagram replacements; no audience-specific persuasion plan.",
+        "next": "Audit primary historical records and border research; compare diverse peaceful and conflict cases; assess constitutional tradeoffs and verify all three map assets before reuse.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "40e55688161c704464e09d870b0ebedd2ee28357",
+            "size_bytes": 39090
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "08b96126652919cf7b068cfa3b20c9cac10a44b1",
+            "size_bytes": 4013
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Conservative political theory and border comparison",
+          "limitations": "No independent external audit or visual inspection; causal and numeric claims unvalidated.",
+          "excluded_assets": [
+            {
+              "name": "assets/media/rId38.png",
+              "git_blob_sha": "7920f1c2d9a7bfe8290c89d5f4f65630a38e9d14",
+              "size_bytes": 241210,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited caption identifies comparative African colonial maps. Exact visual identity, accuracy and reproduction rights not independently verified."
+            },
+            {
+              "name": "assets/media/rId41.png",
+              "git_blob_sha": "c0d7c0a90f0a56d56ad4b19540831afa5a659537",
+              "size_bytes": 2164876,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited caption identifies a Sykes–Picot map. Exact visual identity, accuracy and reproduction rights not independently verified."
+            },
+            {
+              "name": "assets/media/rId44.png",
+              "git_blob_sha": "f22edf3d4575e9ba201b06984a8f47f359045ae2",
+              "size_bytes": 349245,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited caption identifies a Partition of India map. Exact visual identity, accuracy and reproduction rights not independently verified."
+            }
+          ],
+          "related_source_shingle_jaccard": [
+            {
+              "id": "ART-0075",
+              "jaccard": 0.001327580484566877
+            },
+            {
+              "id": "ART-0073",
+              "jaccard": 0
+            }
+          ]
+        }
+      },
+      "noetica_id": "ART-0078"
     },
     {
       "slug": "neural-networks",
@@ -5825,9 +5880,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 71,
+      "imported-provisional": 72,
       "excluded-legacy-archived": 10,
-      "pending-review": 28,
+      "pending-review": 27,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5838,7 +5893,7 @@
         "reviewed-text": 5,
         "reviewed-media": 2,
         "high-scrutiny": 0,
-        "media-conversion": 2,
+        "media-conversion": 1,
         "long-form": 22,
         "draft-recovery": 4,
         "standard-text": 13

@@ -1,0 +1,152 @@
+---
+abstract: '- **Nations as Imposed Constructs:** Many modern nation-states were defined top-down by colonizers,
+  conquerors or bureaucrats, not by the people who lived there. Colonial powers drew artificial borders—often
+  straight lines on maps—that split ethnic groups or forced unlike peoples into one country[\[1\]](https://www.wilsoncenter.org/blog-post/colonial-borders-in-africa-improper-design-and-its-impact-on-african-borderland-communities#:~:text=the%20Anglo,the%20land%20and%20local%20communities)[\[2\]](https://williameasterly.files.wordpress.com/2010/08/59_easterly_alesina_matuszeski_artificialstates_prp.pdf#:~:text=percent%20of%20African%20borders%20follow,dal%20Bo%2C%20Ashley%20Lester%20and).
+  For example, Africa’s 19th-century partition kept 80% of borders along latitude/longitude lines with…'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Politics
+- History
+- Political Theory
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-04-04'
+description: '- **Nations as Imposed Constructs:** Many modern nation-states were defined top-down by
+  colonizers, conquerors or bureaucrats, not by the people who lived there. Colonial powers drew artificial
+  borders—often straight lines on maps—that spl…'
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:nations-right-wing-critique
+isCJKLanguage: false
+keywords:
+- Nation's Right-Wing Critique
+- Politics
+- History
+- Political Theory
+- Political science (General)
+lang: en
+language: English
+lastmod: '2026-04-04'
+layout: ''
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+license: CC0-1.0
+linkTitle: Nation's Right-Wing Critique
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-04-04'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: nations-right-wing-critique.docx
+    tool: pandoc 3.6
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:nations-right-wing-critique
+  intent: ''
+  is_report: true
+  kind: critical analysis
+  level: ''
+  method: ''
+  methods: []
+  name: Nation's Right-Wing Critique
+  notes: ''
+  number: 085
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Nation's Right-Wing Critique
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: 085
+report-number: 085
+report-year: '2026'
+report_no: 85
+report_number: 85
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 85
+series-title: Marginalia Reports
+series_number: 85
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: nations-right-wing-critique
+status: complete
+subject:
+- Politics
+- History
+subjects:
+- Politics
+- History
+subtitle: ''
+summary: '- **Nations as Imposed Constructs:** Many modern nation-states were defined top-down by colonizers,
+  conquerors or bureaucrats, not by the people who lived there. Colonial powers drew artificial borders—often
+  straight lines on maps—that spl…'
+tags:
+- nations-right-wing-critique
+- politics
+- history
+- political-theory
+title: Nation's Right-Wing Critique
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

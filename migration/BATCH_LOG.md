@@ -367,3 +367,7 @@ ART-0076 imports Liberalism, Equality, and the Leftward Drift Thesis; three prop
 ## C01 media-conversion import 03 — ART-0077
 
 ART-0077 imports Formalizing the Connection Between Modern Progressive Politics and Marxism; five markers, five mechanisms, seven case leads and eight policy families retained; three-marker threshold unvalidated. Two diagrams source-only with narrative-derived substitutes; tracking parameters omitted in current text. No new source audit. Two related manuscripts textually distinct. Catalog 77; queue 165; pending 28, media-conversion 2. ART-0076 CI passed.
+
+## C01 media-conversion import 04 — ART-0078
+
+ART-0078 imports A Conservative Critique of Nationalism: Localism, Borders, and Political Belonging; four perspectives, three historical comparisons, five institutional proposals retained. Audience-specific persuasion playbook not carried into current edition; conditional causal model and competing arguments. Three maps source-only, absolute paths and raw diagrams removed. No new external audit or visual inspection. Two related sources textually distinct. Catalog 78; queue 165; pending 27, media-conversion 1. ART-0077 CI passed.

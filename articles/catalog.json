@@ -2798,6 +2798,65 @@
         "ART-0035"
       ],
       "next_action": "Audit dated party programs, organizational histories and primary texts; reconstruct harmonized labor and welfare indicators; compare alternative genealogies and negative cases; independently verify both diagram assets before reuse."
+    },
+    {
+      "id": "ART-0078",
+      "slug": "nations-right-wing-critique",
+      "title": "A Conservative Critique of Nationalism: Localism, Borders, and Political Belonging",
+      "source_title": "Nation's Right-Wing Critique",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional-political-theory-and-historical-comparison; inherited-source-leads; causal-claims-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/nations-right-wing-critique",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "40e55688161c704464e09d870b0ebedd2ee28357"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "08b96126652919cf7b068cfa3b20c9cac10a44b1"
+          }
+        ],
+        "excluded_assets": [
+          {
+            "name": "assets/media/rId38.png",
+            "git_blob_sha": "7920f1c2d9a7bfe8290c89d5f4f65630a38e9d14",
+            "size_bytes": 241210,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited caption identifies comparative African colonial maps. Exact visual identity, accuracy and reproduction rights not independently verified."
+          },
+          {
+            "name": "assets/media/rId41.png",
+            "git_blob_sha": "c0d7c0a90f0a56d56ad4b19540831afa5a659537",
+            "size_bytes": 2164876,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited caption identifies a Sykes–Picot map. Exact visual identity, accuracy and reproduction rights not independently verified."
+          },
+          {
+            "name": "assets/media/rId44.png",
+            "git_blob_sha": "f22edf3d4575e9ba201b06984a8f47f359045ae2",
+            "size_bytes": 349245,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited caption identifies a Partition of India map. Exact visual identity, accuracy and reproduction rights not independently verified."
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; three maps and third-party rights independently unverified.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Inherited narrative and bibliography inspected; four theoretical perspectives, three historical comparisons and five institutional proposals retained. Conditional border hypothesis and competing arguments distinguished from findings. Audience-specific persuasion playbook not carried into current edition. Three maps source-only; absolute paths and raw diagrams removed. No new external audit or visual inspection. Two related manuscripts textually distinct.",
+      "related_articles": [
+        "ART-0075",
+        "ART-0073"
+      ],
+      "next_action": "Audit primary historical records and border research; compare diverse peaceful and conflict cases; assess constitutional tradeoffs and verify all three map assets before reuse."
     }
   ]
 }
