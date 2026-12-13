@@ -267,3 +267,7 @@ Updated cannabis legal landscape through 2026-12-12. Corrected limited Schedule 
 ## C01 high-scrutiny import 08 — ART-0057
 
 Reframed Formalizing the Elite Xenophilia Hypothesis as a provisional, non-essentialist framework on elite preferences, migration policy and political incorporation. Replaced loaded “native majority/outsider” categories with institutional and legal-status terms; disaggregated actors and motives; removed non-comparable cross-country statistics and broken diagram; strong spite/anti-majority motive claims explicitly unproven. Comparative cases retained as prompts, not controlled comparisons. No exhaustive citation audit or causal inference. CC0 declared; no usable diagram asset/inherited changelog. Inventory imported-provisional 51, pending-review 50; high-scrutiny 19. Catalog 57; queue 165.
+
+## C01 high-scrutiny import 09 — ART-0058
+
+Consolidated two near-identical HasanAbi popularity reports (six-word shingle Jaccard 0.99948) into one historical 2018–2025 case study; second retained as alternate provenance. Removed stale/undated metrics, self-selected audience demographics, weakly sourced allegations, unsupported platform-bias and controversy-causes-growth claims. Distinguishes attention, participation, agenda-setting and persuasion. No current metrics, representative survey, income estimate or enforcement audit. Both source packages CC0; no assets/inherited changelog. Inventory imported-provisional 52, pending-review 49, consolidated-alternate 2; high-scrutiny 17. Catalog 58; queue 165.

@@ -1969,6 +1969,60 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Full inherited Markdown and metadata inspected. Reframed the loaded term 'elite xenophilia' as a provisional label, disaggregated elite actors and migrant populations, removed non-comparable cross-national numerical snapshot and broken diagram, and downgraded strong anti-majority motive claims. The current edition preserves historical case prompts but does not independently reverify every statistic or establish causal effects.",
       "next_action": "Build a case-by-case primary-source evidence matrix for stated motives, policy instruments, migration outcomes and political incorporation; verify demographic/electoral statistics and counterfactuals before any stronger causal claim."
+    },
+    {
+      "id": "ART-0058",
+      "slug": "hasan",
+      "title": "HasanAbi as a Platform-Native Political Brand: A Historical Case Study (2018–2025)",
+      "source_title": "HasanAbi as a Platform-Native Political Brand",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "historical-platform-case-study; metrics-dated-or-removed; causal-inferences-limited",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/hasan",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "d42422b9dc7c32f267ea2d1f0756c4c38d3efc66"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "2a54feb4573bac22855b69e5de4369fbb70e4c8c"
+          }
+        ],
+        "alternates": [
+          {
+            "slug": "hasanabi-popularity-analysis",
+            "repository": "sguzman/ai-research-reports",
+            "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+            "path": "data/md/hasanabi-popularity-analysis",
+            "relationship": "alternate-conversion",
+            "history": "absent-at-pinned-source",
+            "review": "Near-identical earlier report; six-word shingle Jaccard 0.99948 against canonical source. Retained as alternate provenance only, not a separate article.",
+            "files": [
+              {
+                "name": "main.md",
+                "git_blob_sha": "2c67874ac9d934e54fd870d107d11ee978f55b7d"
+              },
+              {
+                "name": "article.yaml",
+                "git_blob_sha": "7148e189fc059b0300e579a0120ef49a98330d13"
+              }
+            ]
+          }
+        ]
+      },
+      "source_date_note": "The canonical inherited report's quantitative snapshot largely ends in mid-2025; this edition is explicitly a historical 2018–2025 case study, not a current audience ranking.",
+      "rights": "CC0-1.0 declared in both inherited metadata packages; independent rights review not performed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Two inherited reports were compared and found to be near-identical (six-word shingle Jaccard 0.99948); the longer/newer 'hasan' report is canonical and the other is retained as an alternate. Current edition removes undated/outdated metrics, self-selected audience demographics, unsupported platform-bias claims, causal claims linking controversy to growth and weakly sourced characterizations. No current popularity data collected.",
+      "next_action": "If updated beyond 2025, rebuild all metrics from timestamped TwitchTracker, SullyGnome and StreamsCharts observations; define each measure, avoid treating followers as unique viewers, and require representative audience or official platform data for demographic and enforcement claims."
     }
   ]
 }

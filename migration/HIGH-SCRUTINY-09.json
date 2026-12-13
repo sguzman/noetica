@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "canonical": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/hasan",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "d42422b9dc7c32f267ea2d1f0756c4c38d3efc66"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "2a54feb4573bac22855b69e5de4369fbb70e4c8c"
+      }
+    ]
+  },
+  "alternate": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/hasanabi-popularity-analysis",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "2c67874ac9d934e54fd870d107d11ee978f55b7d"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "7148e189fc059b0300e579a0120ef49a98330d13"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0058",
+  "checked_on": "2026-12-12",
+  "comparison": {
+    "method": "six-word shingle Jaccard over normalized source Markdown",
+    "similarity": 0.99948,
+    "decision": "Near-identical reports; longer/newer 'hasan' source canonical; 'hasanabi-popularity-analysis' preserved as alternate provenance only."
+  },
+  "findings": [
+    {
+      "claim": "Mid-2025 follower and watch-time figures describe current popularity.",
+      "disposition": "removed-from-current-article",
+      "note": "The metrics are dated and not a current December 2026 observation; current article is explicitly a 2018-2025 historical case study."
+    },
+    {
+      "claim": "A self-selected Reddit/community survey describes the channel's audience demographics.",
+      "disposition": "rejected",
+      "note": "Sampling frame is not representative; no population-level demographic claim retained."
+    },
+    {
+      "claim": "Controversy causes durable popularity growth.",
+      "disposition": "qualified",
+      "note": "Controversy may create attention volatility but the inherited reports do not establish causality or long-term retention."
+    },
+    {
+      "claim": "Twitch gave preferential enforcement to HasanAbi relative to other creators.",
+      "disposition": "removed-as-unsubstantiated",
+      "note": "The comparison lacks equivalent case definitions, policy versions, prior histories, appeals and denominator."
+    },
+    {
+      "claim": "Follower count and watch time establish political persuasion or influence.",
+      "disposition": "rejected",
+      "note": "Distinguishes attention, participation, agenda-setting, mobilization and persuasion; each requires different evidence."
+    },
+    {
+      "claim": "The two inherited reports should be separate Noetica articles.",
+      "disposition": "consolidated",
+      "note": "Near-identical text; alternate retained in source package and catalog provenance, not duplicated as a separate work."
+    }
+  ],
+  "limitations": [
+    "No current channel metrics collected.",
+    "No representative audience survey.",
+    "No income estimate.",
+    "No causal estimate of controversy's effect on growth.",
+    "No platform enforcement audit.",
+    "No full source-by-source verification of every inherited citation."
+  ]
+}

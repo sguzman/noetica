@@ -1,0 +1,153 @@
+---
+abstract: 1. **Executive Summary** Hasan “HasanAbi” Piker has emerged as one of the most prominent political
+  commentators in the livestreaming era, leveraging Twitch’s interactive platform to cultivate a massive
+  following and influence online political discourse. This report examines the origins of Piker’s popularity,
+  the mechanics sustaining his community engagement, and the challenges and ethical questions surrounding
+  his content from 2015 to the present. Piker’s career trajectory illustrates a savvy blend of traditional
+  political commentary and new-media tactics. After early years producing left-leaning news content for
+  *The Young Turks* (TYT) on Facebook and YouTube, Piker transitioned to Twitch in 2018 to reach younger
+  audiences[\[1\]](https://en.wikipedia.org/wiki/Hasan_Piker#:~:text=Twitch).…
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Mathematics
+- History of Mathematics
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-01-25'
+description: 1. **Executive Summary** Hasan “HasanAbi” Piker has emerged as one of the most prominent
+  political commentators in the livestreaming era, leveraging Twitch’s interactive platform to cultivate
+  a massive following and influence online politi…
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: urn:marginalia:hasanabi-popularity-analysis
+isCJKLanguage: false
+keywords:
+- HasanAbi Popularity Analysis
+- Mathematics
+- History of Mathematics
+lang: en
+language: English
+lastmod: '2026-01-25'
+layout: ''
+library_of_congress_classification:
+  class: QA
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Mathematics
+license: CC0-1.0
+linkTitle: HasanAbi Popularity Analysis
+markup: ''
+number-sections: false
+outputs: []
+plate_id: ''
+publishDate: '2026-01-25'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-04-20'
+    source_docx: HasanAbi Popularity Analysis.docx
+    tool: pandoc 3.6
+  discipline: mathematics
+  domain: mathematics
+  emphasis: ''
+  focus: ''
+  id: urn:marginalia:hasanabi-popularity-analysis
+  intent: ''
+  is_report: true
+  kind: analytical report
+  level: ''
+  method: ''
+  methods: []
+  name: HasanAbi Popularity Analysis
+  notes: ''
+  number: '004'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: ''
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: mathematical history and theory
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: HasanAbi Popularity Analysis
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '004'
+report-number: '004'
+report-year: '2026'
+report_no: 4
+report_number: 4
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 4
+series-title: Marginalia Reports
+series_number: 4
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: hasanabi-popularity-analysis
+status: complete
+subject:
+- Mathematics
+- History of mathematics
+subjects:
+- Mathematics
+- History of mathematics
+subtitle: ''
+summary: 1. **Executive Summary** Hasan “HasanAbi” Piker has emerged as one of the most prominent political
+  commentators in the livestreaming era, leveraging Twitch’s interactive platform to cultivate a massive
+  following and influence online politi…
+tags:
+- hasanabi-popularity-analysis
+- mathematics
+- history-of-mathematics
+- math-history
+title: HasanAbi Popularity Analysis
+toc: false
+toc-depth: 0
+toc-title: ''
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

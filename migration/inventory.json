@@ -2001,7 +2001,7 @@
       "slug": "hasan",
       "path": "data/md/hasan",
       "source_tree_sha": "f992ac39278665a446cd774b77cc4a8cec91c5f4",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "HasanAbi as a Platform-Native Political Brand",
         "lifecycle": "draft",
@@ -2026,7 +2026,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2035,14 +2035,35 @@
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
-        ]
+        ],
+        "reason": "High-scrutiny public-figure/platform analysis consolidated with near-identical alternate report (six-word shingle Jaccard 0.99948). Historical 2018-2025 case study; removes stale/undated metrics, self-selected audience demographics, weakly sourced allegations, unsupported preferential-enforcement and controversy-causes-growth claims. Distinguishes attention, participation and influence.",
+        "next": "Any update beyond 2025 requires timestamped Twitch metrics, consistent definitions, representative audience research and evidence before claims about persuasion or enforcement bias.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "d42422b9dc7c32f267ea2d1f0756c4c38d3efc66",
+            "size_bytes": 190013
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "2a54feb4573bac22855b69e5de4369fbb70e4c8c",
+            "size_bytes": 5254
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Historical 2018-2025 case study of platform-native political media.",
+          "limitations": "No current popularity metrics, representative audience survey, income estimate, causal analysis or platform enforcement audit."
+        }
       }
     },
     {
       "slug": "hasanabi-popularity-analysis",
       "path": "data/md/hasanabi-popularity-analysis",
       "source_tree_sha": "b5f759018124f15c67ad77bc8f5afff80808f945",
-      "state": "pending-review",
+      "state": "consolidated-alternate",
       "legacy": {
         "title": "HasanAbi Popularity Analysis",
         "lifecycle": "complete",
@@ -2068,7 +2089,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "consolidated-alternate",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -2077,7 +2098,16 @@
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
-        ]
+        ],
+        "reason": "Near-identical alternate of canonical source 'hasan'; six-word shingle Jaccard 0.99948. Preserved as alternate provenance under ART-0058; not a separate article.",
+        "next": "Do not import separately unless a future content diff identifies substantively distinct material.",
+        "checked_on": "2026-12-12",
+        "disposition": {
+          "canonical_slug": "hasan",
+          "work_id": "ART-0058",
+          "relationship": "near-identical alternate conversion",
+          "similarity": 0.99948
+        }
       }
     },
     {
@@ -5207,10 +5237,10 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 51,
+      "imported-provisional": 52,
       "excluded-legacy-archived": 10,
-      "pending-review": 50,
-      "consolidated-alternate": 1,
+      "pending-review": 49,
+      "consolidated-alternate": 2,
       "held-legacy-blocked": 3
     },
     "method": "Mechanical legacy metadata; conservative no-assets candidates, confirmed queue states. Not claim validation.",
@@ -5219,7 +5249,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 19,
+        "high-scrutiny": 17,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,
