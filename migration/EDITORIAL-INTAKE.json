@@ -16,7 +16,7 @@
     "reviewed-text": 5,
     "reviewed-media": 2,
     "high-scrutiny": 0,
-    "media-conversion": 1,
+    "media-conversion": 0,
     "long-form": 22,
     "draft-recovery": 4,
     "standard-text": 13
@@ -45,9 +45,7 @@
     },
     "media-conversion": {
       "description": "Unreviewed with local assets, links or legacy media; establish rights and safe conversion before publication.",
-      "items": [
-        "piketty-liberal-pmc-critique"
-      ]
+      "items": []
     },
     "long-form": {
       "description": "Unreviewed text over 100,000 source bytes; section-wise review and duplicate comparison.",

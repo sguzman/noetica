@@ -4360,7 +4360,7 @@
       "slug": "piketty-liberal-pmc-critique",
       "path": "data/md/piketty-liberal-pmc-critique",
       "source_tree_sha": "59a8cf9686312deca5e9a3be0d8e8337b78858c1",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "'Piketty and the Liberal PMC: A Critique'",
         "lifecycle": "complete",
@@ -4389,7 +4389,7 @@
       },
       "intake": {
         "cohort": "media-conversion",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -4397,8 +4397,49 @@
           "assign register and readiness; record limits",
           "asset provenance and relative link/render validation",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "Bounded executive-compensation framework; source-only chart and narrative-derived mechanism table; broader PMC claim requires independent evidence.",
+        "next": "Audit Piketty's relevant passages and cited compensation studies; harmonize historical CEO-pay series; verify dated corporate and legal records; evaluate rival models and independently verify chart data and rights.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "7c08e24bd108ef5a0267d4f90900fc6c443d8cc7",
+            "size_bytes": 54476
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "4df1fb6cc44931384b3315682235fe3062216f95",
+            "size_bytes": 4103
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Executive pay and managerial-power hypothesis",
+          "limitations": "No independent external audit, visual inspection or replication. Quantitative, causal and legal claims unvalidated.",
+          "excluded_assets": [
+            {
+              "name": "assets/media/rId32.png",
+              "git_blob_sha": "ab86127fe488b40e56afb64abe875e88d999b0a5",
+              "size_bytes": 230746,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited CEO-to-worker compensation chart; visual identity, underlying series, vintage, definitions and reproduction rights not independently verified. Measurement discussion substituted without reproducing unverified values."
+            }
+          ],
+          "related_source_shingle_jaccard": [
+            {
+              "id": "ART-0036",
+              "jaccard": 0
+            },
+            {
+              "id": "ART-0039",
+              "jaccard": 0
+            }
+          ]
+        }
+      },
+      "noetica_id": "ART-0079"
     },
     {
       "slug": "prestige-economy-of-knowledge-in-early-modern-europe-c-1100-c-1850",
@@ -5880,9 +5921,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 72,
+      "imported-provisional": 73,
       "excluded-legacy-archived": 10,
-      "pending-review": 27,
+      "pending-review": 26,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5893,7 +5934,7 @@
         "reviewed-text": 5,
         "reviewed-media": 2,
         "high-scrutiny": 0,
-        "media-conversion": 1,
+        "media-conversion": 0,
         "long-form": 22,
         "draft-recovery": 4,
         "standard-text": 13

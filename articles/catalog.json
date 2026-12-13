@@ -2857,6 +2857,51 @@
         "ART-0073"
       ],
       "next_action": "Audit primary historical records and border research; compare diverse peaceful and conflict cases; assess constitutional tradeoffs and verify all three map assets before reuse."
+    },
+    {
+      "id": "ART-0079",
+      "slug": "piketty-liberal-pmc-critique",
+      "title": "Piketty and Managerial Rent Extraction: Executive Pay, Governance, and Inequality",
+      "source_title": "Piketty and the Liberal PMC: A Critique",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional-political-economy-framework; inherited-source-leads; quantitative-and-causal-claims-unvalidated",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/piketty-liberal-pmc-critique",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "7c08e24bd108ef5a0267d4f90900fc6c443d8cc7"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "4df1fb6cc44931384b3315682235fe3062216f95"
+          }
+        ],
+        "excluded_assets": [
+          {
+            "name": "assets/media/rId32.png",
+            "git_blob_sha": "ab86127fe488b40e56afb64abe875e88d999b0a5",
+            "size_bytes": 230746,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited CEO-to-worker compensation chart; visual identity, underlying series, vintage, definitions and reproduction rights not independently verified. Measurement discussion substituted without reproducing unverified values."
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; chart and third-party rights independently unverified.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Inherited narrative and bibliography inspected; four mechanisms, seven case leads and five policy families retained. Narrowed scope to actual executive-pay evidence; inconsistent legal/chronological and cross-country assertions withheld. One chart source-only; raw diagram and absolute paths removed. No new external audit or visual inspection. Two related sources textually distinct.",
+      "related_articles": [
+        "ART-0036",
+        "ART-0039"
+      ],
+      "next_action": "Audit Piketty's relevant passages and cited compensation studies; harmonize historical CEO-pay series; verify dated corporate and legal records; evaluate rival models and independently verify chart data and rights."
     }
   ]
 }

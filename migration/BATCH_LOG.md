@@ -371,3 +371,7 @@ ART-0077 imports Formalizing the Connection Between Modern Progressive Politics 
 ## C01 media-conversion import 04 — ART-0078
 
 ART-0078 imports A Conservative Critique of Nationalism: Localism, Borders, and Political Belonging; four perspectives, three historical comparisons, five institutional proposals retained. Audience-specific persuasion playbook not carried into current edition; conditional causal model and competing arguments. Three maps source-only, absolute paths and raw diagrams removed. No new external audit or visual inspection. Two related sources textually distinct. Catalog 78; queue 165; pending 27, media-conversion 1. ART-0077 CI passed.
+
+## C01 media-conversion import 05 — ART-0079
+
+ART-0079 imports Piketty and Managerial Rent Extraction: Executive Pay, Governance, and Inequality; four mechanisms, seven case leads, five policy families retained. Scope narrowed to actual compensation evidence; incompatible measurements, legal chronology and cross-country claims withheld. Chart source-only; absolute paths and raw diagram removed. No new external audit or visual inspection. Two related sources textually distinct. Media-conversion cohort complete (5/5); catalog 79; queue 165; pending 26 (22 long-form, 4 draft-recovery). ART-0078 CI passed.
