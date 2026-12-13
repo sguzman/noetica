@@ -2131,6 +2131,534 @@
       },
       "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
       "next_action": "Study threat models, trust boundaries, usability and privacy trade-offs; keep scope defensive and compare existing software research before activation."
+    },
+    {
+      "id": "RQ-0097",
+      "priority": 97,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Politics as competition among elites",
+      "disciplines": [
+        "political sociology",
+        "political theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 102,
+        "original_title": "Politics as elite competition and intrigue"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare elite theory with pluralist and institutional accounts; distinguish documented strategic competition from speculative intrigue."
+    },
+    {
+      "id": "RQ-0098",
+      "priority": 98,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Interoperability and interdependence among video game economies",
+      "disciplines": [
+        "game studies",
+        "economics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 104,
+        "original_title": "Interconnectedness of video game economies"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define cross-game exchange and shared infrastructure; compare closed economies with interoperable systems and distinguish actual transfers from analogies."
+    },
+    {
+      "id": "RQ-0099",
+      "priority": 99,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "An economy as a composition of interacting subeconomies",
+      "disciplines": [
+        "economics",
+        "systems theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 105,
+        "original_title": "Real economy as summation of smaller economies"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify aggregation and interaction rules; examine when sectoral models omit network effects and feedback."
+    },
+    {
+      "id": "RQ-0100",
+      "priority": 100,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Identity-based political mobilization and caste analogies",
+      "disciplines": [
+        "political sociology",
+        "comparative politics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 107,
+        "original_title": "Identity politics as the new caste system"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define caste in historical and institutional terms; test whether the analogy explains durable stratification or obscures important distinctions."
+    },
+    {
+      "id": "RQ-0101",
+      "priority": 101,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Conservative political traditions and the preservation of hierarchy",
+      "disciplines": [
+        "political theory",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 108,
+        "original_title": "Conservative politics as preserving hierarchies"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare distinct conservative traditions and their justifications or criticisms of inherited hierarchy; avoid treating all conservatives as a single doctrine."
+    },
+    {
+      "id": "RQ-0102",
+      "priority": 102,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Elite preferences and the allocation of economic resources",
+      "disciplines": [
+        "political economy",
+        "economics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 110,
+        "original_title": "Economy as satisfying elite desires"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify preference transmission through institutions, ownership and market power; compare against consumer demand and public-choice explanations."
+    },
+    {
+      "id": "RQ-0103",
+      "priority": 103,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Axie Infinity as a case study in platform extraction",
+      "disciplines": [
+        "game studies",
+        "political economy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 111,
+        "original_title": "Axie Infinity: Extractive software"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define extraction and compare platform fees, participant returns and incentives over a documented period; distinguish hypotheses from findings."
+    },
+    {
+      "id": "RQ-0104",
+      "priority": 104,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "A comparative framework for extractive economic regimes",
+      "disciplines": [
+        "political economy",
+        "institutional economics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 112,
+        "original_title": "Extractive economic regimes"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define extraction, rents and coercion; compare institutional mechanisms and competing accounts of legitimate exchange."
+    },
+    {
+      "id": "RQ-0105",
+      "priority": 105,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Symbolic analysis across computational regimes",
+      "disciplines": [
+        "computer science",
+        "philosophy of computation"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 113,
+        "original_title": "Symbolic analysis and computational regimes"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify what constitutes a computational regime and how symbolic representations and inference differ across models."
+    },
+    {
+      "id": "RQ-0106",
+      "priority": 106,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Computational regimes as semantic universes",
+      "disciplines": [
+        "computer science",
+        "philosophy of language"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 114,
+        "original_title": "Computation regimes as semantic universes"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define semantic domains and interpretation functions; distinguish formal semantics from the proposed universe metaphor."
+    },
+    {
+      "id": "RQ-0107",
+      "priority": 107,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Decomposing asset-price movements across speculative regimes",
+      "disciplines": [
+        "financial economics",
+        "mathematical modeling"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 115,
+        "original_title": "Stock price movement as summation of all speculative regimes at play"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Specify a testable decomposition and identifiability limits; compare RQ-0019 and distinguish regime attribution from causal proof."
+    },
+    {
+      "id": "RQ-0108",
+      "priority": 108,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Revolts against rationalism in intellectual and political history",
+      "disciplines": [
+        "intellectual history",
+        "philosophy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 116,
+        "original_title": "Revolte against the rational"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Clarify which conception of rationality is contested; select documented movements and compare their arguments without assuming a common cause."
+    },
+    {
+      "id": "RQ-0109",
+      "priority": 109,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Rationalization as political practice",
+      "disciplines": [
+        "political theory",
+        "sociology"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 117,
+        "original_title": "Rationalizing process as political praxis"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish administrative rationalization, deliberative reasoning and instrumental action; compare their institutional consequences."
+    },
+    {
+      "id": "RQ-0110",
+      "priority": 110,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Elite displacement and the hypothesis of social flattening",
+      "disciplines": [
+        "political sociology",
+        "history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 118,
+        "original_title": "The Great Flattening: the fall of the our dear elites"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define elite displacement and measurable hierarchy changes; compare elite circulation with actual reductions in concentration."
+    },
+    {
+      "id": "RQ-0111",
+      "priority": 111,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "The vulnerability of managerial and expert authority",
+      "disciplines": [
+        "political sociology",
+        "public administration"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 119,
+        "original_title": "The fall of the mangerial elite expert state"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define expert-state institutions and proposed mechanisms of decline; test against cases of persistence and adaptation."
+    },
+    {
+      "id": "RQ-0112",
+      "priority": 112,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Debt obligations and the institutional enforcement of repayment",
+      "disciplines": [
+        "political economy",
+        "law"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 120,
+        "original_title": "Debt is not the issue: forcing repayment is"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish debt creation, repayment terms, default and enforcement; compare welfare and institutional trade-offs rather than assume enforcement is always harmful."
+    },
+    {
+      "id": "RQ-0113",
+      "priority": 113,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Non-repayable financing with accruing governance rights",
+      "disciplines": [
+        "institutional economics",
+        "political economy"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 121,
+        "original_title": "Alternative debt: no repayment but virtual power accrues to the lender"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Formalize the proposed rights and incentives; distinguish grants, equity, voting rights and debt; assess concentration and accountability risks."
+    },
+    {
+      "id": "RQ-0114",
+      "priority": 114,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "The amplification of contradictions as a concept in political praxis",
+      "disciplines": [
+        "political theory",
+        "intellectual history"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 122,
+        "original_title": "Inflaming contradictions as political praxis"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Study documented theoretical accounts and critiques of the concept; distinguish descriptive analysis from endorsement or practical mobilization."
+    },
+    {
+      "id": "RQ-0115",
+      "priority": 115,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Expert authority and institutional legitimacy in the age of AI",
+      "disciplines": [
+        "public administration",
+        "technology studies"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 123,
+        "original_title": "Contradiction of the expert state in the age of AI"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare AI-supported expertise with substitution and accountability mechanisms; specify which institutional contradictions are hypothesized."
+    },
+    {
+      "id": "RQ-0116",
+      "priority": 116,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "An index of elite concentration and institutional entrenchment",
+      "disciplines": [
+        "political sociology",
+        "measurement theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 124,
+        "original_title": "Elite index: measuring the strength and entrenchment of the elite"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define the population, dimensions and indicators; evaluate construct validity, sensitivity and limitations before proposing a composite index."
+    },
+    {
+      "id": "RQ-0117",
+      "priority": 117,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Taxation as symbolic political action",
+      "disciplines": [
+        "fiscal sociology",
+        "political theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 125,
+        "original_title": "Taxes as a symbolic act"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Distinguish revenue, redistribution, incentives and expressive functions; compare documented cases and alternative interpretations."
+    },
+    {
+      "id": "RQ-0118",
+      "priority": 118,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Semantic and syntactic change: the verb itch as a case study",
+      "disciplines": [
+        "linguistics",
+        "historical linguistics"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 127,
+        "original_title": "Semantic drift: the word itch (from intransitive to transitive) as an example"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Verify whether the proposed transitivity shift occurred using dated corpora and dictionaries; distinguish semantic change from syntactic variation."
+    },
+    {
+      "id": "RQ-0119",
+      "priority": 119,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "The neuron as a biological unit of computation",
+      "disciplines": [
+        "neuroscience",
+        "computer science"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 128,
+        "original_title": "Neuron as a biological unit of computation"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Compare biological signaling and computational abstractions; define the level of analysis and avoid equating neurons with digital logic gates."
+    },
+    {
+      "id": "RQ-0120",
+      "priority": 120,
+      "status": "candidate",
+      "kind": "living-article",
+      "title": "Neural computation in adversarial or noisy environments",
+      "disciplines": [
+        "computational neuroscience",
+        "information theory"
+      ],
+      "origin": {
+        "kind": "recovered-owner-idea",
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "notes/treatise.md",
+        "blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13",
+        "line": 129,
+        "original_title": "Neurons as computation in an adversarial environment"
+      },
+      "epistemic_status": "unassessed; recovered owner proposal, not an established claim",
+      "next_action": "Define adversarial, noisy and competitive environments separately; specify models and evidence for robustness claims."
     }
   ]
 }

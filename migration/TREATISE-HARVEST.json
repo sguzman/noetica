@@ -53,6 +53,19 @@
       "new_candidates": 24,
       "related": 0,
       "held": 6
+    },
+    {
+      "id": 4,
+      "date": "2026-12-12",
+      "range": [
+        101,
+        130
+      ],
+      "reviewed": 30,
+      "previously_queued": 1,
+      "new_candidates": 24,
+      "related": 3,
+      "held": 2
     }
   ],
   "entries": [
@@ -598,10 +611,187 @@
       "batch": 3
     },
     {
+      "line": 101,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Undefined adversarial-domain concept; clarify domain, agents and intended analytical framework before promotion.",
+      "batch": 4
+    },
+    {
+      "line": 102,
+      "disposition": "candidate",
+      "queue_id": "RQ-0097",
+      "batch": 4
+    },
+    {
       "line": 103,
       "disposition": "candidate",
       "queue_id": "RQ-0021",
       "batch": 0
+    },
+    {
+      "line": 104,
+      "disposition": "candidate",
+      "queue_id": "RQ-0098",
+      "batch": 4
+    },
+    {
+      "line": 105,
+      "disposition": "candidate",
+      "queue_id": "RQ-0099",
+      "batch": 4
+    },
+    {
+      "line": 106,
+      "disposition": "held-for-clarification-or-screening",
+      "reason": "Undefined recursive anchor-point construct; recover notation, intended mechanism and relation to RQ-0035 before promotion.",
+      "batch": 4
+    },
+    {
+      "line": 107,
+      "disposition": "candidate",
+      "queue_id": "RQ-0100",
+      "batch": 4
+    },
+    {
+      "line": 108,
+      "disposition": "candidate",
+      "queue_id": "RQ-0101",
+      "batch": 4
+    },
+    {
+      "line": 109,
+      "disposition": "related-to-existing",
+      "queue_id": "RQ-0090",
+      "reason": "Potential extension concerning succession and escalation of managerial authority; distinguish mechanisms from a general assertion before separate promotion.",
+      "batch": 4
+    },
+    {
+      "line": 110,
+      "disposition": "candidate",
+      "queue_id": "RQ-0102",
+      "batch": 4
+    },
+    {
+      "line": 111,
+      "disposition": "candidate",
+      "queue_id": "RQ-0103",
+      "batch": 4
+    },
+    {
+      "line": 112,
+      "disposition": "candidate",
+      "queue_id": "RQ-0104",
+      "batch": 4
+    },
+    {
+      "line": 113,
+      "disposition": "candidate",
+      "queue_id": "RQ-0105",
+      "batch": 4
+    },
+    {
+      "line": 114,
+      "disposition": "candidate",
+      "queue_id": "RQ-0106",
+      "batch": 4
+    },
+    {
+      "line": 115,
+      "disposition": "candidate",
+      "queue_id": "RQ-0107",
+      "batch": 4
+    },
+    {
+      "line": 116,
+      "disposition": "candidate",
+      "queue_id": "RQ-0108",
+      "batch": 4
+    },
+    {
+      "line": 117,
+      "disposition": "candidate",
+      "queue_id": "RQ-0109",
+      "batch": 4
+    },
+    {
+      "line": 118,
+      "disposition": "candidate",
+      "queue_id": "RQ-0110",
+      "batch": 4
+    },
+    {
+      "line": 119,
+      "disposition": "candidate",
+      "queue_id": "RQ-0111",
+      "batch": 4
+    },
+    {
+      "line": 120,
+      "disposition": "candidate",
+      "queue_id": "RQ-0112",
+      "batch": 4
+    },
+    {
+      "line": 121,
+      "disposition": "candidate",
+      "queue_id": "RQ-0113",
+      "batch": 4
+    },
+    {
+      "line": 122,
+      "disposition": "candidate",
+      "queue_id": "RQ-0114",
+      "batch": 4
+    },
+    {
+      "line": 123,
+      "disposition": "candidate",
+      "queue_id": "RQ-0115",
+      "batch": 4
+    },
+    {
+      "line": 124,
+      "disposition": "candidate",
+      "queue_id": "RQ-0116",
+      "batch": 4
+    },
+    {
+      "line": 125,
+      "disposition": "candidate",
+      "queue_id": "RQ-0117",
+      "batch": 4
+    },
+    {
+      "line": 126,
+      "disposition": "related-to-existing",
+      "queue_id": "RQ-0055",
+      "reason": "Related proposal concerning the possible social functions of parasocial relationships; retain as an extension without assuming necessity.",
+      "batch": 4
+    },
+    {
+      "line": 127,
+      "disposition": "candidate",
+      "queue_id": "RQ-0118",
+      "batch": 4
+    },
+    {
+      "line": 128,
+      "disposition": "candidate",
+      "queue_id": "RQ-0119",
+      "batch": 4
+    },
+    {
+      "line": 129,
+      "disposition": "candidate",
+      "queue_id": "RQ-0120",
+      "batch": 4
+    },
+    {
+      "line": 130,
+      "disposition": "related-to-existing",
+      "queue_id": "RQ-0079",
+      "reason": "Related price-side distinction; determine whether producer versus consumer price measures justify a separate empirical proposal rather than duplicate the market-classification scope.",
+      "batch": 4
     },
     {
       "line": 175,
@@ -635,13 +825,13 @@
     }
   ],
   "counts": {
-    "candidate": 76,
-    "held-for-clarification-or-screening": 19,
-    "related-to-existing": 1
+    "candidate": 100,
+    "held-for-clarification-or-screening": 21,
+    "related-to-existing": 4
   },
-  "untriaged_unchecked": 87,
+  "untriaged_unchecked": 58,
   "next": {
-    "start_line": 101,
+    "start_line": 131,
     "method": "Continue bounded line-by-line triage, skip existing dispositions; compare against queue and catalog. Cross-project overlap checks remain prerequisites to activation."
   }
 }
