@@ -736,7 +736,7 @@
       "slug": "civilizing-injustice-colonial-conquest-and-moral-pretexts",
       "path": "data/md/civilizing-injustice-colonial-conquest-and-moral-pretexts",
       "source_tree_sha": "2fb2bfa3e411b7207a1443c64c1183ea942cba1e",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Civilizing Injustice_ Colonial Conquest and Moral Pretexts",
         "lifecycle": "complete",
@@ -763,7 +763,7 @@
       },
       "intake": {
         "cohort": "media-conversion",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -771,8 +771,47 @@
           "assign register and readiness; record limits",
           "asset provenance and relative link/render validation",
           "resolve or explicitly disposition census flags"
-        ]
-      }
+        ],
+        "reason": "Three historical cases and normative argument reconstructed; legal distinctions corrected and media exclusions documented.",
+        "next": "Audit Indian and Algerian historical sources and McKinley's order; inspect Resolution 2625, Nicaragua and historical occupation law; verify both illustrations against original collection records before reuse.",
+        "checked_on": "2026-12-13",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "84594dc868e53b9c9b01939f98fa2b2db70e2b15",
+            "size_bytes": 46867
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "04e9fec0e57934019d4746cd95c9355355a67349",
+            "size_bytes": 4320
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Historical and normative comparison",
+          "limitations": "Four indexed checks; historical and legal audit pending; both illustrations source-only.",
+          "excluded_assets": [
+            {
+              "name": "assets/media/rId31.png",
+              "git_blob_sha": "cfa406b71951c71c112fd844eee41ac123c227ff",
+              "size_bytes": 774450,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited caption claims public domain museum artwork; image identity and attribution not verified against collection record."
+            },
+            {
+              "name": "assets/media/rId41.png",
+              "git_blob_sha": "71b4d55b0b68364915c5d4be4e4c036e13fb5d62",
+              "size_bytes": 1155611,
+              "disposition": "source-only-unverified-rights",
+              "reason": "Inherited caption and bibliography claim Paris Musées CC0 poster; exact image match and rights not independently verified."
+            }
+          ],
+          "related_source_shingle_jaccard": 0.0006125574272588055
+        }
+      },
+      "noetica_id": "ART-0075"
     },
     {
       "slug": "co-opting-the-left",
@@ -5690,9 +5729,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 68,
+      "imported-provisional": 69,
       "excluded-legacy-archived": 10,
-      "pending-review": 31,
+      "pending-review": 30,
       "consolidated-alternate": 3,
       "held-legacy-blocked": 3
     },
@@ -5703,7 +5742,7 @@
         "reviewed-text": 5,
         "reviewed-media": 2,
         "high-scrutiny": 0,
-        "media-conversion": 5,
+        "media-conversion": 4,
         "long-form": 22,
         "draft-recovery": 4,
         "standard-text": 13

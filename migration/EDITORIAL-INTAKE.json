@@ -16,7 +16,7 @@
     "reviewed-text": 5,
     "reviewed-media": 2,
     "high-scrutiny": 0,
-    "media-conversion": 5,
+    "media-conversion": 4,
     "long-form": 22,
     "draft-recovery": 4,
     "standard-text": 13
@@ -46,7 +46,6 @@
     "media-conversion": {
       "description": "Unreviewed with local assets, links or legacy media; establish rights and safe conversion before publication.",
       "items": [
-        "civilizing-injustice-colonial-conquest-and-moral-pretexts",
         "liberalism-equality-and-the-leftward-drift-thesis",
         "modern-progressive-marxism",
         "nations-right-wing-critique",

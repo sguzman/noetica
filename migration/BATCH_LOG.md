@@ -355,3 +355,7 @@ ART-0073 imports Land-Rooted Regional Cultures, Institutional Norms, and Politic
 ## C01 high-scrutiny import 26 — ART-0074
 
 ART-0074 imports Taylor Lorenz and the Ethics of Internet-Culture Journalism as a bounded provisional ethics framework after two partial screening passes. Indexed attribution and correction checks; no adjudication of personal allegations or replication of asserted empirical analysis. Cover retained source-only. High-scrutiny cohort exhausted (0 pending); remaining cohorts 5 media-conversion, 22 long-form, 4 draft-recovery. Catalog 74; queue 165; pending 31. Full source/privacy audit outstanding. Prior screening CI passed (49132624946).
+
+## C01 media-conversion import 01 — ART-0075
+
+ART-0075 imports Civilizing Injustice? Colonial Conquest and Moral Pretexts; three historical cases and four normative concerns retained; four indexed HTML records checked. Corrected Charter exceptions, R2P scope and historical legal distinctions; both images source-only, absolute paths and raw timeline removed. Full historical/legal and image rights audit pending. Catalog 75; queue 165; pending 30, media-conversion 4. ART-0074 CI passed.

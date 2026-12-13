@@ -2646,6 +2646,56 @@
         "ART-0072"
       ],
       "next_action": "Audit the dated original articles and corrections; review historical ethics-code versions and newsroom standards; validate or discard asserted sentiment research; complete source-by-source and privacy review."
+    },
+    {
+      "id": "ART-0075",
+      "slug": "civilizing-injustice-colonial-conquest-and-moral-pretexts",
+      "title": "Civilizing Injustice? Colonial Conquest and Moral Pretexts",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional-historical-and-normative-comparison; targeted-legal-checks; archival-audit-pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/civilizing-injustice-colonial-conquest-and-moral-pretexts",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "84594dc868e53b9c9b01939f98fa2b2db70e2b15"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "04e9fec0e57934019d4746cd95c9355355a67349"
+          }
+        ],
+        "excluded_assets": [
+          {
+            "name": "assets/media/rId31.png",
+            "git_blob_sha": "cfa406b71951c71c112fd844eee41ac123c227ff",
+            "size_bytes": 774450,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited caption claims public domain museum artwork; image identity and attribution not verified against collection record."
+          },
+          {
+            "name": "assets/media/rId41.png",
+            "git_blob_sha": "71b4d55b0b68364915c5d4be4e4c036e13fb5d62",
+            "size_bytes": 1155611,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited caption and bibliography claim Paris Musées CC0 poster; exact image match and rights not independently verified."
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; both illustrations and third-party rights unverified.",
+      "imported": "2026-12-13",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Inherited narrative and metadata reviewed. Three historical cases and four normative concerns retained. Four targeted indexed HTML records checked; corrected Charter exceptions, R2P scope, historical-law distinction and chronology. Both images source-only; absolute paths and raw timeline removed. Related ART-0068 source shingle Jaccard 0.000613.",
+      "related_articles": [
+        "ART-0068"
+      ],
+      "next_action": "Audit Indian and Algerian historical sources and McKinley's order; inspect Resolution 2625, Nicaragua and historical occupation law; verify both illustrations against original collection records before reuse."
     }
   ]
 }
