@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/articles",
+    "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+    "checklist": "notes/treatise.md",
+    "checklist_blob": "1c44dd59b14151bf8aa368051b43a70ed6b49c13"
+  },
+  "date": "2026-12-12",
+  "policy": "Checked and data/done are historical source labels, not proof of publication or editorial maturity. No text imported, no source modified, no queue activated. Exact title/slug comparison is not content deduplication. Drafts and trash-bin excluded from this tranche.",
+  "entries": [
+    {
+      "slug": "truth-as-process",
+      "title": "Truth as Process",
+      "checklist_line": 5,
+      "checklist_title": "truth as a process",
+      "body": {
+        "path": "data/done/truth-as-process/output/truth-as-process.md",
+        "blob": "e4950b990fb401d9bb8d002e8e403df0ada274a7"
+      },
+      "metadata": {
+        "path": "data/done/truth-as-process/articles.yaml",
+        "blob": "2fcb651d0b5caa7fc1eace2c24908ecf31ef74ec"
+      },
+      "inherited_status": "draft",
+      "draft_flag_conflict": false,
+      "rights": "CC0-1.0 declared in article metadata; third-party quotations not independently reviewed",
+      "exact_catalog_slug_or_title_match": [],
+      "related_queue": [
+        "RQ-0035",
+        "RQ-0025",
+        "RQ-0129"
+      ],
+      "disposition": "formal-correction-required",
+      "reason": "The default negative output while a computation runs is not a decision of nonhalting. Reframe as semidecision or a time-indexed observation, not a solution to the halting problem.",
+      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+    },
+    {
+      "slug": "what-is-an-inclusive-institution",
+      "title": "What Is an Inclusive Institution?",
+      "checklist_line": 6,
+      "checklist_title": "What is a Progressive Institution",
+      "body": {
+        "path": "data/done/what-is-an-inclusive-institution/what-is-an-inclusive-institution.md",
+        "blob": "4ed5ead4c575a11c4bdf7384aa6236b67167cb54"
+      },
+      "metadata": {
+        "path": "data/done/what-is-an-inclusive-institution/articles.yaml",
+        "blob": "4918ee9c4e6da712fe9bf50abaf2884de33774c1"
+      },
+      "inherited_status": "draft",
+      "draft_flag_conflict": false,
+      "rights": "CC0-1.0 declared in article metadata; third-party quotations not independently reviewed",
+      "exact_catalog_slug_or_title_match": [],
+      "related_queue": [
+        "RQ-0057",
+        "RQ-0065",
+        "RQ-0076"
+      ],
+      "disposition": "candidate-for-editorial-import",
+      "reason": "Distinct normative essay on alignment of institutional rhetoric, administrative capacity and accountability; preserve voice and flag unsupported generalizations.",
+      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+    },
+    {
+      "slug": "what-is-in-a-book",
+      "title": "What Is in a Book?",
+      "checklist_line": 7,
+      "checklist_title": "What is in a book",
+      "body": {
+        "path": "data/done/what-is-in-a-book/output/what-is-in-a-book.md",
+        "blob": "9d95ef189d5742f59a1ba2b38dc9e3c60f214443"
+      },
+      "metadata": {
+        "path": "data/done/what-is-in-a-book/articles.yaml",
+        "blob": "8680c46e380f1e8eec63e47b64ad0e188f20ee50"
+      },
+      "inherited_status": "draft",
+      "draft_flag_conflict": false,
+      "rights": "CC0-1.0 declared in article metadata; third-party quotations not independently reviewed",
+      "exact_catalog_slug_or_title_match": [],
+      "related_queue": [
+        "RQ-0040",
+        "RQ-0015",
+        "RQ-0023"
+      ],
+      "disposition": "candidate-for-editorial-import",
+      "reason": "Existing essay substantially develops book fungibility and semantic ambiguity; link related queue proposals without assuming duplicates. Typed-tuple and commutativity claims require clarification.",
+      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+    },
+    {
+      "slug": "iterated-function-algebra",
+      "title": "The Tragedy of Formalism",
+      "checklist_line": 8,
+      "checklist_title": "Syntax of Closed Form Polynomial Iteration",
+      "body": {
+        "path": "data/done/iterated-function-algebra/output/iterated-function-algebra.md",
+        "blob": "6cbbd4c6d4839f36cd814b393337c0d2ab2b05b1"
+      },
+      "metadata": {
+        "path": "data/done/iterated-function-algebra/articles.yaml",
+        "blob": "f522cfe95534d33f99b4d6bb74b5926e7a56f098"
+      },
+      "inherited_status": "draft",
+      "draft_flag_conflict": true,
+      "rights": "CC0-1.0 declared in article metadata; third-party quotations not independently reviewed",
+      "exact_catalog_slug_or_title_match": [],
+      "related_queue": [
+        "RQ-0043",
+        "RQ-0035",
+        "RQ-0025"
+      ],
+      "disposition": "cross-project-review-required",
+      "reason": "Historical claims and proposed polynomial iteration machinery require mathematical review; compare Zetesis and related formal research before deciding canonical home.",
+      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+    },
+    {
+      "slug": "death-by-manager",
+      "title": "Death by Manager",
+      "checklist_line": 9,
+      "checklist_title": "death by manager",
+      "body": {
+        "path": "data/done/death-by-manager/output/death-by-manager.md",
+        "blob": "39a95ac29ff078396d4006b4c8f40515dcde5464"
+      },
+      "metadata": {
+        "path": "data/done/death-by-manager/articles.yaml",
+        "blob": "5eba44a6d4a182d308af0ea225800734a35587fd"
+      },
+      "inherited_status": "draft",
+      "draft_flag_conflict": false,
+      "rights": "CC0-1.0 declared in article metadata; third-party quotations not independently reviewed",
+      "exact_catalog_slug_or_title_match": [],
+      "related_queue": [
+        "RQ-0069",
+        "RQ-0090",
+        "RQ-0111"
+      ],
+      "disposition": "substantive-revision-required",
+      "reason": "Polemical class-wide generalizations require evidence and narrower scope; distinguish organizational mechanisms from blanket judgments; compare managerial and Rebel-PMC articles.",
+      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+    },
+    {
+      "slug": "aggression-as-iteration-rate",
+      "title": "Aggression as Iteration Rate",
+      "checklist_line": 10,
+      "checklist_title": "Aggression as Strategic Iteration",
+      "body": {
+        "path": "data/done/aggression-as-iteration-rate/output/aggression-as-iteration-rate.md",
+        "blob": "d49eed6e8706f4d0afdc8ce29072077080f624f5"
+      },
+      "metadata": {
+        "path": "data/done/aggression-as-iteration-rate/articles.yaml",
+        "blob": "c9ea917e3372f73e9dcd6e846032499adb64d28f"
+      },
+      "inherited_status": "draft",
+      "draft_flag_conflict": false,
+      "rights": "CC0-1.0 declared in article metadata; third-party quotations not independently reviewed",
+      "exact_catalog_slug_or_title_match": [],
+      "related_queue": [
+        "RQ-0094",
+        "RQ-0120"
+      ],
+      "disposition": "substantive-revision-required",
+      "reason": "Separate mathematical sketch of competing impulses from unsupported genetic determinism and broad biological claims; require empirical and construct review.",
+      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+    }
+  ],
+  "counts": {
+    "completed_folder_packages": 6,
+    "checked_entries": 6,
+    "candidate_for_editorial_import": 2,
+    "formal_correction_required": 1,
+    "cross_project_review_required": 1,
+    "substantive_revision_required": 2
+  },
+  "next": "Inventory nine data/drafts packages, check body-level duplicates and mislabeled files, then return to screened import candidates."
+}
