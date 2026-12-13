@@ -85,9 +85,11 @@
         "RQ-0015",
         "RQ-0023"
       ],
-      "disposition": "candidate-for-editorial-import",
+      "disposition": "imported-provisional",
       "reason": "Existing essay substantially develops book fungibility and semantic ambiguity; link related queue proposals without assuming duplicates. Typed-tuple and commutativity claims require clarification.",
-      "inspection": "metadata and targeted text excerpts; not a full claim audit"
+      "inspection": "metadata and targeted text excerpts; not a full claim audit",
+      "work_id": "ART-0045",
+      "review": "Full source and metadata inspected; conditional formal reconstruction with explicit assumptions and limitations; no literature audit."
     },
     {
       "slug": "iterated-function-algebra",
@@ -170,11 +172,11 @@
   "counts": {
     "completed_folder_packages": 6,
     "checked_entries": 6,
-    "candidate_for_editorial_import": 1,
+    "candidate_for_editorial_import": 0,
     "formal_correction_required": 1,
     "cross_project_review_required": 1,
     "substantive_revision_required": 2,
-    "imported_provisional": 1
+    "imported_provisional": 2
   },
-  "next": "Review What Is in a Book? for editable legacy import."
+  "next": "Screen Truth as Process for formal correction and editable import; distinguish semidecision and time-indexed observation from a total halting decider."
 }

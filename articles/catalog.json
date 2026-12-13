@@ -1495,6 +1495,39 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Full inherited Markdown inspected; AI-assisted normative reconstruction and preliminary claim classification, no empirical literature review or independent validation.",
       "next_action": "Define inclusion with affected communities, distinguish enforceable obligations from aspirational commitments, examine documented institutional cases and counterexamples, and compare related queue proposals."
+    },
+    {
+      "id": "ART-0045",
+      "slug": "what-is-in-a-book",
+      "title": "What Is in a Book?",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "conceptual-proposal-partially-formalized",
+      "source": {
+        "repository": "sguzman/articles",
+        "commit": "c264c26cdfbeb55fbaa230ab47a3875710cee183",
+        "path": "data/done/what-is-in-a-book",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "source_name": "output/what-is-in-a-book.md",
+            "git_blob_sha": "9d95ef189d5742f59a1ba2b38dc9e3c60f214443"
+          },
+          {
+            "name": "article.yaml",
+            "source_name": "articles.yaml",
+            "git_blob_sha": "8680c46e380f1e8eec63e47b64ad0e188f20ee50"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; no extended third-party quotations in reviewed body; independent rights review not performed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Full inherited Markdown and metadata inspected; AI-assisted conceptual reconstruction with elementary counterexamples and conditional formal model; no literature or novelty audit.",
+      "next_action": "Compare bibliographic identity, formal semantics, information equivalence and ambiguity models with relevant scholarship; evaluate context-dependent equivalence and compare RQ-0015, RQ-0040 and RQ-0023 without activating them."
     }
   ]
 }

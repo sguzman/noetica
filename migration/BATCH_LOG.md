@@ -207,3 +207,7 @@ Lines 71–100 dispositioned, 24 candidates and six holds. Queue 96; 96/183 unch
 ## Treatises editorial import 01 — ART-0044
 
 Full inherited Markdown and metadata reviewed. Original two blobs retained with exact source-name mapping. Normative reconstruction retains mission, feasibility and accountability argument; historical hegemony claim unassessed. No empirical or legal research. Narrow pinned-source validator extension and four regression tests added; CI pending. Catalog 44; queue 165 unchanged. Next: What Is in a Book?
+
+## Treatises editorial import 02 — ART-0045
+
+ART-0044 CI passed (49053112017). Full inherited text and metadata reviewed; exact originals retained. Distinguishes bibliographic identity, purpose-relative semantic equivalence, fixed-universe constraint intersection and order-dependent natural language. Formalizations conditional; no literature audit or novelty claim. Catalog 45, queue 165. Both screened import candidates exhausted. CI pending. Next: Truth as Process formal correction screening.
