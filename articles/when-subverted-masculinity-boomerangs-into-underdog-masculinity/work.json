@@ -1,0 +1,34 @@
+{
+  "id": "ART-0066",
+  "slug": "when-subverted-masculinity-boomerangs-into-underdog-masculinity",
+  "title": "When “Subverted Masculinity” Boomerangs into “Underdog Masculinity”",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional-media-reception-hypothesis; inherited-case-interpretations-unverified",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/when-subverted-masculinity-boomerangs-into-underdog-masculinity",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "e41fa7eaa137441fe8c3e5ab923f3b8b8937d6a4"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "a71bf60f9c3cca38cb8248a8488e2963415e6e6b"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
+  "imported": "2026-12-13",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Inherited analytical sections inspected; four indexed scholarly records checked. Six case leads, ten coding categories and five hypotheses retained; mismatched citations, raw diagrams, unverified metrics and prompt residue removed. No new primary script inspection or audience measurement. Distinct scope from ART-0065; prior companion comparison Jaccard 0.00008.",
+  "related_articles": [
+    "ART-0065"
+  ],
+  "next_action": "Inspect authoritative scripts and finished scenes with exact locators; audit inherited citations; construct comparison corpus and reliable coding; measure reception directly before claiming audience effects."
+}

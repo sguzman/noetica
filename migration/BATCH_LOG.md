@@ -307,3 +307,7 @@ ART-0064 imports Migration Regimes and Indirect Employer Subsidies; six conditio
 ## C01 high-scrutiny import 17 — ART-0065
 
 ART-0065 imports Symbolic Post-Masculinity as a conditional status-signaling hypothesis. Three response modes and four hypotheses retained; compensatory signaling distinguished from performativity; economic trends do not establish behavior. Two PubMed abstracts and two indexed scholarly records checked. Unverified numerical claims removed; one illustration source-only. Companion underdog manuscript shingle Jaccard 0.00008. Catalog 65; queue 165; pending 40, high-scrutiny 9. ART-0064 CI passed.
+
+## C01 high-scrutiny import 18 — ART-0066
+
+ART-0066 imports the underdog masculinity media-reception hypothesis; six case leads, ten coding categories and five hypotheses retained. Distinguishes reach, empathy, aspiration and endorsement. Four indexed scholarly records checked; no fresh script inspection or audience measurement. Removes mismatched citation links, raw diagrams, unverified metrics and scope-question residue. Catalog 66; queue 165; pending 39, high-scrutiny 8. ART-0065 CI passed.
