@@ -2211,6 +2211,51 @@
         "ART-0041"
       ],
       "next_action": "Complete primary-opinion and statutory checks, subsequent-treatment audit, four-state comparisons, tribal/territorial jurisdiction and rendering review."
+    },
+    {
+      "id": "ART-0064",
+      "slug": "mass-and-indiscriminate-immigration-as-indirect-corporate-welfare",
+      "title": "Migration Regimes and Indirect Employer Subsidies",
+      "source_title": "Mass and Indiscriminate Immigration as Indirect Corporate Welfare",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "conditional-political-economy-hypothesis; targeted-source-checks; causal-transfer-unmeasured",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/mass-and-indiscriminate-immigration-as-indirect-corporate-welfare",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "1baddec2f55b186d2e8cb4e52ed8220ce8ae063b"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "8b1a5e527366b0ebe6f1054e3aae71692f7cdcab"
+          }
+        ],
+        "excluded_assets": [
+          {
+            "name": "assets/media/rId39.png",
+            "git_blob_sha": "4c1637fe8ecd2c20a420d8aef73c0751c7b1115b",
+            "size_bytes": 27650,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Inherited diagram excluded from current edition; provenance not verified. Binary remains at pinned source."
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed; diagram excluded.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Inherited body and metadata inspected in sections. Targeted indexed checks of National Academies, ILO and Bracero study records. Distinguishes employer advantage from subsidy, retains six conditional mechanisms and adds explicit counterfactuals. Removes unverified numerical estimates and current legal assertions. Related manuscripts compared by six-word shingles: 0.00000, 0.00121.",
+      "related_articles": [
+        "ART-0035",
+        "ART-0057"
+      ],
+      "next_action": "Audit study-level estimates and current program rules; pre-register counterfactuals, outcomes and falsifiers; compare permit mobility reforms and fiscal incidence without assuming employer rents."
     }
   ]
 }

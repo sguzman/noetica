@@ -299,3 +299,7 @@ ART-0063 imports Structure and Sources of American Law as a bounded institutiona
 ## C01 high-scrutiny reconciliation 15 — ART-0056 alternate
 
 C01 high-scrutiny reconciliation 15: Kern County and the Cannabis Legal Environment consolidated under ART-0056. Normalized letter/number token and URL sequences match exactly; raw bytes differ. Both source files preserved; referenced cover absent from pinned tree. No change to current article text or legal findings; no fresh legal audit. Catalog 63; queue 165; pending 42, high-scrutiny 11, consolidated alternates 3. ART-0063 CI passed.
+
+## C01 high-scrutiny import 16 — ART-0064
+
+ART-0064 imports Migration Regimes and Indirect Employer Subsidies; six conditional mechanisms retained, employer benefit distinguished from subsidy, explicit counterfactuals and falsifiers added. Targeted indexed National Academies, ILO and Bracero study records checked. Unverified coefficients/current law removed; one diagram retained source-only with hash. Related source shingle Jaccard 0.00000, 0.00121. Catalog 64; queue 165; pending 41, high-scrutiny 10. Prior duplicate-reconciliation CI passed.

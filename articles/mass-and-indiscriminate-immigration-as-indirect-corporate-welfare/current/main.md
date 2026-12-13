@@ -1,0 +1,50 @@
+# Migration Regimes and Indirect Employer Subsidies
+
+## Thesis and scope
+
+The inherited report asks whether some migration regimes confer policy-created economic advantages on employers. This is a conditional political-economy hypothesis, not an assertion that migration or migrants are inherently harmful. The relevant comparison is between feasible institutional arrangements, including different work-permit mobility rules, labor protections and public financing, rather than between groups defined by nationality or origin.
+
+An employer benefit is not necessarily a subsidy. A subsidy in the conventional fiscal sense involves public support; a broader functional analogy requires evidence that policy transfers value or risk to firms relative to a specified counterfactual. Ordinary gains from trade, production or labor matching are not sufficient. Employer market power, wage incidence, public expenditure and social welfare must be measured separately.
+
+## Proposed mechanisms
+
+| Channel | Conditional hypothesis | Competing explanation or test |
+|---|---|---|
+| Labor supply | Wage growth may slow in narrowly exposed occupations | Demand growth, complementary skills and capital adjustment may offset supply effects |
+| Employer dependence | Restrictions on changing employers may weaken workers' exit options | Compare mobility reforms, contract terms and enforcement rather than nationality |
+| Collective bargaining | Retaliation risk and weak remedies may impair organizing | Separate immigration status from sector-specific labor law and employer practices |
+| Technology | Ready access to labor may delay substitution toward capital in some tasks | Other technologies complement workers; output and crop mix may change |
+| Fiscal incidence | Public adjustment costs and private benefits may accrue to different actors | Count taxes, public goods, transfers and long-run effects; establish the counterfactual |
+| Firm sorting | Workers with limited options may enter lower-paying establishments | Credentials, language, geography and discrimination may also affect matching |
+
+These channels need not occur together. A worker may receive substantial gains relative to their alternatives while still facing exploitative employment conditions. The objective is to identify institutional constraints and their effects without discounting workers' agency or rights.
+
+## Bounded evidence
+
+The National Academies' 2017 synthesis finds positive long-run aggregate growth effects and generally small overall long-run wage effects on native-born workers, with potential adverse effects concentrated among some close substitutes, particularly earlier immigrants. This does not establish a general employer subsidy. The distribution of effects across occupations, time horizons and households is central. [National Academies, report announcement](https://www.nationalacademies.org/news/new-report-assesses-the-economic-and-fiscal-consequences-of-immigration).
+
+ILO research on sponsorship arrangements in parts of the Middle East identifies restrictions on worker mobility and risks of exploitation. This provides a concrete rationale for studying employer-linked permits and reforms. It does not establish uniform conditions across all countries or current legal rules in any specific jurisdiction. [ILO, promoting internal labour market mobility](https://www.ilo.org/publications/thematic-brief-promoting-internal-labour-market-mobility-arab-states).
+
+Clemens, Lewis and Postel's study of the termination of the Mexican Bracero program finds no convincing improvement in domestic agricultural wages or employment from exclusion, alongside adjustments in technology and crop composition. This historical case illustrates why reducing labor supply does not mechanically raise incumbent wages. It motivates a technology-adjustment hypothesis, not a universal claim that migration suppresses innovation. [Published article, 2018](https://doi.org/10.1257/aer.20170765); [working-paper summary](https://iza.org/publications/dp/10512/immigration-restrictions-as-active-labor-market-policy-evidence-from-the-mexican-bracero-exclusion).
+
+The National Academies' fiscal chapter also distinguishes tax receipts from public spending and discusses geographic variation in short-run burdens. Public provision of education and services is not itself a transfer to employers; demonstrating externalization requires identifying marginal costs, the beneficiaries of policy and an appropriate financing baseline. [National Academies, fiscal analysis](https://www.nationalacademies.org/read/23550/chapter/12).
+
+## Comparative research leads
+
+The original manuscript compares U.S. temporary agricultural and skilled-worker programs, sponsorship arrangements in Gulf states, British wage-distribution research, German refugee employment restrictions and Malaysian labor-market adjustment. Retain these as research leads, not validated rankings of employer dependence. The Mariel Boatlift literature is an especially useful sensitivity test: conflicting estimates require checking sample definitions, comparison cities, pre-trends and subsequent methodological criticism.
+
+Program counts, wage coefficients, fiscal projections and claims about current visa rules have been removed from this edition pending primary-source review. Certification counts must not be equated with admissions or unique workers. Historical program rules must not be presented as current law.
+
+## A testable framework
+
+Specify the intervention, comparison population, observation period and outcome before estimating a policy effect. For mobility reforms, compare quit rates, job transitions, wage progression, complaints and workplace outcomes, accounting for selection into permit categories. A decline in reported complaints could reflect either fewer violations or greater fear of reporting; triangulation with worker surveys and inspections is necessary.
+
+For the technology channel, examine investment, productivity, employment and output jointly. For fiscal incidence, distinguish federal and local budgets, marginal and average public costs, and short-run and lifetime accounting. For employer rents, measure profits or markups net of changes in demand, productivity and capital costs; a lower wage alone does not quantify a transfer.
+
+Possible falsifying observations include no improvement in worker mobility after a credible relaxation of employer ties, no differential change in wages or employer rents after an identified policy shock, or evidence that productivity and demand explain apparent gains without a policy-created transfer. Each would weaken a specified mechanism rather than settle all migration questions.
+
+## Policy implications and limitations
+
+Worker mobility, enforceable labor standards, accessible remedies and transparent public financing are possible institutional responses to the mechanisms considered here. Their effects and trade-offs should be evaluated rather than assumed. Migration can support entrepreneurship, innovation, demand, family welfare and adjustment to demographic change; restricting it can impose substantial costs on migrants, incumbent workers, consumers and firms.
+
+This edition is a bounded conceptual reconstruction with targeted indexed checks of the National Academies, ILO and Bracero study records. It is not a comprehensive literature review, causal estimate, current legal survey or finding that any named employer receives a subsidy. The original diagram is excluded from republication pending provenance review. The full inherited text remains available separately.
