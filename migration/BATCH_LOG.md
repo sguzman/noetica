@@ -287,3 +287,7 @@ Inherited vertical-farm report reframed as a dated Westbrook case study in econo
 ## C01 high-scrutiny import 13 — ART-0062
 
 Layered architecture retained; targeted indexed Bitcoin/Ethereum and SEC records checked. Raw diagram replaced by table, mismatched provider links and unsupported current legal, market and security claims removed. No investment guidance or full citation audit. Catalog 62, queue 165; pending 45, high-scrutiny 13. CI pending.
+
+## C01 inventory accounting correction
+
+Recounted 115 item records: 56 imported-provisional, 44 pending-review, 2 consolidated-alternate, 10 excluded-legacy-archived, 3 held-legacy-blocked. Earlier rolling pending summaries were overstated by one; preserve them as historical reports. Pending cohort counts independently reconcile to 44 (13 high-scrutiny, 5 media conversion, 22 long-form, 4 draft recovery). No item state, source text, catalog entry or research queue item changed. ART-0062 push CI succeeded. Catalog 62; queue 165.
