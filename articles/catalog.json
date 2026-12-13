@@ -1732,6 +1732,39 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Full inherited Markdown and metadata inspected. March 2026 NYT investigation, September 2026 civil suit, December 2026 civil complaints, Huerta's October death and selected official commemoration changes checked against major reporting and primary institutional sources. Kern County states case files are not available online; allegations are attributed, not adjudicated. No independent verification of underlying conduct or organizational liability.",
       "next_action": "Before mature status, update the selected commemorative-action inventory from official records, check publicly available docket summaries when possible, and maintain strict separation between reported allegations, complaint assertions and judicial findings."
+    },
+    {
+      "id": "ART-0051",
+      "slug": "current-year-structure-of-taxes-in-the-united-states",
+      "title": "U.S. Tax Structure: 2026 Parameters and Latest Fiscal Data",
+      "source_title": "Current-Year Structure of Taxes in the United States",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "dated-public-finance-overview; data-vintages-explicit; not-tax-advice",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/current-year-structure-of-taxes-in-the-united-states",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "84e4be16a40ec23b69b7b0df04313d97063e5b49"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "8c547529653938fabbc75fa860eb3aca94a1ff1d"
+          }
+        ]
+      },
+      "source_date_note": "The inherited draft's data cut was 2026-04-27. This revision updates official sources through 2026-12-12; statutory parameters, fiscal receipts, incidence and tax-gap estimates refer to different periods.",
+      "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Full inherited Markdown and metadata inspected. 2026 IRS parameters and Public Law 119-21 provisions, FY2026 Treasury Combined Statement, Treasury FY2027 tax-expenditure estimates, CBO 2023 distribution, IRS TY2022 tax-gap estimate, BEA Q3 2026 state/local receipts and California FY2026-27 budget estimates checked against official sources. Removed volatile tariff-surcharge claims and corrected data vintages. General educational overview only.",
+      "next_action": "Before any mature status, verify future IRS/FTB parameter releases and the next CBO, Treasury, BEA and California budget data vintages; keep clear distinction between actual receipts, estimates and statutory parameters."
     }
   ]
 }

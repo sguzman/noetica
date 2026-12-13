@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/current-year-structure-of-taxes-in-the-united-states",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "84e4be16a40ec23b69b7b0df04313d97063e5b49"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "8c547529653938fabbc75fa860eb3aca94a1ff1d"
+      }
+    ]
+  },
+  "noetica_work_id": "ART-0051",
+  "checked_on": "2026-12-12",
+  "data_vintages": {
+    "statutory_parameters": "TY2026",
+    "federal_receipts": "FY2026 actual",
+    "tax_expenditures": "FY2026 estimates in Treasury FY2027 report",
+    "distribution": "CBO calendar 2023",
+    "tax_gap": "IRS TY2022",
+    "state_local": "BEA Q3 2026 annualized",
+    "california": "FY2026-27 budget estimates"
+  },
+  "findings": [
+    {
+      "claim": "FY2025 actual receipts are the latest full-year federal receipts.",
+      "disposition": "outdated-and-replaced",
+      "note": "Treasury FY2026 Combined Statement reports $5.403T actual receipts."
+    },
+    {
+      "claim": "CBO 2022 is the latest all-federal distribution snapshot.",
+      "disposition": "outdated-and-replaced",
+      "note": "CBO published The Distribution of Household Income, 2023 on September 24, 2026."
+    },
+    {
+      "claim": "IRS tax gap TY2017-2019 is the latest estimate.",
+      "disposition": "outdated-and-replaced",
+      "note": "IRS TY2022 projected gross gap $696B, net $606B."
+    },
+    {
+      "claim": "BEA Q4 2025 is latest state-local current tax receipts.",
+      "disposition": "outdated-and-replaced",
+      "note": "BEA Q3 2026 annualized data now available; figures explicitly labeled annualized."
+    },
+    {
+      "claim": "California PIT is nearly 60% of 2024-25 General Fund revenue.",
+      "disposition": "updated",
+      "note": "FY2026-27 budget estimates show PIT $145.6B (63.2%), sales/use $35.6B (15.5%), corporation $45.2B (19.6%). Budget estimates, not actuals."
+    },
+    {
+      "claim": "Temporary 10% import surcharge under section 122 remains in force as described in April 2026 draft.",
+      "disposition": "omitted",
+      "note": "Current legal status not audited; no tariff-surcharge legal conclusion retained."
+    },
+    {
+      "claim": "Tax expenditure estimates can be added to produce a total revenue cost.",
+      "disposition": "corrected",
+      "note": "Treasury states estimates depend on baseline, behavior and interactions; it does not present a grand total."
+    },
+    {
+      "claim": "No-tax-on-tips/overtime provisions exempt all such wages from tax.",
+      "disposition": "corrected",
+      "note": "These are limited deductions with eligibility, caps and phaseouts; not blanket exemptions from payroll or state taxes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "IRS 2026 inflation adjustments",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+    },
+    {
+      "title": "IRS Working Families Tax Cuts",
+      "url": "https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions"
+    },
+    {
+      "title": "Treasury FY2026 Combined Statement",
+      "url": "https://fiscaldata.treasury.gov/static-data/published-reports/combined-statements/cs2026/2026_cs-final.pdf"
+    },
+    {
+      "title": "Treasury Tax Expenditures FY2027",
+      "url": "https://home.treasury.gov/system/files/131/Tax-Expenditures-FY2027.pdf"
+    },
+    {
+      "title": "CBO Distribution of Household Income 2023",
+      "url": "https://www.cbo.gov/publication/62761"
+    },
+    {
+      "title": "IRS Tax Gap",
+      "url": "https://www.irs.gov/newsroom/the-tax-gap"
+    },
+    {
+      "title": "BEA/FRED State and Local Current Receipts Q3 2026",
+      "url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53"
+    },
+    {
+      "title": "California 2026-27 Revenue Estimates",
+      "url": "https://ebudget.ca.gov/2026-27/pdf/BudgetSummary/RevenueEstimates.pdf"
+    },
+    {
+      "title": "California FTB 2025 schedules",
+      "url": "https://www.ftb.ca.gov/forms/2025/2025-540-tax-rate-schedules.pdf"
+    },
+    {
+      "title": "California Property Tax Overview",
+      "url": "https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf"
+    }
+  ],
+  "limitations": [
+    "Not individualized tax advice.",
+    "California TY2026 detailed schedule not located in this review; TY2025 schedule is explicitly labeled as latest found.",
+    "BEA state-local receipts are annualized rates, not final calendar-year collections.",
+    "Treasury tax-expenditure estimates are baseline-dependent and not additive.",
+    "No current tariff-surcharge legal status audit."
+  ]
+}

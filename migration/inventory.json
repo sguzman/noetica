@@ -1181,7 +1181,7 @@
       "slug": "current-year-structure-of-taxes-in-the-united-states",
       "path": "data/md/current-year-structure-of-taxes-in-the-united-states",
       "source_tree_sha": "6a35bd1572f25ea2c59f4d827a5225c751edebb2",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Current-Year Structure of Taxes in the United States",
         "lifecycle": "draft",
@@ -1210,7 +1210,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -1218,7 +1218,28 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "High-scrutiny public-finance overview updated through 2026-12-12. Replaced FY2025 federal receipts with official FY2026 Combined Statement, CBO 2022 incidence with CBO 2023 report, IRS TY2017-19 tax gap with TY2022 estimate, Q4 2025 BEA with Q3 2026 annualized data, and California 2024-25 revenue share with FY2026-27 budget estimates. Removed volatile temporary surcharge analysis; data vintages explicit; no tax advice.",
+        "next": "Before mature status, verify future IRS/FTB parameter releases and the next CBO, Treasury, BEA and California budget data vintages; maintain clear distinction between actual receipts, estimates and statutory parameters.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "84e4be16a40ec23b69b7b0df04313d97063e5b49",
+            "size_bytes": 43603
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "8c547529653938fabbc75fa860eb3aca94a1ff1d",
+            "size_bytes": 3901
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Dated U.S. tax structure overview: TY2026 parameters, FY2026 actual federal receipts, Treasury FY2026 tax expenditure estimates, CBO 2023 distribution, IRS TY2022 tax gap, BEA Q3 2026 annualized state/local receipts, California FY2026-27 budget estimates.",
+          "limitations": "Not tax advice; no 2026 California tax schedule located; temporary tariff surcharge status not audited and omitted; full secondary-source audit and browser QA pending."
+        }
       }
     },
     {
@@ -5060,9 +5081,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 44,
+      "imported-provisional": 45,
       "excluded-legacy-archived": 10,
-      "pending-review": 57,
+      "pending-review": 56,
       "consolidated-alternate": 1,
       "held-legacy-blocked": 3
     },
@@ -5072,7 +5093,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 26,
+        "high-scrutiny": 25,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,

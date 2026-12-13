@@ -1,0 +1,175 @@
+# U.S. Tax Structure: 2026 Parameters and Latest Fiscal Data
+
+## Scope and data vintages
+
+This is a dated overview of the federal, state and local tax systems in the United States, updated through December 12, 2026. It is not tax or legal advice, and it does not calculate anyone's tax liability.
+
+The latest data do not all describe the same year. Statutory parameters apply to tax year 2026; federal receipts are actual fiscal year 2026 amounts; the latest CBO distributional analysis covers calendar year 2023; the latest IRS tax-gap estimate reviewed here concerns tax year 2022; state and local receipts use BEA's third-quarter 2026 annualized data; and California's revenue mix comes from its 2026–27 budget estimates.
+
+| Topic | Data period | Measure |
+| --- | --- | --- |
+| Federal individual income-tax parameters | Tax year 2026 | Statutory brackets, deductions and exclusions |
+| Federal receipts | FY2026 | Actual budget receipts |
+| Tax expenditures | FY2026 estimates in Treasury's FY2027 budget report | Estimated revenue effects under stated baselines |
+| Distributional incidence | Calendar year 2023 | CBO analysis of income, transfers and federal taxes |
+| IRS tax gap | Tax year 2022 | Projected gross and net compliance gap |
+| State and local receipts | Q3 2026 | BEA annualized current-tax-receipt rates |
+| California General Fund revenue mix | FY2026–27 | Budget estimates, not final collections |
+
+The distinctions matter. A statutory rate is not a receipt, an estimate is not an outturn, and data from different years should not be combined as though they described one contemporaneous tax system.
+
+## The federal tax architecture
+
+Federal revenue is raised through several major instruments:
+
+- **Individual income taxes**, applied through progressive marginal rate schedules and a range of deductions, credits and preferential treatments.
+- **Payroll taxes**, chiefly Social Security and Medicare contributions.
+- **Corporate income taxes**, including the regular corporate rate and minimum-tax provisions for certain large corporations.
+- **Estate and gift taxes**, which apply to transfers above statutory exclusions.
+- **Excise taxes**, imposed on particular goods or activities.
+- **Customs duties**, collected on imports under applicable tariff schedules.
+
+The federal system is therefore broader than the individual income-tax brackets often used to describe it.
+
+## Tax year 2026: individual income-tax parameters
+
+The ordinary federal individual income tax retains seven marginal rates: 10, 12, 22, 24, 32, 35 and 37 percent. The following thresholds apply to taxable income, not gross income.
+
+| Marginal rate | Single filer | Married filing jointly |
+| --- | ---: | ---: |
+| 10% | $0–$12,400 | $0–$24,800 |
+| 12% | $12,400–$50,400 | $24,800–$100,800 |
+| 22% | $50,400–$105,700 | $100,800–$211,400 |
+| 24% | $105,700–$201,775 | $211,400–$403,550 |
+| 32% | $201,775–$256,225 | $403,550–$512,450 |
+| 35% | $256,225–$640,600 | $512,450–$768,700 |
+| 37% | Over $640,600 | Over $768,700 |
+
+The standard deduction for 2026 is $16,100 for single filers, $32,200 for married couples filing jointly and $24,150 for heads of household. The basic estate-tax exclusion is $15 million for decedents dying in 2026. [IRS, 2026 inflation adjustments](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill).
+
+Marginal rates apply only to the portion of taxable income within each bracket. They are not the same as a taxpayer's average or effective rate.
+
+### Other federal instruments
+
+Long-term capital gains and qualified dividends generally retain preferential 0, 15 and 20 percent rates, with the 3.8 percent net investment income tax applying to certain taxpayers above statutory thresholds. Short-term capital gains are generally taxed at ordinary income rates.
+
+The regular federal corporate income-tax rate remains 21 percent. The Inflation Reduction Act created a 15 percent corporate alternative minimum tax based on adjusted financial-statement income for certain very large corporations, generally those with average annual financial-statement income above $1 billion. It is a minimum-tax backstop, not a universal 15 percent rate for all companies. [IRS, Corporate Alternative Minimum Tax](https://www.irs.gov/inflation-reduction-act-of-2022/corporate-alternative-minimum-tax).
+
+For 2026, the Social Security contribution and benefit base is $184,500. The Old-Age, Survivors and Disability Insurance rate is 6.2 percent for employees and 6.2 percent for employers, or 12.4 percent for self-employment income, up to the wage base. Medicare payroll taxes operate separately and are not subject to that Social Security wage cap. [Social Security Administration, Contribution and Benefit Base](https://www.ssa.gov/oact/cola/cbb.html).
+
+## Major 2025–2028 individual tax provisions
+
+Public Law 119-21, commonly called the One Big Beautiful Bill Act, introduced or expanded several temporary individual deductions. The IRS groups many of these provisions under the label “Working Families Tax Cuts.” Their popular shorthand should not be mistaken for a complete exemption from all taxes.
+
+| Provision | Maximum deduction | Important qualification |
+| --- | ---: | --- |
+| Qualified tips | $25,000 | Applies to eligible tips and occupations; income phaseouts apply. |
+| Qualified overtime compensation | $12,500; $25,000 joint | Applies to the qualifying overtime premium, not all overtime wages; income phaseouts apply. |
+| Qualified passenger-vehicle loan interest | $10,000 | Subject to vehicle, loan and income requirements. |
+| Additional deduction for eligible seniors | $6,000 | Subject to age and income requirements. |
+
+These deductions apply for tax years 2025 through 2028 under current law. They reduce qualifying federal taxable income; they do not generally remove the underlying wages from payroll-tax calculations or eliminate all state tax consequences. Eligibility rules, documentation and phaseouts matter. [IRS, Working Families Tax Cuts provisions](https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions).
+
+## Federal receipts: FY2026 actual
+
+The Treasury Department's Combined Statement is the official publication of federal receipts and outlays. It reports total federal receipts of $5.403 trillion in fiscal year 2026, up 3.2 percent from FY2025.
+
+| Receipt source | FY2026 | Approx. share |
+| --- | ---: | ---: |
+| Individual income taxes | $2.846T | 52.7% |
+| Social insurance and retirement receipts | $1.812T | 33.5% |
+| Corporate income taxes | $381.4B | 7.1% |
+| Excise taxes | $106.0B | 2.0% |
+| Other receipts | $258.6B | 4.8% |
+| **Total** | **$5.403T** | **100%** |
+
+“Other” includes $38.7 billion in estate and gift taxes, $173.2 billion in customs duties and $46.7 billion in miscellaneous receipts. The figures show that individual income and social-insurance receipts together account for about 86 percent of federal receipts. These are fiscal-year cash/budget receipts, not a measure of the tax burden on a particular household. [Treasury, FY2026 Combined Statement, Receipts by Source](https://fiscaldata.treasury.gov/static-data/published-reports/combined-statements/cs2026/2026_cs-final.pdf).
+
+## Tax expenditures: spending through the tax code
+
+Tax expenditures are provisions that reduce or defer tax liability relative to a specified baseline, including exclusions, deductions, credits and preferential rates. They are not identical to direct spending. Their estimated size depends on the baseline chosen and on assumptions about how taxpayers and the rest of the tax code would respond if a provision changed.
+
+Treasury's FY2027 budget report estimates that, for FY2026, several large individual-income-tax provisions include:
+
+| Provision | FY2026 estimated receipt effect |
+| --- | ---: |
+| Exclusion of employer contributions for medical insurance and care | $295.7B |
+| Defined-contribution employer plans | $156.5B |
+| Preferential tax treatment of most capital gains | $135.3B |
+
+These figures are estimates, not audited amounts of cash spent. Treasury explicitly warns that the estimates are interdependent and should not be summed into a single total: each provision is generally estimated while other provisions remain in place, and behavioral responses are not fully reflected. [Treasury, Tax Expenditures Fiscal Year 2027](https://home.treasury.gov/system/files/131/Tax-Expenditures-FY2027.pdf).
+
+## Distribution and compliance
+
+### Distributional incidence
+
+The latest CBO distributional report reviewed here covers 2023. It finds that income was more equally distributed after means-tested transfers and federal taxes than before them. Average income before transfers and taxes rose 5 percent for households in the lowest quintile between 2022 and 2023, while it fell 9 percent for households in the top 1 percent, largely because of lower realized capital gains. CBO also reports that the effect of federal taxes and transfers on inequality was broadly similar to 2022. These findings describe 2023, not the distributional effects of every 2026 tax provision. [CBO, The Distribution of Household Income, 2023](https://www.cbo.gov/publication/62761).
+
+For the narrower individual income tax, IRS Statistics of Income data for tax year 2023 show that the top 1 percent of returns reported 20.6 percent of adjusted gross income and paid 40.4 percent of individual income taxes. This is not a measure of all federal taxes, and it should not be substituted for CBO's broader household analysis. [IRS, Individual Income Tax Returns, Complete Report](https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-complete-report-publication-1304).
+
+### The tax gap
+
+The IRS's latest tax-gap estimate reviewed here concerns tax year 2022. The projected gross tax gap was $696 billion; after late payments and enforcement, the projected net tax gap was $606 billion. The estimated voluntary compliance rate was approximately 85 percent.
+
+The tax gap includes underreporting, underpayment and nonfiling. It is an estimate of taxes not paid on time under current law, not a list of individually proven cases or a direct measure of fraud. The estimates also arrive with a lag because they require statistical modeling and administrative data. [IRS, The Tax Gap](https://www.irs.gov/newsroom/the-tax-gap).
+
+## State and local taxation
+
+State and local governments rely on a different mix of revenue sources from the federal government. Property taxes are especially important to local governments, while states commonly use personal income taxes, general sales taxes, corporate income taxes and excises.
+
+BEA's third-quarter 2026 data put state and local current tax receipts at an annualized rate of approximately $2.814 trillion. Within that framework, property-tax receipts were about $825.5 billion and sales-tax receipts about $656.8 billion; personal current taxes were about $671.7 billion and corporate income taxes about $190.4 billion. Taxes on production and imports form a broader BEA category that includes several types of state and local taxes. These are annualized current-receipt rates, not a final calendar-year collection total. [BEA/FRED, State and Local Government Current Receipts, Q3 2026](https://fred.stlouisfed.org/release/tables?eid=5337&rid=53).
+
+Census quarterly collections data and BEA's national-income-accounting estimates do not measure exactly the same thing. Differences in timing, coverage and accounting basis mean their totals should not be added together or treated as competing measurements of one identical quantity.
+
+## California: revenue concentration and property-tax rules
+
+California's 2026–27 budget estimates General Fund revenue of approximately $230.3 billion from the major tax sources shown below:
+
+| Revenue source | FY2026–27 estimate | Approx. share of General Fund |
+| --- | ---: | ---: |
+| Personal income tax | $145.6B | 63.2% |
+| Sales and use tax | $35.6B | 15.5% |
+| Corporation tax | $45.2B | 19.6% |
+| Other sources | $4.0B | 1.7% |
+
+These are budget estimates, not final receipts. The concentration in personal income and corporation taxes makes California's General Fund sensitive to high-income earnings, business profits and capital-gains realizations. The Department of Finance's forecast discusses these sources as important drivers of revisions to the revenue outlook. [California Department of Finance, 2026–27 Revenue Estimates](https://ebudget.ca.gov/2026-27/pdf/BudgetSummary/RevenueEstimates.pdf).
+
+California's detailed individual income-tax schedules are state-specific. The latest detailed Franchise Tax Board schedules located in this review are for tax year 2025; they should not be presented as a verified 2026 schedule. The state also has a distinct property-tax framework under Proposition 13, including a general 1 percent rate limit plus voter-approved debt rates and limits on annual assessed-value growth between reassessment events. [California FTB, 2025 Tax Rate Schedules](https://www.ftb.ca.gov/forms/2025/2025-540-tax-rate-schedules.pdf) · [California State Board of Equalization, Property Tax Overview](https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf).
+
+## Interpretation and limitations
+
+Several distinctions are essential when reading these figures:
+
+1. **Marginal rates are not effective rates.** The top bracket applies only to income within that bracket.
+2. **Tax-year parameters are not fiscal-year receipts.** Tax year 2026 rates and FY2026 receipts describe different accounting periods.
+3. **Estimates are not actual collections.** Tax expenditures, budget revenue forecasts and tax-gap calculations depend on assumptions and data vintages.
+4. **Distributional datasets have lags.** The latest CBO household analysis reviewed here covers 2023; it does not directly measure the effects of all subsequent legislation.
+5. **State and local systems vary.** A national aggregate does not describe any one state's tax mix or a particular household's liability.
+6. **This is not individualized tax guidance.** Filing status, income type, deductions, credits, residency and other facts can materially change a person's tax outcome.
+
+## Conclusion
+
+The U.S. tax system is a layered arrangement of income, payroll, corporate, estate, excise and import taxes, supplemented by state and local systems with different revenue bases. In FY2026, individual income and social-insurance receipts remained the dominant federal sources. The 2026 statutory parameters include a seven-rate individual schedule and new temporary deductions under Public Law 119-21. At the same time, tax expenditures, noncompliance, distributional differences and the volatility of state revenue bases remain central to understanding how the system works.
+
+The figures are most useful when their periods and definitions are kept visible. The tax system cannot be summarized by a single rate, a single fiscal year or a single measure of progressivity.
+
+## References
+
+- Internal Revenue Service. [Tax Year 2026 Inflation Adjustments](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill).
+- Internal Revenue Service. [Working Families Tax Cuts Provisions](https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions).
+- Social Security Administration. [Contribution and Benefit Base](https://www.ssa.gov/oact/cola/cbb.html).
+- U.S. Treasury, Bureau of the Fiscal Service. [FY2026 Combined Statement, Receipts by Source](https://fiscaldata.treasury.gov/static-data/published-reports/combined-statements/cs2026/2026_cs-final.pdf).
+- U.S. Department of the Treasury, Office of Tax Analysis. [Tax Expenditures, Fiscal Year 2027](https://home.treasury.gov/system/files/131/Tax-Expenditures-FY2027.pdf).
+- Congressional Budget Office. [The Distribution of Household Income, 2023](https://www.cbo.gov/publication/62761).
+- Internal Revenue Service. [Individual Income Tax Returns, Complete Report](https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-complete-report-publication-1304).
+- Internal Revenue Service. [The Tax Gap](https://www.irs.gov/newsroom/the-tax-gap).
+- Bureau of Economic Analysis. [State and Local Government Current Receipts, Q3 2026](https://fred.stlouisfed.org/release/tables?eid=5337&rid=53).
+- California Department of Finance. [2026–27 Revenue Estimates](https://ebudget.ca.gov/2026-27/pdf/BudgetSummary/RevenueEstimates.pdf).
+- California Franchise Tax Board. [2025 Tax Rate Schedules](https://www.ftb.ca.gov/forms/2025/2025-540-tax-rate-schedules.pdf).
+- California State Board of Equalization. [California Property Tax: An Overview](https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf).
+
+## Editorial provenance
+
+This is an AI-assisted update of the inherited April 27, 2026 draft. The original Markdown and metadata are preserved separately. The revision replaces FY2025 federal receipts with the official FY2026 Combined Statement, replaces the CBO 2022 distribution snapshot with CBO's 2023 report, updates the IRS tax gap to tax year 2022, updates state-local data to BEA Q3 2026 annualized receipts, and uses California's FY2026–27 budget estimates.
+
+The earlier temporary import-surcharge discussion is omitted because this revision does not audit the current legal status of tariff authorities. The tax-expenditure section explains Treasury's baseline and interaction caveats. The California section does not infer 2026 state brackets from federal parameters. This is a dated public-finance overview, not tax advice or a complete claim-by-claim audit of every secondary source in the inherited draft.

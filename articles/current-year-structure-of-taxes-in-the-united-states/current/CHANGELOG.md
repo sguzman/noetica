@@ -1,0 +1,15 @@
+# Noetica editorial history
+
+## 0.2.0 — 2026-12-12
+
+- Preserved inherited Markdown and metadata byte-for-byte; no inherited changelog or assets were present in the pinned package.
+- Updated the data cut from 2026-04-27 to 2026-12-12 and made data vintages explicit.
+- Replaced FY2025 receipts with FY2026 actual receipts from the official Treasury Combined Statement.
+- Replaced the CBO 2022 distribution snapshot with the CBO 2023 report (released September 24, 2026).
+- Updated the IRS tax-gap reference from TY2017–2019 to TY2022 ($696B gross, $606B net).
+- Updated state/local BEA receipts from Q4 2025 to Q3 2026 annualized rates; distinguished BEA current receipts from Census quarterly collections.
+- Updated California revenue mix to FY2026–27 budget estimates (PIT 63.2%, sales/use 15.5%, corporation 19.6%); retained TY2025 FTB schedules as the latest detailed state schedules located.
+- Clarified that Treasury tax-expenditure figures are baseline-dependent estimates and should not be summed because provisions interact.
+- Clarified 2025–2028 deductions under Public Law 119-21; they are deductions with eligibility and phaseout rules, not blanket exemptions from payroll or all state taxes.
+- Removed the temporary import-surcharge analysis because its current legal status was not audited.
+- Educational overview only; not individualized tax advice. Future official data releases may require updates.

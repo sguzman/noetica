@@ -1,0 +1,165 @@
+---
+abstract: A current-structure survey of taxation in the United States using the latest official data cited
+  in the report as of April 27, 2026. It covers the federal tax mix, 2026 rate parameters, recent legislative
+  changes, tax expenditures, distributional incidence, compliance and the tax gap, and the contrasting
+  structure of state and local taxation, including revenue concentration and volatility in California.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Public Finance
+- Taxation
+- United States
+- Fiscal Policy
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: us-tax-structure-current-year
+date: '2026-04-27'
+description: A data-driven overview of the current U.S. tax structure across federal, state, and local
+  levels, with emphasis on rates, revenue composition, incidence, and compliance.
+draft: true
+edition: '1.0'
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: urn:gva:us-tax-structure-current-year
+isCJKLanguage: false
+keywords:
+- United States taxes
+- federal income tax
+- payroll tax
+- corporate tax
+- tax expenditures
+- tax incidence
+- tax gap
+- state and local taxes
+- California taxes
+- fiscal policy
+- IRS
+- CBO
+lang: en
+language: English
+lastmod: '2026-04-27'
+layout: ''
+library_of_congress_classification:
+  class: HJ
+  description: Public finance, taxation, and fiscal policy.
+  label: Public finance
+license: CC0-1.0
+linkTitle: Current-Year Structure of Taxes in the United States
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-04-27'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: policy-oriented general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-05-03'
+    source_docx: Current-Year Structure of Taxes in the United States.docx
+    tool: pandoc 3.6
+  discipline: economics
+  domain: public finance
+  emphasis: ''
+  focus: ''
+  id: urn:gva:us-tax-structure-current-year
+  intent: ''
+  is_report: true
+  kind: current-structure survey
+  level: ''
+  method: ''
+  methods: []
+  name: Current-Year Structure of Taxes in the United States
+  notes: ''
+  number: 093
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: federal + state/local + incidence + compliance + recent legislation
+  scope_years: ''
+  series: public-finance-reports
+  stance: ''
+  structure: ''
+  subdiscipline: public finance
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Current-Year Structure of Taxes in the United States
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: 093
+report-number: 093
+report-year: '2026'
+report_no: 93
+report_number: 93
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: public-finance-reports
+series-number: 93
+series-title: Public Finance Reports
+series_number: 93
+series_title: Public Finance Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: current-year-structure-of-taxes-in-the-united-states
+status: draft
+subject:
+- Taxation
+- United States
+- Public finance
+subjects:
+- Federal taxation
+- State and local taxation
+- Tax incidence
+- Tax expenditures
+- Tax administration
+subtitle: ''
+summary: A data-driven overview of the current U.S. tax structure across federal, state, and local levels,
+  with emphasis on rates, revenue composition, incidence, and compliance.
+tags:
+- taxation
+- united-states
+- public-finance
+- irs
+- cbo
+- state-local-tax
+- tax-gap
+title: Current-Year Structure of Taxes in the United States
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...
