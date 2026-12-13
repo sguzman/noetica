@@ -1,0 +1,101 @@
+# Structure and Layout of the Cryptocurrency Ecosystem
+
+## Scope
+
+The inherited May 2026 report treats cryptocurrency as a combination of financial markets, distributed computation, and operational infrastructure. This reconstruction retains its layered taxonomy, while treating security, economic performance and legal status as conditional on particular systems rather than universal properties. It is an architectural survey, not a current market census, investment recommendation, vendor evaluation or legal guide.
+
+## A layered architecture
+
+| Layer | Principal functions | Questions about dependencies |
+| --- | --- | --- |
+| Access | Wallets, signers, application interfaces | Who can authorize an operation? |
+| Markets | Orders, matching, liquidity, financing, derivatives | Where does execution occur and who owes settlement? |
+| Middleware | Node APIs, indexers, external data feeds, interoperability | Which services can delay, censor or misreport information? |
+| Protocol | State transitions, consensus, execution, data availability | What rules define a valid update and when is it accepted? |
+| Network | Peer communication, transaction relay and block distribution | How do network faults affect agreement and access? |
+
+These layers are analytical categories rather than a mandatory physical stack. Custody and compliance cut across them. An exchange may settle trades internally without issuing a blockchain transaction for each trade, whereas a smart-contract exchange may execute and settle through the same state transition.
+
+## Assets and access
+
+The inherited distinction between native coins and issued tokens is a useful convention, not an exhaustive legal classification. Bitcoin and ether illustrate native assets; contracts or other protocol mechanisms can represent additional assets. A token may embody a technical balance, a governance mechanism or a claim on an issuer, but those properties should be examined separately. A representation of an asset does not necessarily confer the same rights as direct ownership.
+
+Wallet software and signing devices manage the authorization of transactions rather than physically storing units of currency. Custody can involve direct control of credentials, delegated control or arrangements with shared authorization. The SEC investor bulletin on crypto custody distinguishes self-custody from third-party custody and identifies different responsibilities and risks. Neither arrangement eliminates all failure modes.
+
+## Markets and liquidity
+
+Centralized venues may maintain internal account balances, match orders and arrange withdrawals. Their precise custody, financing and clearing arrangements differ. Decentralized venues use protocol or contract rules for some execution and settlement functions; this does not establish that every component is decentralized or that every user retains uninterrupted control.
+
+Order books express orders at specified prices and sizes. Automated market makers instead use a pricing rule and pools of assets. Liquidity is the ability to execute a transaction with tolerable cost and price impact, not simply historical trading volume. Arbitrage may connect markets, but transaction costs, timing, settlement and capital constraints limit that process.
+
+OTC transactions, brokerage, financing, dated futures, perpetual contracts and exchange-traded products are distinct arrangements. Derivatives create contractual exposure rather than necessarily transferring the underlying asset. A September 2024 SEC bulletin on spot bitcoin and ether ETPs distinguishes these instruments from investment-company ETFs; the distinction is specific to the products and US framework discussed there. No current product eligibility or leverage terms are asserted here.
+
+Transaction ordering links market structure with block production. Ethereum documentation describes maximal extractable value (MEV) in terms of opportunities associated with including, excluding and ordering transactions. Its existence does not establish that all ordering is harmful or that all protocols use the same builder/relay arrangements.
+
+## Protocol and execution
+
+Bitcoin transactions consume previously unspent outputs and create new outputs. A wallet's displayed balance aggregates accessible outputs. Ethereum instead represents accounts and associated state. These choices shape execution and verification but do not establish that either model is intrinsically superior.
+
+Consensus and state validity are different concerns. Bitcoin uses proof of work and accumulated chain work; confirmations increase assurance without guaranteeing an absolute time-independent finality. Ethereum uses proof of stake and validator attestations with economic penalties under specified conditions. Byzantine fault tolerance describes properties under fault and network assumptions, not a mutually exclusive alternative to proof of stake.
+
+Execution runtimes apply protocol rules to transactions. Ethereum's virtual machine is one example; other environments organize programs and shared state differently. Resource metering, scheduling and fees can price different scarce resources. Specific runtime and throughput comparisons require versioned documentation and representative benchmarks.
+
+## Scaling, interoperability and external information
+
+The distinction among scaling systems is best made through verification, settlement, data availability and governance.
+
+| Design | Characteristic mechanism | Unresolved dependencies |
+| --- | --- | --- |
+| Optimistic rollup | State commitments with a mechanism to dispute invalid updates | Challenge access, data, upgrade authority and exit paths |
+| Validity rollup | Proofs that constrain acceptance of state updates | Proof implementation, data availability and operational controls |
+| Validium | Validity proof with transaction data kept outside the settlement chain | External data access and recovery |
+| Sidechain | Separate consensus connected through interoperability mechanisms | Independent validator and bridge assumptions |
+
+A validity proof does not itself guarantee that all data needed for reconstruction is accessible. Nor does settlement on a base chain eliminate risk from an implementation, sequencer or privileged upgrade mechanism. Ethereum's scaling and data-availability documentation provides the basis for these distinctions; no deployment-specific guarantees or withdrawal times are claimed.
+
+Bridges may transmit verified messages or represent assets across systems. Their correctness depends on how source-chain events are authenticated and how destination-chain actions are authorized. Oracles supply external observations; their reliability depends on the sources, aggregation rules and response to stale or missing data. Neither mechanism can be assessed solely by the label used to market it.
+
+## Nodes, access and observability
+
+Full validation, historical storage, light verification, remote API service and indexing are distinct functions. A node may serve several of them. A full node need not retain every historical state forever; an archive configuration and a pruned configuration answer different storage requirements. Indexers provide query-oriented representations of data, which are useful but may lag or contain errors.
+
+Peer-to-peer propagation and the ordering of pending transactions are protocol-dependent. Applications using remote APIs inherit availability and information-quality dependencies even if the underlying network continues operating. This is a reason to analyze infrastructure separately from consensus.
+
+## Risk as a dependency map
+
+| Domain | Failure mode to investigate |
+| --- | --- |
+| Custody | Credential loss, unauthorized signing, insolvency or inability to recover assets |
+| Execution | Defective contracts, unexpected state transitions, privileged changes |
+| Consensus | Reorganization, unavailable participation or compromised assumptions |
+| Interoperability | Incorrect messages, unavailable data, failure of asset backing |
+| External information | Stale, inaccurate or manipulated observations |
+| Market arrangements | Counterparty failure, illiquidity, margin and settlement disputes |
+| Service access | Unavailable APIs, inaccurate indexing, operational concentration |
+| Issued assets | Reserve quality, redemption constraints and legal claims |
+
+The matrix identifies questions rather than prescribing security controls or asserting measured failure probabilities. Stable-value representations deserve separate analysis of their stabilization mechanism, issuer obligations, collateral, redemption terms and market liquidity. An issuer's statement or attestation is not a universal guarantee of redeemability.
+
+## Legal and institutional boundaries
+
+The inherited report discusses custody, issuance, organized trading and AML requirements. Their legal treatment varies by activity, entity, instrument and jurisdiction. International policy frameworks are not automatically domestic law. A technical architecture does not establish a service's regulatory authorization or a user's legal protections.
+
+This edition therefore omits jurisdiction-wide compliance instructions, current vendor status and reserve assertions. Those would require dated primary legal and institutional documents.
+
+## Assessment and open questions
+
+The layered model is a proposed explanatory taxonomy. Its central strength is that it makes it possible to identify which dependencies remain when a component is replaced or decentralized. It is not a quantitative claim that any arrangement is safer, cheaper or more efficient.
+
+Future work should map a concrete transaction across layers, define observable failure conditions, distinguish independently verified data from provider statements, and compare architectures using stated metrics and versions. No empirical risk ranking, investment performance or operational security audit was performed.
+
+## References and review depth
+
+Targeted indexed documentation records inspected on 2026-12-12:
+
+- [Bitcoin developer guide: Transactions](https://developer.bitcoin.org/devguide/transactions.html) and [Block Chain](https://developer.bitcoin.org/devguide/block_chain.html).
+- [Ethereum: Proof of stake](https://ethereum.org/developers/docs/consensus-mechanisms/pos/) and [MEV](https://ethereum.org/developers/docs/mev/).
+- [Ethereum: Scaling](https://ethereum.org/developers/docs/scaling/), [Optimistic rollups](https://ethereum.org/developers/docs/scaling/optimistic-rollups/), [Zero-knowledge rollups](https://ethereum.org/developers/docs/scaling/zk-rollups/), [Validium](https://ethereum.org/developers/docs/scaling/validium/) and [Data availability](https://ethereum.org/developers/docs/data-availability/).
+- [SEC investor bulletin: Crypto asset custody basics](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0).
+- [SEC investor bulletin: ETPs providing exposure to Bitcoin and Ether](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/ETPBulletinSeptember2024).
+
+The original report and metadata remain available at the pinned source. This AI-assisted reconstruction uses a bounded source check, not a complete verification of the inherited citations or of all technical statements. Independent review is pending.

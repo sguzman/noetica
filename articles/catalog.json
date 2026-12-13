@@ -2122,6 +2122,40 @@
       "revision_history": "current/CHANGELOG.md",
       "review": "Full inherited Markdown and metadata inspected. Updated project status using Vertical Harvest's current website, WGME reporting from June 25, 2026, Portland Press Herald reporting from September 22, 2026 and Maine Public reporting from January 12, 2026. Removed unverified CAPEX/OPEX projections, BOM, nutrient recipes, HVAC/electrical settings, construction schedule and operational SOPs. No audited financial statements, verified production totals or energy-per-unit data located.",
       "next_action": "For any investment, public-funding or operational decision, obtain audited financials, verified production and sales, energy/water intensity, customer contracts, food-safety records and current debt/court documents. Do not treat company targets as achieved output."
+    },
+    {
+      "id": "ART-0062",
+      "slug": "structure-and-layout-of-the-cryptocurrency-ecosystem",
+      "title": "Structure and Layout of the Cryptocurrency Ecosystem",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "conceptual-architecture-survey-with-targeted-source-checks; no-current-market-or-provider-claims",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/structure-and-layout-of-the-cryptocurrency-ecosystem",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "db07ca80268c6da6ddfe622b6d01b9f6b83217cf"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "e45df3dbe32401454145af94a6c466710dede274"
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
+      "imported": "2026-12-12",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Inherited manuscript and metadata inspected in sections. Targeted indexed records checked from Bitcoin developer guides, Ethereum developer documentation, and SEC investor bulletins; not a complete source audit. Removed provider rankings, jurisdiction-wide regulatory assertions, mismatched citations, and unsupported claims of security or profitability.",
+      "related_articles": [
+        "ART-0049"
+      ],
+      "next_action": "Verify additional protocol-specific primary documentation and legal definitions for a stated jurisdiction before adding current service or regulatory claims; complete claim-level and rendering audits."
     }
   ]
 }

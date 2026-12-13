@@ -4479,7 +4479,7 @@
       "slug": "structure-and-layout-of-the-cryptocurrency-ecosystem",
       "path": "data/md/structure-and-layout-of-the-cryptocurrency-ecosystem",
       "source_tree_sha": "c4705ed6f860f4ac88a0ed013e8357ab72633147",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Structure and Layout of the Cryptocurrency Ecosystem",
         "lifecycle": "draft",
@@ -4508,7 +4508,7 @@
       },
       "intake": {
         "cohort": "high-scrutiny",
-        "stage": "unreviewed-routing",
+        "stage": "provisional-import",
         "checks": [
           "pinned source and rights metadata",
           "inspect body for sensitive content, prompt residue, citations and unsupported claims",
@@ -4516,7 +4516,28 @@
           "assign register and readiness; record limits",
           "topic-specific factual/safety review; no unsupported attribution or stale actionable guidance",
           "resolve or explicitly disposition census flags"
-        ]
+        ],
+        "reason": "Layered architecture retained; bounded protocol and SEC source checks; mismatched provider citations and time-sensitive claims removed.",
+        "next": "Verify additional protocol-specific primary documentation and legal definitions for a stated jurisdiction before adding current service or regulatory claims; complete claim-level and rendering audits.",
+        "checked_on": "2026-12-12",
+        "legacy_history": "absent-at-pinned-source",
+        "source_files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "db07ca80268c6da6ddfe622b6d01b9f6b83217cf",
+            "size_bytes": 55486
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "e45df3dbe32401454145af94a6c466710dede274",
+            "size_bytes": 4420
+          }
+        ],
+        "disposition": {
+          "revision": "0.2.0",
+          "scope": "Conceptual ecosystem architecture",
+          "limitations": "Targeted indexed source checks only; no current provider, investment or jurisdiction-specific guidance."
+        }
       }
     },
     {
@@ -5300,9 +5321,9 @@
     "census_blob": "d0b9d3f86e2601db7621c47f5c5f8ea16ad3f417",
     "queue_blob": "09c334afaca9486de3971d71361dad195f9509b7",
     "counts": {
-      "imported-provisional": 55,
+      "imported-provisional": 56,
       "excluded-legacy-archived": 10,
-      "pending-review": 46,
+      "pending-review": 45,
       "consolidated-alternate": 2,
       "held-legacy-blocked": 3
     },
@@ -5312,7 +5333,7 @@
       "counts": {
         "reviewed-text": 5,
         "reviewed-media": 2,
-        "high-scrutiny": 14,
+        "high-scrutiny": 13,
         "media-conversion": 5,
         "long-form": 22,
         "draft-recovery": 4,
