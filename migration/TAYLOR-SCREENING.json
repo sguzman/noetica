@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "slug": "taylor",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/taylor",
+    "tree_sha": "9b14c0438307b554fcd2fe7835b392a6cec0281b",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "00971cbde985ea86dd4ccec3311fdc26f6e0fdff",
+        "size_bytes": 287147
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "44b2a58d4cf3936c7f8adb3bcfb38e2c69144aab",
+        "size_bytes": 3796
+      }
+    ],
+    "excluded_assets": [
+      {
+        "name": "cover.png",
+        "git_blob_sha": "1f467a08a67b2a376473a5d0c1400643e4fed2fa",
+        "size_bytes": 1721671,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Image provenance and rights not independently verified."
+      }
+    ],
+    "rights_declared": "CC0-1.0"
+  },
+  "stage": "partial-section-screening",
+  "section_index": [
+    {
+      "heading": "# Executive Summary",
+      "start": 0
+    },
+    {
+      "heading": "# Introduction",
+      "start": 19473
+    },
+    {
+      "heading": "# Literature & Context Review",
+      "start": 27618
+    },
+    {
+      "heading": "## Evolution of Internet-Culture Reporting (2010--2025)",
+      "start": 27649
+    },
+    {
+      "heading": "## Lorenz's Niche & Influence",
+      "start": 35965
+    },
+    {
+      "heading": "# Methodology",
+      "start": 45787
+    },
+    {
+      "heading": "# Career & Contributions",
+      "start": 63678
+    },
+    {
+      "heading": "# Controversies & Normative Analysis",
+      "start": 80990
+    },
+    {
+      "heading": "## 2020--2021 \"Doxxing\" Accusations",
+      "start": 81842
+    },
+    {
+      "heading": "### The \\@feartheperg Incident",
+      "start": 82487
+    },
+    {
+      "heading": "### The Slate Star Codex Pseudonymity Dispute",
+      "start": 91079
+    },
+    {
+      "heading": "### Libs of TikTok Exposé (April 2022)",
+      "start": 104265
+    },
+    {
+      "heading": "## Perceived Participation in Stories",
+      "start": 121961
+    },
+    {
+      "heading": "### Clubhouse \"Toxicity\" Debate",
+      "start": 122454
+    },
+    {
+      "heading": "### Creator-Economy Policy Advocacy",
+      "start": 136207
+    },
+    {
+      "heading": "## Harassment & Online-Safety Discourse",
+      "start": 147020
+    },
+    {
+      "heading": "### Lorenz's Accounts of Gendered Abuse",
+      "start": 147735
+    },
+    {
+      "heading": "# Critical Reception & Corruption Lens",
+      "start": 166880
+    },
+    {
+      "heading": "## Industry and Peer Journalists' Perspectives",
+      "start": 167622
+    },
+    {
+      "heading": "## Partisan and Social Media Critiques (Accusations of Corruption)",
+      "start": 176087
+    },
+    {
+      "heading": "# Audience-Trust Impact",
+      "start": 187098
+    },
+    {
+      "heading": "## Trust Trends and Correlations",
+      "start": 187838
+    },
+    {
+      "heading": "# Comparative Case Studies",
+      "start": 201817
+    },
+    {
+      "heading": "## The Richard Jewell Case (1996)",
+      "start": 202426
+    },
+    {
+      "heading": "## Gawker--Thiel and the Privacy Wars (2010s)",
+      "start": 207788
+    },
+    {
+      "heading": "# Discussion & Implications",
+      "start": 214859
+    },
+    {
+      "heading": "## Integrating Findings",
+      "start": 215378
+    },
+    {
+      "heading": "# Conclusion",
+      "start": 229247
+    }
+  ],
+  "offset_unit": "JavaScript UTF-16 code units",
+  "reviewed": [
+    "Metadata and source tree",
+    "Executive summary opening",
+    "Methodology, career and controversy section openings",
+    "Reception and trust section openings",
+    "Two comparative case openings",
+    "Conclusion opening and bibliography tail"
+  ],
+  "findings": [
+    "Metadata labels the package an annotated bibliography; body is a lengthy case-analysis report with a bibliography.",
+    "The original attributes the Slate Star Codex article to Cade Metz, not Lorenz. Do not misattribute authorship or involvement.",
+    "The lesser-documented pseudonymous young person's case is based on uncertain online accounts; exclude identifying details and unverified allegations from any current edition.",
+    "Separate identity disclosure, unnecessary personal-detail disclosure, reporting methods and ethical judgment.",
+    "Claims of systematic database searches, interviews or quantitative sentiment analysis require reproducible supporting evidence; not independently validated.",
+    "Distinguish press criticism from harassment, correlation from causation, and allegations from established misconduct. No individual corruption finding established by screening.",
+    "Cover image remains source-only; no direct-contact patterns detected by a simple regex check, which is not a complete privacy review."
+  ],
+  "targeted_indexed_checks": [
+    {
+      "url": "https://www.spj.org/spj-code-of-ethics/",
+      "scope": "Four professional ethical principles; historical version must be checked before applying to past events."
+    },
+    {
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/slate-star-codex-silicon-valleys-safe-space-7191099/",
+      "scope": "Syndicated article attribution to Cade Metz, February 2021."
+    },
+    {
+      "url": "https://www.washingtonpost.com/technology/2022/04/19/libs-of-tiktok-right-wing-media/",
+      "scope": "Byline and publication date, April 19 2022; not full text or revision history."
+    },
+    {
+      "url": "https://www.mediaite.com/media/news/washington-post-defends-taylor-lorenz-in-statement-highlighting-news-value-of-naming-libs-of-tiktok-creator/",
+      "scope": "Contemporaneous report of editor's defense; not independent adjudication of privacy claims."
+    }
+  ],
+  "related_comparisons": [
+    {
+      "id": "ART-0072",
+      "jaccard": 0
+    },
+    {
+      "id": "ART-0040",
+      "jaccard": 0.00007709307704168166
+    }
+  ],
+  "remaining": [
+    "Read remaining controversy narratives and methodology sections; check for private identifying details before copying source.",
+    "Verify correction records and distinguish asserted research from documented research.",
+    "Assess remaining bibliography and determine bounded publication disposition."
+  ],
+  "disposition": "pending-review",
+  "next_action": "Continue section-wise screening at methodology and controversy narratives; decide whether a provisional media ethics framework can be published without unverified personal allegations."
+}

@@ -347,3 +347,7 @@ ART-0072 imports Media Framing and Municipal Accountability: The Lakewood Contro
 ## C01 high-scrutiny import 25 — ART-0073
 
 ART-0073 imports Land-Rooted Regional Cultures, Institutional Norms, and Political Dissidence as bounded theoretical reconstruction after two screening passes. Six constructs, eight frameworks, five case dispositions, six rivals, six falsification tests retained. Unidentified Ohio case excluded from evidence, inherited confidence ratings removed, four targeted external records checked, four related sources distinct. Full sentence-level and citation audit remains pending. Catalog 73; queue 165; pending 32, high-scrutiny 1.
+
+## High-scrutiny long-form screening — taylor
+
+2026-12-13: Final high-scrutiny package taylor partial screening recorded in migration/TAYLOR-SCREENING.json. Metadata/body genre mismatch, attribution and privacy risks identified; four targeted indexed records checked, two related manuscripts compared, cover rights unresolved. Full narrative and privacy review pending; no import or catalog/queue changes. ART-0073 CI passed (49131324615).
