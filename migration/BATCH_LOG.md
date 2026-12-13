@@ -223,3 +223,7 @@ CI passed (49054716014). Cross-referenced Zetesis ZET-0001, confirmed paused wit
 ## Cross-project boundary — The Tragedy of Formalism
 
 The legacy manuscript maps directly to Zetesis ZET-0002 (paused; historical intake/archive listing only; no research execution authorized). Its existing record already preserves preliminary mathematical errors/counterexamples. ZET-0072 is adjacent coefficient-dynamics research; its bounded Campaign A is concluded and further work is unauthorized. No mathematical audit, research, or promotion performed in Noetica. The manuscript remains held pending explicit owner resumption of the relevant work.
+
+## ART-0046 catalog consistency repair
+
+CI 49054837513 failed after a follow-up cross-project metadata edit because the catalog mirror was not updated with articles/truth-as-process/work.json. All 25 tests passed; build validator correctly caught drift. Updated catalog to exactly match work.json. The subsequent commit's run is also checked; no research activated.
