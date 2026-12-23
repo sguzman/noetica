@@ -67,3 +67,6 @@ ART-0085 imports Co-opting the Left as an eight-section provisional comparative 
 
 
 ART-0086 imports Complex Analysis as a Universal Canvas. Eleven thematic sections and formula notes reconstructed; two reference routes checked. Related ART-0029 has a distinct cultural focus. Original blobs retained; cover source-only. Catalog 86, queue 165, pending 18 (14 long-form, 4 draft-recovery). Full mathematical and bibliography audit outstanding. Next: conserving-radicalism.
+
+
+ART-0087 imports Conservation of Radicalism and Asymmetric Co-optability. Eight sections reconstructed; conservation is an unvalidated analogy. WID cleavage overview checked; causal and bibliography audits pending. Original blobs retained. Catalog 87, queue 165, pending 17 (13 long-form, 4 draft-recovery). Next: css-history.

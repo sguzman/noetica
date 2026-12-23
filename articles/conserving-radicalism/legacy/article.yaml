@@ -1,0 +1,188 @@
+---
+abstract: 'This essay proposes a compact, falsifiable model of modern radical politics using a “complex-plane”
+  style picture: one axis captures institutional co-optation (absorption/neutralization of insurgent movements
+  through parties, NGOs, academia, philanthropy, and policy incorporation), while another captures ideological
+  substitution (the partial replacement of class-centered conflict by culture/status conflict). The core
+  claim is a “conservation of radical energy”: as left revolutionary capacity is professionalized, fragmented,
+  or domesticated inside liberal-democratic systems, radical grievance is not eliminated but rerouted,
+  increasingly expressing itself through right-populist and right-radical channels. A second claim is
+  asymmetry: right movements are less co-optable by the same institutional pipelines because their identity
+  is often defined against elite institutions and liberal norms. The report synthesizes mechanisms of
+  co-optation, proposes observable signatures, surveys illustrative cases, and ends with explicit counterevidence
+  tests that could refine or falsify the model.'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- politics
+- political-theory
+- sociology
+- social-movements
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: gva:complex-conserving-radicalism
+date: '2026-02-12'
+description: A complex-plane model of co-optation, class-to-culture substitution, and the asymmetric co-optability
+  of left vs right radicalism.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: cover.png
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: gva:conservation-of-radicalism-asymmetric-cooptability
+isCJKLanguage: false
+keywords:
+- conservation of radicalism
+- radical energy
+- co-optation
+- institutionalization
+- nonprofit industrial complex
+- foundations
+- professionalization
+- political parties
+- culture war
+- class politics
+- identity politics
+- right-wing populism
+- asymmetric co-optability
+- complex plane model
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: JA
+  description: Politics, political history, social theory, and public debate.
+  label: Political science (General)
+  primary: JC
+  secondary:
+  - HN
+  - HX
+license: CC0-1.0
+linkTitle: Conservation of Radicalism and Asymmetric Co-optability
+markup: ''
+number-sections: true
+outputs: []
+plate_id: gva-plate:complex-conserving-radicalism
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: Bibliography
+report:
+  audience: general reader
+  code: GVA-RPT-2026-01
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political science
+  domain: politics
+  emphasis: ''
+  focus: ''
+  id: gva:conservation-of-radicalism-asymmetric-cooptability
+  intent: ''
+  is_report: true
+  kind: research-report
+  level: ''
+  method: ''
+  methods: []
+  name: Conservation of Radicalism and Asymmetric Co-optability
+  notes: ''
+  number: '022'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: A complex-plane model of institutional co-optation, class-to-culture substitution, and asymmetric
+    co-optability
+  scope_years: ''
+  series: gva-research-reports
+  stance: ''
+  structure: ''
+  subdiscipline: history and social analysis
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Conservation of Radicalism and Asymmetric Co-optability
+  type: report
+  version: r1
+  year: 2026
+report-no: '022'
+report-number: '022'
+report-year: '2026'
+report_no: 22
+report_number: 22
+report_year: 2026
+resources: []
+revision: r1
+rights: CC0-1.0
+series: gva-research-reports
+series-number: 22
+series-title: Gold, Velvet and Ashes Research Reports
+series_number: 22
+series_title: Gold, Velvet and Ashes Research Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: complex-conserving-radicalism
+status: draft
+subject:
+- political radicalism
+- social movements
+- institutional co-optation
+- culture war
+- class politics
+- right-wing populism
+- liberal democracy
+subjects:
+- political radicalism
+- social movements
+- institutional co-optation
+- culture war
+- class politics
+- right-wing populism
+- liberal democracy
+subtitle: A complex-plane model of institutional co-optation, class-to-culture substitution, and asymmetric
+  co-optability
+summary: A complex-plane model of co-optation, class-to-culture substitution, and the asymmetric co-optability
+  of left vs right radicalism.
+tags:
+- co-optation
+- institutionalization
+- nonprofit-industrial-complex
+- culture-war
+- class
+- identity
+- radicalism
+- populism
+- complex-plane
+title: Conservation of Radicalism and Asymmetric Co-optability
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

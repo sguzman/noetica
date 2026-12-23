@@ -1225,7 +1225,7 @@
       "slug": "conserving-radicalism",
       "path": "data/md/conserving-radicalism",
       "source_tree_sha": "02cb47402779106b42b556ce0ae39aae1fbd5b20",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Conservation of Radicalism and Asymmetric Co-optability",
         "lifecycle": "draft",
@@ -1259,6 +1259,24 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0087",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "8a7c04d49ec7f453567a874568cccf159e6f1e6a"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "34f4ec9487c44c0cde88a2c6abda2b49f846e536"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "Eight-section comparative hypothesis",
+        "limitations": "Eight thematic sections reviewed. Conservation and asymmetry treated as testable hypotheses; the complex-plane analogy has no demonstrated invariant. WID political cleavages overview checked; full causal and bibliography audit pending. Related ART-0085 addresses institutional incorporation separately.",
+        "next": "Define measurable radicalism and compare matched movements across periods, including right-wing institutional incorporation and counterexamples.",
+        "checked_on": "2026-12-23"
       }
     },
     {

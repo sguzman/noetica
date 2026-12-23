@@ -403,3 +403,7 @@ Imported co-opting-the-left provisionally. Consolidated repeated drafts, separat
 ## ART-0086 — 2026-12-23
 
 Imported complex-plane-canvas provisionally. Qualified universality, stated contour hypotheses and checked DLMF and Clay references. Full theorem and historical audit remains pending.
+
+## ART-0087 — 2026-12-23
+
+Imported conserving-radicalism provisionally. Separated institutional incorporation, ideological substitution and grievance-transfer hypotheses. Checked WID descriptive overview. Related ART-0085 remains a separate institutional study.
