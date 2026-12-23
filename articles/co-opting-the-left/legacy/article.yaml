@@ -1,0 +1,179 @@
+---
+abstract: A research-style synthesis arguing that, since 1945, U.S. liberal and centrist institutions
+  (party politics, major NGOs, philanthropy, media, academia, courts, and corporate actors) have repeatedly
+  absorbed, redirected, and professionalized left movements. It surveys a recurring “toolbox” of mechanisms—partial
+  policy concessions, leadership/career capture, nonprofit funding channels, narrative framing, and selective
+  inclusion alongside repression— and illustrates them across postwar labor politics through contemporary
+  movements such as Occupy Wall Street and Black Lives Matter.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- politics
+- political theory
+- u.s. history
+- social movements
+- institutional analysis
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: gva-co-opting-the-left-1945-present
+date: '2026-02-12'
+description: How U.S. liberal institutions have repeatedly absorbed and deradicalized left-wing movements
+  since 1945—through concessions, professionalization, narrative control, and selective inclusion paired
+  with repression—illustrated with cross-era case studies.
+draft: false
+edition: 1st
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: true
+epub_cover_image: cover.png
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: gva:co-opting-the-left
+isCJKLanguage: false
+keywords:
+- co-optation
+- deradicalization
+- u.s. liberalism
+- democratic party
+- nonprofit industrial complex
+- philanthropy
+- movement professionalization
+- media framing
+- selective repression
+- selective inclusion
+- political incorporation
+- occupy wall street
+- black lives matter
+- labor movement
+- civil rights movement
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: HX
+  description: Socialism, communism, anarchism, and related intellectual history.
+  label: Socialism. Communism. Anarchism
+  note: U.S. social conditions/social reform (HN); U.S. political institutions (JK); labor/economic history
+    context (HD).
+  primary: HN90
+  secondary:
+  - JK
+  - HD
+license: CC0-1.0
+linkTitle: Co-opting the Left
+markup: ''
+number-sections: true
+outputs: []
+plate_id: gva-plate-co-opting-the-left
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political theory
+  domain: political theory
+  emphasis: ''
+  focus: ''
+  id: gva:co-opting-the-left
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: historical synthesis with mechanism taxonomy and illustrative case studies
+  methods: []
+  name: Co-opting the Left
+  notes: ''
+  number: 019
+  organization: Marginalia
+  period: 1945-present
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: United States
+  scope_years: ''
+  series: gva-reports
+  stance: ''
+  structure: ''
+  subdiscipline: socialist and radical thought
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Co-opting the Left
+  type: research report
+  version: 1.0.0
+  year: 2026
+report-no: 019
+report-number: 019
+report-year: '2026'
+report_no: 19
+report_number: 19
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0 Universal
+series: gva-reports
+series-number: 19
+series-title: Gold, Velvet and Ashes Reports
+series_number: 19
+series_title: Gold, Velvet and Ashes Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: co-opting-the-left
+status: final-draft
+subject:
+- United States
+- Social movements
+- Political co-optation
+subjects:
+- U.S. politics
+- Left-wing movements
+- Institutional power
+- NGOs and philanthropy
+- Media and narrative framing
+subtitle: U.S. Liberal Institutions and Deradicalization (1945--Present)
+summary: How U.S. liberal institutions have repeatedly absorbed and deradicalized left-wing movements
+  since 1945—through concessions, professionalization, narrative control, and selective inclusion paired
+  with repression—illustrated with cross-era case studies.
+tags:
+- co-optation
+- deradicalization
+- institutions
+- u.s. politics
+- social movements
+- occupy
+- blm
+title: Co-opting the Left
+toc: true
+toc-depth: 2
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

@@ -1,0 +1,41 @@
+{
+  "id": "ART-0085",
+  "slug": "co-opting-the-left",
+  "title": "Co-opting the Left: U.S. Liberal Institutions and Deradicalization, 1945–2026",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional comparative hypothesis; causal claims unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/co-opting-the-left",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "8aa0e24c03b3bef6923db32e0f9dd9481b90de5c"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "09a852580e3c93f8898ec745d6291d0b167a4e72"
+      }
+    ],
+    "excluded_assets": [
+      {
+        "name": "cover.png",
+        "disposition": "referenced in metadata; source-only pending rights review"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Consolidated repeated draft sections into eight thematic sections. Reviewed headings, concepts, cases and alternatives. Checked the NLRB historical account of Taft–Hartley; causal interpretations and most citations remain unverified. Related ART-0028 and ART-0036 address overlapping institutional themes with different questions.",
+  "related_articles": [
+    "ART-0028",
+    "ART-0036"
+  ],
+  "next_action": "Test a bounded case with primary records and independent movement histories; audit citations and separate intent from observed outcomes."
+}

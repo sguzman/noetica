@@ -395,3 +395,7 @@ ART-0083 consolidates Category Theory Research Scope and Category Theory: Origin
 ## ART-0084 — 2026-12-23
 
 Imported chip-industry as a provisional thirteen-section field guide. Preserved pinned source body and metadata; cover remains source-only. Checked TSMC company profile and ASML strategic report. Withheld unsupported market shares, fixed cycle forecasts and current legal specifics. Full technical and bibliography audit remains outstanding.
+
+## ART-0085 — 2026-12-23
+
+Imported co-opting-the-left provisionally. Consolidated repeated drafts, separated causal mechanisms and competing explanations, and checked the NLRB historical chronology. Full historical and citation audit remains outstanding.

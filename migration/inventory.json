@@ -1053,7 +1053,7 @@
       "slug": "co-opting-the-left",
       "path": "data/md/co-opting-the-left",
       "source_tree_sha": "6241e07be1a0d8ef94adef6a62a2068385df33d0",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Co-opting the Left",
         "lifecycle": "final-draft",
@@ -1088,6 +1088,24 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0085",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "8aa0e24c03b3bef6923db32e0f9dd9481b90de5c"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "09a852580e3c93f8898ec745d6291d0b167a4e72"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "Eight-section comparative hypothesis",
+        "limitations": "Consolidated repeated draft sections into eight thematic sections. Reviewed headings, concepts, cases and alternatives. Checked the NLRB historical account of Taft–Hartley; causal interpretations and most citations remain unverified. Related ART-0028 and ART-0036 address overlapping institutional themes with different questions.",
+        "next": "Test a bounded case with primary records and independent movement histories; audit citations and separate intent from observed outcomes.",
+        "checked_on": "2026-12-23"
       }
     },
     {

@@ -61,3 +61,6 @@ ART-0083 consolidates Category Theory Research Scope and Category Theory: Origin
 
 
 ART-0084 imports The Worldwide Computer Chip Industry: A Non-Technical Field Guide. Thirteen sections reconstructed; technical and policy claims bounded, two official source routes checked. Original body and metadata preserved; cover source-only. Catalog 84, queue 165, pending 20 (16 long-form, 4 draft-recovery). Full technical, market and policy audit outstanding. Next: co-opting-the-left.
+
+
+ART-0085 imports Co-opting the Left as an eight-section provisional comparative hypothesis. Repeated draft sections consolidated; two source blobs retained. NLRB chronology checked; causal claims and most references remain unaudited. Related ART-0028 and ART-0036 distinguished. Catalog 85, queue 165, pending 19 (15 long-form, 4 draft-recovery). Next: complex-plane-canvas.
