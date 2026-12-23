@@ -1,0 +1,38 @@
+{
+  "id": "ART-0084",
+  "slug": "chip-industry",
+  "title": "The Worldwide Computer Chip Industry: A Non-Technical Field Guide",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional-industry-survey; inherited-published-status-unvalidated",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/chip-industry",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "42dd53e64345f6d412fa4ca2e2d2d70d3c05446b"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "33a3b64a917d7e09736ddcec9d3e489ac5114d33"
+      }
+    ],
+    "excluded_assets": [
+      {
+        "name": "cover.png",
+        "disposition": "source-only; rights and rendering unreviewed"
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Bounded review of sections A–M. Distinguishes device, design, manufacturing, packaging, markets and policy. Time-sensitive market shares, forecasts and legal claims require separate verification. Two official source routes checked; no comprehensive technical or bibliography audit.",
+  "related_articles": [],
+  "next_action": "Verify quantitative market and policy claims against dated primary records; inspect original references and compare related hardware guides."
+}

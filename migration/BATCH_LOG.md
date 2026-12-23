@@ -391,3 +391,7 @@ ART-0082 imports The Semantics of Analysis in Mathematics: Newton to the Present
 ## C01 long-form import 04 — ART-0083 and alternate
 
 ART-0083 consolidates Category Theory Research Scope and Category Theory: Origins, Invention, and Early Reception (1935–1965). Canonical later-dated descriptive title; twelve thematic sections retained. Six-token shingle Jaccard 0.99494; all 388 ordered URLs match; normalized differences restricted to title and two prime-notation lines. Four original blob hashes matched. Four indexed historical records checked; unverified bibliometric figures, anecdotes and adoption rankings withheld. Catalog 83; queue 165; pending 21 (17 long-form, 4 draft-recovery); consolidated alternates 4. Prior ART-0082 CI last observed pending. Next: chip-industry.
+
+## ART-0084 — 2026-12-23
+
+Imported chip-industry as a provisional thirteen-section field guide. Preserved pinned source body and metadata; cover remains source-only. Checked TSMC company profile and ASML strategic report. Withheld unsupported market shares, fixed cycle forecasts and current legal specifics. Full technical and bibliography audit remains outstanding.

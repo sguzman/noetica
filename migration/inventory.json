@@ -851,7 +851,7 @@
       "slug": "chip-industry",
       "path": "data/md/chip-industry",
       "source_tree_sha": "0c05a8ee76d56856eee9c2d19e37236ef015e5a2",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "The Worldwide Computer Chip Industry",
         "lifecycle": "published",
@@ -885,6 +885,24 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0084",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "42dd53e64345f6d412fa4ca2e2d2d70d3c05446b"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "33a3b64a917d7e09736ddcec9d3e489ac5114d33"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "Thirteen-section bounded field guide",
+        "limitations": "Bounded review of sections A–M. Distinguishes device, design, manufacturing, packaging, markets and policy. Time-sensitive market shares, forecasts and legal claims require separate verification. Two official source routes checked; no comprehensive technical or bibliography audit.",
+        "next": "Verify quantitative market and policy claims against dated primary records; inspect original references and compare related hardware guides.",
+        "checked_on": "2026-12-23"
       }
     },
     {
