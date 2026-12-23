@@ -1112,7 +1112,7 @@
       "slug": "complex-plane-canvas",
       "path": "data/md/complex-plane-canvas",
       "source_tree_sha": "7fcf8b791ca8d0e1f94544f1ead33eecb0e71b36",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Complex Analysis as a Universal Canvas",
         "lifecycle": "published",
@@ -1146,6 +1146,24 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0086",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "d9f244c59915fdf24a1f7f7c5969c78a68be889a"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "62177e373fcaa26948c0bf861187553126bebe50"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "Eleven-section historical and conceptual survey",
+        "limitations": "Eleven thematic sections, case studies and formula appendix reviewed at outline level. DLMF complex calculus and Clay Riemann Hypothesis overview checked. Historical attributions, advanced theorems and bibliography require full audit. ART-0029 focuses on cultural history and remains distinct.",
+        "next": "Verify theorem hypotheses, historical dates and advanced case studies against primary texts; audit references and formula appendix.",
+        "checked_on": "2026-12-23"
       }
     },
     {

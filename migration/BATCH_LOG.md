@@ -399,3 +399,7 @@ Imported chip-industry as a provisional thirteen-section field guide. Preserved 
 ## ART-0085 — 2026-12-23
 
 Imported co-opting-the-left provisionally. Consolidated repeated drafts, separated causal mechanisms and competing explanations, and checked the NLRB historical chronology. Full historical and citation audit remains outstanding.
+
+## ART-0086 — 2026-12-23
+
+Imported complex-plane-canvas provisionally. Qualified universality, stated contour hypotheses and checked DLMF and Clay references. Full theorem and historical audit remains pending.

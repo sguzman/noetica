@@ -64,3 +64,6 @@ ART-0084 imports The Worldwide Computer Chip Industry: A Non-Technical Field Gui
 
 
 ART-0085 imports Co-opting the Left as an eight-section provisional comparative hypothesis. Repeated draft sections consolidated; two source blobs retained. NLRB chronology checked; causal claims and most references remain unaudited. Related ART-0028 and ART-0036 distinguished. Catalog 85, queue 165, pending 19 (15 long-form, 4 draft-recovery). Next: complex-plane-canvas.
+
+
+ART-0086 imports Complex Analysis as a Universal Canvas. Eleven thematic sections and formula notes reconstructed; two reference routes checked. Related ART-0029 has a distinct cultural focus. Original blobs retained; cover source-only. Catalog 86, queue 165, pending 18 (14 long-form, 4 draft-recovery). Full mathematical and bibliography audit outstanding. Next: conserving-radicalism.
