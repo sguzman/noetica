@@ -1162,6 +1162,34 @@
       "kind": "corollary",
       "reason": "If enrichment adds interpretable information to a transition, the transition itself carries semantic information. This follows only when the added content is legible to the viewer.",
       "status": "provisional"
+    },
+    {
+      "a": "restrained-liberal-gothic",
+      "b": "liberal-gothic",
+      "kind": "specialization",
+      "reason": "The restrained form leaves room for uncertainty within the proposed mode.",
+      "status": "provisional"
+    },
+    {
+      "a": "degraded-liberal-gothic",
+      "b": "liberal-gothic",
+      "kind": "specialization",
+      "reason": "The degraded form uses injury as a ready explanation and a signal of seriousness.",
+      "status": "provisional"
+    },
+    {
+      "a": "restrained-liberal-gothic",
+      "b": "degraded-liberal-gothic",
+      "kind": "contrast",
+      "reason": "The two forms differ in their handling of ambiguity and character independence.",
+      "status": "provisional"
+    },
+    {
+      "a": "tooling-waves",
+      "b": "tooling",
+      "kind": "related",
+      "reason": "A wave concerns changes in tool adoption over time. Tooling names the reusable machinery itself.",
+      "status": "provisional"
     }
   ]
 }

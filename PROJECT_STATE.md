@@ -1,6 +1,16 @@
 # Continuation state
 
-## Current concept work — 2026-12-24
+## Concept enrichment — 2026-12-24
+
+The catalog contains 912 concepts. Thirty-six now have provisional definitions and scope notes, with examples where useful. The definitions cover narrative knowledge, animation, monetary systems, Gothic criticism and software tooling.
+
+Six local relationships are recorded with reasons and distinguished from the 1,474 inherited relationships. The catalog has 170 provisional review decisions. The three previously unresolved pairs were assessed against the source reports. The site displays definitions and local relationship reasons, and includes definitions in search and the graph projection.
+
+Domain spelling was normalized for 316 records while retaining their source labels. Fifteen previously unclassified concepts received provisional local domains.
+
+The next pass can enrich other coherent concept families and review inherited claims where evidence is available. Concepts can remain registered without a full entry or research proposal. Article cleanup remains on C04 and C05.
+
+## Previous concept checkpoint — 2026-12-24
 
 The owner prioritized concept organization while article cleanup remains open. The public research queue has been restored to its 165 earlier items. The concept intake now lives in the concept registry with 912 identities. The source had 493 registry-only records and 419 included records with developed source entries. Source prose and capture notes were not copied.
 

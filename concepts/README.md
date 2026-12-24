@@ -15,3 +15,9 @@ The site generates suggestions from similar wording and selected source relation
 Add or revise a record in `registry.json` when its identity or relationships change. Record reviewed judgments in `reviews.json` with a rationale. The public catalog, domain view, relationship graph and review page are generated from these sources.
 
 Concepts can remain registered indefinitely. A separate research proposal is appropriate only when a distinct investigation is useful. Keep developed prose, provenance and revisions in a dedicated entry if a concept is later materialized.
+
+## Local definitions and classifications
+
+A registered concept can have a provisional gloss, scope note and example without becoming a full entry. These fields are local syntheses of the available descriptions. Revise them when a better interpretation emerges.
+
+The catalog preserves original domain labels in `source_domains` when normalizing their spelling. `domain_basis` distinguishes normalized source labels from provisional local placement. Local relationships carry a reason and appear alongside inherited relationships in the graph with their origin marked.

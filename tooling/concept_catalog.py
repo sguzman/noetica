@@ -22,9 +22,14 @@ def load_concepts(root):
             raise ValueError("Invalid concept identity")
         if c["materialization"] != "registry-only" or not isinstance(c["domains"], list):
             raise ValueError("Invalid concept state")
-        for edge in c["relations"]:
+        if c.get("gloss") and (c.get("definition_status") != "provisional" or not c.get("scope_note")):
+            raise ValueError("Incomplete concept definition")
+        for edge in c["relations"] + c.get("local_relations", []):
             if not edge["type"] or edge["target"] not in ids or edge["target"] == c["id"]:
                 raise ValueError("Invalid concept relation")
+        for edge in c.get("local_relations", []):
+            if not edge.get("reason"):
+                raise ValueError("Local relation needs a rationale")
     for r in reviews["decisions"]:
         if r["a"] not in ids or r["b"] not in ids or r["a"] == r["b"] or r["kind"] not in KINDS:
             raise ValueError("Invalid concept review")
@@ -71,7 +76,9 @@ def render_concepts(root, out, write, layout, esc):
     domains = defaultdict(list)
     for c in concepts:
         for edge in c["relations"]:
-            incoming[edge["target"]].append((c["id"], edge["type"]))
+            incoming[edge["target"]].append((c["id"], edge["type"], "source"))
+        for edge in c.get("local_relations", []):
+            incoming[edge["target"]].append((c["id"], edge["type"], "local review"))
         for domain in c["domains"]:
             domains[domain].append(c["id"])
     for r in decisions:
@@ -80,12 +87,13 @@ def render_concepts(root, out, write, layout, esc):
     def link(cid, prefix):
         return f'<a href="{prefix}concepts/{esc(cid)}/index.html">{esc(by_id[cid]["term"])}</a>'
     def card(c, prefix):
-        search = esc(" ".join([c["id"], c["term"], *c["domains"]]))
-        return f'<article class="entry" data-search="{search}"><h2>{link(c["id"], prefix)}</h2><p class="muted">{esc(c["id"])}</p></article>'
+        search = esc(" ".join([c["id"], c["term"], c.get("gloss", ""), *c["domains"]]))
+        gloss = f'<p>{esc(c["gloss"])}</p>' if c.get("gloss") else ""
+        return f'<article class="entry" data-search="{search}"><h2>{link(c["id"], prefix)}</h2>{gloss}<p class="muted">{esc(c["id"])}</p></article>'
     search = '<label class="search">Filter concepts<input id="filter" type="search" autocomplete="off" placeholder="Search…"></label><p id="result-count" aria-live="polite"></p>'
     intro = f'<h1>Concepts</h1><p>{len(concepts)} registered concepts. Browse their relationships and review possible overlaps.</p><p><a href="domains/index.html">Browse domains</a> · <a href="hygiene/index.html">Concept review</a></p>'
     write(out, "concepts/index.html", layout("Concepts", intro + search + "".join(card(c, "../") for c in sorted(concepts, key=lambda c: c["term"].casefold())), "../"))
-    domain_html = '<h1>Concept domains</h1><p>Domains follow the source classifications where available.</p>'
+    domain_html = '<h1>Concept domains</h1><p>Domains include normalized source labels and provisional local classifications.</p>'
     for domain, members in sorted(domains.items()):
         domain_html += f'<section><h2>{esc(domain)}</h2><ul>' + "".join(f'<li>{link(cid, "../../")}</li>' for cid in sorted(members, key=lambda x: by_id[x]["term"].casefold())) + '</ul></section>'
     write(out, "concepts/domains/index.html", layout("Concept domains", domain_html, "../../"))
@@ -100,10 +108,18 @@ def render_concepts(root, out, write, layout, esc):
     for c in concepts:
         cid = c["id"]
         out_edges = "".join(f'<li>{esc(e["type"])} → {link(e["target"], "../../")}</li>' for e in c["relations"])
-        in_edges = "".join(f'<li>{link(a, "../../")} → {esc(t)}</li>' for a, t in incoming[cid])
+        out_edges += "".join(f'<li>{esc(e["type"])} → {link(e["target"], "../../")} <span class="muted">Local review. {esc(e["reason"])}</span></li>' for e in c.get("local_relations", []))
+        in_edges = "".join(f'<li>{link(a, "../../")} → {esc(t)} <span class="muted">({esc(basis)})</span></li>' for a, t, basis in incoming[cid])
         review_html = "".join(f'<li>{link(r["a"], "../../")} · {link(r["b"], "../../")} · {esc(r["kind"])}. {esc(r["reason"])}</li>' for r in review_links[cid])
         domain_text = ", ".join(esc(d) for d in c["domains"]) or "Unclassified"
         body = f'<div class="eyebrow"><a href="../index.html">Concepts</a></div><h1>{esc(c["term"])}</h1><p>Registered concept · {esc(cid)}</p><p>Domains: {domain_text}</p><p class="muted">Source materialization: {esc(c["source_materialization"])}. Source relations await independent review.</p>'
+        if c.get("domain_basis") == "local-provisional":
+            body += '<p class="muted">Domain placement is provisional.</p>'
+        if c.get("gloss"):
+            body += f'<h2>Definition</h2><p>{esc(c["gloss"])}</p><p><strong>Scope</strong> {esc(c["scope_note"])}</p>'
+            if c.get("example"):
+                body += f'<p><strong>Example</strong> {esc(c["example"])}</p>'
+            body += '<p class="muted">Provisional local definition.</p>'
         if c.get("source_type"):
             body += f'<p>Source type: {esc(c["source_type"])}</p>'
         body += '<h2>Outgoing relations</h2>' + (f'<ul>{out_edges}</ul>' if out_edges else '<p>No recorded outgoing relations.</p>')
@@ -111,7 +127,8 @@ def render_concepts(root, out, write, layout, esc):
         if review_html:
             body += f'<h2>Provisional review</h2><ul>{review_html}</ul>'
         write(out, f"concepts/{cid}/index.html", layout(c["term"], body, "../../"))
-    graph = {"nodes": [{"id": c["id"], "term": c["term"], "domains": c["domains"]} for c in concepts],
-             "edges": [{"source": c["id"], **e} for c in concepts for e in c["relations"]],
+    graph = {"nodes": [{"id": c["id"], "term": c["term"], "domains": c["domains"], **({"gloss": c["gloss"]} if c.get("gloss") else {})} for c in concepts],
+             "edges": [{"source": c["id"], "basis": "source", **e} for c in concepts for e in c["relations"]]
+                      + [{"source": c["id"], "basis": "local-review", **e} for c in concepts for e in c.get("local_relations", [])],
              "provisional_reviews": decisions}
     write(out, "concepts/graph.json", json.dumps(graph, ensure_ascii=False, indent=2) + "\n")
