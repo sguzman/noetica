@@ -18,3 +18,8 @@
 
 - IRS 2026 basic standard deduction table checked; other parameters and fiscal data remain unaudited.
 - Added the source check and its limits.
+
+## 0.4.0 — 2026-12-23
+
+- Checked IRS 2026 marginal income tax thresholds, standard deductions, estate exclusion and qualified-overtime deduction cap against current IRS publications.
+- Added a bounded claim record and clarified that fiscal and distributional claims were not covered by this review. Independent tax review remains pending.

@@ -186,3 +186,16 @@ The [IRS Revenue Procedure 2025-32](https://www.irs.gov/irb/2025-45_IRB) lists t
 - Assumption: These are basic amounts by filing status.
 - Limitation or objection: Eligibility and additional deductions affect individual returns.
 - Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+
+## Bounded IRS source check — 2026-12-23
+
+The [IRS 2026 tax provisions page](https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers) confirms the marginal-rate thresholds shown in the table, standard deductions by filing status, the $15 million 2026 estate exclusion, and the maximum qualified-overtime deduction of $12,500 or $25,000 for joint filers. The [IRS Revenue Procedure 2025-32](https://www.irs.gov/irb/2025-45_IRB) sets the inflation-adjusted parameters for 2026. The thresholds apply to taxable income. The IRS page also describes eligibility and phaseouts for the newer deductions. These sources support the cited statutory amounts and do not validate the article's fiscal receipts, distributional estimates, tax-gap figures, or state and local data.
+
+### Assessment record
+
+- Claim: ART-0051-C02, the 2026 individual marginal thresholds and basic standard deductions listed above.
+- Assessment: supported within the specified tax year and filing statuses.
+- Rationale: the IRS's 2026 provisions page reports matching threshold and deduction values, which are established by the referenced inflation-adjustment procedure.
+- Assumption: the IRS figures cited apply to tax year 2026 and the listed filing statuses.
+- Limitation or objection: tax liability depends on taxable income and eligibility rules. This check does not determine any taxpayer's liability or validate the article's fiscal and distributional analysis.
+- Review: Noetica AI-assisted source review, 2026-12-23. Independent tax review pending.

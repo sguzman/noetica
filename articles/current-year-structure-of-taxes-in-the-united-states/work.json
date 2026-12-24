@@ -5,7 +5,7 @@
   "source_title": "Current-Year Structure of Taxes in the United States",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "provisional; bounded claim review",
+  "epistemic_status": "provisional; bounded tax parameter review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -22,12 +22,12 @@
       }
     ]
   },
-  "source_date_note": "The inherited draft's data cut was 2026-04-27. This revision updates official sources through 2026-12-12; statutory parameters, fiscal receipts, incidence and tax-gap estimates refer to different periods.",
+  "source_date_note": "Inherited data cut: 2026-04-27. Main source update through 2026-12-12. Dated IRS parameter check added 2026-12-23. Statutory parameters, fiscal receipts, incidence and tax-gap estimates refer to distinct periods.",
   "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.3.0",
+  "revision": "0.4.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "IRS 2026 basic standard deduction table checked; other parameters and fiscal data remain unaudited.",
-  "next_action": "Check the remaining statutory parameters and fiscal data against their dated source tables."
+  "review": "IRS sources checked for the tax-year 2026 individual marginal rate thresholds, basic standard deductions, estate exclusion and qualified-overtime deduction cap. Other statutory provisions, federal receipts, incidence, tax-gap figures, and state and local data remain unaudited. No individualized tax advice or independent tax review.",
+  "next_action": "Check other 2026 tax provisions against primary IRS publications, then verify federal and state fiscal figures against their dated source tables."
 }
