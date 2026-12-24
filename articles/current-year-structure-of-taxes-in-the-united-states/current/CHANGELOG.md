@@ -13,3 +13,8 @@
 - Clarified 2025–2028 deductions under Public Law 119-21; they are deductions with eligibility and phaseout rules, not blanket exemptions from payroll or all state taxes.
 - Removed the temporary import-surcharge analysis because its current legal status was not audited.
 - Educational overview only; not individualized tax advice. Future official data releases may require updates.
+
+## 0.3.0 — 2026-12-23
+
+- IRS 2026 basic standard deduction table checked; other parameters and fiscal data remain unaudited.
+- Added the source check and its limits.

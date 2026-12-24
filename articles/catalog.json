@@ -1741,7 +1741,7 @@
       "source_title": "Current-Year Structure of Taxes in the United States",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "dated-public-finance-overview; data-vintages-explicit; not-tax-advice",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -1761,11 +1761,11 @@
       "source_date_note": "The inherited draft's data cut was 2026-04-27. This revision updates official sources through 2026-12-12; statutory parameters, fiscal receipts, incidence and tax-gap estimates refer to different periods.",
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and metadata inspected. 2026 IRS parameters and Public Law 119-21 provisions, FY2026 Treasury Combined Statement, Treasury FY2027 tax-expenditure estimates, CBO 2023 distribution, IRS TY2022 tax-gap estimate, BEA Q3 2026 state/local receipts and California FY2026-27 budget estimates checked against official sources. Removed volatile tariff-surcharge claims and corrected data vintages. General educational overview only.",
-      "next_action": "Before any mature status, verify future IRS/FTB parameter releases and the next CBO, Treasury, BEA and California budget data vintages; keep clear distinction between actual receipts, estimates and statutory parameters."
+      "review": "IRS 2026 basic standard deduction table checked; other parameters and fiscal data remain unaudited.",
+      "next_action": "Check the remaining statutory parameters and fiscal data against their dated source tables."
     },
     {
       "id": "ART-0052",
@@ -1774,7 +1774,7 @@
       "source_title": "Darrieus VAWT Design & Construction (1–10 kW)",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "conceptual-engineering-review-only; inherited-build-plan-unvalidated-and-excluded",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -1794,11 +1794,11 @@
       "source_date_note": "Inherited report dated 2026-04-04; the current edition is a safety-scoped conceptual review dated 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no external diagrams or assets imported; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and metadata inspected. IEC 61400-2, UL 6142 Edition 2, DOE Small Wind Guidebook, DOE testing/certification guidance and SWCC certification scope checked. No structural calculations, FEA, fatigue analysis, prototype tests, electrical design review or certification performed. Original build plan, dimensions, BOM and example calculations deliberately excluded from the editable edition.",
-      "next_action": "No construction or commissioning instructions. Any practical turbine requires qualified aerodynamic, structural, mechanical and electrical engineering, site-specific analysis, certified testing, permits and utility approval. Do not promote beyond conceptual review without independent professional validation."
+      "review": "DOE testing and certification overview checked. No design or installation has been independently validated.",
+      "next_action": "Verify the scope of each cited standard and obtain qualified engineering review before any design use."
     },
     {
       "id": "ART-0053",
@@ -1807,7 +1807,7 @@
       "source_title": "Desalination Plant Design and Construction",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "conceptual-process-and-risk-overview; site-specific-engineering-and-water-quality-validation-required",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -1827,11 +1827,11 @@
       "source_date_note": "Inherited report dated 2026-04-11; the current edition is a safety-scoped conceptual review dated 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no external diagrams or assets imported; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and metadata inspected. WHO 2026 drinking-water guidelines, WHO desalination-specific health guidance, California Ocean Plan desalination provisions and U.S. EPA NPDES requirements checked. No plant sizing, process calculations, chemical dosing, pressure-vessel design, construction sequence, cost validation, environmental assessment or public-health certification performed.",
-      "next_action": "No construction, process-control or chemical-dosing instructions. Any real project requires site-specific process engineering, water-quality risk assessment, environmental review, qualified professional design, permitting, commissioning and independent operational validation."
+      "review": "EPA overview checked for membrane separation and residuals considerations. Site-specific design and compliance remain unverified.",
+      "next_action": "Check drinking-water and discharge requirements for a defined jurisdiction with qualified review."
     },
     {
       "id": "ART-0054",
@@ -1912,7 +1912,7 @@
       "source_title": "Federal Legal Landscape",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "dated-legal-overview; federal-rescheduling-partial; local-permitting-varies; not-legal-advice",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -1953,11 +1953,11 @@
       "source_date_note": "Inherited report dated 2026-01-31 and converted 2026-04-20; this edition updates the legal status through 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and metadata inspected. Current DEA medical-marijuana Schedule III rule and separate broader rescheduling hearing, 26 USC 280E, FinCEN FIN-2026-G001 (which supersedes 2014 guidance), California DCC licensing portals and 2026 regulations, SB1064, CDTFA cannabis excise rates and Kern County Planning's current local page checked. No parcel-specific legal determination or legal/tax advice. Alternate Kern County manuscript compared in full by normalized token and URL sequences; retained as source provenance without a new legal update.",
-      "next_action": "Refresh when DEA's broader rescheduling proceeding resolves, DCC implements the SB1064 combined-activities license, IRS issues guidance on 280E after the limited Schedule III rule, or California/local ordinances change. Do not use this article to determine a specific business's legality."
+      "review": "DEA final rule and FinCEN replacement guidance checked for scope. No individual legal or tax determination made.",
+      "next_action": "Recheck the broader proceeding and California and local requirements against current official records."
     },
     {
       "id": "ART-0057",

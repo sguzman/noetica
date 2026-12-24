@@ -14,3 +14,8 @@
 ## Provenance reconciliation — 2026-12-12
 
 Added the alternate Kern County source package; normalized word/number and URL sequences match the canonical legacy manuscript. No change to current edition or legal findings.
+
+## 0.3.0 — 2026-12-23
+
+- DEA final rule and FinCEN replacement guidance checked for scope. No individual legal or tax determination made.
+- Added the source check and its limits.

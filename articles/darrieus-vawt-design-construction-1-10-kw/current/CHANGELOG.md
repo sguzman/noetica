@@ -9,3 +9,8 @@
 - Added scope-aware references to IEC 61400-2, UL 6142 Edition 2, ACP 101-1 certification, Small Wind Certification Council and U.S. DOE guidance.
 - Clarified that UL 6142 does not establish mechanical/structural integrity and that turbine certification does not automatically cover tower/foundation or all electrical safety.
 - No structural calculations, CFD/FEA validation, prototype testing, electrical review or independent certification performed. The original source remains preserved for provenance only.
+
+## 0.3.0 — 2026-12-23
+
+- DOE testing and certification overview checked. No design or installation has been independently validated.
+- Added the source check and its limits.

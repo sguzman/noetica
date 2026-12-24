@@ -9,3 +9,8 @@
 - Verified California Ocean Plan desalination provisions and U.S. EPA NPDES permitting principles using official sources.
 - Added explicit distinctions among source-water intake, concentrate discharge, product-water safety, residuals and lifecycle operation.
 - No plant-specific engineering, mass/energy balance, chemical hazard assessment, environmental impact assessment, permit determination or commissioning review performed.
+
+## 0.3.0 — 2026-12-23
+
+- EPA overview checked for membrane separation and residuals considerations. Site-specific design and compliance remain unverified.
+- Added the source check and its limits.

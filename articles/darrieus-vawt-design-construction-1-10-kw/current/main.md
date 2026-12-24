@@ -136,3 +136,7 @@ The responsible next step for any real design is a requirements-led engineering 
 This is an AI-assisted safety-scoped reconstruction of the inherited April 4, 2026 report. The original Markdown and metadata are preserved separately. The inherited document's build plan, example dimensions, BOM, cost estimates, construction sequence, absolute-path image reference and unvalidated example calculations are not reproduced in the current edition.
 
 No independent engineering design, structural calculation, CFD/FEA validation, prototype testing, electrical review or certification was performed. The current article is an educational overview and must not be used as a construction or commissioning guide.
+
+## Bounded source check — 2026-12-23
+
+[DOE's testing and certification overview](https://www.energy.gov/cmei/systems/wind-testing-and-certification) describes independent testing of performance, loads, acoustics and safety. It supports the distinction between a tested turbine model and an installation that still requires site-specific review. This check does not validate any rotor design, load calculation or installation.

@@ -5,7 +5,7 @@
   "source_title": "Darrieus VAWT Design & Construction (1–10 kW)",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "conceptual-engineering-review-only; inherited-build-plan-unvalidated-and-excluded",
+  "epistemic_status": "provisional; bounded claim review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -25,9 +25,9 @@
   "source_date_note": "Inherited report dated 2026-04-04; the current edition is a safety-scoped conceptual review dated 2026-12-12.",
   "rights": "CC0-1.0 declared in inherited metadata; no external diagrams or assets imported; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Full inherited Markdown and metadata inspected. IEC 61400-2, UL 6142 Edition 2, DOE Small Wind Guidebook, DOE testing/certification guidance and SWCC certification scope checked. No structural calculations, FEA, fatigue analysis, prototype tests, electrical design review or certification performed. Original build plan, dimensions, BOM and example calculations deliberately excluded from the editable edition.",
-  "next_action": "No construction or commissioning instructions. Any practical turbine requires qualified aerodynamic, structural, mechanical and electrical engineering, site-specific analysis, certified testing, permits and utility approval. Do not promote beyond conceptual review without independent professional validation."
+  "review": "DOE testing and certification overview checked. No design or installation has been independently validated.",
+  "next_action": "Verify the scope of each cited standard and obtain qualified engineering review before any design use."
 }

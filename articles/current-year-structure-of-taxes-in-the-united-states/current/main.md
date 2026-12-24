@@ -173,3 +173,7 @@ The figures are most useful when their periods and definitions are kept visible.
 This is an AI-assisted update of the inherited April 27, 2026 draft. The original Markdown and metadata are preserved separately. The revision replaces FY2025 federal receipts with the official FY2026 Combined Statement, replaces the CBO 2022 distribution snapshot with CBO's 2023 report, updates the IRS tax gap to tax year 2022, updates state-local data to BEA Q3 2026 annualized receipts, and uses California's FY2026–27 budget estimates.
 
 The earlier temporary import-surcharge discussion is omitted because this revision does not audit the current legal status of tariff authorities. The tax-expenditure section explains Treasury's baseline and interaction caveats. The California section does not infer 2026 state brackets from federal parameters. This is a dated public-finance overview, not tax advice or a complete claim-by-claim audit of every secondary source in the inherited draft.
+
+## Bounded source check — 2026-12-23
+
+The [IRS Revenue Procedure 2025-32](https://www.irs.gov/irb/2025-45_IRB) lists the 2026 basic standard deduction as $16,100 for single or married filing separately, $24,150 for head of household and $32,200 for joint filers or surviving spouses. These are basic amounts. Eligibility, dependent status and additional deductions can change the amount for an individual. This check does not validate fiscal receipts, tax incidence, or the other statutory provisions.

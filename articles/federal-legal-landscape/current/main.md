@@ -12,7 +12,7 @@ The legal position changed materially during 2026. An earlier version stated tha
 
 On April 23–28, 2026, the Department of Justice and DEA issued a final rule placing certain qualifying marijuana products in Schedule III. The rule covers FDA-approved drug products containing marijuana and products containing marijuana that are subject to a state-issued license authorizing manufacture, distribution or dispensing for medical purposes.
 
-The change is limited. It does not amount to federal legalization of all cannabis, and it does not automatically authorize every state-licensed cannabis business to manufacture or distribute every product. Businesses and persons relying on the rule must meet the applicable federal registration and controlled-substance requirements. Dispensing to an ultimate user remains subject to Schedule III requirements. [DEA, Marijuana Rescheduling Regulatory Actions](https://www.dea.gov/marijuana-rescheduling-regulatory-actions) · [Federal Register, 91 FR 22714](https://www.federalregister.gov/documents/2026/04/28/2026-08964/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products).
+The change is limited. It does not amount to federal legalization of all cannabis, and it does not automatically authorize every state-licensed cannabis business to manufacture or distribute every product. Businesses and persons relying on the rule must meet the applicable federal registration and controlled-substance requirements. Dispensing to an ultimate user remains subject to Schedule III requirements. [DEA, Marijuana Rescheduling Regulatory Actions](https://www.dea.gov/marijuana-rescheduling-regulatory-actions) · [Federal Register, 91 FR 22714](https://www.justice.gov/opa/media/1437751/dl).
 
 ### Broader marijuana rescheduling remains pending
 
@@ -110,3 +110,7 @@ The result is not a simple transition from prohibition to legalization. It is a 
 This is an AI-assisted update of the inherited January 31, 2026 report, converted April 20, 2026. The original Markdown and metadata are preserved separately. The revision corrects the blanket Schedule I statement, incorporates the April 2026 limited medical Schedule III rule and the still-pending broader proceeding, updates Section 280E's scope, replaces the superseded 2014 FinCEN guidance with FIN-2026-G001 issued December 10, 2026, and refreshes California licensing, tax and Kern County local-control information.
 
 No parcel-specific zoning determination, individual legal analysis, tax calculation or business compliance audit was performed. Local rules and federal proceedings may change after this date. The article is not legal or tax advice.
+
+## Bounded source check — 2026-12-23
+
+The [DEA final rule](https://www.justice.gov/opa/media/1437751/dl) covers FDA-approved products and marijuana subject to a qualifying state medical license, with federal registration requirements. [FinCEN's December 2026 guidance](https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf) replaces its 2014 guidance and states that it does not alter underlying BSA requirements. These sources do not establish the tax treatment of a particular business. A product's status, activity and authorization must be evaluated separately. This is a dated source check, not a determination of current legality.

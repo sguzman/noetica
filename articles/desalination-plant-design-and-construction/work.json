@@ -5,7 +5,7 @@
   "source_title": "Desalination Plant Design and Construction",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "conceptual-process-and-risk-overview; site-specific-engineering-and-water-quality-validation-required",
+  "epistemic_status": "provisional; bounded claim review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -25,9 +25,9 @@
   "source_date_note": "Inherited report dated 2026-04-11; the current edition is a safety-scoped conceptual review dated 2026-12-12.",
   "rights": "CC0-1.0 declared in inherited metadata; no external diagrams or assets imported; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Full inherited Markdown and metadata inspected. WHO 2026 drinking-water guidelines, WHO desalination-specific health guidance, California Ocean Plan desalination provisions and U.S. EPA NPDES requirements checked. No plant sizing, process calculations, chemical dosing, pressure-vessel design, construction sequence, cost validation, environmental assessment or public-health certification performed.",
-  "next_action": "No construction, process-control or chemical-dosing instructions. Any real project requires site-specific process engineering, water-quality risk assessment, environmental review, qualified professional design, permitting, commissioning and independent operational validation."
+  "review": "EPA overview checked for membrane separation and residuals considerations. Site-specific design and compliance remain unverified.",
+  "next_action": "Check drinking-water and discharge requirements for a defined jurisdiction with qualified review."
 }

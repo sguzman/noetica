@@ -120,3 +120,5 @@ Repaired 20 article reference links to pinned source URLs so the rendered site h
 C05 started: four bounded claim checks on crypto, accounting, homological algebra and neural networks. Official or author source records checked; broader audits remain pending. No work promoted to validated status.
 
 C05 bounded review, 2026-12-23: ART-0026 (UN projection and interim update), ART-0060 (USHMM documentary date), ART-0079 (SEC compensation disclosure), ART-0035 (SEC Nasdaq repeal notice), and ART-0062 (SEC custody and ETP bulletins). Each draft records evidence, limits and next checks. All remain provisional; no full claim audit or promotion. Catalog 103, queue 165, intake pending 0. Next: continue high-risk claim checks under C05 and verify C03 deployment.
+
+C05 bounded review, 2026-12-23: ART-0051 IRS basic deduction, ART-0052 DOE wind testing, ART-0053 EPA membrane treatment, ART-0056 DEA rule and FinCEN guidance. Scope and remaining verification recorded per work. Replaced an unverified Federal Register URL with the DOJ copy of the rule. All remain provisional. Catalog 103, queue 165, intake pending 0.

@@ -151,3 +151,7 @@ The most useful design principle is to treat the plant as a complete water-suppl
 This is an AI-assisted safety-scoped reconstruction of the inherited April 11, 2026 report. The original Markdown and metadata are preserved separately. The inherited report's process sizing, chemical dosing, equipment specifications, construction sequence, cost estimates and example calculations are not reproduced as design instructions.
 
 No plant-specific process design, mass or energy balance, structural or pressure-system analysis, chemical hazard assessment, environmental impact assessment, drinking-water validation, permit determination or commissioning review was performed. The current article is an educational overview, not a construction, operation or procurement guide.
+
+## Bounded source check — 2026-12-23
+
+[EPA's treatment technology overview](https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies) describes reverse osmosis and nanofiltration as membrane processes producing treated water and concentrate. EPA identifies pretreatment, energy consumption, concentrate disposal and possible corrosion control as considerations. Its general description cannot determine a particular plant's recovery, water quality or permit conditions.
