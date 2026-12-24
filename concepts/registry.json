@@ -198,6 +198,16 @@
           "type": "caused-by",
           "target": "semantic-drift"
         }
+      ],
+      "gloss": "Repeated exceptions can shift the working definition of a franchise until formerly unusual features become ordinary expectations.",
+      "scope_note": "A single departure need not change the norm.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-enable",
+          "target": "retroactive-franchise-rewriting",
+          "reason": "Repeated departures can establish a new lens for interpreting older works."
+        }
       ]
     },
     {
@@ -750,7 +760,10 @@
           "type": "associated-with",
           "target": "good-dilution"
         }
-      ]
+      ],
+      "gloss": "The persistence of a new interpretation once audiences, institutions and subsequent works treat it as authoritative.",
+      "scope_note": "Popularity alone does not establish continuity with earlier works.",
+      "definition_status": "provisional"
     },
     {
       "id": "closure-pressure",
@@ -1862,6 +1875,16 @@
           "type": "associated-with",
           "target": "style-pack-franchise"
         }
+      ],
+      "gloss": "Production organized around delivering recognizable branded experiences that can be staged in different stories.",
+      "scope_note": "Recurring motifs can also serve a coherent narrative purpose.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "style-pack-franchise",
+          "reason": "Modular delivery makes familiar cues easier to reuse across unrelated stories."
+        }
       ]
     },
     {
@@ -1892,6 +1915,16 @@
         {
           "type": "produced-by",
           "target": "semantic-dilution"
+        }
+      ],
+      "gloss": "The packaging of a franchise's familiar signs as heritage experiences after their original relationships have weakened.",
+      "scope_note": "The term describes a proposed pattern of production, without attributing it to any single company.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-follow",
+          "target": "franchise-as-attraction",
+          "reason": "Repeated staging of recognizable attractions can shift attention toward the heritage experience."
         }
       ]
     },
@@ -1924,6 +1957,16 @@
           "type": "associated-with",
           "target": "brand-signifier"
         }
+      ],
+      "gloss": "A loss of meaningful internal membership constraints, leaving the brand name to do most of the work of identifying a franchise.",
+      "scope_note": "Wide variation alone is insufficient if a shared organizing principle remains.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-follow",
+          "target": "semantic-dilution",
+          "reason": "If widening leaves no effective membership constraints, branding may become the principal criterion."
+        }
       ]
     },
     {
@@ -1954,6 +1997,16 @@
         {
           "type": "shapes",
           "target": "franchise-personality"
+        }
+      ],
+      "gloss": "The account of what persists across installments, such as a place, lineage, fictional world or creative procedure.",
+      "scope_note": "Different accounts can imply different criteria for membership.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "distinguishes",
+          "target": "franchise-personality",
+          "reason": "The first specifies what unifies installments. The second describes the character produced by recurring choices."
         }
       ]
     },
@@ -1986,6 +2039,16 @@
           "type": "expressed-by",
           "target": "internal-definition"
         }
+      ],
+      "gloss": "The recurring combination of atmosphere, form, concerns and exclusions that gives a franchise its distinctive character.",
+      "scope_note": "No single motif need be present in every installment.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "helps-assess",
+          "target": "franchise-specificity",
+          "reason": "The recurring pattern of choices helps determine what the name communicates beyond genre."
+        }
       ]
     },
     {
@@ -2016,6 +2079,16 @@
         {
           "type": "contrasts-with",
           "target": "prestige-without-specificity"
+        }
+      ],
+      "gloss": "The extent to which a franchise name narrows expectations beyond those supplied by its genre.",
+      "scope_note": "Fame and specificity can vary independently.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "evaluates",
+          "target": "franchise-ontology",
+          "reason": "A proposed basis of continuity can be assessed by how much it rules out."
         }
       ]
     },
@@ -2257,6 +2330,16 @@
         {
           "type": "associated-with",
           "target": "canonical-adhesion"
+        }
+      ],
+      "gloss": "A widening of franchise identity driven by works valued for their artistic achievement.",
+      "scope_note": "Assess quality and fit separately. A strong work can extend the category.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-contribute-to",
+          "target": "non-self-correcting-dilution",
+          "reason": "A praised departure can persist when successors adopt it, although praise alone does not ensure repetition."
         }
       ]
     },
@@ -3150,7 +3233,10 @@
           "type": "intensified-by",
           "target": "canonical-adhesion"
         }
-      ]
+      ],
+      "gloss": "A change in franchise boundaries that continues to shape later works because the departures are rewarded or accepted.",
+      "scope_note": "The mechanism requires evidence of continued influence.",
+      "definition_status": "provisional"
     },
     {
       "id": "non-telepathic-social-inference",
@@ -3884,6 +3970,16 @@
           "type": "stabilized-by",
           "target": "canonical-adhesion"
         }
+      ],
+      "gloss": "A shift in category meaning made acceptable by the perceived excellence of the works introducing it.",
+      "scope_note": "Quality is one possible source of legitimacy alongside institutional authority or repetition.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-lead-to",
+          "target": "canonical-adhesion",
+          "reason": "A well-regarded departure can become an accepted precedent when later works adopt it."
+        }
       ]
     },
     {
@@ -3978,6 +4074,16 @@
         {
           "type": "associated-with",
           "target": "ontological-migration"
+        }
+      ],
+      "gloss": "The reinterpretation of earlier installments through expectations established by later ones.",
+      "scope_note": "The earlier text can remain unchanged while its reception shifts.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-follow",
+          "target": "canonical-adhesion",
+          "reason": "An accepted later interpretation can change how audiences read earlier installments."
         }
       ]
     },
@@ -4112,6 +4218,16 @@
           "type": "contrasts-with",
           "target": "good-dilution"
         }
+      ],
+      "gloss": "A departure that gains little lasting influence over the franchise's subsequent identity.",
+      "scope_note": "Poor reception is one possible cause. A deliberate one-off can also remain isolated.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "limits",
+          "target": "accumulated-precedent-redefinition",
+          "reason": "An isolated departure offers little precedent if subsequent works do not repeat it."
+        }
       ]
     },
     {
@@ -4142,6 +4258,16 @@
         {
           "type": "produces",
           "target": "franchise-identity-collapse"
+        }
+      ],
+      "gloss": "A decline in how much a franchise label tells an audience as the works it covers become more heterogeneous.",
+      "scope_note": "A label can change meaning while retaining or gaining specificity.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "contrasts-with",
+          "target": "semantic-drift",
+          "reason": "A shift in meaning need not reduce how informative the label is."
         }
       ]
     },
@@ -4174,7 +4300,10 @@
           "type": "generalizes",
           "target": "ontological-migration"
         }
-      ]
+      ],
+      "gloss": "A gradual change in the meaning or range of a label through repeated use over time.",
+      "scope_note": "Drift can narrow, broaden or redirect a category.",
+      "definition_status": "provisional"
     },
     {
       "id": "shell-of-social-meaning",
@@ -4494,7 +4623,10 @@
           "type": "overlaps-with",
           "target": "heritage-experience"
         }
-      ]
+      ],
+      "gloss": "A franchise treated as a portable set of aesthetic cues that can be applied across otherwise unrelated stories.",
+      "scope_note": "A recognizable style can coexist with deeper continuity of world or narrative.",
+      "definition_status": "provisional"
     },
     {
       "id": "substitutive-diversity",

@@ -1,6 +1,10 @@
 # Continuation state
 
+## Franchise identity and semantic change
 
+The catalog contains 135 provisional definitions across 912 concepts. This pass developed 16 concepts covering franchise identity, category change, dilution and heritage packaging. It added 12 local relationships with rationales and 10 provisional reviews, bringing totals to 68 local relationships and 209 reviews.
+
+The distinctions are interpretive proposals. In particular, semantic drift need not reduce specificity, and artistic quality alone does not establish lasting influence. No articles were created. Continue with other coherent concept families where descriptions support useful distinctions. Article cleanup C04 and C05 remains separate.
 
 ## Creative permission and tooling
 

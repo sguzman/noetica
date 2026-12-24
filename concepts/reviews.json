@@ -1393,6 +1393,76 @@
       "kind": "related",
       "reason": "The chain connects the stages of production under the proposed decision rules.",
       "status": "provisional"
+    },
+    {
+      "a": "franchise-ontology",
+      "b": "franchise-personality",
+      "kind": "distinction",
+      "reason": "Ontology identifies the proposed basis of continuity. Personality describes the distinctive pattern of creative choices.",
+      "status": "provisional"
+    },
+    {
+      "a": "franchise-personality",
+      "b": "franchise-specificity",
+      "kind": "related",
+      "reason": "Personality supplies features that can make the label informative. Specificity concerns how narrowly it distinguishes the work.",
+      "status": "provisional"
+    },
+    {
+      "a": "semantic-drift",
+      "b": "semantic-dilution",
+      "kind": "distinction",
+      "reason": "Drift concerns any change in meaning. Dilution concerns reduced informational specificity.",
+      "status": "provisional"
+    },
+    {
+      "a": "good-dilution",
+      "b": "quality-legitimized-semantic-drift",
+      "kind": "near-equivalent",
+      "reason": "Both involve valued works changing a category. The latter can include a change that leaves specificity intact.",
+      "status": "provisional"
+    },
+    {
+      "a": "canonical-adhesion",
+      "b": "accumulated-precedent-redefinition",
+      "kind": "distinction",
+      "reason": "Adhesion concerns the persistence of an accepted interpretation. Accumulation concerns repetition shifting the working norm.",
+      "status": "provisional"
+    },
+    {
+      "a": "franchise-as-attraction",
+      "b": "style-pack-franchise",
+      "kind": "distinction",
+      "reason": "Attraction describes how experiences are delivered. A style pack describes a portable set of cues.",
+      "status": "provisional"
+    },
+    {
+      "a": "franchise-disneyfication",
+      "b": "franchise-identity-collapse",
+      "kind": "related",
+      "reason": "Heritage packaging can weaken internal constraints, though a curated franchise can retain a clear identity.",
+      "status": "provisional"
+    },
+    {
+      "a": "retroactive-franchise-rewriting",
+      "b": "accumulated-precedent-redefinition",
+      "kind": "process-and-result",
+      "reason": "Repeated precedents can supply the later expectations through which earlier works are reinterpreted.",
+      "status": "provisional"
+    },
+    {
+      "a": "canonical-adhesion",
+      "b": "non-self-correcting-dilution",
+      "kind": "related",
+      "reason": "Acceptance can sustain a boundary shift. Persistent dilution additionally requires loss of specificity.",
+      "status": "provisional"
+    },
+    {
+      "a": "self-correcting-dilution",
+      "b": "good-dilution",
+      "kind": "contrast",
+      "reason": "The first concerns a departure's limited lasting influence. The second concerns the quality of works that broaden the category.",
+      "status": "provisional"
     }
   ]
 }
