@@ -3097,12 +3097,7 @@
             "git_blob_sha": "33a3b64a917d7e09736ddcec9d3e489ac5114d33"
           }
         ],
-        "excluded_assets": [
-          {
-            "name": "cover.png",
-            "disposition": "source-only; rights and rendering unreviewed"
-          }
-        ]
+        "excluded_assets": []
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
@@ -3135,12 +3130,7 @@
             "git_blob_sha": "09a852580e3c93f8898ec745d6291d0b167a4e72"
           }
         ],
-        "excluded_assets": [
-          {
-            "name": "cover.png",
-            "disposition": "referenced in metadata; source-only pending rights review"
-          }
-        ]
+        "excluded_assets": []
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
@@ -3176,12 +3166,7 @@
             "git_blob_sha": "62177e373fcaa26948c0bf861187553126bebe50"
           }
         ],
-        "excluded_assets": [
-          {
-            "name": "cover.png",
-            "disposition": "metadata reference only; rights unreviewed"
-          }
-        ]
+        "excluded_assets": []
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
@@ -3216,12 +3201,7 @@
             "git_blob_sha": "34f4ec9487c44c0cde88a2c6abda2b49f846e536"
           }
         ],
-        "excluded_assets": [
-          {
-            "name": "cover.png",
-            "disposition": "metadata reference only; rights unreviewed"
-          }
-        ]
+        "excluded_assets": []
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
@@ -3260,7 +3240,10 @@
         "excluded_assets": [
           {
             "name": "cover.png",
-            "disposition": "metadata reference only; rights unreviewed"
+            "git_blob_sha": "11c3d2e66da10cb493b6e7b8e6bde68cfbf1ec07",
+            "size_bytes": 1890739,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Legacy inventory identifies an asset; rights and rendering have not been reviewed."
           }
         ]
       },
@@ -3478,7 +3461,8 @@
               }
             ],
             "relationship": "alternate-conversion",
-            "review": "Six-token shingle Jaccard 0.99987153 after URL removal and case folding; all 416 ordered URLs match. Original formatting and title differ."
+            "review": "Six-token shingle Jaccard 0.99987153 after URL removal and case folding; all 416 ordered URLs match. Original formatting and title differ.",
+            "history": "absent-at-pinned-source"
           }
         ]
       },
@@ -3546,7 +3530,15 @@
             "git_blob_sha": "41143268ed10f93fc99ac5f48498ed002a490c78"
           }
         ],
-        "excluded_assets": []
+        "excluded_assets": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "d196a9e21e16f65de163ac8618040f2855594e82",
+            "size_bytes": 156770,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Legacy inventory identifies an asset; rights and rendering have not been reviewed."
+          }
+        ]
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
@@ -3645,7 +3637,15 @@
             "git_blob_sha": "1c508952d7d6ae2df1e00a8a5d5ee652dcdd2211"
           }
         ],
-        "excluded_assets": []
+        "excluded_assets": [
+          {
+            "name": "cover.png",
+            "git_blob_sha": "5ec91f01de444db28799e75a0711603135e5d836",
+            "size_bytes": 1772954,
+            "disposition": "source-only-unverified-rights",
+            "reason": "Legacy inventory identifies an asset; rights and rendering have not been reviewed."
+          }
+        ]
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",

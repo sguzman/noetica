@@ -23,7 +23,10 @@
     "excluded_assets": [
       {
         "name": "cover.png",
-        "disposition": "metadata reference only; rights unreviewed"
+        "git_blob_sha": "11c3d2e66da10cb493b6e7b8e6bde68cfbf1ec07",
+        "size_bytes": 1890739,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Legacy inventory identifies an asset; rights and rendering have not been reviewed."
       }
     ]
   },

@@ -110,3 +110,6 @@ ART-0102 imports The Making of Linear Algebra. Draft recovered as a history of l
 ART-0103 imports The Economy of Non-Bitcoin Cryptocurrencies. Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified. Original blobs retained. Catalog 103.
 
 Initial legacy intake complete. Catalog 103, queue 165, pending-review 0. Five consolidated alternates, ten archived exclusions and three inherited holds retained. Provisional imports still require substantive source audits. Next: verify publication build and reconcile inventory counts.
+
+
+Build repair: run 51470053876 failed in source validation because excluded asset references lacked hashes. Reconciled actual excluded assets with pinned inventory, removed unverified metadata-only cover placeholders, and supplied alternate history. Verification build pending.

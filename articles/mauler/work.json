@@ -20,7 +20,15 @@
         "git_blob_sha": "41143268ed10f93fc99ac5f48498ed002a490c78"
       }
     ],
-    "excluded_assets": []
+    "excluded_assets": [
+      {
+        "name": "cover.png",
+        "git_blob_sha": "d196a9e21e16f65de163ac8618040f2855594e82",
+        "size_bytes": 156770,
+        "disposition": "source-only-unverified-rights",
+        "reason": "Legacy inventory identifies an asset; rights and rendering have not been reviewed."
+      }
+    ]
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",

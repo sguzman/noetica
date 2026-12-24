@@ -38,7 +38,8 @@
           }
         ],
         "relationship": "alternate-conversion",
-        "review": "Six-token shingle Jaccard 0.99987153 after URL removal and case folding; all 416 ordered URLs match. Original formatting and title differ."
+        "review": "Six-token shingle Jaccard 0.99987153 after URL removal and case folding; all 416 ordered URLs match. Original formatting and title differ.",
+        "history": "absent-at-pinned-source"
       }
     ]
   },

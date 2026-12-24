@@ -20,12 +20,7 @@
         "git_blob_sha": "33a3b64a917d7e09736ddcec9d3e489ac5114d33"
       }
     ],
-    "excluded_assets": [
-      {
-        "name": "cover.png",
-        "disposition": "source-only; rights and rendering unreviewed"
-      }
-    ]
+    "excluded_assets": []
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
