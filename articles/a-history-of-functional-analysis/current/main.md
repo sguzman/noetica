@@ -31,6 +31,6 @@ Check historical priority against original publications and compare editions of 
 ## References and limits
 
 - https://www.claymath.org/millennium/navier-stokes-equation/
-- [Legacy report](../legacy/main.md)
+- [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/a-history-of-functional-analysis/main.md)
 
 Draft recovered as a selective historical survey. Clay overview checked for the Navier–Stokes problem; primary historical texts remain unaudited.

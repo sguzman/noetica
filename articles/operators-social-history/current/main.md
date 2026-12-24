@@ -27,6 +27,6 @@ The social account asks how institutions and applications shaped terminology. Ve
 ## References and limits
 
 - https://stacks.math.columbia.edu/tag/010V
-- [Legacy report](../legacy/main.md)
+- [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/operators-social-history/main.md)
 
 Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified.

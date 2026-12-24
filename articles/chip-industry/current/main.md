@@ -56,4 +56,4 @@ For each quarter, record the source date, product segment and measurement unit. 
 
 - [TSMC company profile](https://www.tsmc.com/english/aboutTSMC/company_profile), company description of its foundry model and services.
 - [ASML 2025 strategic report](https://ourbrand.asml.com/m/8ab959d4926657b/original/asml-2025-annual-report-strategic-report-section.pdf-1#page=16), lithography portfolio.
-- The legacy bibliography remains in [the original text](../legacy/main.md). Its citations and numerical claims require further review.
+- The legacy bibliography remains in [the original text](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/chip-industry/main.md). Its citations and numerical claims require further review.

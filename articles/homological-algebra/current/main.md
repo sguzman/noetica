@@ -36,6 +36,6 @@ The report traces a selective path through topology and algebra. Verify priority
 
 - https://stacks.math.columbia.edu/tag/010V
 - https://stacks.math.columbia.edu/tag/012K
-- [Legacy report and bibliography](../legacy/main.md)
+- [Legacy report and bibliography](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/homological-algebra/main.md)
 
 Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification.

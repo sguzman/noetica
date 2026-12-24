@@ -39,6 +39,6 @@ The survey's chronology is selective. Claims about priority, exact quotations an
 ## References and limits
 
 - https://www.maths.ed.ac.uk/~v1ranick/papers/erlangen.pdf
-- [Legacy report and bibliography](../legacy/main.md)
+- [Legacy report and bibliography](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/geometry-semantics/main.md)
 
 Historical periods and case studies screened; Erlangen source retrieval failed. Primary-text and quotation audit pending.

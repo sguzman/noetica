@@ -45,4 +45,4 @@ The timeline is selective. Dates for proposals, drafts, recommendations and ship
 - [W3C history of CSS through 2016](https://www.w3.org/Style/CSS20/history.html)
 - [CSS1 Recommendation](https://www.w3.org/TR/CSS1/)
 - [CSS Grid Layout Module Level 1](https://www.w3.org/TR/css-grid-1/)
-- [Legacy text and bibliography](../legacy/main.md), retained for further review.
+- [Legacy text and bibliography](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/css-history/main.md), retained for further review.

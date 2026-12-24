@@ -60,4 +60,4 @@ for $a$ inside $C$. The derivative of a holomorphic map is nonzero at a point wh
 
 - [NIST DLMF, §1.9](https://dlmf.nist.gov/1.9) covers complex calculus and conformal mapping.
 - [Clay Mathematics Institute, Riemann Hypothesis](https://www.claymath.org/millennium/Riemann-Hypothesis/) distinguishes the prime number theorem from the open hypothesis.
-- The [legacy report](../legacy/main.md) retains the original bibliography and formula appendix. Full mathematical and historical verification remains pending.
+- The [legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/complex-plane-canvas/main.md) retains the original bibliography and formula appendix. Full mathematical and historical verification remains pending.

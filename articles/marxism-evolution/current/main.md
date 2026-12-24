@@ -28,6 +28,6 @@ A chronology of schools is not an evaluation of every state or movement. Verify 
 
 - https://www.marxists.org/archive/marx/works/1848/communist-manifesto/
 - https://www.marxists.org/archive/marx/works/1875/gotha/
-- [Legacy report](../legacy/main.md)
+- [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/marxism-evolution/main.md)
 
 Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit.

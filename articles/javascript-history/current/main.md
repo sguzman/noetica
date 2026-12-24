@@ -36,6 +36,6 @@ Ecma editions establish language features. Runtime support and ecosystem popular
 
 - https://tc39.es/ecma262/
 - https://ecma-international.org/publications-and-standards/standards/ecma-262/
-- [Legacy report and bibliography](../legacy/main.md)
+- [Legacy report and bibliography](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/javascript-history/main.md)
 
 Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified.

@@ -28,6 +28,6 @@ The history is selective. Verify theorem statements, attribution and examples, p
 
 - https://stacks.math.columbia.edu/tag/010V
 - https://stacks.math.columbia.edu/tag/00LO
-- [Legacy report](../legacy/main.md)
+- [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/topology/main.md)
 
 Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review.

@@ -31,6 +31,6 @@ The chronology is selective. Verify dates, benchmark results and claims of prior
 ## References and limits
 
 - https://arxiv.org/abs/1207.0580
-- [Legacy report](../legacy/main.md)
+- [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/neural-networks/main.md)
 
 Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified.

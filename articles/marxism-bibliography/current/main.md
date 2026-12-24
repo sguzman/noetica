@@ -28,6 +28,6 @@ For each entry verify author, title, edition, date and publisher against a catal
 
 - https://www.marxists.org/archive/marx/works/1848/communist-manifesto/
 - https://www.marxists.org/archive/marx/works/1875/gotha/
-- [Legacy report](../legacy/main.md)
+- [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/marxism-bibliography/main.md)
 
 Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified.

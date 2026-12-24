@@ -32,6 +32,6 @@ Specification publication, implementation and adoption are different milestones.
 
 - https://html.spec.whatwg.org/multipage/introduction.html
 - https://www.w3.org/TR/html4/
-- [Legacy report and bibliography](../legacy/main.md)
+- [Legacy report and bibliography](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/html-history/main.md)
 
 WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records.

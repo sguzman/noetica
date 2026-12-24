@@ -27,6 +27,6 @@ No single review establishes a universal rule. Check the original videos and cou
 ## References and limits
 
 
-- [Legacy report](../legacy/main.md)
+- [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/mauler/main.md)
 
 Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional.

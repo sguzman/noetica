@@ -27,6 +27,6 @@ A grid, a matrix and a cultural metaphor are distinct. The source's broad parall
 ## References and limits
 
 - https://www.rfc-editor.org/rfc/rfc20
-- [Legacy report](../legacy/main.md)
+- [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/matrix-culture/main.md)
 
 Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy.

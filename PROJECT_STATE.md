@@ -113,3 +113,5 @@ Initial legacy intake complete. Catalog 103, queue 165, pending-review 0. Five c
 
 
 Build repair: run 51470053876 failed in source validation because excluded asset references lacked hashes. Reconciled actual excluded assets with pinned inventory, removed unverified metadata-only cover placeholders, and supplied alternate history. Verification build pending.
+
+Repaired 20 article reference links to pinned source URLs so the rendered site has no links to unexported legacy paths. Verification build pending.

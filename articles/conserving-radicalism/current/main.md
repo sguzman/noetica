@@ -35,4 +35,4 @@ The claim of asymmetric co-optability requires comparable cases and definitions.
 ## References and review status
 
 - [World Inequality Report 2026, Political Cleavages](https://wir2026.wid.world/insight/political-cleavages/) discusses variation in education and income voting divides across countries.
-- The [legacy report](../legacy/main.md) retains the inherited bibliography. Its causal claims and historical examples require independent review.
+- The [legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/conserving-radicalism/main.md) retains the inherited bibliography. Its causal claims and historical examples require independent review.

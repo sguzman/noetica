@@ -41,4 +41,4 @@ A case weighs against the proposed mechanism when moderation precedes institutio
 ## References and review status
 
 - [NLRB history of the 1947 Taft–Hartley amendments](https://www.nlrb.gov/about-nlrb/who-we-are/our-history/1947-taft-hartley-passage-and-nlrb-structural-changes) provides an institutional chronology.
-- The [legacy text](../legacy/main.md) preserves the inherited references and draft variants. Most references and historical attributions remain unaudited.
+- The [legacy text](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/co-opting-the-left/main.md) preserves the inherited references and draft variants. Most references and historical attributions remain unaudited.

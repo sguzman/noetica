@@ -31,6 +31,6 @@ The chronology and attribution list require verification against original texts.
 ## References and limits
 
 - https://stacks.math.columbia.edu/tag/010V
-- [Legacy report](../legacy/main.md)
+- [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/linear-algebra-history-report/main.md)
 
 Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending.

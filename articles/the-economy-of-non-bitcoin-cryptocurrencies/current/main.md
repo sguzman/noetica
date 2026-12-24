@@ -31,6 +31,6 @@ The source is a historical overview, not investment advice. Current market and r
 ## References and limits
 
 - https://www.sec.gov/investor/alerts/ia_virtualcurrencies.pdf
-- [Legacy report](../legacy/main.md)
+- [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/the-economy-of-non-bitcoin-cryptocurrencies/main.md)
 
 Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified.
