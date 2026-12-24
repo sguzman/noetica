@@ -1,0 +1,33 @@
+{
+  "id": "ART-0096",
+  "slug": "mauler",
+  "title": "An Ad Hoc Maulerian Approach to Film Criticism",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional survey; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/mauler",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "ec8453fbb4995083c287a40d52df5baad68d308c"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "41143268ed10f93fc99ac5f48498ed002a490c78"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional.",
+  "related_articles": [],
+  "next_action": "Audit original references and historical claims. Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional."
+}

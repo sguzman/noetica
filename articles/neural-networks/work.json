@@ -1,0 +1,33 @@
+{
+  "id": "ART-0097",
+  "slug": "neural-networks",
+  "title": "History of Neural Networks in Computing",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional survey; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/neural-networks",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "e19103a82ec3997d405109955cf355fd334a9f97"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "32c9dc9101bcc6f447443d8a809534f6eeca617d"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified.",
+  "related_articles": [],
+  "next_action": "Audit original references and historical claims. Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified."
+}

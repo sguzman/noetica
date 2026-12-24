@@ -82,3 +82,20 @@ ART-0090 imports The History and Impact of Homological Algebra. Stacks Project c
 ART-0091 imports History of HTML, 1990–2025. WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records. Original blobs retained. Catalog 91, queue 165.
 
 ART-0092 imports The Formal and Informal History of JavaScript, 1995–2025. Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified. Original blobs retained. Catalog 92, queue 165. Next: marxism-bibliography. Pending 12 (8 long-form, 4 draft-recovery).
+
+
+ART-0093 imports Marxist Literature, 1840–2025: An Annotated Research Guide. Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified. Original blobs retained. Catalog 93.
+
+ART-0094 imports Evolution of Marxism: Schools, Debates, and Political Contexts. Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit. Original blobs retained. Catalog 94.
+
+ART-0095 imports The Matrix as Cultural Technology: A Social History. Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy. Original blobs retained. Catalog 95.
+
+ART-0096 imports An Ad Hoc Maulerian Approach to Film Criticism. Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional. Original blobs retained. Catalog 96.
+
+ART-0097 imports History of Neural Networks in Computing. Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified. Original blobs retained. Catalog 97.
+
+ART-0098 imports A Social History of Operators in Mathematics. Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified. Original blobs retained. Catalog 98.
+
+ART-0099 imports Topology: From Early Precursors to Modern Research. Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review. Original blobs retained. Catalog 99.
+
+ART-0093–0099 complete. Marxism research clarifications consolidated into ART-0094; 416 ordered URLs match. Catalog 99, queue 165, pending 4 (draft-recovery). Next: a-history-of-functional-analysis.

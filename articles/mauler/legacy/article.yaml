@@ -1,0 +1,169 @@
+---
+abstract: This paper formulates an ad hoc "Maulerian School" of film criticism by distilling the implicit
+  framework behind YouTube critic MauLer's long-form reviews (2016–present). It argues that internal narrative
+  consistency and logical integrity are treated as primary, evidence-checkable determinants of a work’s
+  quality, and it systematizes the school’s axioms, toolkit, and major objections using case studies and
+  comparative theory touchpoints.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Media criticism
+- Film theory
+- Internet culture
+- YouTube essays
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-02-12'
+description: A structured, neutral reconstruction of MauLer’s implicit critical framework—an “ad hoc Maulerian
+  School”—centered on internal narrative logic, canon consistency, and evidence-first argumentation in
+  long-form YouTube criticism.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: urn:gva:essay:maulerian-school-of-film-criticism:v1
+isCJKLanguage: false
+keywords:
+- MauLer
+- EFAP
+- Every Frame A Pause
+- film criticism
+- video essays
+- objectivity
+- subjectivity
+- plot holes
+- narrative coherence
+- internal consistency
+- canon
+- formalism
+- argumentation
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: PN
+  description: Motion pictures—Criticism
+  label: Literature and media studies
+  primary: PN1995.9.C7
+license: CC0-1.0
+linkTitle: Ad Hoc "Maulerian School of Film Criticism"
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: Works Cited
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: media and cultural studies
+  domain: culture
+  emphasis: ''
+  focus: ''
+  id: urn:gva:essay:maulerian-school-of-film-criticism:v1
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Ad Hoc "Maulerian School of Film Criticism"
+  notes: ''
+  number: '040'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: Toward an ad hoc formalist revival in long-form YouTube critique
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: criticism and interpretation
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Ad Hoc "Maulerian School of Film Criticism"
+  type: article
+  version: 1.0.0
+  year: 2026
+report-no: '040'
+report-number: '040'
+report-year: '2026'
+report_no: 40
+report_number: 40
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 40
+series-title: Marginalia Reports
+series_number: 40
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: maulerian-school-of-film-criticism
+status: published
+subject:
+- Film criticism
+- Media studies
+- Online culture
+- YouTube
+subjects:
+- Film criticism
+- Media studies
+- Online culture
+- YouTube
+subtitle: Toward an ad hoc formalist revival in long-form YouTube critique
+summary: A structured, neutral reconstruction of MauLer’s implicit critical framework—an “ad hoc Maulerian
+  School”—centered on internal narrative logic, canon consistency, and evidence-first argumentation in
+  long-form YouTube criticism.
+tags:
+- mauler
+- efap
+- video-essays
+- film-theory
+- objectivity
+- narrative-logic
+title: Ad Hoc "Maulerian School of Film Criticism"
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: article
+url: ''
+weight: 0
+...

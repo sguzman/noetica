@@ -17,7 +17,7 @@
     "reviewed-media": 2,
     "high-scrutiny": 0,
     "media-conversion": 0,
-    "long-form": 8,
+    "long-form": 0,
     "draft-recovery": 4,
     "standard-text": 13
   },
@@ -49,16 +49,7 @@
     },
     "long-form": {
       "description": "Unreviewed text over 100,000 source bytes; section-wise review and duplicate comparison.",
-      "items": [
-        "marxism-bibliography",
-        "marxism-evolution",
-        "marxism-research-clarifications",
-        "matrix-culture",
-        "mauler",
-        "neural-networks",
-        "operators-social-history",
-        "topology"
-      ]
+      "items": []
     },
     "draft-recovery": {
       "description": "Unreviewed, inherited draft/final-draft or draft flag; scope, register and structural review.",

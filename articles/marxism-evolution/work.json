@@ -1,0 +1,53 @@
+{
+  "id": "ART-0094",
+  "slug": "marxism-evolution",
+  "title": "Evolution of Marxism: Schools, Debates, and Political Contexts",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional survey; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/marxism-evolution",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "db0f7f5398647255abf6aab1b840a17d034806ad"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "c6ff17755a22a7bfaad34eb2187e8ace67dd520d"
+      }
+    ],
+    "excluded_assets": [],
+    "alternates": [
+      {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/marxism-research-clarifications",
+        "slug": "marxism-research-clarifications",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "ef961c85af80f3d37bad450b47ef3bfa8a6750e2"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "f35aafb5212a2878977633101bc99328260c129b"
+          }
+        ],
+        "relationship": "alternate-conversion",
+        "review": "Six-token shingle Jaccard 0.99987153 after URL removal and case folding; all 416 ordered URLs match. Original formatting and title differ."
+      }
+    ]
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit.",
+  "related_articles": [],
+  "next_action": "Audit original references and historical claims. Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit."
+}

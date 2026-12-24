@@ -1,0 +1,174 @@
+---
+abstract: 'A comprehensive, historically grounded survey of topology: its 18th-century precursors (Euler
+  and early structural problems), its formal birth in the late 19th century (Poincare and analysis situs),
+  its 20th-century axiomatization and algebraic revolution (point-set topology, homology, homotopy), and
+  its modern frontiers and applications (manifold theory, low-dimensional topology, and topological methods
+  in data science, physics, and engineering). The piece emphasizes topology’s qualitative viewpoint -
+  invariance under continuous deformation - and maps major subfields and conceptual bridges to geometry
+  and analysis.'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Mathematics
+- History of Mathematics
+- Topology
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: gva-essay-topology-2026-02-12
+date: '2026-02-12'
+description: A longform history-and-concepts guide to topology, from Euler and Poincare to modern manifold
+  theory and topological data analysis.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: cover.png
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: gva:article:topology:2026-02-12
+isCJKLanguage: false
+keywords:
+- topology
+- history of topology
+- point-set topology
+- topological space
+- open sets
+- continuity
+- homeomorphism
+- algebraic topology
+- fundamental group
+- homology
+- cohomology
+- homotopy
+- manifolds
+- knot theory
+- low-dimensional topology
+- geometric topology
+- differential topology
+- Jones polynomial
+- persistent homology
+- topological data analysis
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: QA611
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Topology
+license: CC0-1.0
+linkTitle: Topology
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: mathematics
+  domain: mathematics
+  emphasis: ''
+  focus: ''
+  id: gva:article:topology:2026-02-12
+  intent: ''
+  is_report: true
+  kind: longform research essay
+  level: ''
+  method: ''
+  methods: []
+  name: Topology
+  notes: ''
+  number: '046'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: history + core concepts + subfields + applications
+  scope_years: ''
+  series: gold-velvet-and-ashes
+  stance: ''
+  structure: ''
+  subdiscipline: mathematical history and theory
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Topology
+  type: article
+  version: 1.0.0
+  year: 2026
+report-no: '046'
+report-number: '046'
+report-year: '2026'
+report_no: 46
+report_number: 46
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: gold-velvet-and-ashes
+series-number: 46
+series-title: Gold, Velvet and Ashes
+series_number: 46
+series_title: Gold, Velvet and Ashes
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: topology
+status: complete
+subject:
+- Mathematics
+- Topology
+- History of Mathematics
+subjects:
+- Mathematics
+- Topology
+- History of Mathematics
+subtitle: From 18th-Century Precursors to Present-Day Frontiers
+summary: A longform history-and-concepts guide to topology, from Euler and Poincare to modern manifold
+  theory and topological data analysis.
+tags:
+- topology
+- math-history
+- algebraic-topology
+- point-set-topology
+- manifolds
+- knot-theory
+- tda
+- persistent-homology
+title: Topology
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: article
+url: ''
+weight: 0
+...

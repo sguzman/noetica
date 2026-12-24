@@ -3404,6 +3404,257 @@
       "review": "Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified.",
       "related_articles": [],
       "next_action": "Verify primary records, historical chronology and inherited bibliography. Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified."
+    },
+    {
+      "id": "ART-0093",
+      "slug": "marxism-bibliography",
+      "title": "Marxist Literature, 1840–2025: An Annotated Research Guide",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/marxism-bibliography",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "395abfb729e177cfd4d59eab768a13a569fe2f23"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "615b1c7e172d31ab5b00cf27b9205179b8c24528"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified.",
+      "related_articles": [],
+      "next_action": "Audit original references and historical claims. Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified."
+    },
+    {
+      "id": "ART-0094",
+      "slug": "marxism-evolution",
+      "title": "Evolution of Marxism: Schools, Debates, and Political Contexts",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/marxism-evolution",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "db0f7f5398647255abf6aab1b840a17d034806ad"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "c6ff17755a22a7bfaad34eb2187e8ace67dd520d"
+          }
+        ],
+        "excluded_assets": [],
+        "alternates": [
+          {
+            "repository": "sguzman/ai-research-reports",
+            "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+            "path": "data/md/marxism-research-clarifications",
+            "slug": "marxism-research-clarifications",
+            "files": [
+              {
+                "name": "main.md",
+                "git_blob_sha": "ef961c85af80f3d37bad450b47ef3bfa8a6750e2"
+              },
+              {
+                "name": "article.yaml",
+                "git_blob_sha": "f35aafb5212a2878977633101bc99328260c129b"
+              }
+            ],
+            "relationship": "alternate-conversion",
+            "review": "Six-token shingle Jaccard 0.99987153 after URL removal and case folding; all 416 ordered URLs match. Original formatting and title differ."
+          }
+        ]
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit.",
+      "related_articles": [],
+      "next_action": "Audit original references and historical claims. Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit."
+    },
+    {
+      "id": "ART-0095",
+      "slug": "matrix-culture",
+      "title": "The Matrix as Cultural Technology: A Social History",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/matrix-culture",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "9a6d9174b19570efa2a0f576ac6d4dd0786deb05"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "1c1b32ea7e40e2b8c677eb0ad8fd4222fea30734"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy.",
+      "related_articles": [],
+      "next_action": "Audit original references and historical claims. Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy."
+    },
+    {
+      "id": "ART-0096",
+      "slug": "mauler",
+      "title": "An Ad Hoc Maulerian Approach to Film Criticism",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/mauler",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "ec8453fbb4995083c287a40d52df5baad68d308c"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "41143268ed10f93fc99ac5f48498ed002a490c78"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional.",
+      "related_articles": [],
+      "next_action": "Audit original references and historical claims. Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional."
+    },
+    {
+      "id": "ART-0097",
+      "slug": "neural-networks",
+      "title": "History of Neural Networks in Computing",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/neural-networks",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "e19103a82ec3997d405109955cf355fd334a9f97"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "32c9dc9101bcc6f447443d8a809534f6eeca617d"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified.",
+      "related_articles": [],
+      "next_action": "Audit original references and historical claims. Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified."
+    },
+    {
+      "id": "ART-0098",
+      "slug": "operators-social-history",
+      "title": "A Social History of Operators in Mathematics",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/operators-social-history",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "ea55b7dcfb466aee3376be01c8ba1c6d06bcc3e1"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "975bbb4768e848b0c7a3c874d3593b0682a1caed"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified.",
+      "related_articles": [],
+      "next_action": "Audit original references and historical claims. Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified."
+    },
+    {
+      "id": "ART-0099",
+      "slug": "topology",
+      "title": "Topology: From Early Precursors to Modern Research",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/topology",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "ea647948b41a5d82304e6764fa411eb9d03101dc"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "1c508952d7d6ae2df1e00a8a5d5ee652dcdd2211"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review.",
+      "related_articles": [],
+      "next_action": "Audit original references and historical claims. Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review."
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "id": "ART-0099",
+  "slug": "topology",
+  "title": "Topology: From Early Precursors to Modern Research",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional survey; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/topology",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "ea647948b41a5d82304e6764fa411eb9d03101dc"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "1c508952d7d6ae2df1e00a8a5d5ee652dcdd2211"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review.",
+  "related_articles": [],
+  "next_action": "Audit original references and historical claims. Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review."
+}

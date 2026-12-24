@@ -1,0 +1,33 @@
+{
+  "id": "ART-0095",
+  "slug": "matrix-culture",
+  "title": "The Matrix as Cultural Technology: A Social History",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional survey; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/matrix-culture",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "9a6d9174b19570efa2a0f576ac6d4dd0786deb05"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "1c1b32ea7e40e2b8c677eb0ad8fd4222fea30734"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy.",
+  "related_articles": [],
+  "next_action": "Audit original references and historical claims. Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy."
+}

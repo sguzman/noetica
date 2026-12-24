@@ -1,0 +1,172 @@
+---
+abstract: A comprehensive, annotated, and hierarchically structured bibliography of Marxist literature
+  from the 1840s through 2025. Organized chronologically and thematically, it aims to be exhaustive across
+  regions, ideological currents, media, and major scholarly languages, and includes methodology notes
+  designed for transparent, reproducible updating.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- marxism
+- bibliography
+- political-theory
+- intellectual-history
+- research-guide
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: gva-marx-bibliography-2026-02-12
+date: '2026-02-12'
+description: An annotated research guide and reading list of Marxist literature (primary and secondary)
+  from 1840 to 2025, arranged to track both historical development and major thematic currents.
+draft: false
+edition: '1.0'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: true
+epub_cover_image: cover.png
+expiryDate: ''
+format: article
+headless: false
+highlight-style: tango
+identifier: gva:article:marx-bibliography:2026-02-12
+isCJKLanguage: false
+keywords:
+- Karl Marx
+- Friedrich Engels
+- Marxism
+- Marxist literature
+- annotated bibliography
+- reading list
+- intellectual history
+- political economy
+- socialism
+- communism
+- Western Marxism
+- Leninism
+- Maoism
+- Frankfurt School
+- critical theory
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: HX
+  description: Socialism, Communism, Anarchism
+  label: Socialism. Communism. Anarchism
+  notes:
+  - Marxism and Marxist schools; bibliography / research guide
+license: CC0-1.0
+linkTitle: Comprehensive Marxist Literature (1840--2025)
+markup: ''
+number-sections: true
+outputs: []
+plate_id: plate-marx-bibliography
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political theory
+  domain: political theory
+  emphasis: ''
+  focus: ''
+  id: gva:article:marx-bibliography:2026-02-12
+  intent: research guide
+  is_report: true
+  kind: annotated bibliography
+  level: ''
+  method: ''
+  methods: []
+  name: Comprehensive Marxist Literature (1840--2025)
+  notes: ''
+  number: '037'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: An Annotated Bibliography and Research Guide
+  scope_years: 1840-2025
+  series: Gold, Velvet and Ashes - Research Library
+  stance: ''
+  structure: ''
+  subdiscipline: socialist and radical thought
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Comprehensive Marxist Literature (1840--2025)
+  type: research
+  version: rev-1
+  year: 2026
+report-no: '037'
+report-number: '037'
+report-year: '2026'
+report_no: 37
+report_number: 37
+report_year: 2026
+resources: []
+revision: rev-1
+rights: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+series: Gold, Velvet and Ashes - Research Library
+series-number: 37
+series-title: Gold, Velvet and Ashes
+series_number: 37
+series_title: Gold, Velvet and Ashes
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: marx-bibliography
+status: complete
+subject:
+- Marxism
+- Bibliography
+- Political economy
+- Intellectual history
+subjects:
+- Marxism
+- Marxist literature
+- Annotated bibliography
+- Research methodology
+subtitle: An Annotated Bibliography and Research Guide
+summary: An annotated research guide and reading list of Marxist literature (primary and secondary) from
+  1840 to 2025, arranged to track both historical development and major thematic currents.
+tags:
+- marx
+- engels
+- marxism
+- bibliography
+- reading-list
+- critical-theory
+- socialism
+- communism
+title: Comprehensive Marxist Literature (1840--2025)
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: research
+url: ''
+weight: 0
+...

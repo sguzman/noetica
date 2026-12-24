@@ -1,0 +1,198 @@
+---
+abstract: 'A chronological, social-intellectual history of how “operators” moved from being informal calculation
+  procedures (differentiate, integrate, take differences) to fully legitimate mathematical objects with
+  their own algebra, classification, and theories. The essay tracks the reification of actions into entities
+  through notation, pedagogy, and disciplinary conflict: early operational calculus and the symbolic D;
+  the 19th-century rise of matrices and linear transformations; debates between quaternionists and vector
+  analysts; engineers’ pragmatic operator methods (notably Heaviside) versus demands for rigor; and the
+  early 20th-century consolidation of operator theory inside functional analysis (Fredholm, Hilbert, Riesz),
+  culminating in the central role of operators in modern physics and computation.'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- mathematics
+- history of mathematics
+- functional analysis
+- mathematical physics
+- notation and pedagogy
+- intellectual history
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: ''
+date: '2026-02-12'
+description: 'A social history of the mathematical “operator”: how actions like differentiation became
+  objects you can manipulate, classify, and build theories around—shaped by notation, education, disciplinary
+  disputes, and the demands of physics and engineering.'
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: cover.png
+expiryDate: ''
+format: markdown
+headless: false
+highlight-style: tango
+identifier: gva:operator-social-history-mathematics
+isCJKLanguage: false
+keywords:
+- operators
+- operational calculus
+- calculus of operations
+- differential operator
+- integral operator
+- finite difference
+- matrix theory
+- linear transformation
+- eigenvalues
+- spectrum
+- functional analysis
+- Hilbert space
+- Fredholm theory
+- Heaviside operational calculus
+- vector analysis
+- quaternions
+- notation
+- mathematics education
+- history of science
+- mathematical physics
+lang: en-US
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: QA
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Mathematics
+license: CC0-1.0
+linkTitle: A Social History of "Operators" in Mathematics
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: mathematics
+  domain: mathematics
+  emphasis: ''
+  focus: ''
+  id: gva:operator-social-history-mathematics
+  intent: ''
+  is_report: true
+  kind: historical survey
+  level: ''
+  method: ''
+  methods: []
+  name: A Social History of "Operators" in Mathematics
+  notes: ''
+  number: '044'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: How actions became objects
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: mathematical history and theory
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: A Social History of "Operators" in Mathematics
+  type: article
+  version: '1'
+  year: 2026
+report-no: '044'
+report-number: '044'
+report-year: '2026'
+report_no: 44
+report_number: 44
+report_year: 2026
+resources: []
+revision: '1'
+rights: CC0 1.0 Universal (CC0-1.0) - Public Domain Dedication
+series: Marginalia Reports
+series-number: 44
+series-title: Marginalia Reports
+series_number: 44
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: operator-social-history
+status: published
+subject:
+- Operator theory
+- Functional analysis
+- History of mathematics
+- Mathematical physics
+- Scientific notation
+- Engineering mathematics
+subjects:
+- Operator theory
+- Functional analysis
+- History of mathematics
+- Mathematical physics
+- Scientific notation
+- Engineering mathematics
+subtitle: How actions became objects
+summary: 'A social history of the mathematical “operator”: how actions like differentiation became objects
+  you can manipulate, classify, and build theories around—shaped by notation, education, disciplinary
+  disputes, and the demands of physics and engineering.'
+tags:
+- operators
+- math-history
+- D operator
+- operational calculus
+- finite differences
+- Laplace transform
+- matrices
+- linear algebra
+- Cayley
+- Hamilton
+- Gibbs
+- Heaviside
+- Fredholm
+- Hilbert
+- Riesz
+- spectrum
+- notation
+- pedagogy
+- disciplinary conflict
+- mathematical physics
+title: A Social History of "Operators" in Mathematics
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: article
+url: ''
+weight: 0
+...

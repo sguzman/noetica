@@ -1,0 +1,33 @@
+{
+  "id": "ART-0093",
+  "slug": "marxism-bibliography",
+  "title": "Marxist Literature, 1840–2025: An Annotated Research Guide",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional survey; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/marxism-bibliography",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "395abfb729e177cfd4d59eab768a13a569fe2f23"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "615b1c7e172d31ab5b00cf27b9205179b8c24528"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified.",
+  "related_articles": [],
+  "next_action": "Audit original references and historical claims. Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified."
+}

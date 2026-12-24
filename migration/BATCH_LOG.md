@@ -427,3 +427,31 @@ Imported html-history provisionally. WHATWG introduction and W3C HTML 4.01 recom
 ## ART-0092 — 2026-12-23
 
 Imported javascript-history provisionally. Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified.
+
+## ART-0093 — 2026-12-23
+
+Imported marxism-bibliography provisionally. Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified.
+
+## ART-0094 — 2026-12-23
+
+Imported marxism-evolution provisionally. Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit.
+
+## ART-0095 — 2026-12-23
+
+Imported matrix-culture provisionally. Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy.
+
+## ART-0096 — 2026-12-23
+
+Imported mauler provisionally. Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional.
+
+## ART-0097 — 2026-12-23
+
+Imported neural-networks provisionally. Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified.
+
+## ART-0098 — 2026-12-23
+
+Imported operators-social-history provisionally. Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified.
+
+## ART-0099 — 2026-12-23
+
+Imported topology provisionally. Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review.

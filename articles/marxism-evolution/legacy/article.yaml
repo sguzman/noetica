@@ -1,0 +1,182 @@
+---
+abstract: 'A long-form historical and conceptual survey of Marxism’s evolution from the 1840s to the present:
+  its major phases (classical Marxism, Leninism, Stalin-era Marxism–Leninism, Maoism, Western Marxism,
+  Eurocommunism, post-1989 currents), its recurring internal disputes (reform vs. revolution, vanguard
+  vs. spontaneity, internationalism vs. “socialism in one country,” markets vs. planning), and the way
+  real-world state power, geopolitical conflict, and economic crises reshaped the theory’s practical meaning.'
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- political-theory
+- intellectual-history
+- modern-history
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: gva.marx-evolution
+date: '2026-02-12'
+description: How Marxism changed from Marx and Engels through Lenin, Stalin, Mao, Western Marxism, Eurocommunism,
+  and post-1989 revivals—plus a timeline from 1848 to 2026.
+draft: false
+edition: '1'
+epub-chapter-level: 0
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: cover.png
+expiryDate: ''
+format: article
+headless: false
+highlight-style: tango
+identifier: gva:article:marx-evolution:2026-02-12
+isCJKLanguage: false
+keywords:
+- Marxism
+- Karl Marx
+- Friedrich Engels
+- communism
+- socialism
+- Leninism
+- Bolsheviks
+- Soviet Union
+- Stalinism
+- Trotskyism
+- Maoism
+- Western Marxism
+- Frankfurt School
+- Gramsci
+- Eurocommunism
+- social democracy
+- Cold War
+- planned economy
+- market reforms
+- 2008 financial crisis
+- political history
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: HX
+  description: Socialism, communism, anarchism, and related intellectual history.
+  label: Socialism. Communism. Anarchism
+  primary: HX
+license: CC0-1.0
+linkTitle: Evolution of Marxism
+markup: ''
+number-sections: false
+outputs: []
+plate_id: plate.marx-evolution
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: political theory
+  domain: political theory
+  emphasis: ''
+  focus: ''
+  id: gva:article:marx-evolution:2026-02-12
+  intent: ''
+  is_report: true
+  kind: research report
+  level: ''
+  method: ''
+  methods: []
+  name: Evolution of Marxism
+  notes: ''
+  number: 038
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: A timeline and conceptual map (1840s–2026)
+  scope_years: ''
+  series: Marginalia Reports
+  stance: ''
+  structure: ''
+  subdiscipline: socialist and radical thought
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: Evolution of Marxism
+  type: essay
+  version: '1'
+  year: 2026
+report-no: 038
+report-number: 038
+report-year: '2026'
+report_no: 38
+report_number: 38
+report_year: 2026
+resources: []
+revision: '1'
+rights: CC0-1.0
+series: Marginalia Reports
+series-number: 38
+series-title: Marginalia Reports
+series_number: 38
+series_title: Marginalia Reports
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: marx-evolution
+status: published
+subject:
+- History of Marxism
+- Socialist movements
+- Communist movements
+- Political ideologies
+subjects:
+- History of Marxism
+- Socialist movements
+- Communist movements
+- Political ideologies
+subtitle: A timeline and conceptual map (1840s–2026)
+summary: How Marxism changed from Marx and Engels through Lenin, Stalin, Mao, Western Marxism, Eurocommunism,
+  and post-1989 revivals—plus a timeline from 1848 to 2026.
+tags:
+- marxism
+- marx
+- engels
+- lenin
+- stalin
+- trotsky
+- mao
+- comintern
+- eurocommunism
+- western-marxism
+- social-democracy
+- cold-war
+- political-theory
+- timeline
+title: Evolution of Marxism
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: essay
+url: ''
+weight: 0
+...

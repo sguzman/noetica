@@ -3927,7 +3927,7 @@
       "slug": "marxism-bibliography",
       "path": "data/md/marxism-bibliography",
       "source_tree_sha": "56053cad77735843696fe7f0b6ab9d520f7def47",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Comprehensive Marxist Literature (1840--2025)",
         "lifecycle": "complete",
@@ -3962,13 +3962,31 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0093",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "395abfb729e177cfd4d59eab768a13a569fe2f23"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "615b1c7e172d31ab5b00cf27b9205179b8c24528"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "Marxist Literature, 1840–2025: An Annotated Research Guide",
+        "limitations": "Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified.",
+        "next": "Audit original references and historical claims. Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified.",
+        "checked_on": "2026-12-23"
       }
     },
     {
       "slug": "marxism-evolution",
       "path": "data/md/marxism-evolution",
       "source_tree_sha": "58dcf6042ee6726e6106601453b5589f43039211",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Evolution of Marxism",
         "lifecycle": "published",
@@ -4002,13 +4020,31 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0094",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "db0f7f5398647255abf6aab1b840a17d034806ad"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "c6ff17755a22a7bfaad34eb2187e8ace67dd520d"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "Evolution of Marxism: Schools, Debates, and Political Contexts",
+        "limitations": "Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit.",
+        "next": "Audit original references and historical claims. Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit.",
+        "checked_on": "2026-12-23"
       }
     },
     {
       "slug": "marxism-research-clarifications",
       "path": "data/md/marxism-research-clarifications",
       "source_tree_sha": "e9fd8aee7a469f51e565610d4780138ee3f117bf",
-      "state": "pending-review",
+      "state": "consolidated-alternate",
       "legacy": {
         "title": "Marxism Research Clarifications",
         "lifecycle": "complete",
@@ -4043,6 +4079,23 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0094",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "ef961c85af80f3d37bad450b47ef3bfa8a6750e2"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "f35aafb5212a2878977633101bc99328260c129b"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "Alternate conversion of ART-0094",
+        "limitations": "All 416 ordered URLs match; six-token shingle Jaccard 0.99987153.",
+        "checked_on": "2026-12-23"
       }
     },
     {
@@ -4127,7 +4180,7 @@
       "slug": "matrix-culture",
       "path": "data/md/matrix-culture",
       "source_tree_sha": "c7561bffe0a7474c8880ee74eba1d19d7a455c68",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "The Matrix as Cultural Technology",
         "lifecycle": "stable",
@@ -4162,13 +4215,31 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0095",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "9a6d9174b19570efa2a0f576ac6d4dd0786deb05"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "1c1b32ea7e40e2b8c677eb0ad8fd4222fea30734"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "The Matrix as Cultural Technology: A Social History",
+        "limitations": "Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy.",
+        "next": "Audit original references and historical claims. Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy.",
+        "checked_on": "2026-12-23"
       }
     },
     {
       "slug": "mauler",
       "path": "data/md/mauler",
       "source_tree_sha": "93f745d029e23a3a577fcba503a7d25bf1d8ce75",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Ad Hoc \"Maulerian School of Film Criticism\"",
         "lifecycle": "published",
@@ -4210,6 +4281,24 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0096",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "ec8453fbb4995083c287a40d52df5baad68d308c"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "41143268ed10f93fc99ac5f48498ed002a490c78"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "An Ad Hoc Maulerian Approach to Film Criticism",
+        "limitations": "Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional.",
+        "next": "Audit original references and historical claims. Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional.",
+        "checked_on": "2026-12-23"
       }
     },
     {
@@ -4479,7 +4568,7 @@
       "slug": "neural-networks",
       "path": "data/md/neural-networks",
       "source_tree_sha": "5b265b5742eff535aac221820bcacb110c76f7f0",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "History of Neural Networks in Computing (1940s--2026)",
         "lifecycle": "published",
@@ -4513,6 +4602,24 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0097",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "e19103a82ec3997d405109955cf355fd334a9f97"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "32c9dc9101bcc6f447443d8a809534f6eeca617d"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "History of Neural Networks in Computing",
+        "limitations": "Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified.",
+        "next": "Audit original references and historical claims. Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified.",
+        "checked_on": "2026-12-23"
       }
     },
     {
@@ -4700,7 +4807,7 @@
       "slug": "operators-social-history",
       "path": "data/md/operators-social-history",
       "source_tree_sha": "ff8cb8766efd2d746617f11644532f6cba7ffdfb",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "A Social History of \"Operators\" in Mathematics",
         "lifecycle": "published",
@@ -4734,6 +4841,24 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0098",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "ea55b7dcfb466aee3376be01c8ba1c6d06bcc3e1"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "975bbb4768e848b0c7a3c874d3593b0682a1caed"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "A Social History of Operators in Mathematics",
+        "limitations": "Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified.",
+        "next": "Audit original references and historical claims. Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified.",
+        "checked_on": "2026-12-23"
       }
     },
     {
@@ -5809,7 +5934,7 @@
       "slug": "topology",
       "path": "data/md/topology",
       "source_tree_sha": "d657f647b2e3c202fa98cb6e3bb9cceae172645d",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "Topology",
         "lifecycle": "complete",
@@ -5852,6 +5977,24 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0099",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "ea647948b41a5d82304e6764fa411eb9d03101dc"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "1c508952d7d6ae2df1e00a8a5d5ee652dcdd2211"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "Topology: From Early Precursors to Modern Research",
+        "limitations": "Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review.",
+        "next": "Audit original references and historical claims. Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review.",
+        "checked_on": "2026-12-23"
       }
     },
     {

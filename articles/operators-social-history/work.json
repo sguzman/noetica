@@ -1,0 +1,33 @@
+{
+  "id": "ART-0098",
+  "slug": "operators-social-history",
+  "title": "A Social History of Operators in Mathematics",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional survey; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/operators-social-history",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "ea55b7dcfb466aee3376be01c8ba1c6d06bcc3e1"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "975bbb4768e848b0c7a3c874d3593b0682a1caed"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified.",
+  "related_articles": [],
+  "next_action": "Audit original references and historical claims. Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified."
+}
