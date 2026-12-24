@@ -504,7 +504,10 @@
         "political-theory",
         "institutional-design"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A constraint on power that calls for meaningful ways to resist, appeal or leave when another actor can make consequential decisions about one's life.",
+      "scope_note": "The available checks and their practical effectiveness matter.",
+      "definition_status": "provisional"
     },
     {
       "id": "anti-prescriptive-femininity",
@@ -655,7 +658,10 @@
         "post-scarcity",
         "social-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The extent to which health outcomes can be interpreted in relation to behavior when material constraints are made explicit.",
+      "scope_note": "Behavioral explanations still require evidence about exposure, resources and other causes.",
+      "definition_status": "provisional"
     },
     {
       "id": "brand-signifier",
@@ -2638,7 +2644,17 @@
         "bureaucracy",
         "social-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The extent to which an institution can recognize and act on a subject through its categories and records.",
+      "scope_note": "Being visible in a record does not guarantee that the institution understands the subject.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "legibility",
+          "reason": "Institutional categories make subjects available for a particular kind of action."
+        }
+      ]
     },
     {
       "id": "internal-definition",
@@ -4855,6 +4871,16 @@
           "type": "associated-with",
           "target": "diegetic-truth"
         }
+      ],
+      "gloss": "The extent to which the mechanisms linking a cause to an outcome can be inspected and challenged.",
+      "scope_note": "A clear diagram alone does not establish that the proposed mechanism is correct.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "legibility",
+          "reason": "The relevant representation exposes mechanisms that can be challenged."
+        }
       ]
     },
     {
@@ -5985,7 +6011,10 @@
         "state capacity",
         "legibility"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The extent to which a state can represent people, land or activity in forms usable for administration.",
+      "scope_note": "Standard categories can make local differences disappear.",
+      "definition_status": "provisional"
     },
     {
       "id": "symbolic-substitution",
@@ -7289,7 +7318,17 @@
         "fallen-village theory",
         "institutional design"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A principle that places the strongest restraints where private ambitions become claims or actions affecting other people.",
+      "scope_note": "Private thought can still matter when it changes conduct or creates a credible risk to others.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "fallen-constitutionalism",
+          "reason": "Both address how capacities become power over other people."
+        }
+      ]
     },
     {
       "id": "constitutionalized-border-crossing",
@@ -8395,7 +8434,10 @@
         "anti-domination",
         "institutional design"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed way to govern the use of exceptional capacities through limits on how they become power over others.",
+      "scope_note": "Its safeguards should work even when the person exercising power believes their motives are good.",
+      "definition_status": "provisional"
     },
     {
       "id": "no-innocence-available-to-the-fallen",
@@ -11963,7 +12005,17 @@
         "anti-domination",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Turning a grievance into a claim to govern people or domains beyond the remedy for the injury.",
+      "scope_note": "A legitimate grievance can warrant a remedy without warranting unlimited authority.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "contrasts-with",
+          "target": "competence-without-unlimited-jurisdiction",
+          "reason": "The source of the authority claim is injury rather than demonstrated capacity."
+        }
+      ]
     },
     {
       "id": "inherited-revanchist-warrant",
@@ -12109,7 +12161,17 @@
         "expertise",
         "status and prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Using a credential or status to claim decision power beyond the field it supports.",
+      "scope_note": "Expertise can justify advice within a domain without settling who has final authority.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "competence-without-unlimited-jurisdiction",
+          "reason": "The conversion exceeds the authority that competence can justify."
+        }
+      ]
     },
     {
       "id": "domain-leakage",
@@ -12944,8 +13006,22 @@
       "term": "Need legibility",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "institutional design",
+        "economics"
+      ],
+      "relations": [],
+      "gloss": "Making an unmet need visible in a form that can guide a response.",
+      "scope_note": "A need may exist before anyone can measure it or express it as a purchase.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "legibility",
+          "reason": "The representation identifies unmet needs for a possible response."
+        }
+      ]
     },
     {
       "id": "unmet-need-as-economic-asset",
@@ -13128,8 +13204,21 @@
       "term": "You’ve made unmet human need legible as an economic asset waiting to be captured.",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "economics"
+      ],
+      "relations": [],
+      "gloss": "A phrase for the opportunity a producer sees when previously hidden need becomes visible.",
+      "scope_note": "The phrase describes a perspective on unmet need. It does not establish that the need can be profitably served.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "expresses",
+          "target": "need-legibility",
+          "reason": "The phrase emphasizes the opportunity that a producer may see in visible unmet need."
+        }
+      ]
     },
     {
       "id": "currency-is-no-longer-the-hard-problem",
@@ -14172,8 +14261,22 @@
       "term": "Demand legibility",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "institutional design",
+        "economics"
+      ],
+      "relations": [],
+      "gloss": "Making outstanding demand visible to the people or institutions able to respond.",
+      "scope_note": "The measure should say whose demand counts and how it was recorded.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "legibility",
+          "reason": "The representation makes outstanding demand visible to potential responders."
+        }
+      ]
     },
     {
       "id": "guaranteed-purchasing-signal",
@@ -14188,8 +14291,22 @@
       "term": "Legible unmet demand",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "economics",
+        "institutional design"
+      ],
+      "relations": [],
+      "gloss": "Unfulfilled demand represented clearly enough to identify what remains to be supplied.",
+      "scope_note": "The record may miss people unable to register a request.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "demand-legibility",
+          "reason": "The first names the resulting representation of demand."
+        }
+      ]
     },
     {
       "id": "claim-backed-demand",
@@ -14586,24 +14703,50 @@
       "term": "Outcome legibility",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "institutional design"
+      ],
+      "relations": [],
+      "gloss": "Making it possible to see whether a system is achieving its stated objective.",
+      "scope_note": "An outcome measure can be clear while the objective remains disputed.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "objective-function-legibility",
       "term": "Objective-function legibility",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "institutional design",
+        "evaluation"
+      ],
+      "relations": [],
+      "gloss": "Making the connection between an institution's stated objective and its actual results open to inspection.",
+      "scope_note": "A visible score is only as informative as the objective and measures behind it.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "outcome-legibility",
+          "reason": "The first exposes the objective and its relation to results. The second concerns whether the objective is met."
+        }
+      ]
     },
     {
       "id": "failure-legibility",
       "term": "Failure legibility",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "institutional design"
+      ],
+      "relations": [],
+      "gloss": "Making an unmet obligation visible through records of what was promised and what remains outstanding.",
+      "scope_note": "A missing record can hide a failure. The obligation and its due conditions need to be known.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "unfulfilled-entitlement-metric",
@@ -14642,8 +14785,22 @@
       "term": "Legible public failure",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "institutions",
+        "institutional design"
+      ],
+      "relations": [],
+      "gloss": "A public institution's failure made observable through records of guaranteed claims it has not fulfilled.",
+      "scope_note": "The inference depends on valid guarantees and a clear account of when fulfillment was due.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "failure-legibility",
+          "reason": "Unfulfilled public guarantees provide a specific case of visible unmet obligations."
+        }
+      ]
     },
     {
       "id": "phenomenology",
@@ -14834,32 +14991,64 @@
       "term": "Jurisdiction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "The range of decisions an actor or internal state is entitled to make in the context under discussion.",
+      "scope_note": "The term concerns authority over a specified matter. Legal jurisdiction has its own rules.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "executive-authority",
       "term": "Executive authority",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "The capacity to determine which action is carried out at a given moment.",
+      "scope_note": "Holding that capacity does not establish a right to use it.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "standing",
       "term": "Standing",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "The status of an experience or claim as something that deserves consideration in a decision.",
+      "scope_note": "In the self-governance usage, standing can exist without control over action.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "contrasts-with",
+          "target": "executive-authority",
+          "reason": "Being heard can matter even when another state directs the action."
+        }
+      ]
     },
     {
       "id": "standing-is-not-sovereignty",
       "term": "Standing is not sovereignty",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self governance",
+        "anti domination"
+      ],
+      "relations": [],
+      "gloss": "The principle that a claim or experience can deserve a hearing without granting its bearer final control.",
+      "scope_note": "A hearing may affect a decision even when the claimant has no veto.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "internal-sovereignty",
@@ -14890,8 +15079,15 @@
       "term": "Competence without unlimited jurisdiction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "political theory",
+        "anti domination"
+      ],
+      "relations": [],
+      "gloss": "The distinction between being capable in a domain and having authority over every decision in it.",
+      "scope_note": "The extent of legitimate authority depends on the decision and the rights of those affected.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "internal-constitution",
@@ -14906,8 +15102,22 @@
       "term": "Internal anti-domination",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self governance",
+        "anti domination"
+      ],
+      "relations": [],
+      "gloss": "Applying limits on unchecked power to relations among aspects of the self.",
+      "scope_note": "A state can be prevented from acting while its experience remains acknowledged.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "anti-domination",
+          "reason": "The constraint is applied to relations among self-states."
+        }
+      ]
     },
     {
       "id": "internal-justice",
@@ -14922,8 +15132,15 @@
       "term": "Containment",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self governance",
+        "psychology"
+      ],
+      "relations": [],
+      "gloss": "Limiting an internal state's behavior or access to action while continuing to acknowledge its existence.",
+      "scope_note": "A boundary can be firm without adding humiliation or punishment.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "firmness",
@@ -15690,7 +15907,17 @@
         "self-knowledge",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The range of beliefs, motives and procedures that may be examined by an inquiry.",
+      "scope_note": "The examiner's own assumptions can fall within the inquiry as well.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "jurisdiction",
+          "reason": "The scope at issue is the range of permissible inquiry."
+        }
+      ]
     },
     {
       "id": "self-exemption",
@@ -16066,16 +16293,35 @@
       "term": "Internal standing",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "The recognized place of an internal voice in making a claim or speaking for the self.",
+      "scope_note": "Its authority can vary with the decision. Being heard need not grant final control.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "internal-jurisdiction",
       "term": "Internal jurisdiction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "The legitimate scope of decisions attributed to an internal agent or state.",
+      "scope_note": "A state may report an important concern without being entitled to settle every related question.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "jurisdiction",
+          "reason": "The authority under consideration belongs to an internal state."
+        }
+      ]
     },
     {
       "id": "internal-veto",
@@ -16201,8 +16447,14 @@
       "term": "Firm containment",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "An alternate formulation emphasizing the firmness of a limit placed on an internal state’s behavior.",
+      "scope_note": "The wording appears close to containment and should be preserved as an alternate pending review.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "containment-without-cruelty",
@@ -16239,7 +16491,10 @@
         "psychology",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Restricting harmful behavior while treating the experience behind it as evidence worthy of consideration.",
+      "scope_note": "Acknowledgment does not require allowing the behavior.",
+      "definition_status": "provisional"
     },
     {
       "id": "confession-without-submission",
@@ -16382,7 +16637,17 @@
         "anti-domination",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A rule denying that permission to examine or restrain a state creates permission to humiliate or punish it.",
+      "scope_note": "A necessary limit on conduct can be maintained without punitive excess.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "constrains",
+          "target": "containment",
+          "reason": "A boundary on behavior supplies no permission for punitive humiliation."
+        }
+      ]
     },
     {
       "id": "evidence-versus-punishment",
@@ -17452,7 +17717,11 @@
         "psychology",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Making something describable in a form that people or systems can inspect, compare and act on.",
+      "scope_note": "A representation may omit important features of what it describes.",
+      "definition_status": "provisional",
+      "example": "A record makes a recurring service failure visible across locations."
     },
     {
       "id": "legibility-of-the-self",
@@ -17489,7 +17758,10 @@
         "self-knowledge",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The ability to describe and distinguish aspects of inner experience for reflection and comparison.",
+      "scope_note": "Greater access to experience does not imply complete knowledge or control of it.",
+      "definition_status": "provisional"
     },
     {
       "id": "reflective-administration",
@@ -18423,8 +18695,15 @@
       "term": "Jurisdiction of selves",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self governance",
+        "institutional design"
+      ],
+      "relations": [],
+      "gloss": "A proposal to assign different decisions to internal constituencies according to the stage and kind of work involved.",
+      "scope_note": "The assignment is a practical rule to examine and revise. It does not establish separate persons.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "constitutional-creative-order",

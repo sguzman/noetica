@@ -1,5 +1,15 @@
 # Continuation state
 
+## Concept review of legibility and authority
+
+The catalog now has 69 provisional definitions and scope notes across 912 concepts. This pass covered legibility, institutional objectives, authority, self governance and containment.
+
+The review added 17 local relationships, bringing the total to 23. Each carries a rationale. The review register now contains 178 provisional decisions. Firm containment has a provisional alias relation to containment, with both identities preserved.
+
+Nineteen previously unclassified concepts received provisional domain placements. The definitions remain open to revision. Source relationships and local judgments retain separate labels in the site and graph.
+
+Next work is to enrich other coherent concept families and examine inherited relationships when a distinction or implication needs clarification. Article cleanup remains on C04 and C05.
+
 ## Concept enrichment — 2026-12-24
 
 The catalog contains 912 concepts. Thirty-six now have provisional definitions and scope notes, with examples where useful. The definitions cover narrative knowledge, animation, monetary systems, Gothic criticism and software tooling.

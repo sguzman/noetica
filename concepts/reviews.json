@@ -1190,6 +1190,62 @@
       "kind": "related",
       "reason": "A wave concerns changes in tool adoption over time. Tooling names the reusable machinery itself.",
       "status": "provisional"
+    },
+    {
+      "a": "need-legibility",
+      "b": "demand-legibility",
+      "kind": "distinction",
+      "reason": "Need may exist without a recorded request. Demand legibility depends on how a system identifies demand.",
+      "status": "provisional"
+    },
+    {
+      "a": "outcome-legibility",
+      "b": "objective-function-legibility",
+      "kind": "distinction",
+      "reason": "An outcome report shows results. An account of the objective explains how the measure relates to the stated goal.",
+      "status": "provisional"
+    },
+    {
+      "a": "legible-public-failure",
+      "b": "failure-legibility",
+      "kind": "specialization",
+      "reason": "Public guarantees supply a specific basis for identifying unfulfilled obligations.",
+      "status": "provisional"
+    },
+    {
+      "a": "standing",
+      "b": "executive-authority",
+      "kind": "distinction",
+      "reason": "A claim can deserve consideration even when its bearer cannot determine the action.",
+      "status": "provisional"
+    },
+    {
+      "a": "internal-jurisdiction",
+      "b": "analytical-jurisdiction",
+      "kind": "distinction",
+      "reason": "The first concerns who may decide. The second concerns what may be examined.",
+      "status": "provisional"
+    },
+    {
+      "a": "border-constitutionalism",
+      "b": "fallen-constitutionalism",
+      "kind": "related",
+      "reason": "Both limit the movement from private capacity to power over others.",
+      "status": "provisional"
+    },
+    {
+      "a": "credential-to-jurisdiction-conversion",
+      "b": "grievance-to-jurisdiction-conversion",
+      "kind": "contrast",
+      "reason": "Both can extend a claim beyond its basis. One invokes credentials and the other invokes injury.",
+      "status": "provisional"
+    },
+    {
+      "a": "containment-without-cruelty",
+      "b": "no-torture-authority",
+      "kind": "specialization",
+      "reason": "The containment principle applies the prohibition on punitive humiliation to limits on behavior.",
+      "status": "provisional"
     }
   ]
 }
