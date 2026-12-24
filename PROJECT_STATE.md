@@ -1,3 +1,17 @@
+# Continuation state
+
+## Current concept work — 2026-12-24
+
+The owner prioritized concept organization while article cleanup remains open. The public research queue has been restored to its 165 earlier items. The concept intake now lives in the concept registry with 912 identities. The source had 493 registry-only records and 419 included records with developed source entries. Source prose and capture notes were not copied.
+
+The registry carries 1,474 directed source relationships among included identities. These are inherited claims awaiting review. Fifty-one provisional relationship decisions are recorded separately. The site derives concept pages, domain browsing, a graph and a review queue. Review suggestions require judgment before merging identities or asserting a corollary.
+
+Nine concepts were excluded from the current catalog following the owner's instruction about erotic material. Four of those had appeared in the previous public queue commit before the deeper review. Their names remain in that earlier Git history. No history rewrite was performed.
+
+Next work is to review the suggested overlaps and specializations, preserve meaningful alternate terms, and record reasons for confirmed distinctions or conditional corollaries. Article cleanup remains on campaigns C04 and C05.
+
+## Earlier record
+
 # Continuation state — 2026-12-12
 
 C00 and C01 batch 01 committed. C01 batches 01–27 import 77 provisional legacy works; 172 primary/alternate text blobs recorded; 83 total works including ART-0038 and ART-0044–ART-0083 (forty Treatises/legacy imports). 115 reconciled packages; no simple import candidates remain, 21 pending review, 4 consolidated alternates, 10 archived exclusions, 3 inherited holds. Research queue has 165 items; RQ-0147–RQ-0165 are 19 additional recovered Treatises candidates; RQ-0121–RQ-0146 are 26 additional recovered Treatises candidates; RQ-0097–RQ-0120 are 24 additional recovered Treatises candidates; RQ-0073–RQ-0096 are 24 additional recovered Treatises candidates; RQ-0051–RQ-0072 are 22 additional recovered Treatises candidates; RQ-0033–RQ-0050 are 18 recovered Treatises candidates; RQ-0027–RQ-0032 are six paused concepts/article proposals on intellectual and affective neoteny, with no personal material copied. RQ-0015–RQ-0026 recover 12 selected ideas from public articles/notes/treatise.md (see migration/ADDITIONAL-SOURCES.md). Treatises harvest 06 completes all 183/183 unchecked entries, zero untriaged (migration/TREATISE-HARVEST.json); six checked/done packages now preliminarily reconciled in migration/TREATISE-WORKS.json: two import candidates, zero formal corrections pending, one cross-project hold (ZET-0002 parked), zero substantive revisions; nine draft packages now inventoried in migration/TREATISE-DRAFTS.json, with ambiguity duplicate cluster and Truth as Process alternate identified. RQ-0001 remains first. RQ-0007–RQ-0014 are paused owner-requested research proposals on reward, motivation, and obsessive-compulsive phenomenology. No drafting or research authorized for those eight until explicitly resumed. Public queue contains general academic formulations and unverified bibliographic leads only; no personal material.

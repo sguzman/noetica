@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "decisions": [
+    {
+      "a": "provenance-legitimacy-distinction",
+      "b": "provenance-not-legitimacy",
+      "kind": "likely-duplicate",
+      "reason": "Both name the distinction between a claim's origin and its present legitimacy. Keep the wording as an alternate until the scopes are checked in use.",
+      "status": "provisional"
+    },
+    {
+      "a": "firm-containment",
+      "b": "containment",
+      "kind": "likely-duplicate",
+      "reason": "The narrower wording appears to repeat containment's existing restriction without humiliation. Preserve both names while checking whether firmness adds a distinct condition.",
+      "status": "provisional"
+    },
+    {
+      "a": "the-fictional-economy-disciplines-its-creator",
+      "b": "fictional-economy-disciplining-creator",
+      "kind": "compressed-expression",
+      "reason": "The longer formulation expresses the same virtual-market constraint as the shorter term.",
+      "status": "provisional"
+    },
+    {
+      "a": "one-way-monetary-membrane",
+      "b": "one-way-convertibility",
+      "kind": "near-equivalent",
+      "reason": "Both describe entry without ordinary redemption. The membrane metaphor may have a narrower application to virtual economies.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-maturation",
+      "b": "epistemic-maturity",
+      "kind": "process-and-state",
+      "reason": "Maturation describes a change in methods and confidence. Maturity describes the degree of development reached.",
+      "status": "provisional"
+    },
+    {
+      "a": "enriched-transition-semantics",
+      "b": "transition-semantics",
+      "kind": "specialization",
+      "reason": "The enriched case adds information beyond the basic meaning conveyed by a transition.",
+      "status": "provisional"
+    },
+    {
+      "a": "transition-enrichment",
+      "b": "enriched-transition-semantics",
+      "kind": "process-and-result",
+      "reason": "Enrichment is the operation that adds meaning to a transition. The resulting communication is the enriched semantics.",
+      "status": "provisional"
+    },
+    {
+      "a": "warping-of-self-authorship",
+      "b": "self-authorship",
+      "kind": "failure-mode",
+      "reason": "The first describes a loss of authorship through assistance. The second supplies the condition that makes that loss intelligible.",
+      "status": "provisional"
+    },
+    {
+      "a": "hybrid-monetary-sovereignty",
+      "b": "monetary-sovereignty",
+      "kind": "specialization",
+      "reason": "The hybrid case distributes control and ownership between an operator and users.",
+      "status": "provisional"
+    },
+    {
+      "a": "current-entitlement",
+      "b": "stored-entitlement",
+      "kind": "contrast",
+      "reason": "One claim can be redeemed now. The other is preserved for future consumption.",
+      "status": "provisional"
+    },
+    {
+      "a": "current-entitlement-stored-entitlement",
+      "b": "current-entitlement",
+      "kind": "distinction",
+      "reason": "The combined term names a distinction whose first side is an immediately redeemable claim.",
+      "status": "provisional"
+    },
+    {
+      "a": "current-entitlement-stored-entitlement",
+      "b": "stored-entitlement",
+      "kind": "distinction",
+      "reason": "The combined term names a distinction whose second side is a claim preserved for later.",
+      "status": "provisional"
+    },
+    {
+      "a": "rising-fallen",
+      "b": "established-fallen",
+      "kind": "contrast",
+      "reason": "The two positions differ in whether an actor is seeking entry into a hierarchy or already incorporated into it.",
+      "status": "provisional"
+    },
+    {
+      "a": "rising-fallen",
+      "b": "fallen",
+      "kind": "specialization",
+      "reason": "The rising position is one form of the broader ascent-oriented pattern.",
+      "status": "provisional"
+    },
+    {
+      "a": "established-fallen",
+      "b": "fallen",
+      "kind": "specialization",
+      "reason": "The established position is one form of the broader ascent-oriented pattern.",
+      "status": "provisional"
+    },
+    {
+      "a": "behavioral-legibility-of-health",
+      "b": "institutional-legibility",
+      "kind": "specialization",
+      "reason": "Health behavior becomes legible under specific material conditions. Institutional legibility covers classification more broadly.",
+      "status": "provisional"
+    },
+    {
+      "a": "constructive-puppet",
+      "b": "geometric-caricature",
+      "kind": "related",
+      "reason": "Both make geometry visible. The puppet approach emphasizes assembled parts while caricature emphasizes recognizable exaggeration.",
+      "status": "provisional"
+    },
+    {
+      "a": "consumer-semiotics",
+      "b": "ideological-brokerage",
+      "kind": "related",
+      "reason": "Both translate surface signals into wider meanings. Brokerage connects grievances to programs while semiotics concerns audience interpretation.",
+      "status": "provisional"
+    },
+    {
+      "a": "consumer-semiotics",
+      "b": "symbolic-substitution",
+      "kind": "related",
+      "reason": "A sign can communicate allegiance or stand in for something unavailable. The functions can coincide without being equivalent.",
+      "status": "provisional"
+    },
+    {
+      "a": "diegetic-cultural-setting",
+      "b": "cultural-authorship",
+      "kind": "contrast",
+      "reason": "A setting's represented culture can differ from the cultural perspective shaping its depiction.",
+      "status": "provisional"
+    },
+    {
+      "a": "diegetization",
+      "b": "knowledge-needs-a-return-address",
+      "kind": "compressed-expression",
+      "reason": "The phrase condenses the requirement that narrative knowledge have a traceable route.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen-village",
+      "b": "status-discrepancy",
+      "kind": "related",
+      "reason": "A gap in expected and available status helps specify one source of tension within the broader motivational framework.",
+      "status": "provisional"
+    },
+    {
+      "a": "good-dilution",
+      "b": "non-self-correcting-dilution",
+      "kind": "near-equivalent",
+      "reason": "Both describe successful work weakening franchise boundaries without provoking the audience resistance that might correct it.",
+      "status": "provisional"
+    },
+    {
+      "a": "heritage-experience",
+      "b": "style-pack-franchise",
+      "kind": "related",
+      "reason": "Recreating a tradition's sensations can supply a portable style. A style pack concerns how that bundle is reused.",
+      "status": "provisional"
+    },
+    {
+      "a": "japan-dreaming-america",
+      "b": "american-horror-through-japanese-eyes",
+      "kind": "compressed-expression",
+      "reason": "The shorthand names an American setting reconstructed through a Japanese artistic perspective.",
+      "status": "provisional"
+    },
+    {
+      "a": "japan-dreaming-america-having-a-nightmare",
+      "b": "japan-dreaming-america",
+      "kind": "specialization",
+      "reason": "The nightmare formulation adds horror and estrangement to the broader reconstruction.",
+      "status": "provisional"
+    },
+    {
+      "a": "knowledge-needs-a-return-address",
+      "b": "epistemic-chain-of-custody",
+      "kind": "compressed-expression",
+      "reason": "The phrase summarizes why an assertion needs a traceable source and transmission route.",
+      "status": "provisional"
+    },
+    {
+      "a": "narrative-coherence-pressure",
+      "b": "paranoid-totalization",
+      "kind": "related",
+      "reason": "Both can resist correction. One concerns narrative smoothness while the other organizes anomalies into a hostile explanation.",
+      "status": "provisional"
+    },
+    {
+      "a": "procedural-visual-language",
+      "b": "procedural-media-language",
+      "kind": "related",
+      "reason": "Both describe repeatable transformations. Visual language concerns image construction while media language can combine existing material.",
+      "status": "provisional"
+    },
+    {
+      "a": "tone-lock",
+      "b": "genre-lock",
+      "kind": "contrast",
+      "reason": "A tone can govern appetite across several genres. A genre lock narrows appetite by genre.",
+      "status": "provisional"
+    },
+    {
+      "a": "tone-lock",
+      "b": "aesthetic-lock",
+      "kind": "contrast",
+      "reason": "Affective tone and stylistic form can each narrow appetite across genres. Their objects differ.",
+      "status": "provisional"
+    },
+    {
+      "a": "aesthetic-lock",
+      "b": "genre-lock",
+      "kind": "contrast",
+      "reason": "Style can stay stable across genres while genre can stay stable across different styles.",
+      "status": "provisional"
+    },
+    {
+      "a": "no-innocence-available-to-the-fallen",
+      "b": "fallen-non-innocence",
+      "kind": "compressed-expression",
+      "reason": "The phrase condenses the claim that exceptional capacity can remain dangerous even under good intentions.",
+      "status": "provisional"
+    },
+    {
+      "a": "psychic-sovereignty-epistemic-submission-social-non-domination",
+      "b": "fallen-constitutionalism",
+      "kind": "compressed-expression",
+      "reason": "The sentence brings together freedom of thought, accountability to reality and limits on power over others.",
+      "status": "provisional"
+    },
+    {
+      "a": "i-may-dominate-the-model",
+      "b": "fallen-constitutionalism",
+      "kind": "compressed-expression",
+      "reason": "The sentence expresses the limits on turning a model of another person into authority over them.",
+      "status": "provisional"
+    },
+    {
+      "a": "ontologized-transition-grammar",
+      "b": "animation-grammar",
+      "kind": "specialization",
+      "reason": "The transition conventions become stable enough to appear native to the represented world.",
+      "status": "provisional"
+    },
+    {
+      "a": "non-euclidean-character-animation",
+      "b": "topological-animation",
+      "kind": "related",
+      "reason": "Both loosen ordinary spatial continuity. Topological animation specifically preserves identity and relations through change.",
+      "status": "provisional"
+    },
+    {
+      "a": "draftsmanship-animation-decoupling",
+      "b": "surface-refinement-not-formal-sophistication",
+      "kind": "related",
+      "reason": "Both separate surface polish from underlying achievement. One isolates motion quality while the other includes structural sophistication.",
+      "status": "provisional"
+    },
+    {
+      "a": "procedural-caricature",
+      "b": "geometric-caricature",
+      "kind": "related",
+      "reason": "One exaggerates behavior through time while the other exaggerates visible geometric construction.",
+      "status": "provisional"
+    },
+    {
+      "a": "temporal-caricature",
+      "b": "procedural-caricature",
+      "kind": "specialization",
+      "reason": "Temporal caricature focuses on rhythm and motion within the broader use of behavior and transformation.",
+      "status": "provisional"
+    },
+    {
+      "a": "semantic-anchor",
+      "b": "character-substrate",
+      "kind": "related",
+      "reason": "A stable character can anchor transformations. A semantic anchor can also be an element other than a character.",
+      "status": "provisional"
+    },
+    {
+      "a": "diegetic-grafting",
+      "b": "diegetic-transition",
+      "kind": "related",
+      "reason": "Grafting makes imported material appear native. A diegetic transition places a presentation change inside the scene.",
+      "status": "provisional"
+    },
+    {
+      "a": "actor-body",
+      "b": "character-substrate",
+      "kind": "related",
+      "reason": "The reusable body can perform a new role. The substrate supplies continuity that helps the viewer recognize it.",
+      "status": "provisional"
+    },
+    {
+      "a": "vernacular-audiovisual-recomposition",
+      "b": "cultural-refraction",
+      "kind": "related",
+      "reason": "Both involve transformation across cultural contexts. Recomposition combines audiovisual material into a coherent social world.",
+      "status": "provisional"
+    },
+    {
+      "a": "treasury-fungibility-taxpayer-sovereignty",
+      "b": "physical-pooling-legal-individuation",
+      "kind": "specialization",
+      "reason": "The treasury case applies the distinction between pooling funds and preserving individual legal claims.",
+      "status": "provisional"
+    },
+    {
+      "a": "opening",
+      "b": "disinhibition",
+      "kind": "contrast",
+      "reason": "A durable change in self-understanding differs from a temporary reduction in restraint.",
+      "status": "provisional"
+    },
+    {
+      "a": "recursive-introspection",
+      "b": "self-interrogation",
+      "kind": "specialization",
+      "reason": "Recursive introspection turns examination toward the processes doing the examining.",
+      "status": "provisional"
+    },
+    {
+      "a": "cruelty-in-the-tribunal",
+      "b": "analytical-cruelty",
+      "kind": "near-equivalent",
+      "reason": "Both identify punitive excess in self scrutiny. The tribunal wording emphasizes the internal procedure.",
+      "status": "provisional"
+    },
+    {
+      "a": "no-part-of-me-gets-to-say-do-not-investigate-me",
+      "b": "no-diplomatic-immunity-for-the-self",
+      "kind": "near-equivalent",
+      "reason": "Both deny permanent exemptions from inquiry. The shorter formulation uses a diplomatic analogy.",
+      "status": "provisional"
+    },
+    {
+      "a": "reflective-administration",
+      "b": "conscious-sovereignty",
+      "kind": "contrast",
+      "reason": "Reflective administration organizes accessible material. Conscious sovereignty would imply much wider control.",
+      "status": "provisional"
+    },
+    {
+      "a": "redemption-asymmetry",
+      "b": "one-way-convertibility",
+      "kind": "near-equivalent",
+      "reason": "Both describe inward conversion without a matching right of redemption. The first foregrounds the asymmetry in rights.",
+      "status": "provisional"
+    }
+  ]
+}

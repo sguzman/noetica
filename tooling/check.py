@@ -5,6 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from build import records, MD, require
+from concept_catalog import load_concepts
 
 class Page(HTMLParser):
     def __init__(self):
@@ -29,6 +30,11 @@ def check(root, site):
             if w["source"].get("kind") == "native":
                 require("Evidence and limitations ledger" in content and "Inherited revision history" not in content,
                         "Incorrect native research panels")
+    concepts, _ = load_concepts(root)
+    for name in ("concepts/index.html", "concepts/domains/index.html", "concepts/hygiene/index.html", "concepts/graph.json"):
+        require((site/name).is_file(), f"Missing concept output {name}")
+    for concept in concepts:
+        require((site/"concepts"/concept["id"]/"index.html").is_file(), f"Missing concept page {concept['id']}")
     queue_page = (site/"research/index.html").read_text()
     require(all(q["id"] in queue_page for q in queue), "Queue entry missing")
     require("<script>" not in MD.render("<script>alert(1)</script>"), "Unsafe raw HTML")
@@ -42,7 +48,7 @@ def check(root, site):
             require(not parts.path.startswith("/"), f"Root-relative link in {path}: {url}")
             target=(path.parent/unquote(parts.path)).resolve()
             require(target.is_relative_to(site.resolve()) and target.exists(), f"Broken link in {path}: {url}")
-    print("PASS: source integrity, catalog, queue, page coverage, local links, Markdown safety")
+    print("PASS: source integrity, catalog, queue, concepts, page coverage, local links, Markdown safety")
 
 if __name__ == "__main__":
     p=argparse.ArgumentParser()

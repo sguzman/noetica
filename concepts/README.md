@@ -1,0 +1,17 @@
+# Concept catalog
+
+The registry preserves concept identities independently of article development. Each record has a stable ID, term and local materialization state. Source classifications and typed relationships are retained where available. The imported records contain no source entry prose or capture notes.
+
+## Relationships and review
+
+A relation points to another registered concept. Read it as a directional statement. The inherited relationships are source claims and remain open to review. Incoming links are generated from the same records.
+
+The review file records provisional judgments about overlap, distinctions, specialization, expressions and possible corollaries. Preserve both IDs when two terms appear equivalent. A review can later establish an alias while retaining the earlier identity and its links.
+
+The site generates suggestions from similar wording and selected source relationships. A suggestion requires examination of the concepts before any merge or new claim. A corollary needs an explanation of which assumptions make it follow.
+
+## Development
+
+Add or revise a record in `registry.json` when its identity or relationships change. Record reviewed judgments in `reviews.json` with a rationale. The public catalog, domain view, relationship graph and review page are generated from these sources.
+
+Concepts can remain registered indefinitely. A separate research proposal is appropriate only when a distinct investigation is useful. Keep developed prose, provenance and revisions in a dedicated entry if a concept is later materialized.

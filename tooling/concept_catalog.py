@@ -1,0 +1,117 @@
+"""Canonical concept registry and derived browsing and review views."""
+import json
+import re
+from collections import defaultdict
+from pathlib import Path
+
+KINDS = {"likely-duplicate", "compressed-expression", "near-equivalent", "process-and-state",
+         "specialization", "process-and-result", "failure-mode", "contrast", "distinction",
+         "corollary", "related"}
+
+def load_concepts(root):
+    data = json.loads((root / "concepts/registry.json").read_text(encoding="utf-8"))
+    reviews = json.loads((root / "concepts/reviews.json").read_text(encoding="utf-8"))
+    if data["schema_version"] != 1 or reviews["schema_version"] != 1:
+        raise ValueError("Unsupported concept schema")
+    concepts = data["concepts"]
+    ids = {c["id"] for c in concepts}
+    if len(ids) != len(concepts):
+        raise ValueError("Duplicate concept ID")
+    for c in concepts:
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", c["id"]) or not c["term"]:
+            raise ValueError("Invalid concept identity")
+        if c["materialization"] != "registry-only" or not isinstance(c["domains"], list):
+            raise ValueError("Invalid concept state")
+        for edge in c["relations"]:
+            if not edge["type"] or edge["target"] not in ids or edge["target"] == c["id"]:
+                raise ValueError("Invalid concept relation")
+    for r in reviews["decisions"]:
+        if r["a"] not in ids or r["b"] not in ids or r["a"] == r["b"] or r["kind"] not in KINDS:
+            raise ValueError("Invalid concept review")
+    return concepts, reviews["decisions"]
+
+def tokens(term):
+    stop = {"the", "of", "a", "an", "and", "to", "as", "for", "in", "on", "with", "by", "from"}
+    words = re.findall(r"[a-z0-9]+", term.lower())
+    def stem(w):
+        if len(w) > 7:
+            return re.sub(r"(ization|isation|ations|ation|ments|ment|ities|ity|ing|ness|isms|ism|ers|ed|s)$", "", w)
+        return re.sub(r"s$", "", w) if len(w) > 4 else w
+    return {stem(w) for w in words if w not in stop}
+
+def hygiene_candidates(concepts, decisions):
+    reviewed = {tuple(sorted((r["a"], r["b"]))) for r in decisions}
+    candidates = {}
+    structural = {"overlaps-with", "confused-with", "alias-of", "refines", "refined-by",
+                  "specializes", "generalizes", "supersedes", "compressed-by", "compressed-form-of"}
+    for c in concepts:
+        for edge in c["relations"]:
+            pair = tuple(sorted((c["id"], edge["target"])))
+            if pair not in reviewed and edge["type"] in structural:
+                candidates.setdefault(pair, set()).add("Source relation " + edge["type"])
+    terms = [(c["id"], tokens(c["term"])) for c in concepts]
+    for i, (a, left) in enumerate(terms):
+        for b, right in terms[i+1:]:
+            shared = len(left & right)
+            if not shared:
+                continue
+            score = shared / len(left | right)
+            close = shared == min(len(left), len(right)) and max(len(left), len(right)) <= min(len(left), len(right)) + 1
+            pair = tuple(sorted((a, b)))
+            if pair not in reviewed and (close or (score >= 0.6 and shared >= 2)):
+                candidates.setdefault(pair, set()).add("Similar wording")
+    return sorted(((a, b, sorted(reasons)) for (a, b), reasons in candidates.items()),
+                  key=lambda x: (not any(r.startswith("Source") for r in x[2]), x[0], x[1]))
+
+def render_concepts(root, out, write, layout, esc):
+    concepts, decisions = load_concepts(root)
+    by_id = {c["id"]: c for c in concepts}
+    incoming = defaultdict(list)
+    review_links = defaultdict(list)
+    domains = defaultdict(list)
+    for c in concepts:
+        for edge in c["relations"]:
+            incoming[edge["target"]].append((c["id"], edge["type"]))
+        for domain in c["domains"]:
+            domains[domain].append(c["id"])
+    for r in decisions:
+        review_links[r["a"]].append(r)
+        review_links[r["b"]].append(r)
+    def link(cid, prefix):
+        return f'<a href="{prefix}concepts/{esc(cid)}/index.html">{esc(by_id[cid]["term"])}</a>'
+    def card(c, prefix):
+        search = esc(" ".join([c["id"], c["term"], *c["domains"]]))
+        return f'<article class="entry" data-search="{search}"><h2>{link(c["id"], prefix)}</h2><p class="muted">{esc(c["id"])}</p></article>'
+    search = '<label class="search">Filter concepts<input id="filter" type="search" autocomplete="off" placeholder="Search…"></label><p id="result-count" aria-live="polite"></p>'
+    intro = f'<h1>Concepts</h1><p>{len(concepts)} registered concepts. Browse their relationships and review possible overlaps.</p><p><a href="domains/index.html">Browse domains</a> · <a href="hygiene/index.html">Concept review</a></p>'
+    write(out, "concepts/index.html", layout("Concepts", intro + search + "".join(card(c, "../") for c in sorted(concepts, key=lambda c: c["term"].casefold())), "../"))
+    domain_html = '<h1>Concept domains</h1><p>Domains follow the source classifications where available.</p>'
+    for domain, members in sorted(domains.items()):
+        domain_html += f'<section><h2>{esc(domain)}</h2><ul>' + "".join(f'<li>{link(cid, "../../")}</li>' for cid in sorted(members, key=lambda x: by_id[x]["term"].casefold())) + '</ul></section>'
+    write(out, "concepts/domains/index.html", layout("Concept domains", domain_html, "../../"))
+    candidates = hygiene_candidates(concepts, decisions)
+    reviewed_html = '<h2>Reviewed relationships</h2><p>These judgments remain provisional.</p>'
+    for r in decisions:
+        reviewed_html += f'<article class="entry"><h3>{link(r["a"], "../../")} · {link(r["b"], "../../")}</h3><p>{esc(r["kind"].replace("-", " "))} · {esc(r["reason"])}</p></article>'
+    pending_html = '<h2>Awaiting review</h2><p>Suggestions come from source relationships or similar wording. Each needs a semantic review before a merge or new claim.</p>'
+    for a, b, reasons in candidates:
+        pending_html += f'<article class="entry" data-search="{esc(by_id[a]["term"] + " " + by_id[b]["term"])}"><h3>{link(a, "../../")} · {link(b, "../../")}</h3><p class="muted">{esc(", ".join(reasons))}</p></article>'
+    write(out, "concepts/hygiene/index.html", layout("Concept review", f'<h1>Concept review</h1><p>{len(decisions)} provisional decisions and {len(candidates)} suggested pairs.</p>' + reviewed_html + pending_html, "../../"))
+    for c in concepts:
+        cid = c["id"]
+        out_edges = "".join(f'<li>{esc(e["type"])} → {link(e["target"], "../../")}</li>' for e in c["relations"])
+        in_edges = "".join(f'<li>{link(a, "../../")} → {esc(t)}</li>' for a, t in incoming[cid])
+        review_html = "".join(f'<li>{link(r["a"], "../../")} · {link(r["b"], "../../")} · {esc(r["kind"])}. {esc(r["reason"])}</li>' for r in review_links[cid])
+        domain_text = ", ".join(esc(d) for d in c["domains"]) or "Unclassified"
+        body = f'<div class="eyebrow"><a href="../index.html">Concepts</a></div><h1>{esc(c["term"])}</h1><p>Registered concept · {esc(cid)}</p><p>Domains: {domain_text}</p><p class="muted">Source materialization: {esc(c["source_materialization"])}. Source relations await independent review.</p>'
+        if c.get("source_type"):
+            body += f'<p>Source type: {esc(c["source_type"])}</p>'
+        body += '<h2>Outgoing relations</h2>' + (f'<ul>{out_edges}</ul>' if out_edges else '<p>No recorded outgoing relations.</p>')
+        body += '<h2>Incoming relations</h2>' + (f'<ul>{in_edges}</ul>' if in_edges else '<p>No recorded incoming relations.</p>')
+        if review_html:
+            body += f'<h2>Provisional review</h2><ul>{review_html}</ul>'
+        write(out, f"concepts/{cid}/index.html", layout(c["term"], body, "../../"))
+    graph = {"nodes": [{"id": c["id"], "term": c["term"], "domains": c["domains"]} for c in concepts],
+             "edges": [{"source": c["id"], **e} for c in concepts for e in c["relations"]],
+             "provisional_reviews": decisions}
+    write(out, "concepts/graph.json", json.dumps(graph, ensure_ascii=False, indent=2) + "\n")

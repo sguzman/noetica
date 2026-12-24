@@ -4,6 +4,7 @@ An open, versioned portfolio of concepts, research notes, essays, and living art
 
 - [Public site](https://sguzman.github.io/noetica/) (deployment not yet verified)
 - [Editorial constitution](editorial/CONSTITUTION.md) · [Controlled English](editorial/REGISTER.md) · [Epistemic assessment](editorial/EPISTEMIC.md)
+- [Concept catalog](concepts/registry.json) · [Concept review policy](concepts/README.md)
 - [Research queue](research/queue.json) · [Queue policy](research/README.md)
 - [Migration inventory](migration/inventory.json) · [Legacy policy](migration/README.md)
 - [Campaign roadmap](campaigns/ROADMAP.md) · [Continuation state](PROJECT_STATE.md)

@@ -8,6 +8,7 @@ import re
 import shutil
 from pathlib import Path
 from markdown_it import MarkdownIt
+from concept_catalog import load_concepts, render_concepts
 
 REPO = "https://github.com/sguzman/noetica"
 STAGES = {"proposal", "outline", "working-draft", "under-review", "revised",
@@ -162,7 +163,7 @@ def layout(title, body, prefix="", description="A living intellectual portfolio"
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} · Noetica</title><meta name="description" content="{esc(description)}">
 <link rel="stylesheet" href="{prefix}assets/site.css"><script src="{prefix}assets/search.js" defer></script></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="masthead"><a class="wordmark" href="{prefix}index.html">Noetica</a><nav aria-label="Main navigation"><a href="{prefix}library/index.html">Library</a><a href="{prefix}research/index.html">Research queue</a><a href="{prefix}editorial/index.html">Editorial standards</a></nav></header>
+<body><a class="skip" href="#main">Skip to content</a><header class="masthead"><a class="wordmark" href="{prefix}index.html">Noetica</a><nav aria-label="Main navigation"><a href="{prefix}library/index.html">Library</a><a href="{prefix}concepts/index.html">Concepts</a><a href="{prefix}research/index.html">Research queue</a><a href="{prefix}editorial/index.html">Editorial standards</a></nav></header>
 <main id="main">{body}</main><footer>Open intellectual workshop · <a href="{REPO}">Source and revision history</a><p>Publication does not imply validation or peer review.</p></footer></body></html>
 '''
 
@@ -239,6 +240,7 @@ def render_article(root, out, w):
 
 def build(root, out):
     works, queue = records(root)
+    concepts, _ = load_concepts(root)
     public = [w for w in works if w["stage"] != "withdrawn"]
     require(not out.exists() or (out.is_dir() and not any(out.iterdir())), "Output must be a new or empty directory")
     out.mkdir(parents=True, exist_ok=True)
@@ -248,8 +250,9 @@ def build(root, out):
     first = next((q for q in queue if q["status"] in {"investigating", "drafting", "review", "queued"}), None)
     front = f'''<div class="eyebrow">An open intellectual workshop</div><h1 class="hero">Ideas in<br>development.</h1>
 <p class="lead">A living portfolio of concepts, arguments, research and scholarship. Uncertainty, revisions and corrections are part of the published record.</p>
-<div class="metrics"><div><strong>{len(public)}</strong><span>Living works</span></div><div><strong>{len(queue)}</strong><span>Research proposals</span></div></div>
+<div class="metrics"><div><strong>{len(public)}</strong><span>Living works</span></div><div><strong>{len(concepts)}</strong><span>Concepts</span></div><div><strong>{len(queue)}</strong><span>Research proposals</span></div></div>
 <section><div class="section-head"><h2>Library</h2><a href="library/index.html">Browse all works</a></div>{''.join(work_card(w) for w in public[:6])}</section>
+<section><div class="section-head"><h2>Concept catalog</h2><a href="concepts/index.html">Browse concepts</a></div><p>Explore terms, their relationships and open questions about overlap.</p></section>
 <section><div class="section-head"><h2>Research desk</h2><a href="research/index.html">Full queue</a></div>{queue_card(first) if first else '<p>No queued work.</p>'}</section>'''
     write(out, "index.html", layout("Home", front))
     search = '<label class="search">Filter by title, ID or status<input id="filter" type="search" autocomplete="off" placeholder="Search…"></label><p id="result-count" aria-live="polite"></p>'
@@ -261,7 +264,8 @@ def build(root, out):
     write(out, "editorial/index.html", layout("Editorial standards", editorial, "../"))
     for w in public:
         render_article(root,out,w)
-    print(f"Built {len(public)} article pages and {len(queue)} queue entries.")
+    render_concepts(root, out, write, layout, esc)
+    print(f"Built {len(public)} article pages, {len(queue)} research items and {len(concepts)} concepts.")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
