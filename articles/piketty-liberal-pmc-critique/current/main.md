@@ -82,3 +82,12 @@ The manuscript's managerial-power thesis is retained as a testable hypothesis. I
 ## Bounded source check — 2026-12-23
 
 The [SEC compliance guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/pay-versus-performance) describes Item 402(v) disclosures adopted in 2022. It distinguishes Summary Compensation Table totals from the rule's adjusted compensation actually paid measure, with equity and pension adjustments. The guide specifies five fiscal years for most covered issuers and three for smaller reporting companies, with exceptions to coverage. These disclosures can support comparisons, but cannot identify managerial rents or political beliefs by themselves. Compare like measures and retain the issuer's footnotes.
+
+### Assessment record
+
+- Claim: ART-0079-C01, the source-specific statement in the bounded check above.
+- Assessment: supported within the stated source scope.
+- Rationale: SEC describes distinct compensation measures and reporting windows.
+- Assumption: The rule applies to covered issuers with exceptions.
+- Limitation or objection: Disclosure does not establish whether pay exceeds marginal product.
+- Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.

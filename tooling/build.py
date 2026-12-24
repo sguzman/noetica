@@ -233,7 +233,7 @@ def render_article(root, out, w):
 <p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>{asset_note}{revision_note}{alternate_links}{source_format_links}
 <p><a href="{esc(source_url)}">Pinned legacy source</a> · <a href="{esc(history_url)}">Noetica revision history</a></p></div>
 <div class="prose">{body}</div><section class="review"><h2>Research and review agenda</h2><p>{esc(w['next_action'])}</p>
-<p>Claim-level assessment has not yet been performed in Noetica.</p>
+<p>Available source checks appear in the article. Full claim-level assessment remains incomplete.</p>
 {revision_panel}<details><summary>Inherited revision history</summary><div class="prose">{changes}</div></details></section></article>'''
     write(out, f"articles/{w['slug']}/index.html", layout(w["title"], content, "../../"))
 

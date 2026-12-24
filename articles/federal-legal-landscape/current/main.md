@@ -114,3 +114,12 @@ No parcel-specific zoning determination, individual legal analysis, tax calculat
 ## Bounded source check — 2026-12-23
 
 The [DEA final rule](https://www.justice.gov/opa/media/1437751/dl) covers FDA-approved products and marijuana subject to a qualifying state medical license, with federal registration requirements. [FinCEN's December 2026 guidance](https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf) replaces its 2014 guidance and states that it does not alter underlying BSA requirements. These sources do not establish the tax treatment of a particular business. A product's status, activity and authorization must be evaluated separately. This is a dated source check, not a determination of current legality.
+
+### Assessment record
+
+- Claim: ART-0056-C01, the source-specific statement in the bounded check above.
+- Assessment: supported within the stated source scope.
+- Rationale: The DEA rule specifies qualifying medical products and registration; FinCEN replaces its earlier guidance.
+- Assumption: The rule applies only within its stated scope.
+- Limitation or objection: Neither source determines an individual firm's tax treatment or authorizations.
+- Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.

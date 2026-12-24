@@ -83,3 +83,12 @@ The existing Noetica articles on liberalism, elite discourse and institutional c
 ## Bounded source check — 2026-12-23
 
 The [SEC notice for SR-NASDAQ-2025-007](https://www.sec.gov/files/rules/sro/nasdaq/2025/34-102281.pdf) records Nasdaq's January 2025 filing to repeal its board-diversity listing requirements following judicial vacatur of the SEC approval. This documents the institutional reversal. The notice alone cannot establish the motivations of individual listed firms or the effects of their actions.
+
+### Assessment record
+
+- Claim: ART-0035-C01, the source-specific statement in the bounded check above.
+- Assessment: supported within the stated source scope.
+- Rationale: The SEC notice documents Nasdaq's filing following vacatur.
+- Assumption: The claim concerns the filing and stated rationale.
+- Limitation or objection: Institutional action does not reveal individual firms' motives.
+- Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.

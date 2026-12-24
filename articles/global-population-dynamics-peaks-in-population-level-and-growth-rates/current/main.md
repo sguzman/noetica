@@ -165,3 +165,12 @@ This framework resolves the apparent contradiction between headlines about conti
 | Interim update | The [19 January 2026 release note](https://population.un.org/wpp/assets/Files/WPP2024_Release-Note-rev1.pdf) limits corrections to Togo and leaves global and regional aggregates unchanged. It schedules the next full revision for 11 July 2027. |
 
 The historical growth-rate peak and all country examples still require a series-level check. No underlying dataset was independently recomputed.
+
+### Assessment record
+
+- Claim: ART-0026-C01, the source-specific statement in the bounded check above.
+- Assessment: supported within the stated source scope.
+- Rationale: The UN summary reports the rounded central projection and 80% probability.
+- Assumption: Interpret the values as WPP 2024 model outputs.
+- Limitation or objection: Alternative fertility trajectories can change the timing and level.
+- Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.

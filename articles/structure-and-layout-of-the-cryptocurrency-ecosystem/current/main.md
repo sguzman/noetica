@@ -103,3 +103,12 @@ The original report and metadata remain available at the pinned source. This AI-
 ## Bounded source check — 2026-12-23
 
 The [SEC custody bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0) distinguishes self-custody from third-party custody and notes access risks in both arrangements. The [September 2024 ETP bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/ETPBulletinSeptember2024) describes the bitcoin and ether products covered by that bulletin. These sources support the custody and product distinctions in this draft. They do not establish current product availability or assess any particular protocol's security.
+
+### Assessment record
+
+- Claim: ART-0062-C01, the source-specific statement in the bounded check above.
+- Assessment: supported within the stated source scope.
+- Rationale: SEC bulletins distinguish custody arrangements and describe the covered ETPs.
+- Assumption: The product description is dated September 2024.
+- Limitation or objection: The bulletins do not establish current availability or protocol security.
+- Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.

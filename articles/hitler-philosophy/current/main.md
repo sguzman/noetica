@@ -102,3 +102,12 @@ No full specialist historiographical review of every disputed issue was performe
 ## Bounded source check — 2026-12-23
 
 The [USHMM timeline entry](https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/before-1933/adolf-hitler-issues-comment-on-the-jewish-question) identifies the Gemlich letter as dated 16 September 1919 and the first known written statement of Hitler's antisemitic ideas. It supports the documentary date and the description of his racial categorization. It cannot establish when those ideas first formed or resolve the disputed interpretation of his Vienna years. The letter's antisemitic assertions are false.
+
+### Assessment record
+
+- Claim: ART-0060-C01, the source-specific statement in the bounded check above.
+- Assessment: supported within the stated source scope.
+- Rationale: USHMM identifies the dated Gemlich letter as the first known written statement.
+- Assumption: The claim concerns surviving known writing.
+- Limitation or objection: The document cannot date the origin of the ideas.
+- Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.

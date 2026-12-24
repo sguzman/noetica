@@ -155,3 +155,12 @@ No plant-specific process design, mass or energy balance, structural or pressure
 ## Bounded source check — 2026-12-23
 
 [EPA's treatment technology overview](https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies) describes reverse osmosis and nanofiltration as membrane processes producing treated water and concentrate. EPA identifies pretreatment, energy consumption, concentrate disposal and possible corrosion control as considerations. Its general description cannot determine a particular plant's recovery, water quality or permit conditions.
+
+### Assessment record
+
+- Claim: ART-0053-C01, the source-specific statement in the bounded check above.
+- Assessment: supported within the stated source scope.
+- Rationale: EPA describes membrane separation and concentrate management.
+- Assumption: The description is general across treatment applications.
+- Limitation or objection: Site conditions determine treatment and discharge requirements.
+- Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.

@@ -177,3 +177,12 @@ The earlier temporary import-surcharge discussion is omitted because this revisi
 ## Bounded source check — 2026-12-23
 
 The [IRS Revenue Procedure 2025-32](https://www.irs.gov/irb/2025-45_IRB) lists the 2026 basic standard deduction as $16,100 for single or married filing separately, $24,150 for head of household and $32,200 for joint filers or surviving spouses. These are basic amounts. Eligibility, dependent status and additional deductions can change the amount for an individual. This check does not validate fiscal receipts, tax incidence, or the other statutory provisions.
+
+### Assessment record
+
+- Claim: ART-0051-C01, the source-specific statement in the bounded check above.
+- Assessment: supported within the stated source scope.
+- Rationale: The IRS table specifies the 2026 basic standard deductions.
+- Assumption: These are basic amounts by filing status.
+- Limitation or objection: Eligibility and additional deductions affect individual returns.
+- Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
