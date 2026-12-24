@@ -357,6 +357,811 @@
       "kind": "near-equivalent",
       "reason": "Both describe inward conversion without a matching right of redemption. The first foregrounds the asymmetry in rights.",
       "status": "provisional"
+    },
+    {
+      "a": "non-self-correcting-dilution",
+      "b": "self-correcting-dilution",
+      "kind": "contrast",
+      "reason": "The first persists because audiences accept successful works. The second is checked when audiences reject weak works.",
+      "status": "provisional"
+    },
+    {
+      "a": "claims-on-internally-produced-scarcity",
+      "b": "internally-produced-scarcity",
+      "kind": "related",
+      "reason": "A claim on scarce access and the scarcity it refers to are different objects.",
+      "status": "provisional"
+    },
+    {
+      "a": "complementary-monetary-research-programs",
+      "b": "complementary-research-programs",
+      "kind": "specialization",
+      "reason": "The monetary pair is one application of the broader strategy of comparing programs with opposing premises.",
+      "status": "provisional"
+    },
+    {
+      "a": "demand-order-book",
+      "b": "social-demand-order-book",
+      "kind": "specialization",
+      "reason": "The social version represents guaranteed needs as claims within a demand inventory.",
+      "status": "provisional"
+    },
+    {
+      "a": "haunted-reflexive-estrangement",
+      "b": "reflexive-estrangement",
+      "kind": "specialization",
+      "reason": "Horror intensifies the estrangement produced by a reconstructed familiar setting.",
+      "status": "provisional"
+    },
+    {
+      "a": "primitive-visual-vocabulary",
+      "b": "primitive-vocabulary",
+      "kind": "distinct-uses",
+      "reason": "Visual vocabulary includes poses and timing. The geometric vocabulary describes reusable modeling operations.",
+      "status": "provisional"
+    },
+    {
+      "a": "private-animation-grammar",
+      "b": "animation-grammar",
+      "kind": "specialization",
+      "reason": "An individual animator's recurring choices form a particular animation grammar.",
+      "status": "provisional"
+    },
+    {
+      "a": "anti-domination",
+      "b": "internal-anti-domination",
+      "kind": "specialization",
+      "reason": "Internal anti-domination applies the general constraint to relations among self-states.",
+      "status": "provisional"
+    },
+    {
+      "a": "cultural-authorship",
+      "b": "implicit-cultural-authorship",
+      "kind": "specialization",
+      "reason": "Implicit authorship concerns cultural choices expressed through form without explicit declaration.",
+      "status": "provisional"
+    },
+    {
+      "a": "representational-regime",
+      "b": "representational-regime-switching",
+      "kind": "related",
+      "reason": "A regime supplies depiction rules. Switching is the operation of moving between regimes.",
+      "status": "provisional"
+    },
+    {
+      "a": "monetary-sovereignty-stack",
+      "b": "monetary-sovereignty",
+      "kind": "related",
+      "reason": "The stack orders currencies by authority. Monetary sovereignty describes the authority being distributed.",
+      "status": "provisional"
+    },
+    {
+      "a": "market-as-sovereign",
+      "b": "defeating-the-market-as-sovereign",
+      "kind": "contrast",
+      "reason": "One grants markets final authority. The other removes that authority in favor of chosen objectives.",
+      "status": "provisional"
+    },
+    {
+      "a": "market-as-algorithm",
+      "b": "preserving-markets-as-algorithms",
+      "kind": "related",
+      "reason": "The first describes a coordination model. The second proposes retaining that mechanism under a limit on its authority.",
+      "status": "provisional"
+    },
+    {
+      "a": "scarcity-premium-relocation",
+      "b": "scarcity-relocation",
+      "kind": "specialization",
+      "reason": "Moving the scarcity premium to supplier rewards is a specific form of relocating scarcity incentives.",
+      "status": "provisional"
+    },
+    {
+      "a": "entitlement-wealth",
+      "b": "intergenerational-entitlement-wealth",
+      "kind": "related",
+      "reason": "Entitlement wealth is a stock of claims. Intergenerational transfer describes how that stock passes between people.",
+      "status": "provisional"
+    },
+    {
+      "a": "game-currency",
+      "b": "portable-game-currency",
+      "kind": "specialization",
+      "reason": "Portability beyond an operator distinguishes one form of game currency.",
+      "status": "provisional"
+    },
+    {
+      "a": "game-money",
+      "b": "game-money-lineage",
+      "kind": "related",
+      "reason": "Game money names a category. Its lineage describes the historical sequence of forms.",
+      "status": "provisional"
+    },
+    {
+      "a": "currency-sovereignty",
+      "b": "opinionated-currency-sovereignty",
+      "kind": "specialization",
+      "reason": "An opinionated design explicitly chooses an allocation of currency authority.",
+      "status": "provisional"
+    },
+    {
+      "a": "currency-sovereignty",
+      "b": "currency-sovereignty-hierarchy",
+      "kind": "related",
+      "reason": "A hierarchy orders currencies by discretion. Sovereignty names the authority distributed across them.",
+      "status": "provisional"
+    },
+    {
+      "a": "issuer-sovereignty",
+      "b": "asset-sovereignty-from-issuer",
+      "kind": "contrast",
+      "reason": "Issuer sovereignty concerns operator control. Asset sovereignty concerns rights protected from that control.",
+      "status": "provisional"
+    },
+    {
+      "a": "response-latency",
+      "b": "supplier-response-latency",
+      "kind": "specialization",
+      "reason": "Supplier response latency starts at the supplier-facing signal.",
+      "status": "provisional"
+    },
+    {
+      "a": "response-latency",
+      "b": "emergency-response-latency",
+      "kind": "specialization",
+      "reason": "Emergency response latency applies the timing measure to urgent demand.",
+      "status": "provisional"
+    },
+    {
+      "a": "self-model",
+      "b": "admissible-self-model",
+      "kind": "specialization",
+      "reason": "An admissible self-model limits which traits the person permits themselves to recognize.",
+      "status": "provisional"
+    },
+    {
+      "a": "design-space",
+      "b": "design-space-exploration",
+      "kind": "related",
+      "reason": "The design space is the set of possibilities. Exploration samples that set.",
+      "status": "provisional"
+    },
+    {
+      "a": "paranoid-totalization",
+      "b": "totalization",
+      "kind": "specialization",
+      "reason": "Paranoid totalization is a hostile, self-sealing form of the broader tendency to totalize.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen-dissident",
+      "b": "fallen",
+      "kind": "specialization",
+      "reason": "A dissident retains the capacities associated with Fallen motivation while resisting group solidarity.",
+      "status": "provisional"
+    },
+    {
+      "a": "legibility",
+      "b": "state-legibility",
+      "kind": "specialization",
+      "reason": "State legibility concerns the forms a state can record and use.",
+      "status": "provisional"
+    },
+    {
+      "a": "legibility-of-the-self",
+      "b": "legibility",
+      "kind": "specialization",
+      "reason": "Self legibility applies the broader transformation to inner experience.",
+      "status": "provisional"
+    },
+    {
+      "a": "audience-reallocation",
+      "b": "audience",
+      "kind": "distinct-uses",
+      "reason": "Reallocation concerns consumer groups. The other audience is a consciousness witnessing experience.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen",
+      "b": "fallen-village",
+      "kind": "related",
+      "reason": "Fallen names one pole. The paired framework also contains the continuity-oriented pole.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen",
+      "b": "fallen-autoimmunity",
+      "kind": "related",
+      "reason": "Autoimmunity describes how abstraction can turn against the legitimacy of its own group.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen",
+      "b": "fallen-corrigibility",
+      "kind": "related",
+      "reason": "Corrigibility describes the ability to withstand correction within the broader motivational pattern.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen",
+      "b": "fallen-privilege",
+      "kind": "related",
+      "reason": "Privilege concerns a claimed permission attached to developed capacities.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen",
+      "b": "fallen-constitutionalism",
+      "kind": "related",
+      "reason": "Constitutionalism sets rules for the exercise of capacities described by Fallen.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen",
+      "b": "fallen-authority",
+      "kind": "related",
+      "reason": "Authority describes a relation between self-states that can arise around perceived capability.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen-village",
+      "b": "village",
+      "kind": "related",
+      "reason": "Village is one pole of the paired framework.",
+      "status": "provisional"
+    },
+    {
+      "a": "franchise-ontology",
+      "b": "ontology",
+      "kind": "distinct-uses",
+      "reason": "Franchise ontology concerns fictional classification. The other usage concerns what self-states are.",
+      "status": "provisional"
+    },
+    {
+      "a": "generative-village",
+      "b": "village",
+      "kind": "distinct-uses",
+      "reason": "A simulated village is a design object. Village here names a motivational orientation.",
+      "status": "provisional"
+    },
+    {
+      "a": "institutional-legibility",
+      "b": "legibility",
+      "kind": "specialization",
+      "reason": "Institutional legibility specifies whose categories make the subject visible.",
+      "status": "provisional"
+    },
+    {
+      "a": "village",
+      "b": "village-continuity",
+      "kind": "related",
+      "reason": "Continuity is a success measure associated with the Village orientation.",
+      "status": "provisional"
+    },
+    {
+      "a": "village",
+      "b": "village-accommodation",
+      "kind": "related",
+      "reason": "Accommodation describes preserving room for another self-state's projects.",
+      "status": "provisional"
+    },
+    {
+      "a": "causal-legibility",
+      "b": "legibility",
+      "kind": "specialization",
+      "reason": "Causal legibility concerns the inspectability of mechanisms behind an outcome.",
+      "status": "provisional"
+    },
+    {
+      "a": "fiscal-provenance",
+      "b": "provenance",
+      "kind": "distinct-uses",
+      "reason": "Fiscal provenance traces contributions through public spending. The other usage traces the development of personal patterns.",
+      "status": "provisional"
+    },
+    {
+      "a": "fiscal-standing",
+      "b": "standing",
+      "kind": "distinct-uses",
+      "reason": "Fiscal standing concerns a contributor's legal claims. Internal standing concerns whether experience or testimony counts.",
+      "status": "provisional"
+    },
+    {
+      "a": "need-legibility",
+      "b": "legibility",
+      "kind": "specialization",
+      "reason": "Need legibility makes unmet needs visible for action.",
+      "status": "provisional"
+    },
+    {
+      "a": "liability-containment",
+      "b": "containment",
+      "kind": "distinct-uses",
+      "reason": "Liability containment restricts currency redemption. The other concept concerns behavioral limits on self-states.",
+      "status": "provisional"
+    },
+    {
+      "a": "demand-legibility",
+      "b": "legibility",
+      "kind": "specialization",
+      "reason": "Demand legibility makes unfulfilled demand visible to suppliers.",
+      "status": "provisional"
+    },
+    {
+      "a": "outcome-legibility",
+      "b": "legibility",
+      "kind": "specialization",
+      "reason": "Outcome legibility reports whether a declared objective is met.",
+      "status": "provisional"
+    },
+    {
+      "a": "failure-legibility",
+      "b": "legibility",
+      "kind": "specialization",
+      "reason": "Failure legibility exposes unmet promises through outstanding claims.",
+      "status": "provisional"
+    },
+    {
+      "a": "phenomenology",
+      "b": "agentic-phenomenology",
+      "kind": "specialization",
+      "reason": "Agentic phenomenology makes the more specific claim that experience feels organized around agents.",
+      "status": "provisional"
+    },
+    {
+      "a": "internal-audience",
+      "b": "audience",
+      "kind": "specialization",
+      "reason": "An internal audience is a version of the self that witnesses or evaluates action.",
+      "status": "provisional"
+    },
+    {
+      "a": "permission",
+      "b": "experimental-permission",
+      "kind": "related",
+      "reason": "Experimental permission is a rule for granting latitude. Permission names the felt distinction between ability and authorization.",
+      "status": "provisional"
+    },
+    {
+      "a": "permission",
+      "b": "presumption-of-permission",
+      "kind": "specialization",
+      "reason": "The presumption sets a default for exploratory actions.",
+      "status": "provisional"
+    },
+    {
+      "a": "jurisdiction",
+      "b": "analytical-jurisdiction",
+      "kind": "specialization",
+      "reason": "Analytical jurisdiction specifies what may be examined.",
+      "status": "provisional"
+    },
+    {
+      "a": "jurisdiction",
+      "b": "internal-jurisdiction",
+      "kind": "related",
+      "reason": "Internal jurisdiction concerns legitimate authority among self-states.",
+      "status": "provisional"
+    },
+    {
+      "a": "jurisdiction",
+      "b": "jurisdiction-of-selves",
+      "kind": "related",
+      "reason": "Jurisdiction of selves describes how different constituencies govern different stages.",
+      "status": "provisional"
+    },
+    {
+      "a": "standing",
+      "b": "gender-standing",
+      "kind": "specialization",
+      "reason": "Gender standing applies the question of whether experience counts to gendered experience.",
+      "status": "provisional"
+    },
+    {
+      "a": "standing",
+      "b": "internal-standing",
+      "kind": "contrast",
+      "reason": "Standing concerns whose experience counts. Internal standing asks who can make authoritative demands.",
+      "status": "provisional"
+    },
+    {
+      "a": "firmness",
+      "b": "firm-containment",
+      "kind": "related",
+      "reason": "Firmness sets a behavioral boundary. Containment applies a boundary while preserving the state's legitimacy.",
+      "status": "provisional"
+    },
+    {
+      "a": "cruelty",
+      "b": "analytical-cruelty",
+      "kind": "specialization",
+      "reason": "Analytical cruelty uses inquiry to inflict the kind of attack described by cruelty.",
+      "status": "provisional"
+    },
+    {
+      "a": "cruelty",
+      "b": "cruelty-in-the-tribunal",
+      "kind": "specialization",
+      "reason": "Cruelty in the tribunal identifies punitive excess within an internal process of judgment.",
+      "status": "provisional"
+    },
+    {
+      "a": "provenance",
+      "b": "provenance-not-legitimacy",
+      "kind": "related",
+      "reason": "The origin of a pattern is one instance of provenance. The distinction warns against treating origin as a verdict.",
+      "status": "provisional"
+    },
+    {
+      "a": "provenance",
+      "b": "provenance-of-belief",
+      "kind": "specialization",
+      "reason": "Provenance of belief traces the history of a particular kind of object.",
+      "status": "provisional"
+    },
+    {
+      "a": "legitimacy",
+      "b": "provenance-not-legitimacy",
+      "kind": "distinction",
+      "reason": "Legitimacy concerns whether an experience counts. The distinction separates that judgment from its origin.",
+      "status": "provisional"
+    },
+    {
+      "a": "legitimacy",
+      "b": "legitimacy-condition",
+      "kind": "distinct-uses",
+      "reason": "The first concerns belonging to the self. A legitimacy condition specifies what a constituency requires for permission.",
+      "status": "provisional"
+    },
+    {
+      "a": "veto",
+      "b": "retained-veto",
+      "kind": "specialization",
+      "reason": "Retained veto applies refusal to the incorporation of outside interpretations.",
+      "status": "provisional"
+    },
+    {
+      "a": "veto",
+      "b": "internal-veto",
+      "kind": "near-equivalent",
+      "reason": "Both describe one self-state blocking another. The internal veto wording makes the setting explicit.",
+      "status": "provisional"
+    },
+    {
+      "a": "humiliation",
+      "b": "dependency-humiliation",
+      "kind": "specialization",
+      "reason": "Dependency humiliation locates the loss of standing in reliance on another for improvement.",
+      "status": "provisional"
+    },
+    {
+      "a": "confession-as-analysis",
+      "b": "confession",
+      "kind": "specialization",
+      "reason": "Confession as analysis uses disclosure to examine causes and interpretations.",
+      "status": "provisional"
+    },
+    {
+      "a": "confession",
+      "b": "confession-as-maintenance",
+      "kind": "related",
+      "reason": "Maintenance is one possible use of confession over time.",
+      "status": "provisional"
+    },
+    {
+      "a": "interior-examination",
+      "b": "interiorization",
+      "kind": "related",
+      "reason": "Interior examination is a practice. Interiorization describes a historical shift toward locating judgment within the self.",
+      "status": "provisional"
+    },
+    {
+      "a": "interior-historiography",
+      "b": "interiorization",
+      "kind": "related",
+      "reason": "Interior historiography is a method for reconstructing personal history. Interiorization describes a broader historical process.",
+      "status": "provisional"
+    },
+    {
+      "a": "confession-as-maintenance",
+      "b": "maintenance",
+      "kind": "specialization",
+      "reason": "Confession as maintenance is one way to preserve functioning and revisit obsolete rules.",
+      "status": "provisional"
+    },
+    {
+      "a": "interiorization",
+      "b": "interior-surveillance",
+      "kind": "related",
+      "reason": "Interior surveillance is a practice of monitoring motives. Interiorization concerns the relocation of judgment.",
+      "status": "provisional"
+    },
+    {
+      "a": "the-investigator",
+      "b": "investigating-the-investigator",
+      "kind": "related",
+      "reason": "The investigator is the reflective stance. Investigating it makes that stance an object of scrutiny.",
+      "status": "provisional"
+    },
+    {
+      "a": "tooling",
+      "b": "tooling-front",
+      "kind": "related",
+      "reason": "Tooling is reusable machinery. The tooling front identifies where more machinery is needed.",
+      "status": "provisional"
+    },
+    {
+      "a": "abundance-sorting",
+      "b": "post-scarcity-prestige-ecology",
+      "kind": "related",
+      "reason": "Abundance sorting concerns individual differentiation. Prestige ecology describes the wider status environment.",
+      "status": "provisional"
+    },
+    {
+      "a": "audience-reallocation",
+      "b": "moralized-market-reallocation",
+      "kind": "specialization",
+      "reason": "Moralized reallocation adds a justification in moral terms to the redistribution of attention.",
+      "status": "provisional"
+    },
+    {
+      "a": "good-dilution",
+      "b": "semantic-dilution",
+      "kind": "specialization",
+      "reason": "Good dilution describes how successful works can weaken the informational boundaries of a franchise.",
+      "status": "provisional"
+    },
+    {
+      "a": "institutional-legibility",
+      "b": "state-legibility",
+      "kind": "specialization",
+      "reason": "State legibility identifies the institution whose records make the subject visible.",
+      "status": "provisional"
+    },
+    {
+      "a": "moralized-portfolio-substitution",
+      "b": "substitutive-diversity",
+      "kind": "specialization",
+      "reason": "Moralized portfolio substitution specifies a rationale for replacing some representational slots.",
+      "status": "provisional"
+    },
+    {
+      "a": "non-self-correcting-dilution",
+      "b": "semantic-dilution",
+      "kind": "specialization",
+      "reason": "Non-self-correcting dilution describes a mechanism through which franchise boundaries can weaken.",
+      "status": "provisional"
+    },
+    {
+      "a": "ontological-migration",
+      "b": "semantic-drift",
+      "kind": "specialization",
+      "reason": "Ontological migration changes the kind of thing a franchise denotes.",
+      "status": "provisional"
+    },
+    {
+      "a": "prestige-certification-mark",
+      "b": "brand-signifier",
+      "kind": "specialization",
+      "reason": "A prestige certification mark signals quality or status through the franchise label.",
+      "status": "provisional"
+    },
+    {
+      "a": "prestige-ecology",
+      "b": "post-scarcity-prestige-ecology",
+      "kind": "specialization",
+      "reason": "The post-scarcity case describes how status reorganizes after material scarcity falls.",
+      "status": "provisional"
+    },
+    {
+      "a": "quality-legitimized-semantic-drift",
+      "b": "semantic-drift",
+      "kind": "specialization",
+      "reason": "High-quality works can legitimize a shift in the meaning of a franchise name.",
+      "status": "provisional"
+    },
+    {
+      "a": "self-correcting-dilution",
+      "b": "semantic-dilution",
+      "kind": "specialization",
+      "reason": "Self-correcting dilution describes a case where audience rejection limits the effect of weaker works.",
+      "status": "provisional"
+    },
+    {
+      "a": "shift-dependency",
+      "b": "managed-dependency",
+      "kind": "specialization",
+      "reason": "Managed dependency describes a shift toward administrative or market institutions.",
+      "status": "provisional"
+    },
+    {
+      "a": "autonomous-agents",
+      "b": "agentic-systems",
+      "kind": "related",
+      "reason": "Autonomous agents are entities. Agentic systems organize such entities into a larger system.",
+      "status": "provisional"
+    },
+    {
+      "a": "counter-elite",
+      "b": "rising-fallen",
+      "kind": "related",
+      "reason": "A counter-elite is a network or class. Rising Fallen describes a motivational position that can occur within it.",
+      "status": "provisional"
+    },
+    {
+      "a": "declarative-character",
+      "b": "declarative-procedural-modeling",
+      "kind": "distinct-uses",
+      "reason": "A declarative character is a representation. Declarative procedural modeling is a method for specifying representations.",
+      "status": "provisional"
+    },
+    {
+      "a": "generative-modeling",
+      "b": "declarative-procedural-modeling",
+      "kind": "related",
+      "reason": "Generative modeling produces families of instances. Declarative procedural modeling specifies them through properties and constraints.",
+      "status": "provisional"
+    },
+    {
+      "a": "political-morality-as-a-status-ordering-technology",
+      "b": "moral-universalization-under-exclusion",
+      "kind": "specialization",
+      "reason": "Universalization under exclusion is one way moral language can reorder status claims.",
+      "status": "provisional"
+    },
+    {
+      "a": "tone-lock",
+      "b": "media-appetite",
+      "kind": "specialization",
+      "reason": "A tone lock is one configuration of a changing media appetite.",
+      "status": "provisional"
+    },
+    {
+      "a": "aesthetic-lock",
+      "b": "media-appetite",
+      "kind": "specialization",
+      "reason": "An aesthetic lock is one configuration of a changing media appetite.",
+      "status": "provisional"
+    },
+    {
+      "a": "system-level-reproductive-dependence",
+      "b": "culture-parasitism",
+      "kind": "specialization",
+      "reason": "System-level reproductive dependence is a stronger claim about persistence within the broader family of cultural dependence hypotheses.",
+      "status": "provisional"
+    },
+    {
+      "a": "status-broker",
+      "b": "fallen",
+      "kind": "related",
+      "reason": "A status broker is an actor role. Fallen describes a broader orientation that can motivate such a role.",
+      "status": "provisional"
+    },
+    {
+      "a": "border-constitutionalism",
+      "b": "constitutionalized-border-crossing",
+      "kind": "near-equivalent",
+      "reason": "Constitutionalized border crossing sharpens the boundary rule by focusing on transitions into action.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-submission",
+      "b": "submission-to-correction",
+      "kind": "near-equivalent",
+      "reason": "Both require revising a model when reality contradicts it. The phrasing emphasizes submission to evidence or correction.",
+      "status": "provisional"
+    },
+    {
+      "a": "semantic-tweening",
+      "b": "semantic-motion",
+      "kind": "specialization",
+      "reason": "Semantic tweening uses symbolic transformations as one way for motion to communicate change.",
+      "status": "provisional"
+    },
+    {
+      "a": "diegetic-transition",
+      "b": "transition-semantics",
+      "kind": "related",
+      "reason": "A diegetic transition is a device inside the represented world. Transition semantics concerns the information a change conveys.",
+      "status": "provisional"
+    },
+    {
+      "a": "diegetic-tweening",
+      "b": "diegetic-transition",
+      "kind": "specialization",
+      "reason": "Diegetic tweening gives the transition operation to a character or object.",
+      "status": "provisional"
+    },
+    {
+      "a": "diegetic-tweening",
+      "b": "semantic-tweening",
+      "kind": "related",
+      "reason": "One specifies who performs the transition. The other specifies how symbolic motion communicates change.",
+      "status": "provisional"
+    },
+    {
+      "a": "topological-animation",
+      "b": "state-transition-animation",
+      "kind": "related",
+      "reason": "Both track meaningful changes. Topological animation specifically preserves identity and relations through geometric change.",
+      "status": "provisional"
+    },
+    {
+      "a": "anatomy-as-syntax",
+      "b": "body-as-language",
+      "kind": "specialization",
+      "reason": "Anatomy as syntax focuses the broader body-as-language idea on the organization of body parts.",
+      "status": "provisional"
+    },
+    {
+      "a": "body-as-interface",
+      "b": "body-as-language",
+      "kind": "related",
+      "reason": "Body-as-interface concerns presentation machinery. Body-as-language concerns expressive structure.",
+      "status": "provisional"
+    },
+    {
+      "a": "visual-syntax",
+      "b": "motion-syntax",
+      "kind": "specialization",
+      "reason": "Motion syntax applies visual syntax to movement and timing.",
+      "status": "provisional"
+    },
+    {
+      "a": "morphological-semantics",
+      "b": "body-as-language",
+      "kind": "related",
+      "reason": "Morphological semantics locates meaning in changes of form. Body-as-language also includes motion and spatial relations.",
+      "status": "provisional"
+    },
+    {
+      "a": "hybrid-editing-grammar",
+      "b": "procedural-media-language",
+      "kind": "specialization",
+      "reason": "Hybrid editing grammar is a particular procedural language assembled from several traditions.",
+      "status": "provisional"
+    },
+    {
+      "a": "unbounded-claim",
+      "b": "unbounded-revanchism",
+      "kind": "specialization",
+      "reason": "Unbounded revanchism is the grievance-driven form of an unbounded claim.",
+      "status": "provisional"
+    },
+    {
+      "a": "fiscal-non-extinguishment",
+      "b": "compulsion-generated-rights",
+      "kind": "related",
+      "reason": "Fiscal non-extinguishment preserves residual claims. Compulsion-generated rights proposes a reason for heightened duties.",
+      "status": "provisional"
+    },
+    {
+      "a": "analytical-jurisdiction",
+      "b": "no-part-of-me-gets-to-say-do-not-investigate-me",
+      "kind": "related",
+      "reason": "Analytical jurisdiction defines the scope of scrutiny. The rule denies permanent exemptions within that scope.",
+      "status": "provisional"
+    },
+    {
+      "a": "adult-audit-of-childhood-conclusions",
+      "b": "epistemic-review",
+      "kind": "specialization",
+      "reason": "An adult audit applies epistemic review to conclusions formed in childhood.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen-investigator-problem",
+      "b": "investigating-the-investigator",
+      "kind": "related",
+      "reason": "The investigator problem identifies possible unreliability. Investigating the investigator is a response through scrutiny.",
+      "status": "provisional"
+    },
+    {
+      "a": "transition-enrichment",
+      "b": "transition-semantics",
+      "kind": "corollary",
+      "reason": "If enrichment adds interpretable information to a transition, the transition itself carries semantic information. This follows only when the added content is legible to the viewer.",
+      "status": "provisional"
     }
   ]
 }

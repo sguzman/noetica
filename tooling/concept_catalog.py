@@ -6,7 +6,7 @@ from pathlib import Path
 
 KINDS = {"likely-duplicate", "compressed-expression", "near-equivalent", "process-and-state",
          "specialization", "process-and-result", "failure-mode", "contrast", "distinction",
-         "corollary", "related"}
+         "corollary", "related", "distinct-uses"}
 
 def load_concepts(root):
     data = json.loads((root / "concepts/registry.json").read_text(encoding="utf-8"))

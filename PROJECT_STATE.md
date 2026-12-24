@@ -4,11 +4,11 @@
 
 The owner prioritized concept organization while article cleanup remains open. The public research queue has been restored to its 165 earlier items. The concept intake now lives in the concept registry with 912 identities. The source had 493 registry-only records and 419 included records with developed source entries. Source prose and capture notes were not copied.
 
-The registry carries 1,474 directed source relationships among included identities. These are inherited claims awaiting review. Fifty-one provisional relationship decisions are recorded separately. The site derives concept pages, domain browsing, a graph and a review queue. Review suggestions require judgment before merging identities or asserting a corollary.
+The registry carries 1,474 directed source relationships among included identities. These are inherited claims awaiting review. 166 provisional relationship decisions are recorded separately, including a conditional corollary. Three suggested pairs lack enough source description for a judgment. The site derives concept pages, domain browsing, a graph and a review queue. Review suggestions require judgment before merging identities or asserting a corollary.
 
 Nine concepts were excluded from the current catalog following the owner's instruction about erotic material. Four of those had appeared in the previous public queue commit before the deeper review. Their names remain in that earlier Git history. No history rewrite was performed.
 
-Next work is to review the suggested overlaps and specializations, preserve meaningful alternate terms, and record reasons for confirmed distinctions or conditional corollaries. Article cleanup remains on campaigns C04 and C05.
+The initial review covered suggested overlaps and specializations where descriptions were available. Next work is to resolve the three pairs with sparse descriptions, preserve meaningful alternate terms, and review inherited relationships as their concepts develop. Article cleanup remains on campaigns C04 and C05.
 
 ## Earlier record
 
