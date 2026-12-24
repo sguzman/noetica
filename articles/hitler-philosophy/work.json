@@ -5,7 +5,7 @@
   "source_title": "Adolf Hitler's Ideology from Origins to Demise (1907--1945)",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "critical-historical-synthesis; sources-weighted; no-psychological-speculation",
+  "epistemic_status": "provisional; bounded claim review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -25,9 +25,9 @@
   "source_date_note": "Inherited report dated 2026-02-12; current edition is a critical historical reconstruction dated 2026-12-12.",
   "rights": "CC0-1.0 declared in inherited metadata; no cover asset or third-party images imported; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Full inherited Markdown and metadata inspected. Replaced reliance on Wikipedia, Wikiquote and unsourced retrospective claims with US Holocaust Memorial Museum historical materials and established historiography. Distinguished Hitler's retrospective autobiography from contemporary documentary evidence. No psychological speculation, propaganda reproduction, attack-specific operational detail or casualty counts included.",
-  "next_action": "Complete historiographical review of the early Vienna period and the continuity/adaptation thesis; verify the full reference list and add specialist scholarship before mature status."
+  "review": "The USHMM timeline entry was checked for the letter's date, addressee and status as the first known written statement. The Vienna chronology and broader historiography remain open.",
+  "next_action": "Review specialist scholarship on the Vienna period and the continuity of ideology across policy changes."
 }

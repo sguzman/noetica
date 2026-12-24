@@ -4,7 +4,7 @@
   "title": "Structure and Layout of the Cryptocurrency Ecosystem",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "conceptual-architecture-survey-with-targeted-source-checks; no-current-market-or-provider-claims",
+  "epistemic_status": "provisional; bounded claim review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -23,12 +23,12 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Inherited manuscript and metadata inspected in sections. Targeted indexed records checked from Bitcoin developer guides, Ethereum developer documentation, and SEC investor bulletins; not a complete source audit. Removed provider rankings, jurisdiction-wide regulatory assertions, mismatched citations, and unsupported claims of security or profitability.",
+  "review": "SEC investor bulletins checked for custody and ETP distinctions. No protocol security assessment or current product census performed.",
   "related_articles": [
     "ART-0049"
   ],
-  "next_action": "Verify additional protocol-specific primary documentation and legal definitions for a stated jurisdiction before adding current service or regulatory claims; complete claim-level and rendering audits."
+  "next_action": "Check versioned protocol documentation and compare a concrete transaction across layers."
 }

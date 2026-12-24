@@ -4,7 +4,7 @@
   "title": "Corporate Capital and Progressive Cultural Politics: An Instrumental Alignment Hypothesis",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "partially-screened-unvalidated",
+  "epistemic_status": "provisional; bounded claim review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -23,9 +23,9 @@
   },
   "rights": "CC0-1.0 per inherited text metadata; third-party rights not independently reassessed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Narrowed reconstruction after systemic citation mismatch findings. Seven public source records checked for four illustrative cases; no comprehensive or causal validation. Original full report retained.",
-  "next_action": "Audit omitted case citations and numerical claims against primary records, compare related institutional reports, and build reproducible balanced sample before making general frequency or causal claims."
+  "review": "SEC notice checked for Nasdaq's repeal filing and its stated relationship to the court's vacatur. Firm-level motivation and causal effects remain unverified.",
+  "next_action": "Check the remaining case citations against primary records and specify a comparison cohort."
 }

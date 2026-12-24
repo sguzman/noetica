@@ -98,3 +98,7 @@ The movement adapted its tactics while retaining central ideological commitments
 This is an AI-assisted critical historical reconstruction of the inherited February 12, 2026 report. The original Markdown and metadata are preserved separately. The revision replaces weaker dependence on Wikipedia, Wikiquote and retrospective self-narrative with US Holocaust Memorial Museum historical materials and established historiography. It distinguishes Hitler's autobiographical account from contemporary documentary evidence, avoids psychological speculation and does not reproduce propaganda at length.
 
 No full specialist historiographical review of every disputed issue was performed. The early Vienna period and the continuity/adaptation thesis remain areas for further scholarship. This article is a critical historical overview, not a neutralization or endorsement of Nazi ideology.
+
+## Bounded source check — 2026-12-23
+
+The [USHMM timeline entry](https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/before-1933/adolf-hitler-issues-comment-on-the-jewish-question) identifies the Gemlich letter as dated 16 September 1919 and the first known written statement of Hitler's antisemitic ideas. It supports the documentary date and the description of his racial categorization. It cannot establish when those ideas first formed or resolve the disputed interpretation of his Vienna years. The letter's antisemitic assertions are false.

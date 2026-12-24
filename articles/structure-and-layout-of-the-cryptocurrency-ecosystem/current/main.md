@@ -99,3 +99,7 @@ Targeted indexed documentation records inspected on 2026-12-12:
 - [SEC investor bulletin: ETPs providing exposure to Bitcoin and Ether](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/ETPBulletinSeptember2024).
 
 The original report and metadata remain available at the pinned source. This AI-assisted reconstruction uses a bounded source check, not a complete verification of the inherited citations or of all technical statements. Independent review is pending.
+
+## Bounded source check — 2026-12-23
+
+The [SEC custody bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0) distinguishes self-custody from third-party custody and notes access risks in both arrangements. The [September 2024 ETP bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/ETPBulletinSeptember2024) describes the bitcoin and ether products covered by that bulletin. These sources support the custody and product distinctions in this draft. They do not establish current product availability or assess any particular protocol's security.

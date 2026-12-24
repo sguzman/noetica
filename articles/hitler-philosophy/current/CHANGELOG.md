@@ -9,3 +9,7 @@
 - Clarified the distinction between ideological continuity and tactical/administrative adaptation.
 - Removed speculative psychological claims and extended quotations from Nazi propaganda; no attack-specific operational detail or casualty counts included.
 - No full specialist historiographical review performed; early Vienna period and continuity thesis remain open for further review.
+
+## 0.3.0 — 2026-12-23
+
+- Added a bounded source check and recorded its limitations. The USHMM timeline entry was checked for the letter's date, addressee and status as the first known written statement. The Vienna chronology and broader historiography remain open.

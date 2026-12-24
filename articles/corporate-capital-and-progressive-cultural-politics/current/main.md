@@ -79,3 +79,7 @@ A stronger version of the hypothesis would predict observable differences across
 ## Related work
 
 The existing Noetica articles on liberalism, elite discourse and institutional critique raise adjacent questions. Their conclusions are not evidence for this hypothesis. The proposed Rebel-PMC framework may be compared later, after its own citation defects are repaired.
+
+## Bounded source check — 2026-12-23
+
+The [SEC notice for SR-NASDAQ-2025-007](https://www.sec.gov/files/rules/sro/nasdaq/2025/34-102281.pdf) records Nasdaq's January 2025 filing to repeal its board-diversity listing requirements following judicial vacatur of the SEC approval. This documents the institutional reversal. The notice alone cannot establish the motivations of individual listed firms or the effects of their actions.

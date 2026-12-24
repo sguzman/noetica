@@ -832,7 +832,7 @@
       "title": "Global Population Dynamics: Peaks in Population Level and Growth Rates",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "unassessed-by-noetica",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -854,10 +854,11 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
       "imported": "2026-12-12",
-      "revision": "0.1.0",
-      "body": "legacy/main.md",
-      "review": "Inherited published and duplicate-reviewed. Bounded intake screening: Dated demographic synthesis explicitly bounded to August 2026 and WPP 2024; observed growth, population stock and conditional projections distinguished. Current revision status and future release date not independently checked in this intake. Preserve as dated working draft, not a live demographic forecast. No independent comprehensive source or claim audit.",
-      "next_action": "Verify UN revision calendar and projection tables directly, refresh dated assertions when warranted, and audit headline figures and uncertainty."
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "review": "The UN summary and interim release note support the rounded global projection and update scope. Historical rates and country-level series remain unaudited.",
+      "next_action": "Recompute historical growth-rate peaks from a specified WPP series and check country classifications.",
+      "revision_history": "current/CHANGELOG.md"
     },
     {
       "id": "ART-0027",
@@ -1201,7 +1202,7 @@
       "title": "Corporate Capital and Progressive Cultural Politics: An Instrumental Alignment Hypothesis",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "partially-screened-unvalidated",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -1220,11 +1221,11 @@
       },
       "rights": "CC0-1.0 per inherited text metadata; third-party rights not independently reassessed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Narrowed reconstruction after systemic citation mismatch findings. Seven public source records checked for four illustrative cases; no comprehensive or causal validation. Original full report retained.",
-      "next_action": "Audit omitted case citations and numerical claims against primary records, compare related institutional reports, and build reproducible balanced sample before making general frequency or causal claims."
+      "review": "SEC notice checked for Nasdaq's repeal filing and its stated relationship to the court's vacatur. Firm-level motivation and causal effects remain unverified.",
+      "next_action": "Check the remaining case citations against primary records and specify a comparison cohort."
     },
     {
       "id": "ART-0036",
@@ -2085,7 +2086,7 @@
       "source_title": "Adolf Hitler's Ideology from Origins to Demise (1907--1945)",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "critical-historical-synthesis; sources-weighted; no-psychological-speculation",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -2105,11 +2106,11 @@
       "source_date_note": "Inherited report dated 2026-02-12; current edition is a critical historical reconstruction dated 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no cover asset or third-party images imported; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and metadata inspected. Replaced reliance on Wikipedia, Wikiquote and unsourced retrospective claims with US Holocaust Memorial Museum historical materials and established historiography. Distinguished Hitler's retrospective autobiography from contemporary documentary evidence. No psychological speculation, propaganda reproduction, attack-specific operational detail or casualty counts included.",
-      "next_action": "Complete historiographical review of the early Vienna period and the continuity/adaptation thesis; verify the full reference list and add specialist scholarship before mature status."
+      "review": "The USHMM timeline entry was checked for the letter's date, addressee and status as the first known written statement. The Vienna chronology and broader historiography remain open.",
+      "next_action": "Review specialist scholarship on the Vienna period and the continuity of ideology across policy changes."
     },
     {
       "id": "ART-0061",
@@ -2150,7 +2151,7 @@
       "title": "Structure and Layout of the Cryptocurrency Ecosystem",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "conceptual-architecture-survey-with-targeted-source-checks; no-current-market-or-provider-claims",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -2169,14 +2170,14 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited manuscript and metadata inspected in sections. Targeted indexed records checked from Bitcoin developer guides, Ethereum developer documentation, and SEC investor bulletins; not a complete source audit. Removed provider rankings, jurisdiction-wide regulatory assertions, mismatched citations, and unsupported claims of security or profitability.",
+      "review": "SEC investor bulletins checked for custody and ETP distinctions. No protocol security assessment or current product census performed.",
       "related_articles": [
         "ART-0049"
       ],
-      "next_action": "Verify additional protocol-specific primary documentation and legal definitions for a stated jurisdiction before adding current service or regulatory claims; complete claim-level and rendering audits."
+      "next_action": "Check versioned protocol documentation and compare a concrete transaction across layers."
     },
     {
       "id": "ART-0063",
@@ -2865,7 +2866,7 @@
       "source_title": "Piketty and the Liberal PMC: A Critique",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "provisional-political-economy-framework; inherited-source-leads; quantitative-and-causal-claims-unvalidated",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -2893,15 +2894,15 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; chart and third-party rights independently unverified.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited narrative and bibliography inspected; four mechanisms, seven case leads and five policy families retained. Narrowed scope to actual executive-pay evidence; inconsistent legal/chronological and cross-country assertions withheld. One chart source-only; raw diagram and absolute paths removed. No new external audit or visual inspection. Two related sources textually distinct.",
+      "review": "SEC's 2022 pay-versus-performance guide checked for definitions, coverage and reporting periods. It does not test the rent-extraction hypothesis.",
       "related_articles": [
         "ART-0036",
         "ART-0039"
       ],
-      "next_action": "Audit Piketty's relevant passages and cited compensation studies; harmonize historical CEO-pay series; verify dated corporate and legal records; evaluate rival models and independently verify chart data and rights."
+      "next_action": "Verify the cited empirical studies and reproduce a defined compensation comparison from filings."
     },
     {
       "id": "ART-0080",

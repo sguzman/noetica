@@ -5,7 +5,7 @@
   "source_title": "Piketty and the Liberal PMC: A Critique",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "provisional-political-economy-framework; inherited-source-leads; quantitative-and-causal-claims-unvalidated",
+  "epistemic_status": "provisional; bounded claim review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -33,13 +33,13 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; chart and third-party rights independently unverified.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Inherited narrative and bibliography inspected; four mechanisms, seven case leads and five policy families retained. Narrowed scope to actual executive-pay evidence; inconsistent legal/chronological and cross-country assertions withheld. One chart source-only; raw diagram and absolute paths removed. No new external audit or visual inspection. Two related sources textually distinct.",
+  "review": "SEC's 2022 pay-versus-performance guide checked for definitions, coverage and reporting periods. It does not test the rent-extraction hypothesis.",
   "related_articles": [
     "ART-0036",
     "ART-0039"
   ],
-  "next_action": "Audit Piketty's relevant passages and cited compensation studies; harmonize historical CEO-pay series; verify dated corporate and legal records; evaluate rival models and independently verify chart data and rights."
+  "next_action": "Verify the cited empirical studies and reproduce a defined compensation comparison from filings."
 }

@@ -4,7 +4,7 @@
   "title": "Global Population Dynamics: Peaks in Population Level and Growth Rates",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "unassessed-by-noetica",
+  "epistemic_status": "provisional; bounded claim review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -26,8 +26,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
   "imported": "2026-12-12",
-  "revision": "0.1.0",
-  "body": "legacy/main.md",
-  "review": "Inherited published and duplicate-reviewed. Bounded intake screening: Dated demographic synthesis explicitly bounded to August 2026 and WPP 2024; observed growth, population stock and conditional projections distinguished. Current revision status and future release date not independently checked in this intake. Preserve as dated working draft, not a live demographic forecast. No independent comprehensive source or claim audit.",
-  "next_action": "Verify UN revision calendar and projection tables directly, refresh dated assertions when warranted, and audit headline figures and uncertainty."
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "review": "The UN summary and interim release note support the rounded global projection and update scope. Historical rates and country-level series remain unaudited.",
+  "next_action": "Recompute historical growth-rate peaks from a specified WPP series and check country classifications.",
+  "revision_history": "current/CHANGELOG.md"
 }
