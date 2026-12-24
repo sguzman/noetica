@@ -1302,6 +1302,97 @@
       "kind": "specialization",
       "reason": "Renunciation changes a present position while leaving its developmental history intact.",
       "status": "provisional"
+    },
+    {
+      "a": "generative-friction",
+      "b": "ceremonial-friction",
+      "kind": "contrast",
+      "reason": "The distinction turns on whether resolving the obstacle adds reusable capability.",
+      "status": "provisional"
+    },
+    {
+      "a": "observed-friction",
+      "b": "friction-classification",
+      "kind": "process-and-result",
+      "reason": "Observation records the difficulty. Classification assesses its cause and consequence.",
+      "status": "provisional"
+    },
+    {
+      "a": "designed-friction",
+      "b": "generative-friction",
+      "kind": "distinction",
+      "reason": "A checkpoint can improve a decision without creating a reusable capability.",
+      "status": "provisional"
+    },
+    {
+      "a": "grandfathered-friction",
+      "b": "ceremonial-friction",
+      "kind": "distinction",
+      "reason": "A long tolerated obstacle may still serve a purpose. Ceremonial friction lacks a current benefit.",
+      "status": "provisional"
+    },
+    {
+      "a": "experimental-permission",
+      "b": "exploration-before-canonization",
+      "kind": "related",
+      "reason": "Permission to try a bounded experiment supports exploration before adopting a standard.",
+      "status": "provisional"
+    },
+    {
+      "a": "generative-theory",
+      "b": "tooling",
+      "kind": "distinction",
+      "reason": "A theory describes operations and constraints. Tooling makes recurring operations practical.",
+      "status": "provisional"
+    },
+    {
+      "a": "tooling-front",
+      "b": "crossing-the-hurdle",
+      "kind": "process-and-state",
+      "reason": "The frontier identifies missing capability. Crossing the hurdle makes that capability reusable.",
+      "status": "provisional"
+    },
+    {
+      "a": "crossing-the-hurdle",
+      "b": "keeping-the-hurdle-crossed",
+      "kind": "distinction",
+      "reason": "The first establishes capability. The second preserves the evidence that it exists.",
+      "status": "provisional"
+    },
+    {
+      "a": "permission",
+      "b": "agentic-permission-structure",
+      "kind": "distinction",
+      "reason": "Permission is the felt authorization. The structure comprises the rules that produce it.",
+      "status": "provisional"
+    },
+    {
+      "a": "republic-of-minds",
+      "b": "constitutional-creative-order",
+      "kind": "distinction",
+      "reason": "The model describes constituencies. The creative order assigns decision rules among them.",
+      "status": "provisional"
+    },
+    {
+      "a": "friction-migration",
+      "b": "exploration-gets-presumption-of-permission-permanence-bears-the-burden-of-proof",
+      "kind": "compressed-expression",
+      "reason": "The maxim expresses why scrutiny grows as choices become harder to reverse.",
+      "status": "provisional"
+    },
+    {
+      "a": "abstraction-purchase",
+      "b": "tooling-front",
+      "kind": "distinction",
+      "reason": "Purchase concerns the capability gained. The frontier identifies what still needs to be built.",
+      "status": "provisional"
+    },
+    {
+      "a": "creative-permission-generative-tooling-chain",
+      "b": "constitutional-creative-order",
+      "kind": "related",
+      "reason": "The chain connects the stages of production under the proposed decision rules.",
+      "status": "provisional"
     }
   ]
 }

@@ -1,6 +1,15 @@
 # Continuation state
 
 
+
+## Creative permission and tooling
+
+The catalog now has 119 provisional definitions across 912 concepts. This pass covered creative permission, design space, friction, tooling and the rules for committing to permanent systems.
+
+The pass added 18 local relationships and 13 provisional reviews. Totals are 56 local relationships and 199 reviews. Concepts remain independently registered and can be developed without becoming articles.
+
+Next work is to enrich further coherent families and review relationships where the source supports a useful distinction. Article cleanup remains on C04 and C05.
+
 ## Concept review of evidence and correction
 
 The catalog has 92 provisional definitions across 912 concepts. This pass developed the distinctions around epistemic correction, provenance, scrutiny and the preservation of prior records.

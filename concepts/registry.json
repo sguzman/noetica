@@ -15075,8 +15075,15 @@
       "term": "Permission",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "The sense that an action is authorized within a person's current rules for acting.",
+      "scope_note": "Ability and desire can be present while permission is withheld.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "jurisdiction",
@@ -15624,8 +15631,15 @@
       "term": "Republic of minds",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A model of thought and action in which relatively persistent tendencies negotiate over what to do and how to interpret experience.",
+      "scope_note": "The constituencies are analytical perspectives. The model does not establish that separate persons inhabit the mind.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "veto",
@@ -18513,8 +18527,22 @@
       "term": "Agentic permission structure",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "The internal rules and judgments that determine which actions a person feels entitled to undertake.",
+      "scope_note": "A block may reflect a useful constraint, an obsolete rule or an unresolved question.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "permission",
+          "reason": "The structure describes the rules behind a felt authorization."
+        }
+      ]
     },
     {
       "id": "max-power-self",
@@ -18529,40 +18557,103 @@
       "term": "Internal stress test",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "Examining a proposed action from several internal perspectives before granting it permission.",
+      "scope_note": "The test should identify concrete objections and what would resolve them.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "uses",
+          "target": "republic-of-minds",
+          "reason": "The test considers objections from the model's different constituencies."
+        }
+      ]
     },
     {
       "id": "psychological-agentic-friction",
       "term": "Psychological / agentic friction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "Resistance that arises when acting encounters unresolved internal requirements.",
+      "scope_note": "Some resistance signals a real problem. Other resistance may persist after its original condition has been met.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "agentic-permission-structure",
+          "reason": "Unresolved permission requirements can be experienced as resistance."
+        }
+      ]
     },
     {
       "id": "designed-friction",
       "term": "Designed friction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A deliberate checkpoint that makes an action survive scrutiny before it becomes a lasting commitment.",
+      "scope_note": "A checkpoint earns its place when it catches consequential errors or improves the decision.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "friction-classification",
+          "reason": "A deliberate checkpoint can be reviewed for its actual contribution."
+        }
+      ]
     },
     {
       "id": "generative-friction",
       "term": "Generative friction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A difficulty whose resolution expands what can be expressed, understood or done repeatedly.",
+      "scope_note": "A solved obstacle counts when the resulting capability can be used again.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "contrasts-with",
+          "target": "ceremonial-friction",
+          "reason": "Resolving generative friction yields reusable capability. Ceremonial demands can persist without a benefit."
+        }
+      ]
     },
     {
       "id": "ceremonial-friction",
       "term": "Ceremonial friction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A recurring demand for justification or preparation that no longer improves capability or decisions.",
+      "scope_note": "Repetition alone does not establish that a requirement is ceremonial. Check what it protects.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "theory-as-cognitive-shelter",
@@ -18585,8 +18676,22 @@
       "term": "Generative theory",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "design",
+        "software engineering"
+      ],
+      "relations": [],
+      "gloss": "A model that explains how a family of possible forms can be produced, varied and combined.",
+      "scope_note": "A description of existing examples becomes generative when it specifies operations or constraints for producing more.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "design-space",
+          "reason": "A generative theory describes operations that produce possibilities within a space."
+        }
+      ]
     },
     {
       "id": "generative-formalism",
@@ -18617,8 +18722,22 @@
       "term": "Expressive substrate",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "design",
+        "software engineering"
+      ],
+      "relations": [],
+      "gloss": "The primitives, representations and tools that support fluent production of expressive work.",
+      "scope_note": "A substrate is useful when its parts can be recombined across more than one artifact.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "tooling",
+          "reason": "Reusable tools can form part of the substrate for production."
+        }
+      ]
     },
     {
       "id": "expressive-vocabulary",
@@ -18648,8 +18767,22 @@
       "term": "Tooling front",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "design",
+        "software engineering"
+      ],
+      "relations": [],
+      "gloss": "The point at which a promising method still needs reusable machinery before it can be practiced fluently.",
+      "scope_note": "The frontier can move as tools become available or the desired work changes.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "tooling",
+          "reason": "The frontier identifies capabilities that still need reusable machinery."
+        }
+      ]
     },
     {
       "id": "tool-completion",
@@ -18664,24 +18797,52 @@
       "term": "Dependency graph of permission",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A map of the prerequisites that make an action feel authorized, including which requirements depend on others.",
+      "scope_note": "Some dependencies are practical. Others may be inherited rules that need review.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "design-space",
       "term": "Design space",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "design",
+        "software engineering"
+      ],
+      "relations": [],
+      "gloss": "The range of forms, methods and workflows available for solving a problem under specified constraints.",
+      "scope_note": "Its boundaries depend on the constraints and representations being considered.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "design-space-exploration",
       "term": "Design-space exploration",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "design",
+        "software engineering"
+      ],
+      "relations": [],
+      "gloss": "Trying varied possibilities to learn which parts of a design space are promising.",
+      "scope_note": "Cheap trials provide evidence for later choices without committing every trial to permanent use.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "uses",
+          "target": "design-space",
+          "reason": "Exploration samples alternatives within the space being considered."
+        }
+      ]
     },
     {
       "id": "experiment",
@@ -18696,8 +18857,22 @@
       "term": "Experimental permission",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A rule allowing a bounded experiment when its cost and risk are low enough to learn from it.",
+      "scope_note": "The permission can expire when an experiment becomes a lasting commitment.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "presumption-of-permission",
+          "reason": "The presumption applies to bounded trials with acceptable cost and risk."
+        }
+      ]
     },
     {
       "id": "lower-experimental-threshold",
@@ -18728,16 +18903,30 @@
       "term": "Observed friction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "Difficulty encountered in practice that can reveal a limitation of the current approach.",
+      "scope_note": "Record the circumstances before deciding whether the difficulty warrants a new tool.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "friction-classification",
       "term": "Friction classification",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "Sorting recurring obstacles by their causes and consequences to decide which deserve intervention.",
+      "scope_note": "An isolated inconvenience can remain unresolved without blocking the larger project.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "theory-tool-artifact-loop",
@@ -18760,16 +18949,30 @@
       "term": "Exploration before canonization",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A rule to sample possibilities before treating one approach as a permanent standard.",
+      "scope_note": "Urgent safety or compatibility constraints may limit which experiments are appropriate.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "presumption-of-permission",
       "term": "Presumption of permission",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A default that allows exploration unless a concrete reason calls for a restriction.",
+      "scope_note": "The default can be overridden by meaningful costs, risks or obligations.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "burden-of-proof-for-permanence",
@@ -18877,8 +19080,22 @@
       "term": "Abstraction purchase",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "design",
+        "software engineering"
+      ],
+      "relations": [],
+      "gloss": "The capability gained by introducing an abstraction, such as reuse, reversibility or greater expressive range.",
+      "scope_note": "A proposed abstraction should be judged against the costs of maintaining it.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "tooling",
+          "reason": "A reusable tool should justify its cost through the capability it adds."
+        }
+      ]
     },
     {
       "id": "capability-expansion-criterion",
@@ -18901,8 +19118,22 @@
       "term": "Grandfathered friction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A recurring difficulty that has been tolerated long enough to escape examination.",
+      "scope_note": "The difficulty may still serve a purpose. Review that purpose before removing it.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "observed-friction",
+          "reason": "The recurring obstacle has survived without a fresh assessment."
+        }
+      ]
     },
     {
       "id": "jurisdiction-of-selves",
@@ -18924,24 +19155,66 @@
       "term": "Constitutional creative order",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A set of rules for deciding how exploration, theory, engineering and production share authority in creative work.",
+      "scope_note": "The rules can assign different decision rights to different stages.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "republic-of-minds",
+          "reason": "The order assigns decision rights among the modeled constituencies."
+        }
+      ]
     },
     {
       "id": "exploration-gets-presumption-of-permission-permanence-bears-the-burden-of-proof",
       "term": "Exploration gets presumption of permission; permanence bears the burden of proof.",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A rule giving low-cost exploration broad latitude while requiring stronger justification for permanent commitments.",
+      "scope_note": "The required scrutiny rises with the cost and difficulty of reversing a choice.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "expresses",
+          "target": "constitutional-creative-order",
+          "reason": "The maxim summarizes the different standards for trials and permanent commitments."
+        }
+      ]
     },
     {
       "id": "friction-migration",
       "term": "Friction migration",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "Moving scrutiny toward decisions with more lasting consequences as work develops.",
+      "scope_note": "Early trials can remain cheap while choices about shared infrastructure receive closer review.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "expresses",
+          "target": "exploration-before-canonization",
+          "reason": "Scrutiny can move toward decisions as their consequences become more durable."
+        }
+      ]
     },
     {
       "id": "self-authored-expressive-machinery",
@@ -18956,24 +19229,66 @@
       "term": "Crossing the hurdle",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "Resolving a real prerequisite well enough that it no longer blocks a class of actions.",
+      "scope_note": "The hurdle has been crossed when the demonstrated capability can be reused.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "generative-friction",
+          "reason": "Resolving a prerequisite can create a capability that removes the recurring barrier."
+        }
+      ]
     },
     {
       "id": "keeping-the-hurdle-crossed",
       "term": "Keeping the hurdle crossed",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "Preserving evidence that a prerequisite has been satisfied so it does not repeatedly block the same work.",
+      "scope_note": "Reopen the question when conditions change or the earlier evidence proves inadequate.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "constrains",
+          "target": "dependency-graph-of-permission",
+          "reason": "A satisfied prerequisite should not be demanded again without changed conditions."
+        }
+      ]
     },
     {
       "id": "creative-permission-generative-tooling-chain",
       "term": "Republic of minds → stress test → low-cost experiments → design-space evidence → generative theory → justified engineering → tooling → expressive substrate → art → new evidence → revised theory.",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "creative practice",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A proposed cycle linking internal review, experiments, theory, engineering, tools, creative production and new evidence.",
+      "scope_note": "The sequence can loop back at several points as experiments expose limits in the theory.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "expresses",
+          "target": "constitutional-creative-order",
+          "reason": "The chain shows how the proposed rules connect exploration to production and feedback."
+        }
+      ]
     },
     {
       "id": "be-maximally-permissive-toward-exploration-and-increasingly-demanding-toward-permanence",
