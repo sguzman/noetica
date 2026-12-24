@@ -1437,7 +1437,7 @@
       "slug": "css-history",
       "path": "data/md/css-history",
       "source_tree_sha": "e8c2c2b65c7e9997b008f3acca63702cdbdcd6ce",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "A Comprehensive History of CSS",
         "lifecycle": "complete",
@@ -1480,6 +1480,24 @@
           "resolve or explicitly disposition census flags",
           "section-wise full-text inspection"
         ]
+      },
+      "noetica_id": "ART-0088",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "233ff529ec91069509adad6c56759320f29c7a7a"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "0225b3061179c17f83263d16b140159992c56524"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "Ten-section standards and practice history",
+        "limitations": "Reviewed formal standards, community practices and modern features. W3C history and CSS1 Recommendation checked; browser implementation dates and community attributions remain unverified.",
+        "next": "Verify specification dates and browser implementation histories against dated W3C and engine records; audit community sources.",
+        "checked_on": "2026-12-23"
       }
     },
     {

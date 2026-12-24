@@ -407,3 +407,7 @@ Imported complex-plane-canvas provisionally. Qualified universality, stated cont
 ## ART-0087 — 2026-12-23
 
 Imported conserving-radicalism provisionally. Separated institutional incorporation, ideological substitution and grievance-transfer hypotheses. Checked WID descriptive overview. Related ART-0085 remains a separate institutional study.
+
+## ART-0088 — 2026-12-23
+
+Imported css-history provisionally. Distinguished specification milestones from implementation and community practice. Checked W3C history and CSS1; full chronology audit remains pending.

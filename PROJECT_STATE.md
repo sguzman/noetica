@@ -70,3 +70,6 @@ ART-0086 imports Complex Analysis as a Universal Canvas. Eleven thematic section
 
 
 ART-0087 imports Conservation of Radicalism and Asymmetric Co-optability. Eight sections reconstructed; conservation is an unvalidated analogy. WID cleavage overview checked; causal and bibliography audits pending. Original blobs retained. Catalog 87, queue 165, pending 17 (13 long-form, 4 draft-recovery). Next: css-history.
+
+
+ART-0088 imports A Comprehensive History of CSS. Ten sections reconstructed; W3C history and CSS1 checked. Browser chronology and community sources remain unaudited. Original blobs retained. Catalog 88, queue 165, pending 16 (12 long-form, 4 draft-recovery). Next: geometry-semantics.
