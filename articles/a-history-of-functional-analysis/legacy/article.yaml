@@ -1,0 +1,167 @@
+---
+abstract: A historically grounded survey of functional analysis from its late nineteenth-century analytic
+  origins through the consolidation of Banach and Hilbert space theory, the spectral viewpoint, duality,
+  compact operators, and distributions. The report emphasizes how concrete problems in integral equations,
+  Fourier analysis, PDEs, and quantum mechanics forced analysts to construct increasingly abstract spaces
+  and operator frameworks, and how those abstractions returned to practice with stronger tools.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Mathematics
+- Analysis
+- Functional Analysis
+- History of Mathematics
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: functional-analysis-history
+date: '2026-04-22'
+description: 'A long-form history of functional analysis: Banach and Hilbert spaces, operators, duality,
+  distributions, and the concrete analytic problems that produced them.'
+draft: true
+edition: '1.0'
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: urn:gva:functional-analysis-history
+isCJKLanguage: false
+keywords:
+- functional analysis
+- history of functional analysis
+- Banach space
+- Hilbert space
+- operator theory
+- spectral theorem
+- compact operators
+- duality
+- distribution theory
+- PDE
+- Fourier analysis
+- quantum mechanics
+lang: en
+language: English
+lastmod: '2026-04-22'
+layout: ''
+library_of_congress_classification:
+  class: QA320
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Functional analysis
+license: CC0-1.0
+linkTitle: A History of Functional Analysis
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-04-22'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-05-03'
+    source_docx: A History of Functional Analysis.docx
+    tool: pandoc 3.6
+  discipline: mathematics
+  domain: mathematics
+  emphasis: ''
+  focus: ''
+  id: urn:gva:functional-analysis-history
+  intent: ''
+  is_report: true
+  kind: historical survey
+  level: ''
+  method: ''
+  methods: []
+  name: A History of Functional Analysis
+  notes: ''
+  number: 092
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: history + concepts + institutions + applications
+  scope_years: ''
+  series: mathematics-histories
+  stance: ''
+  structure: ''
+  subdiscipline: mathematical history and theory
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: A History of Functional Analysis
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: 092
+report-number: 092
+report-year: '2026'
+report_no: 92
+report_number: 92
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: mathematics-histories
+series-number: 92
+series-title: Mathematics Histories
+series_number: 92
+series_title: Mathematics Histories
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: a-history-of-functional-analysis
+status: draft
+subject:
+- Functional analysis
+- History of mathematics
+- Mathematical analysis
+subjects:
+- Functional analysis
+- Banach spaces
+- Hilbert spaces
+- Operator theory
+- Distribution theory
+- History of mathematics
+subtitle: ''
+summary: 'A long-form history of functional analysis: Banach and Hilbert spaces, operators, duality, distributions,
+  and the concrete analytic problems that produced them.'
+tags:
+- functional-analysis
+- analysis
+- math-history
+- operator-theory
+- banach-spaces
+- hilbert-spaces
+- distributions
+title: A History of Functional Analysis
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

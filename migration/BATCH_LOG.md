@@ -455,3 +455,19 @@ Imported operators-social-history provisionally. Operator history screened for c
 ## ART-0099 — 2026-12-23
 
 Imported topology provisionally. Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review.
+
+## ART-0100 — 2026-12-23
+
+Recovered a-history-of-functional-analysis provisionally. Draft recovered as a selective historical survey. Clay overview checked for the Navier–Stokes problem; primary historical texts remain unaudited.
+
+## ART-0101 — 2026-12-23
+
+Recovered history-of-business-accounting provisionally. Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified.
+
+## ART-0102 — 2026-12-23
+
+Recovered linear-algebra-history-report provisionally. Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending.
+
+## ART-0103 — 2026-12-23
+
+Recovered the-economy-of-non-bitcoin-cryptocurrencies provisionally. Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified.

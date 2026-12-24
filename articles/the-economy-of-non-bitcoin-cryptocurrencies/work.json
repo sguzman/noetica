@@ -1,0 +1,33 @@
+{
+  "id": "ART-0103",
+  "slug": "the-economy-of-non-bitcoin-cryptocurrencies",
+  "title": "The Economy of Non-Bitcoin Cryptocurrencies",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional recovered draft; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/the-economy-of-non-bitcoin-cryptocurrencies",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "314c0472713f37de2c4db8630563808cfac95220"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "de033f6bfb8df0959c49db998930301b711c7519"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified.",
+  "related_articles": [],
+  "next_action": "Verify dated sources and inherited bibliography. Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified."
+}

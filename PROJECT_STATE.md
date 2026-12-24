@@ -99,3 +99,14 @@ ART-0098 imports A Social History of Operators in Mathematics. Operator history 
 ART-0099 imports Topology: From Early Precursors to Modern Research. Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review. Original blobs retained. Catalog 99.
 
 ART-0093–0099 complete. Marxism research clarifications consolidated into ART-0094; 416 ordered URLs match. Catalog 99, queue 165, pending 4 (draft-recovery). Next: a-history-of-functional-analysis.
+
+
+ART-0100 imports A History of Functional Analysis. Draft recovered as a selective historical survey. Clay overview checked for the Navier–Stokes problem; primary historical texts remain unaudited. Original blobs retained. Catalog 100.
+
+ART-0101 imports History of Business Accounting. Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified. Original blobs retained. Catalog 101.
+
+ART-0102 imports The Making of Linear Algebra. Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending. Original blobs retained. Catalog 102.
+
+ART-0103 imports The Economy of Non-Bitcoin Cryptocurrencies. Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified. Original blobs retained. Catalog 103.
+
+Initial legacy intake complete. Catalog 103, queue 165, pending-review 0. Five consolidated alternates, ten archived exclusions and three inherited holds retained. Provisional imports still require substantive source audits. Next: verify publication build and reconcile inventory counts.

@@ -1,0 +1,33 @@
+{
+  "id": "ART-0102",
+  "slug": "linear-algebra-history-report",
+  "title": "The Making of Linear Algebra",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional recovered draft; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/linear-algebra-history-report",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "63a5dc6297ee7367f6d9d28308a0c03c258fd336"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "5241096beb666bbd40928b9d7865ee59631c3352"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending.",
+  "related_articles": [],
+  "next_action": "Verify dated sources and inherited bibliography. Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending."
+}

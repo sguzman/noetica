@@ -1,0 +1,33 @@
+{
+  "id": "ART-0101",
+  "slug": "history-of-business-accounting",
+  "title": "History of Business Accounting",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional recovered draft; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/history-of-business-accounting",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "224f87bd922e498038b755a54e4d17b93c138431"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "dc9f3f4cfb118e015144723da35ecc3e6644d810"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified.",
+  "related_articles": [],
+  "next_action": "Verify dated sources and inherited bibliography. Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified."
+}

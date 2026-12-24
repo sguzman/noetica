@@ -1,0 +1,169 @@
+---
+abstract: A historical survey of linear algebra as a field that emerged gradually from the convergence
+  of equation solving, determinants, geometry, matrices, vector spaces, canonical forms, numerical methods,
+  and computation. The report traces the subject from practical elimination methods and determinant-based
+  solvability through Grassmann, Cayley, Jordan, and the structural twentieth century, emphasizing how
+  linear algebra became a universal language across mathematics, physics, statistics, engineering, and
+  computer science.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Mathematics
+- Linear Algebra
+- History of Mathematics
+- Mathematical Structures
+cover-image: ''
+cover_image: ''
+creator:
+- Salvador Guzman
+dataset_id: linear-algebra-history-report
+date: '2026-05-03'
+description: A long-form history of linear algebra, from elimination and determinants to vector spaces,
+  matrices, eigenvalues, and the computational era.
+draft: true
+edition: '1.0'
+epub-chapter-level: 2
+epub-cover-image: ''
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: ''
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: urn:gva:linear-algebra-history-report
+isCJKLanguage: false
+keywords:
+- linear algebra
+- history of linear algebra
+- Gaussian elimination
+- determinants
+- matrices
+- vector spaces
+- eigenvalues
+- canonical forms
+- numerical linear algebra
+- Grassmann
+- Cayley
+- Jordan form
+lang: en
+language: English
+lastmod: '2026-05-03'
+layout: ''
+library_of_congress_classification:
+  class: QA184
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Linear algebra
+license: CC0-1.0
+linkTitle: The Making of Linear Algebra
+markup: ''
+number-sections: true
+outputs: []
+plate_id: ''
+publishDate: '2026-05-03'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: '2026-05-03'
+    source_docx: linear_algebra_history_report.docx
+    tool: pandoc 3.6
+  discipline: mathematics
+  domain: mathematics
+  emphasis: ''
+  focus: ''
+  id: urn:gva:linear-algebra-history-report
+  intent: ''
+  is_report: true
+  kind: historical survey
+  level: ''
+  method: ''
+  methods: []
+  name: The Making of Linear Algebra
+  notes: ''
+  number: 097
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: origins + consolidation + structure + computation + applications
+  scope_years: ''
+  series: mathematics-histories
+  stance: ''
+  structure: ''
+  subdiscipline: mathematical history and theory
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: The Making of Linear Algebra
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: 097
+report-number: 097
+report-year: '2026'
+report_no: 97
+report_number: 97
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: mathematics-histories
+series-number: 97
+series-title: Mathematics Histories
+series_number: 97
+series_title: Mathematics Histories
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: linear-algebra-history-report
+status: draft
+subject:
+- Linear algebra
+- History of mathematics
+- Matrices
+subjects:
+- Linear algebra
+- Gaussian elimination
+- Determinants
+- Matrices
+- Vector spaces
+- Eigenvalues
+- History of mathematics
+subtitle: ''
+summary: A long-form history of linear algebra, from elimination and determinants to vector spaces, matrices,
+  eigenvalues, and the computational era.
+tags:
+- linear-algebra
+- math-history
+- matrices
+- vector-spaces
+- determinants
+- eigenvalues
+- numerical-linear-algebra
+title: The Making of Linear Algebra
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

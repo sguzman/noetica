@@ -287,7 +287,7 @@
       "slug": "a-history-of-functional-analysis",
       "path": "data/md/a-history-of-functional-analysis",
       "source_tree_sha": "67713c31787a37bb924c04ce96e537d0f52b2ca9",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "A History of Functional Analysis",
         "lifecycle": "draft",
@@ -321,6 +321,24 @@
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
         ]
+      },
+      "noetica_id": "ART-0100",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "97e667d88d8d4afe48cfaae17b17440bce4fbd7f"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "b6ae955ee239a5dfc69bf8a8f021b25e97f554e4"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "A History of Functional Analysis",
+        "limitations": "Draft recovered as a selective historical survey. Clay overview checked for the Navier–Stokes problem; primary historical texts remain unaudited.",
+        "next": "Verify dated sources and inherited bibliography. Draft recovered as a selective historical survey. Clay overview checked for the Navier–Stokes problem; primary historical texts remain unaudited.",
+        "checked_on": "2026-12-23"
       }
     },
     {
@@ -2586,7 +2604,7 @@
       "slug": "history-of-business-accounting",
       "path": "data/md/history-of-business-accounting",
       "source_tree_sha": "749466e2a53febe82c2cbd6eb9049f0edbf4a246",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "History of Business Accounting",
         "lifecycle": "draft",
@@ -2619,6 +2637,24 @@
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
         ]
+      },
+      "noetica_id": "ART-0101",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "224f87bd922e498038b755a54e4d17b93c138431"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "dc9f3f4cfb118e015144723da35ecc3e6644d810"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "History of Business Accounting",
+        "limitations": "Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified.",
+        "next": "Verify dated sources and inherited bibliography. Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified.",
+        "checked_on": "2026-12-23"
       }
     },
     {
@@ -3780,7 +3816,7 @@
       "slug": "linear-algebra-history-report",
       "path": "data/md/linear-algebra-history-report",
       "source_tree_sha": "1f303a364b73267f9150d528c67a7800b16d4e74",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "The Making of Linear Algebra",
         "lifecycle": "draft",
@@ -3814,6 +3850,24 @@
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
         ]
+      },
+      "noetica_id": "ART-0102",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "63a5dc6297ee7367f6d9d28308a0c03c258fd336"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "5241096beb666bbd40928b9d7865ee59631c3352"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "The Making of Linear Algebra",
+        "limitations": "Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending.",
+        "next": "Verify dated sources and inherited bibliography. Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending.",
+        "checked_on": "2026-12-23"
       }
     },
     {
@@ -5781,7 +5835,7 @@
       "slug": "the-economy-of-non-bitcoin-cryptocurrencies",
       "path": "data/md/the-economy-of-non-bitcoin-cryptocurrencies",
       "source_tree_sha": "5ef224941233bd112dcba773a71f6f54d22f4ab0",
-      "state": "pending-review",
+      "state": "imported-provisional",
       "legacy": {
         "title": "The Economy of Non-Bitcoin Cryptocurrencies",
         "lifecycle": "draft",
@@ -5815,6 +5869,24 @@
           "assign register and readiness; record limits",
           "resolve or explicitly disposition census flags"
         ]
+      },
+      "noetica_id": "ART-0103",
+      "source_files": [
+        {
+          "name": "main.md",
+          "git_blob_sha": "314c0472713f37de2c4db8630563808cfac95220"
+        },
+        {
+          "name": "article.yaml",
+          "git_blob_sha": "de033f6bfb8df0959c49db998930301b711c7519"
+        }
+      ],
+      "disposition": {
+        "revision": "0.2.0",
+        "scope": "The Economy of Non-Bitcoin Cryptocurrencies",
+        "limitations": "Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified.",
+        "next": "Verify dated sources and inherited bibliography. Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified.",
+        "checked_on": "2026-12-23"
       }
     },
     {

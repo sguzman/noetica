@@ -3655,6 +3655,138 @@
       "review": "Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review.",
       "related_articles": [],
       "next_action": "Audit original references and historical claims. Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review."
+    },
+    {
+      "id": "ART-0100",
+      "slug": "a-history-of-functional-analysis",
+      "title": "A History of Functional Analysis",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional recovered draft; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/a-history-of-functional-analysis",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "97e667d88d8d4afe48cfaae17b17440bce4fbd7f"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "b6ae955ee239a5dfc69bf8a8f021b25e97f554e4"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Draft recovered as a selective historical survey. Clay overview checked for the Navier–Stokes problem; primary historical texts remain unaudited.",
+      "related_articles": [],
+      "next_action": "Verify dated sources and inherited bibliography. Draft recovered as a selective historical survey. Clay overview checked for the Navier–Stokes problem; primary historical texts remain unaudited."
+    },
+    {
+      "id": "ART-0101",
+      "slug": "history-of-business-accounting",
+      "title": "History of Business Accounting",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional recovered draft; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/history-of-business-accounting",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "224f87bd922e498038b755a54e4d17b93c138431"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "dc9f3f4cfb118e015144723da35ecc3e6644d810"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified.",
+      "related_articles": [],
+      "next_action": "Verify dated sources and inherited bibliography. Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified."
+    },
+    {
+      "id": "ART-0102",
+      "slug": "linear-algebra-history-report",
+      "title": "The Making of Linear Algebra",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional recovered draft; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/linear-algebra-history-report",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "63a5dc6297ee7367f6d9d28308a0c03c258fd336"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "5241096beb666bbd40928b9d7865ee59631c3352"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending.",
+      "related_articles": [],
+      "next_action": "Verify dated sources and inherited bibliography. Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending."
+    },
+    {
+      "id": "ART-0103",
+      "slug": "the-economy-of-non-bitcoin-cryptocurrencies",
+      "title": "The Economy of Non-Bitcoin Cryptocurrencies",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional recovered draft; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/the-economy-of-non-bitcoin-cryptocurrencies",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "314c0472713f37de2c4db8630563808cfac95220"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "de033f6bfb8df0959c49db998930301b711c7519"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified.",
+      "related_articles": [],
+      "next_action": "Verify dated sources and inherited bibliography. Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified."
     }
   ]
 }

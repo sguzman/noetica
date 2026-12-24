@@ -1,0 +1,33 @@
+{
+  "id": "ART-0100",
+  "slug": "a-history-of-functional-analysis",
+  "title": "A History of Functional Analysis",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional recovered draft; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/a-history-of-functional-analysis",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "97e667d88d8d4afe48cfaae17b17440bce4fbd7f"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "b6ae955ee239a5dfc69bf8a8f021b25e97f554e4"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Draft recovered as a selective historical survey. Clay overview checked for the Navier–Stokes problem; primary historical texts remain unaudited.",
+  "related_articles": [],
+  "next_action": "Verify dated sources and inherited bibliography. Draft recovered as a selective historical survey. Clay overview checked for the Navier–Stokes problem; primary historical texts remain unaudited."
+}

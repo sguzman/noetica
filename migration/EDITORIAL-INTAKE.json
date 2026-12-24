@@ -18,7 +18,7 @@
     "high-scrutiny": 0,
     "media-conversion": 0,
     "long-form": 0,
-    "draft-recovery": 4,
+    "draft-recovery": 0,
     "standard-text": 13
   },
   "groups": {
@@ -53,12 +53,7 @@
     },
     "draft-recovery": {
       "description": "Unreviewed, inherited draft/final-draft or draft flag; scope, register and structural review.",
-      "items": [
-        "a-history-of-functional-analysis",
-        "history-of-business-accounting",
-        "linear-algebra-history-report",
-        "the-economy-of-non-bitcoin-cryptocurrencies"
-      ]
+      "items": []
     },
     "standard-text": {
       "description": "Remaining unreviewed text; inspect body, metadata, duplicate candidates, rights, and register.",

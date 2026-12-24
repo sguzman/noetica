@@ -1,0 +1,36 @@
+# History of Business Accounting
+
+## 1. Early records
+
+Businesses have used records of assets, obligations and transactions in many settings. Surviving records reflect particular institutions and preservation conditions.
+
+## 2. Double entry
+
+A transaction affects accounts through balanced debits and credits. Historical development involved practices before their systematic printed exposition.
+
+## 3. Industrial accounting
+
+Larger enterprises increased demand for cost allocation, depreciation and periodic reporting. Methods varied by industry and jurisdiction.
+
+## 4. Standards
+
+Standard setters develop reporting requirements. IFRS standards have differing adoption and enforcement arrangements across jurisdictions.
+
+## 5. Crises and audit
+
+Financial failures can prompt regulatory debate. Establish the causal connection for each reform using dated legislative and institutional records.
+
+## 6. Modern practice
+
+Software changes the mechanics of recording and controls. Recognition, measurement and disclosure remain dependent on applicable standards.
+
+## 7. Limits
+
+This historical account does not provide current accounting advice. Verify dates and rules against the applicable official editions.
+
+## References and limits
+
+- https://www.ifrs.org/issued-standards/list-of-standards/
+- [Legacy report](../legacy/main.md)
+
+Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified.
