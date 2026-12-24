@@ -1912,7 +1912,7 @@
       "source_title": "Federal Legal Landscape",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "provisional; bounded claim review",
+      "epistemic_status": "provisional; bounded legal source review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -1953,11 +1953,11 @@
       "source_date_note": "Inherited report dated 2026-01-31 and converted 2026-04-20; this edition updates the legal status through 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.3.0",
+      "revision": "0.4.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "DEA final rule and FinCEN replacement guidance checked for scope. No individual legal or tax determination made.",
-      "next_action": "Recheck the broader proceeding and California and local requirements against current official records."
+      "review": "Dated legal source check against the official text of 26 U.S.C. §280E, the DEA qualifying medical-product rule, FinCEN's replacement guidance, and the December 18, 2026 DEA administrative law judge recommended decision. The recommendation is distinguished from a final agency action. California tax and licensing statements retain their stated scope. This is not an independent legal review.",
+      "next_action": "Monitor the DEA Administrator's final decision and verify California licensing, local and tax claims against current official records."
     },
     {
       "id": "ART-0057",

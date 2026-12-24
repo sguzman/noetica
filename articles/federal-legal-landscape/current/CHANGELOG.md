@@ -19,3 +19,9 @@ Added the alternate Kern County source package; normalized word/number and URL s
 
 - DEA final rule and FinCEN replacement guidance checked for scope. No individual legal or tax determination made.
 - Added the source check and its limits.
+
+## 0.4.0 — 2026-12-23
+
+- Updated the broader marijuana rescheduling status to include the DEA administrative law judge's December 18 recommended decision and distinguish it from final agency action.
+- Rechecked the statutory text of 26 U.S.C. §280E and the official DEA rule. Replaced the Federal Register link with the DOJ-hosted rule document after the inherited URL did not resolve through verification.
+- Recorded the recommendation's scope and the assumption that the reviewed DEA record remains current. No independent legal review performed.

@@ -2,7 +2,7 @@
 
 ## Scope and date
 
-This article describes the federal, California and local legal framework for commercial cannabis activity as reviewed on December 12, 2026. It is an educational overview, not legal or tax advice. It does not determine whether a particular person, product, parcel, business or transaction is lawful.
+This article describes the federal, California and local legal framework for commercial cannabis activity as reviewed on December 23, 2026. It is an educational overview, not legal or tax advice. It does not determine whether a particular person, product, parcel, business or transaction is lawful.
 
 The legal position changed materially during 2026. An earlier version stated that all marijuana remained in Schedule I and that the 2014 FinCEN guidance required suspicious activity reports solely because a customer was a marijuana business. Both statements are now outdated. A narrow federal rule moved qualifying medical products to Schedule III, the broader rescheduling of marijuana remains a separate proceeding, and FinCEN issued replacement guidance on December 10, 2026.
 
@@ -16,7 +16,7 @@ The change is limited. It does not amount to federal legalization of all cannabi
 
 ### Broader marijuana rescheduling remains pending
 
-The separate 2024 proposal to transfer marijuana more generally from Schedule I to Schedule III did not become a final rule in 2026. DEA's current regulatory page describes a new hearing process initiated in April 2026. The hearing concerned the remainder of marijuana outside the qualifying medical-product rule. As of December 12, 2026, the broader process remains pending.
+The separate 2024 proposal to transfer marijuana more generally from Schedule I to Schedule III did not become a final rule in 2026. DEA's regulatory page and December 18 recommended decision document the broader rescheduling proceeding. The hearing concerned the remainder of marijuana outside the qualifying medical-product rule. On December 18, 2026, the DEA administrative law judge issued a recommended decision opposing the broader transfer to Schedule III. The recommendation now enters the agency decision process. It is not a final DEA Administrator decision and does not itself change the current scheduling status. The qualifying medical-product final rule remains in force.
 
 Accordingly, adult-use marijuana and marijuana not covered by the limited medical rule remain subject to the existing federal Schedule I classification. State authorization does not by itself remove federal Controlled Substances Act restrictions. [DEA, Marijuana Rescheduling Regulatory Actions](https://www.dea.gov/marijuana-rescheduling-regulatory-actions) · [21 U.S.C. § 812](https://uscode.house.gov/us/usc/119-120/t21/s812/).
 
@@ -93,7 +93,7 @@ The result is not a simple transition from prohibition to legalization. It is a 
 ## References
 
 - Drug Enforcement Administration. [Marijuana Rescheduling Regulatory Actions](https://www.dea.gov/marijuana-rescheduling-regulatory-actions).
-- Federal Register. [Qualifying FDA-approved and state-licensed medical marijuana products, 91 FR 22714](https://www.federalregister.gov/documents/2026/04/28/2026-08964/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products).
+- Department of Justice. [Final rule for FDA-approved and qualifying state-licensed medical marijuana products](https://www.justice.gov/opa/media/1437751/dl), April 2026.
 - United States Code. [21 U.S.C. § 812 — Schedules of Controlled Substances](https://uscode.house.gov/us/usc/119-120/t21/s812/).
 - United States Code. [26 U.S.C. § 280E — Expenditures in Connection with Illegal Sale of Drugs](https://uscode.house.gov/us/usc/119-134/t26/s280E/).
 - FinCEN. [FIN-2026-G001 — BSA Obligations With Respect to Marijuana-Related Businesses](https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf), December 10, 2026.
@@ -123,3 +123,16 @@ The [DEA final rule](https://www.justice.gov/opa/media/1437751/dl) covers FDA-ap
 - Assumption: The rule applies only within its stated scope.
 - Limitation or objection: Neither source determines an individual firm's tax treatment or authorizations.
 - Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+
+## C05 update — 2026-12-23
+
+The [DEA administrative law judge's recommended decision, dated December 18, 2026](https://www.dea.gov/sites/default/files/2026-12/Proposed%20Marijuana%20Rescheduling_RD.pdf), recommends that marijuana outside the already rescheduled qualifying medical category remain in Schedule I. It explicitly states that it does not affect the April final rule for qualifying products. The recommendation is a procedural step, not the final agency decision. As of this review, the agency's ultimate disposition remains unresolved. The official record distinguishes the judge's recommendation from the Administrator's final decision.
+
+### Assessment record
+
+- Claim: ART-0056-C02, the broader proposed rescheduling remains pending at the agency level.
+- Assessment: supported within the checked procedural record.
+- Rationale: the December 18 document is expressly titled a recommended decision and states that the matter proceeds to the DEA Administrator after the exceptions process.
+- Assumption: the reviewed DEA posting is the latest available official disposition as of this check.
+- Limitation or objection: a later agency action could change the legal status. The recommendation's merits and underlying scientific record are not independently assessed here.
+- Review: Noetica AI-assisted source review, 2026-12-23. Independent legal review pending.
