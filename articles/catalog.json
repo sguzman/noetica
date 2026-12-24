@@ -1761,11 +1761,11 @@
       "source_date_note": "Inherited data cut: 2026-04-27. Main source update through 2026-12-12. Dated IRS parameter check added 2026-12-23. Statutory parameters, fiscal receipts, incidence and tax-gap estimates refer to distinct periods.",
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.5.0",
+      "revision": "0.6.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "IRS sources checked for tax-year 2026 individual marginal rate thresholds, basic standard deductions, estate exclusion and qualified-overtime deduction cap. Treasury's FY2026 Combined Statement supports rounded federal receipt figures. SSA supports the 2026 OASDI contribution base. IRS supports the high-level CAMT description. Tax expenditure, distributional, tax-gap, state and local fiscal claims remain unaudited. No individualized tax advice or independent tax review.",
-      "next_action": "Audit tax expenditure estimates, distributional and tax-gap claims, and state and local fiscal values against their dated primary source tables."
+      "review": "IRS sources checked for 2026 individual marginal thresholds, basic standard deductions, estate exclusion and overtime deduction cap. Treasury's FY2026 Combined Statement supports federal receipt figures. SSA supports the 2026 OASDI contribution base. IRS supports the CAMT overview and TY 2022 tax-gap projections. CBO supports the described 2023 household distribution measures. The latest reviewed BEA-derived Q3 2026 table supports updated state and local annualized receipt values, which were corrected. California budget and other tax expenditure figures remain unaudited. No independent tax review.",
+      "next_action": "Verify the remaining tax-expenditure and California budget estimates against their published source tables; recheck BEA figures after subsequent revisions."
     },
     {
       "id": "ART-0052",

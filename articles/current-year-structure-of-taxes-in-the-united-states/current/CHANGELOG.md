@@ -28,3 +28,9 @@
 
 - Checked rounded FY2026 federal receipts against the Treasury Combined Statement, the 2026 OASDI contribution base against SSA, and the high-level CAMT description against IRS.
 - Added separate bounded assessment records. Tax expenditure, distributional, tax-gap and state/local figures remain unaudited.
+
+## 0.6.0 — 2026-12-23
+
+- Checked the CBO 2023 household distribution measures and IRS TY 2022 tax-gap figures against their official reports.
+- Checked the updated BEA-derived Q3 2026 table and corrected five rounded state and local receipt figures to match the newer table vintage.
+- Recorded assessment definitions and limits, including annualized units and revision risk. California budget and remaining tax-expenditure claims are pending.

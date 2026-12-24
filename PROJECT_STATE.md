@@ -130,3 +130,5 @@ C05 high-stakes update, 2026-12-23: Revised ART-0056 after checking the DEA admi
 C05 tax check, 2026-12-23: ART-0051 IRS sources confirm 2026 marginal-rate thresholds, basic standard deductions, estate exclusion and qualified-overtime deduction maximums. Added a bounded assessment and clarified that fiscal, distributional and tax-gap values remain unaudited. Independent tax review remains pending.
 
 C05 continued on ART-0051, 2026-12-23: Treasury Combined Statement supports the rounded FY2026 federal receipt figures. SSA supports the $184,500 OASDI base. IRS supports the CAMT overview. Added claim-specific assessment records and retained explicit limits. Tax expenditure, distributional, tax-gap and state/local figures remain pending review.
+
+C05 continued on ART-0051, 2026-12-23: CBO supports selected 2023 distribution measures; IRS supports the TY 2022 gross/net tax-gap figures and voluntary compliance rate. The latest checked Q3 2026 BEA-derived table had revised five state/local receipt values, which were updated in the article as seasonally adjusted annual rates. Remaining California budget and tax expenditure claims remain unaudited.
