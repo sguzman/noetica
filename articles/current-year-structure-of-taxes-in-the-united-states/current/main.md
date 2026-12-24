@@ -199,3 +199,19 @@ The [IRS 2026 tax provisions page](https://www.irs.gov/newsroom/working-families
 - Assumption: the IRS figures cited apply to tax year 2026 and the listed filing statuses.
 - Limitation or objection: tax liability depends on taxable income and eligibility rules. This check does not determine any taxpayer's liability or validate the article's fiscal and distributional analysis.
 - Review: Noetica AI-assisted source review, 2026-12-23. Independent tax review pending.
+
+## Additional bounded source checks — 2026-12-23
+
+The [Treasury FY2026 Combined Statement](https://fiscaldata.treasury.gov/static-data/published-reports/combined-statements/cs2026/2026_cs-final.pdf) reports total receipts of $5,403.3 billion, individual income taxes of $2,845.5 billion, corporate income taxes of $381.4 billion, and social insurance and retirement receipts of $1,811.8 billion. The rounded totals in this draft match the official statement. These are federal budget receipts for fiscal year 2026, which ended September 30, 2026.
+
+The [SSA contribution and benefit base table](https://www.ssa.gov/OACT/COLA/cbb.html) lists $184,500 as the 2026 OASDI taxable maximum. Medicare Hospital Insurance has no earnings cap after 1993, as the page explains.
+
+The [IRS corporate alternative minimum tax overview](https://www.irs.gov/inflation-reduction-act-of-2022/corporate-alternative-minimum-tax) describes a 15% minimum tax on adjusted financial statement income for generally affected corporations averaging more than $1 billion in annual financial statement income. This supports the draft's description of the CAMT as applying to certain large corporations rather than as a universal corporate income-tax rate.
+
+These checks do not validate the article's tax expenditure estimates, CBO or IRS distributional statistics, tax-gap values, state and local receipts, or California budget estimates.
+
+### Assessment records
+
+- Claim: ART-0051-C03, rounded FY2026 federal receipts in the table above. Assessment: supported. Rationale: Treasury reports the matching amounts in its FY2026 Combined Statement. Assumption: values are rounded to the nearest billion as presented. Limitation: cash budget receipts do not measure an individual household's tax burden. Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+- Claim: ART-0051-C04, the 2026 OASDI contribution and benefit base. Assessment: supported. Rationale: the SSA table lists $184,500 for 2026. Assumption: this is the annual wage base, not the earnings limit for all payroll taxes. Limitation: Medicare HI has separate treatment and no post-1993 earnings cap. Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+- Claim: ART-0051-C05, the CAMT is a 15% minimum tax applicable to certain large corporations. Assessment: supported within the IRS-described scope. Rationale: IRS describes the adjusted financial statement income basis and generally applicable $1 billion average threshold. Assumption: the article presents the broad overview, not eligibility for a specific corporation. Limitation: statutory exceptions and detailed calculations are not assessed here. Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.

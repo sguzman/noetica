@@ -128,3 +128,5 @@ C03 local verification at commit 36489dce1498e103c8e91ff6ac5c0bf0c7045296: recon
 C05 high-stakes update, 2026-12-23: Revised ART-0056 after checking the DEA administrative law judge's December 18 recommended decision. It recommends against broader rescheduling but is not a final agency decision. Preserved the current qualifying medical-product rule distinction, corrected an unverified Federal Register link and recorded the state of evidence. Pending final DEA action and independent legal review.
 
 C05 tax check, 2026-12-23: ART-0051 IRS sources confirm 2026 marginal-rate thresholds, basic standard deductions, estate exclusion and qualified-overtime deduction maximums. Added a bounded assessment and clarified that fiscal, distributional and tax-gap values remain unaudited. Independent tax review remains pending.
+
+C05 continued on ART-0051, 2026-12-23: Treasury Combined Statement supports the rounded FY2026 federal receipt figures. SSA supports the $184,500 OASDI base. IRS supports the CAMT overview. Added claim-specific assessment records and retained explicit limits. Tax expenditure, distributional, tax-gap and state/local figures remain pending review.

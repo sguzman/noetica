@@ -23,3 +23,8 @@
 
 - Checked IRS 2026 marginal income tax thresholds, standard deductions, estate exclusion and qualified-overtime deduction cap against current IRS publications.
 - Added a bounded claim record and clarified that fiscal and distributional claims were not covered by this review. Independent tax review remains pending.
+
+## 0.5.0 — 2026-12-23
+
+- Checked rounded FY2026 federal receipts against the Treasury Combined Statement, the 2026 OASDI contribution base against SSA, and the high-level CAMT description against IRS.
+- Added separate bounded assessment records. Tax expenditure, distributional, tax-gap and state/local figures remain unaudited.
