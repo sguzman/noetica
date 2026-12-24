@@ -2,7 +2,7 @@
 
 ## Scope and data vintages
 
-This is a dated overview of the federal, state and local tax systems in the United States, updated through December 12, 2026. It is not tax or legal advice, and it does not calculate anyone's tax liability.
+This is a dated overview of the federal, state and local tax systems in the United States. The main revision uses sources through December 12, 2026; subsequent claim checks and the BEA state and local data update are recorded through December 23, 2026. It is not tax or legal advice, and it does not calculate anyone's tax liability.
 
 The latest data do not all describe the same year. Statutory parameters apply to tax year 2026; federal receipts are actual fiscal year 2026 amounts; the latest CBO distributional analysis covers calendar year 2023; the latest IRS tax-gap estimate reviewed here concerns tax year 2022; state and local receipts use BEA's third-quarter 2026 annualized data; and California's revenue mix comes from its 2026–27 budget estimates.
 

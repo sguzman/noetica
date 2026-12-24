@@ -34,3 +34,7 @@
 - Checked the CBO 2023 household distribution measures and IRS TY 2022 tax-gap figures against their official reports.
 - Checked the updated BEA-derived Q3 2026 table and corrected five rounded state and local receipt figures to match the newer table vintage.
 - Recorded assessment definitions and limits, including annualized units and revision risk. California budget and remaining tax-expenditure claims are pending.
+
+## 0.7.0 — 2026-12-23
+
+- Clarified the opening scope date so it distinguishes the original December 12 data cut from later checks and the revised BEA table checked through December 23.

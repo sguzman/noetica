@@ -1758,14 +1758,14 @@
           }
         ]
       },
-      "source_date_note": "Inherited data cut: 2026-04-27. Main source update through 2026-12-12. Dated IRS parameter check added 2026-12-23. Statutory parameters, fiscal receipts, incidence and tax-gap estimates refer to distinct periods.",
+      "source_date_note": "Main report data cut: 2026-12-12. Additional IRS, Treasury, SSA, CBO and tax-gap checks plus the updated Q3 2026 state/local receipt table checked through 2026-12-23.",
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.6.0",
+      "revision": "0.7.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "IRS sources checked for 2026 individual marginal thresholds, basic standard deductions, estate exclusion and overtime deduction cap. Treasury's FY2026 Combined Statement supports federal receipt figures. SSA supports the 2026 OASDI contribution base. IRS supports the CAMT overview and TY 2022 tax-gap projections. CBO supports the described 2023 household distribution measures. The latest reviewed BEA-derived Q3 2026 table supports updated state and local annualized receipt values, which were corrected. California budget and other tax expenditure figures remain unaudited. No independent tax review.",
-      "next_action": "Verify the remaining tax-expenditure and California budget estimates against their published source tables; recheck BEA figures after subsequent revisions."
+      "review": "Main figures and dated follow-up claim checks appear in the revision history. IRS sources verify 2026 individual marginal thresholds, basic standard deductions, estate exclusion and overtime deduction cap. Treasury verifies FY2026 federal receipts. SSA verifies the OASDI base. IRS verifies the CAMT overview and TY2022 tax-gap projections. CBO verifies selected 2023 distribution measures. Updated Q3 2026 BEA-derived state/local receipt figures corrected. California budget and remaining tax-expenditure figures remain unaudited; no independent tax review.",
+      "next_action": "Audit Treasury tax-expenditure estimates and California's FY2026–27 budget source tables, then recheck BEA figures after revisions."
     },
     {
       "id": "ART-0052",
