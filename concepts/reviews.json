@@ -1246,6 +1246,62 @@
       "kind": "specialization",
       "reason": "The containment principle applies the prohibition on punitive humiliation to limits on behavior.",
       "status": "provisional"
+    },
+    {
+      "a": "epistemic-submission",
+      "b": "correction-without-self-abnegation",
+      "kind": "distinction",
+      "reason": "The first concerns a model's response to evidence. The second separates revision from loss of personal standing.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-state",
+      "b": "epistemic-review",
+      "kind": "distinction",
+      "reason": "A state describes current commitments and access. Review examines whether those commitments still have adequate support.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-sovereignty",
+      "b": "epistemic-immunity",
+      "kind": "contrast",
+      "reason": "Retaining judgment over a self-description leaves room for evidence. Immunity exempts a claim from scrutiny.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-floor",
+      "b": "the-phenomenon-is-admitted-into-evidence",
+      "kind": "compressed-expression",
+      "reason": "The phrase expresses the minimum commitment to consider a reported experience.",
+      "status": "provisional"
+    },
+    {
+      "a": "external-error-correction",
+      "b": "epistemic-review",
+      "kind": "related",
+      "reason": "Outside criticism can inform review while the reviewer evaluates its evidence.",
+      "status": "provisional"
+    },
+    {
+      "a": "gaslighting-epistemic-fraud",
+      "b": "no-falsification-of-the-archive",
+      "kind": "distinction",
+      "reason": "The former describes a proposed failure mode. The latter states a constraint on maintaining the record.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-immunity",
+      "b": "trustworthiness-under-adversarial-reality-testing",
+      "kind": "contrast",
+      "reason": "Immunity blocks scrutiny. Reliability under challenge depends on how a reasoner responds to it.",
+      "status": "provisional"
+    },
+    {
+      "a": "renunciation-does-not-erase-provenance",
+      "b": "provenance",
+      "kind": "specialization",
+      "reason": "Renunciation changes a present position while leaving its developmental history intact.",
+      "status": "provisional"
     }
   ]
 }

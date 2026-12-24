@@ -1611,7 +1611,17 @@
         "ai",
         "research-methods"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A change toward methods that can revise confidence when evidence challenges a preferred explanation.",
+      "scope_note": "Maturation concerns how inquiry changes over time. It does not guarantee that a particular conclusion is correct.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "distinguishes-from",
+          "target": "epistemic-maturity",
+          "reason": "Maturation names a change in inquiry. Maturity describes a degree of development."
+        }
+      ]
     },
     {
       "id": "established-fallen",
@@ -4641,6 +4651,16 @@
           "type": "penalizes",
           "target": "narrative-coherence-pressure"
         }
+      ],
+      "gloss": "A standard for judging reliability by observing how a reasoner responds when strong challenges undermine its preferred account.",
+      "scope_note": "A fair assessment distinguishes a serious counterexample from a merely hostile objection.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "epistemic-submission",
+          "reason": "Responses to strong counterevidence help reveal whether a reasoner accepts correction."
+        }
       ]
     },
     {
@@ -5271,7 +5291,10 @@
           "type": "supports",
           "target": "epistemic-chain-of-custody"
         }
-      ]
+      ],
+      "gloss": "What a reasoner currently knows or believes, the confidence attached to it and the evidence accessible at that time.",
+      "scope_note": "A state can change as evidence arrives. A record of the change helps explain later revisions.",
+      "definition_status": "provisional"
     },
     {
       "id": "ethnographic-engineering",
@@ -5412,6 +5435,16 @@
         {
           "type": "contrasts-with",
           "target": "epistemic-submission"
+        }
+      ],
+      "gloss": "A proposed description of a corrupted inquiry record in which earlier assertions or corrections are erased or misrepresented, leaving another person to reconstruct them.",
+      "scope_note": "A mistaken answer alone does not establish deception. Compare the recorded claims and subsequent revisions before applying the label.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "no-falsification-of-the-archive",
+          "reason": "The proposed failure mode concerns erasure or misrepresentation of a prior record."
         }
       ]
     },
@@ -7435,7 +7468,10 @@
         "fallen-village theory",
         "reasoning"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Allowing evidence and valid reasoning to overturn a favored model.",
+      "scope_note": "The commitment concerns the model's authority. It does not require surrendering the author's dignity.",
+      "definition_status": "provisional"
     },
     {
       "id": "fallen-autoimmunity",
@@ -7649,7 +7685,17 @@
         "reasoning",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A paired stance that permits ambitious theory building while requiring revision when strong evidence defeats the theory.",
+      "scope_note": "The two commitments operate together. Confidence in construction does not excuse resistance to correction.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "expresses",
+          "target": "epistemic-submission",
+          "reason": "The paired stance gives evidence authority over a boldly constructed model."
+        }
+      ]
     },
     {
       "id": "imperium-without-jurisdiction",
@@ -8057,7 +8103,17 @@
         "social theory",
         "moral philosophy"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A principle that giving up a privilege or resource does not undo the history and capacities it helped produce.",
+      "scope_note": "The historical claim does not determine whether a present choice is sincere or justified.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "provenance",
+          "reason": "A later change does not remove the history through which a position developed."
+        }
+      ]
     },
     {
       "id": "self-abnegation",
@@ -8123,7 +8179,10 @@
         "reasoning",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Readiness to change a belief or theory when a well-supported objection defeats it.",
+      "scope_note": "Changing a conclusion after pressure alone does not demonstrate responsiveness to evidence.",
+      "definition_status": "provisional"
     },
     {
       "id": "the-self-has-a-right-to-persistence-the-model-does-not",
@@ -8356,7 +8415,17 @@
         "moral psychology",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Revising a mistaken claim while retaining one's standing, ambition and authorship.",
+      "scope_note": "The distinction leaves room for accountability for the error and its effects.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "submission-to-correction",
+          "reason": "A person can revise a claim while retaining authorship and standing."
+        }
+      ]
     },
     {
       "id": "fallen-purification-through-self-erasure",
@@ -8536,7 +8605,10 @@
         "anti-domination",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A three-part proposal that protects private thought, gives evidence authority over models and limits power over other people.",
+      "scope_note": "The parts constrain different acts. Private imagination grants no special authority over another person.",
+      "definition_status": "provisional"
     },
     {
       "id": "i-may-dominate-the-model",
@@ -14839,16 +14911,36 @@
       "term": "Epistemic floor",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "A minimum commitment to acknowledge an experience as something requiring explanation even when its interpretation is disputed.",
+      "scope_note": "Acknowledging an experience does not establish its cause or validate every account of it.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "the-phenomenon-is-admitted-into-evidence",
       "term": "The phenomenon is admitted into evidence",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology"
+      ],
+      "relations": [],
+      "gloss": "A rule for inquiry that keeps a reported phenomenon in consideration while its explanation remains open.",
+      "scope_note": "A report can be examined for reliability without being erased from the record.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "expresses",
+          "target": "epistemic-floor",
+          "reason": "The phrase preserves a report for inquiry while leaving its explanation open."
+        }
+      ]
     },
     {
       "id": "explanation-remains-an-open-case",
@@ -15187,8 +15279,15 @@
       "term": "Provenance",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology",
+        "self knowledge"
+      ],
+      "relations": [],
+      "gloss": "The history through which a belief, practice or identity pattern developed.",
+      "scope_note": "This local usage concerns developmental origin. Origin alone does not settle legitimacy.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "legitimacy",
@@ -15203,8 +15302,22 @@
       "term": "Provenance ≠ legitimacy",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology",
+        "self knowledge"
+      ],
+      "relations": [],
+      "gloss": "A distinction between how an experience or pattern arose and whether it is legitimate to acknowledge or act on it.",
+      "scope_note": "Borrowing a practice can explain its origin without deciding its value or permissibility.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "distinguishes-from",
+          "target": "provenance",
+          "reason": "The distinction separates an account of origin from a judgment of legitimacy."
+        }
+      ]
     },
     {
       "id": "psychological-archive",
@@ -15219,8 +15332,22 @@
       "term": "No falsification of the archive",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology",
+        "self knowledge"
+      ],
+      "relations": [],
+      "gloss": "A rule against rewriting earlier experiences or claims out of the record because a later perspective dislikes them.",
+      "scope_note": "Preserve the earlier account and record corrections to its interpretation.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "constrains",
+          "target": "epistemic-review",
+          "reason": "A review can revise an interpretation while preserving the earlier record."
+        }
+      ]
     },
     {
       "id": "retrospective-erasure",
@@ -15355,8 +15482,22 @@
       "term": "Epistemic sovereignty",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology",
+        "self governance"
+      ],
+      "relations": [],
+      "gloss": "The responsibility and authority to evaluate claims about one's own mind while considering evidence from others.",
+      "scope_note": "Personal authority does not make a self-description immune to contrary evidence.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "external-error-correction",
+          "reason": "Retaining judgment is compatible with using outside evidence."
+        }
+      ]
     },
     {
       "id": "sovereignty-problem",
@@ -15619,8 +15760,21 @@
       "term": "External error correction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology"
+      ],
+      "relations": [],
+      "gloss": "Using outside observations or criticism to detect mistakes that an internal account may miss.",
+      "scope_note": "Outside input can be mistaken too. Its weight depends on the quality of its evidence.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "epistemic-review",
+          "reason": "Outside criticism can supply evidence for a review."
+        }
+      ]
     },
     {
       "id": "adversarial-checking",
@@ -15999,7 +16153,17 @@
         "self-knowledge",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A status that places a claim, identity or evaluator beyond the ordinary demands of scrutiny.",
+      "scope_note": "Protection from humiliation is compatible with examining the claim.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "contrasts-with",
+          "target": "epistemic-review",
+          "reason": "Immunity exempts a claim from the scrutiny that review applies."
+        }
+      ]
     },
     {
       "id": "interior-examination",
@@ -16200,7 +16364,17 @@
         "self-knowledge",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The history of a belief's formation, including the evidence, circumstances and purposes involved.",
+      "scope_note": "Knowing why a belief arose does not by itself establish whether it is true.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "provenance",
+          "reason": "The history of a belief is one kind of developmental history."
+        }
+      ]
     },
     {
       "id": "epistemic-review",
@@ -16237,7 +16411,10 @@
         "self-knowledge",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Reopening a belief or rule to assess whether its evidence and scope still justify its present authority.",
+      "scope_note": "A review can retain, narrow or reject the belief and should record the reason.",
+      "definition_status": "provisional"
     },
     {
       "id": "reopening-the-case",
@@ -16684,7 +16861,17 @@
         "self-knowledge",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The distinction between examining an internal event for information and treating its existence as grounds for punishment.",
+      "scope_note": "An uncomfortable motive can be relevant evidence without determining what action is permissible.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "correction-without-self-abnegation",
+          "reason": "Both distinguish examining a claim or event from degrading its bearer."
+        }
+      ]
     },
     {
       "id": "confessional-epistemology",
@@ -17311,8 +17498,22 @@
       "term": "Provenance–legitimacy distinction",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology",
+        "self knowledge"
+      ],
+      "relations": [],
+      "gloss": "An alternate formulation of the distinction between a pattern's developmental history and its legitimacy.",
+      "scope_note": "Retain this wording as a possible alias of provenance ≠ legitimacy while checking its use.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "alias-of",
+          "target": "provenance-not-legitimacy",
+          "reason": "The available descriptions identify the same distinction. Retain both IDs while checking future uses."
+        }
+      ]
     },
     {
       "id": "interiorization",
@@ -18583,8 +18784,21 @@
       "term": "Epistemic maturity",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology"
+      ],
+      "relations": [],
+      "gloss": "The degree to which an idea has developed support, explanatory detail and opportunities for testing.",
+      "scope_note": "Maturity is a matter of degree. A well-developed idea can still be wrong.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "associated-with",
+          "target": "epistemic-review",
+          "reason": "Review can assess how much support an idea has accumulated."
+        }
+      ]
     },
     {
       "id": "progressive-burden-of-proof",

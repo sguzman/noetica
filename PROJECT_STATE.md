@@ -1,5 +1,14 @@
 # Continuation state
 
+
+## Concept review of evidence and correction
+
+The catalog has 92 provisional definitions across 912 concepts. This pass developed the distinctions around epistemic correction, provenance, scrutiny and the preservation of prior records.
+
+The review added 16 local relationships with rationales. There are now 39 local relationships and 186 provisional review decisions. Provenance–legitimacy distinction is linked as a provisional alias of the existing distinction, preserving both identities.
+
+Continue with other coherent concept families and review inherited relationships where useful. Article cleanup remains on C04 and C05.
+
 ## Concept review of legibility and authority
 
 The catalog now has 69 provisional definitions and scope notes across 912 concepts. This pass covered legibility, institutional objectives, authority, self governance and containment.
