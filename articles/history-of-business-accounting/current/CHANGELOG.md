@@ -5,3 +5,8 @@
 - Preserved original text and metadata.
 - Recovered 7 thematic sections.
 - Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified.
+
+## 0.3.0 — 2026-12-23
+
+- Added a bounded reference check against IFRS standards navigator.
+- Historical attribution and jurisdiction-specific effective dates remain unchecked.

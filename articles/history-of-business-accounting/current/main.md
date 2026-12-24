@@ -34,3 +34,9 @@ This historical account does not provide current accounting advice. Verify dates
 - [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/history-of-business-accounting/main.md)
 
 Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified.
+
+## Claim review — 0.3.0
+
+The IFRS Foundation lists standards by identifier. A standards list does not establish adoption in a jurisdiction. [IFRS standards navigator](https://www.ifrs.org/issued-standards/list-of-standards/).
+
+Historical attribution and jurisdiction-specific effective dates remain unchecked.

@@ -4,7 +4,7 @@
   "title": "History of Neural Networks in Computing",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "provisional survey; full source audit pending",
+  "epistemic_status": "provisional survey; one bounded reference check",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified.",
+  "review": "Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified. One specific claim checked against Dropout paper; Full experimental methods and broader historical chronology remain unchecked.",
   "related_articles": [],
-  "next_action": "Audit original references and historical claims. Dropout paper abstract record checked. Historical priority, benchmark values and later model claims remain unverified."
+  "next_action": "Full experimental methods and broader historical chronology remain unchecked. Audit remaining bibliography and claims."
 }

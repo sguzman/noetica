@@ -5,3 +5,8 @@
 - Preserved original text and metadata.
 - Recovered 7 thematic sections.
 - Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified.
+
+## 0.3.0 — 2026-12-23
+
+- Added a bounded reference check against SEC alert.
+- No project-specific enforcement finding or current legal classification checked.

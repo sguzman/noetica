@@ -4,7 +4,7 @@
   "title": "History of Business Accounting",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "provisional recovered draft; full source audit pending",
+  "epistemic_status": "provisional survey; one bounded reference check",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified.",
+  "review": "Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified. One specific claim checked against IFRS standards navigator; Historical attribution and jurisdiction-specific effective dates remain unchecked.",
   "related_articles": [],
-  "next_action": "Verify dated sources and inherited bibliography. Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified."
+  "next_action": "Historical attribution and jurisdiction-specific effective dates remain unchecked. Audit remaining bibliography and claims."
 }

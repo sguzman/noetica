@@ -4,7 +4,7 @@
   "title": "The History and Impact of Homological Algebra",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "provisional survey; full source audit pending",
+  "epistemic_status": "provisional survey; one bounded reference check",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification.",
+  "review": "Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification. One specific claim checked against Stacks Project: complexes; Historical priority and advanced applications remain unchecked.",
   "related_articles": [],
-  "next_action": "Verify primary records, historical chronology and inherited bibliography. Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification."
+  "next_action": "Historical priority and advanced applications remain unchecked. Audit remaining bibliography and claims."
 }

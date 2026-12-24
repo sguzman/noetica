@@ -39,3 +39,9 @@ The report traces a selective path through topology and algebra. Verify priority
 - [Legacy report and bibliography](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/homological-algebra/main.md)
 
 Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification.
+
+## Claim review — 0.3.0
+
+A chain complex has successive differentials whose composition is zero. The Stacks Project gives definitions of complexes and their morphisms. [Stacks Project: complexes](https://stacks.math.columbia.edu/tag/010V).
+
+Historical priority and advanced applications remain unchecked.
