@@ -3272,6 +3272,138 @@
       "review": "Reviewed formal standards, community practices and modern features. W3C history and CSS1 Recommendation checked; browser implementation dates and community attributions remain unverified.",
       "related_articles": [],
       "next_action": "Verify specification dates and browser implementation histories against dated W3C and engine records; audit community sources."
+    },
+    {
+      "id": "ART-0089",
+      "slug": "geometry-semantics",
+      "title": "The Semantics of Geometry: Euler to Today",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/geometry-semantics",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "62b03c76dfbbc581f0dec52a220a2cd0c0cd80aa"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "bd205696f6c29bb0b6e90eaa59a1ae093d67fb09"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Historical periods and case studies screened; Erlangen source retrieval failed. Primary-text and quotation audit pending.",
+      "related_articles": [],
+      "next_action": "Verify primary records, historical chronology and inherited bibliography. Historical periods and case studies screened; Erlangen source retrieval failed. Primary-text and quotation audit pending."
+    },
+    {
+      "id": "ART-0090",
+      "slug": "homological-algebra",
+      "title": "The History and Impact of Homological Algebra",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/homological-algebra",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "e9ba9012e3cdda7e998149046ccab8e344af623c"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "d877c0e1970788d59554140e895b76d671cfd13d"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification.",
+      "related_articles": [],
+      "next_action": "Verify primary records, historical chronology and inherited bibliography. Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification."
+    },
+    {
+      "id": "ART-0091",
+      "slug": "html-history",
+      "title": "History of HTML, 1990–2025",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/html-history",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "a909a38a1a8d6fbe0a20b7cefed24cc78e3b4d8d"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "1b41be2d6d66dfb80bc3bd67d3379e1b9e510bb6"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records.",
+      "related_articles": [],
+      "next_action": "Verify primary records, historical chronology and inherited bibliography. WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records."
+    },
+    {
+      "id": "ART-0092",
+      "slug": "javascript-history",
+      "title": "The Formal and Informal History of JavaScript, 1995–2025",
+      "type": "living-article",
+      "stage": "working-draft",
+      "epistemic_status": "provisional survey; full source audit pending",
+      "source": {
+        "repository": "sguzman/ai-research-reports",
+        "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+        "path": "data/md/javascript-history",
+        "history": "absent-at-pinned-source",
+        "files": [
+          {
+            "name": "main.md",
+            "git_blob_sha": "4870d02f85638de942b89959be66d23b7e131bcd"
+          },
+          {
+            "name": "article.yaml",
+            "git_blob_sha": "20606d2c7ab390681bea7c518ab95a25af1975d7"
+          }
+        ],
+        "excluded_assets": []
+      },
+      "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+      "imported": "2026-12-23",
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "revision_history": "current/CHANGELOG.md",
+      "review": "Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified.",
+      "related_articles": [],
+      "next_action": "Verify primary records, historical chronology and inherited bibliography. Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified."
     }
   ]
 }

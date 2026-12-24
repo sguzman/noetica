@@ -1,0 +1,174 @@
+---
+abstract: A chronological and thematic history of HTML from 1990 to 2025, tracing its evolution from a
+  small SGML-inspired markup language into a sprawling “living standard.” Covers the shift in governance
+  across the IETF, W3C, and WHATWG; the browser wars and the emergence of JavaScript, CSS, and the DOM;
+  the XHTML detour and the eventual consolidation around HTML5; and later eras focused on parsing rules,
+  semantic enrichment, accessibility, metadata practices, and the broader cultural and economic forces
+  shaping the Web. Includes appendices on tag evolution, doctypes and parsing modes, accessibility guidance,
+  metadata standards, and HTML email.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Computing
+- Web
+- Internet History
+- Standards
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: html-history
+date: '2026-02-12'
+description: 'A detailed history of HTML (1990--2025): standards bodies, browser wars, XHTML, HTML5, parsing,
+  semantics, accessibility, and modern web platform practice.'
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: false
+epub_cover_image: cover.png
+expiryDate: ''
+format: article
+headless: false
+highlight-style: tango
+identifier: urn:gva:html-history
+isCJKLanguage: false
+keywords:
+- HTML
+- World Wide Web
+- W3C
+- WHATWG
+- IETF
+- HTML5
+- XHTML
+- Browser wars
+- Web standards
+- DOM
+- JavaScript
+- CSS
+- Parsing
+- Accessibility
+- Metadata
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: QA76
+  description: Computer science, software, web standards, and computing history.
+  label: Computer science
+license: CC0-1.0
+linkTitle: History of HTML (1990--2025)
+markup: ''
+number-sections: true
+outputs: []
+plate_id: gva-html-history
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general technically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: computer science
+  domain: computing
+  emphasis: ''
+  focus: ''
+  id: urn:gva:html-history
+  intent: ''
+  is_report: true
+  kind: historical survey
+  level: ''
+  method: ''
+  methods: []
+  name: History of HTML (1990--2025)
+  notes: ''
+  number: '030'
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: From SGML Roots to the Living Standard
+  scope_years: ''
+  series: web-histories
+  stance: ''
+  structure: ''
+  subdiscipline: computing history and software systems
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: History of HTML (1990--2025)
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: '030'
+report-number: '030'
+report-year: '2026'
+report_no: 30
+report_number: 30
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: web-histories
+series-number: 30
+series-title: Web Histories
+series_number: 30
+series_title: Web Histories
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: html-history
+status: published
+subject:
+- HTML
+- Web standards
+- Internet history
+subjects:
+- HyperText Markup Language
+- World Wide Web
+- Web browsers
+- Standards organizations
+- Document formats
+subtitle: From SGML Roots to the Living Standard
+summary: 'A detailed history of HTML (1990--2025): standards bodies, browser wars, XHTML, HTML5, parsing,
+  semantics, accessibility, and modern web platform practice.'
+tags:
+- html
+- web
+- internet
+- standards
+- w3c
+- whatwg
+- ietf
+- html5
+- xhtml
+- browsers
+title: History of HTML (1990--2025)
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

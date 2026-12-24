@@ -1,0 +1,7 @@
+# Noetica editorial history
+
+## 0.2.0 — 2026-12-23
+
+- Preserved source text and metadata.
+- Reconstructed 8 thematic sections with explicit limits.
+- Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification.

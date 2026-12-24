@@ -1,0 +1,33 @@
+{
+  "id": "ART-0089",
+  "slug": "geometry-semantics",
+  "title": "The Semantics of Geometry: Euler to Today",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional survey; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/geometry-semantics",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "62b03c76dfbbc581f0dec52a220a2cd0c0cd80aa"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "bd205696f6c29bb0b6e90eaa59a1ae093d67fb09"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Historical periods and case studies screened; Erlangen source retrieval failed. Primary-text and quotation audit pending.",
+  "related_articles": [],
+  "next_action": "Verify primary records, historical chronology and inherited bibliography. Historical periods and case studies screened; Erlangen source retrieval failed. Primary-text and quotation audit pending."
+}

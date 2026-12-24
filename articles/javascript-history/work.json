@@ -1,0 +1,33 @@
+{
+  "id": "ART-0092",
+  "slug": "javascript-history",
+  "title": "The Formal and Informal History of JavaScript, 1995–2025",
+  "type": "living-article",
+  "stage": "working-draft",
+  "epistemic_status": "provisional survey; full source audit pending",
+  "source": {
+    "repository": "sguzman/ai-research-reports",
+    "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
+    "path": "data/md/javascript-history",
+    "history": "absent-at-pinned-source",
+    "files": [
+      {
+        "name": "main.md",
+        "git_blob_sha": "4870d02f85638de942b89959be66d23b7e131bcd"
+      },
+      {
+        "name": "article.yaml",
+        "git_blob_sha": "20606d2c7ab390681bea7c518ab95a25af1975d7"
+      }
+    ],
+    "excluded_assets": []
+  },
+  "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
+  "imported": "2026-12-23",
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "revision_history": "current/CHANGELOG.md",
+  "review": "Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified.",
+  "related_articles": [],
+  "next_action": "Verify primary records, historical chronology and inherited bibliography. Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified."
+}

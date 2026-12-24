@@ -1,0 +1,196 @@
+---
+abstract: Homological algebra grew out of 19th-century topology and became a central 20th-century language
+  for modern mathematics. This essay traces the field from early homology invariants (Riemann, Betti,
+  Poincaré) through Noether’s structural viewpoint, the Eilenberg–Mac Lane categorical turn, the Cartan–Eilenberg
+  synthesis of derived functors, and the Grothendieck/Verdier revolution of abelian and derived categories.
+  It closes with late-20th and 21st century developments including dg- and infinity-categories, derived
+  algebraic geometry, and ongoing computational practice.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- mathematics
+- history-of-mathematics
+- algebra
+- topology
+- algebraic-geometry
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: gva.article.homological-algebra
+date: '2026-02-12'
+description: A narrative history of homological algebra and why its tools (complexes, exact sequences,
+  derived functors, spectral sequences, and derived categories) became foundational across topology, algebra,
+  geometry, and number theory.
+draft: false
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: true
+epub_cover_image: cover.png
+expiryDate: ''
+format: article
+headless: false
+highlight-style: tango
+identifier: gva:article:homological-algebra:2026-02-12
+isCJKLanguage: false
+keywords:
+- homological algebra
+- chain complexes
+- homology
+- cohomology
+- exact sequences
+- derived functors
+- Ext
+- Tor
+- spectral sequences
+- abelian categories
+- derived categories
+- triangulated categories
+- dg-categories
+- infinity-categories
+- derived algebraic geometry
+- Grothendieck
+- Eilenberg
+- Mac Lane
+- Cartan
+- Noether
+- Poincaré
+lang: en-US
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  area: Mathematics
+  class: QA
+  description: Mathematics, mathematical history, and mathematical methods.
+  label: Mathematics
+  note: Homological algebra / algebraic topology classification (best-effort)
+  primary: QA612.3
+license: CC0-1.0
+linkTitle: The History and Impact of Homological Algebra
+markup: ''
+number-sections: true
+outputs: []
+plate_id: gva-plate-homological-algebra-0001
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: References
+report:
+  audience: general mathematically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: mathematics
+  domain: mathematics
+  emphasis: ''
+  focus: ''
+  id: gva:article:homological-algebra:2026-02-12
+  intent: ''
+  is_report: true
+  kind: historical-technical-report
+  level: ''
+  method: ''
+  methods: []
+  name: The History and Impact of Homological Algebra
+  notes: ''
+  number: 029
+  organization: Marginalia
+  period: ''
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: field survey
+  scope_years: ''
+  series: gva-math-histories
+  stance: ''
+  structure:
+  - Executive Summary
+  - Narrative History
+  - Milestone Timeline
+  - Outcomes / Impact
+  - Methodological Shifts
+  - Conclusion
+  subdiscipline: mathematical history and theory
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: The History and Impact of Homological Algebra
+  type: report
+  version: 1.0.0
+  year: 2026
+report-no: 029
+report-number: 029
+report-year: '2026'
+report_no: 29
+report_number: 29
+report_year: 2026
+resources: []
+revision: 1.0.0
+rights: CC0-1.0
+series: gva-math-histories
+series-number: 29
+series-title: 'Gold, Velvet and Ashes: Mathematical Histories'
+series_number: 29
+series_title: 'Gold, Velvet and Ashes: Mathematical Histories'
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: homological-algebra
+status: published
+subject:
+- Homological algebra
+- History of mathematics
+- Algebraic topology
+- Category theory
+- Algebraic geometry
+- Number theory
+subjects:
+- homological-algebra
+- history-of-mathematics
+- algebraic-topology
+- category-theory
+- algebraic-geometry
+- number-theory
+- spectral-sequences
+- derived-categories
+subtitle: From Betti Numbers to Infinity-Categories
+summary: A narrative history of homological algebra and why its tools (complexes, exact sequences, derived
+  functors, spectral sequences, and derived categories) became foundational across topology, algebra,
+  geometry, and number theory.
+tags:
+- math
+- history
+- math-history
+- homology
+- cohomology
+- derived
+- categories
+- spectral-sequences
+- grothendieck
+title: The History and Impact of Homological Algebra
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

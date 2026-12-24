@@ -73,3 +73,12 @@ ART-0087 imports Conservation of Radicalism and Asymmetric Co-optability. Eight 
 
 
 ART-0088 imports A Comprehensive History of CSS. Ten sections reconstructed; W3C history and CSS1 checked. Browser chronology and community sources remain unaudited. Original blobs retained. Catalog 88, queue 165, pending 16 (12 long-form, 4 draft-recovery). Next: geometry-semantics.
+
+
+ART-0089 imports The Semantics of Geometry: Euler to Today. Historical periods and case studies screened; Erlangen source retrieval failed. Primary-text and quotation audit pending. Original blobs retained. Catalog 89, queue 165.
+
+ART-0090 imports The History and Impact of Homological Algebra. Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification. Original blobs retained. Catalog 90, queue 165.
+
+ART-0091 imports History of HTML, 1990–2025. WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records. Original blobs retained. Catalog 91, queue 165.
+
+ART-0092 imports The Formal and Informal History of JavaScript, 1995–2025. Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified. Original blobs retained. Catalog 92, queue 165. Next: marxism-bibliography. Pending 12 (8 long-form, 4 draft-recovery).

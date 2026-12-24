@@ -1,0 +1,188 @@
+---
+abstract: A structured, era-by-era history of JavaScript from 1995 to 2025 that integrates formal developments
+  (ECMA-262/TC39 standardization, browser engine advances, governance bodies) with informal evolution
+  (libraries, frameworks, tooling waves, community norms), emphasizing the feedback loop between practice
+  and standards.
+aliases: []
+author:
+- Salvador Guzman
+- ChatGPT
+authors:
+- Salvador Guzman
+- ChatGPT
+build:
+  list: always
+  publishResources: true
+  render: always
+cascade: {}
+categories:
+- Computing
+- Programming Languages
+- Web History
+- Software Ecosystems
+cover-image: cover.png
+cover_image: cover.png
+creator:
+- Salvador Guzman
+dataset_id: js-history-1995-2025
+date: '2026-02-12'
+description: 'The formal and informal history of JavaScript (1995--2025): standards bodies and governance
+  (TC39/WHATWG/W3C/OpenJS), engine breakthroughs, platform APIs, tooling revolutions, framework epochs,
+  and JavaScript’s expansion beyond the browser—treated as a co-evolving technical, institutional, and
+  cultural system.'
+draft: true
+edition: '1'
+epub-chapter-level: 2
+epub-cover-image: cover.png
+epub-stylesheet: epub.css
+epub-title-page: true
+epub_cover_image: cover.png
+expiryDate: ''
+format: text/markdown
+headless: false
+highlight-style: tango
+identifier: urn:gva:article:js-history-1995-2025
+isCJKLanguage: false
+keywords:
+- JavaScript
+- ECMAScript
+- ECMA-262
+- TC39
+- browser wars
+- DOM
+- AJAX
+- JSON
+- V8
+- SpiderMonkey
+- JavaScriptCore
+- Chakra
+- Node.js
+- Deno
+- Bun
+- npm
+- jQuery
+- frameworks
+- tooling
+- standards governance
+lang: en
+language: English
+lastmod: '2026-02-12'
+layout: ''
+library_of_congress_classification:
+  class: QA76.73.J39
+  description: JavaScript (Computer program language)
+  label: Computer science
+  scheme: LCC
+license: CC0-1.0
+linkTitle: The Formal and Informal History of JavaScript (1995--2025)
+markup: ''
+number-sections: true
+outputs: []
+plate_id: plate-js-history-1995-2025
+publishDate: '2026-02-12'
+publisher: Marginalia
+reference-section-title: Endnotes
+report:
+  audience: general technically literate reader
+  code: ''
+  collection: ''
+  conversion:
+    date: ''
+    source_docx: ''
+    tool: ''
+  discipline: computer science
+  domain: computing
+  emphasis: ''
+  focus: ''
+  id: urn:gva:article:js-history-1995-2025
+  intent: ''
+  is_report: true
+  kind: technical report
+  level: ''
+  method: ''
+  methods: []
+  name: The Formal and Informal History of JavaScript (1995--2025)
+  notes: Standards, engines, platform APIs, tooling waves, frameworks, and governance.
+  number: '031'
+  organization: Marginalia
+  period: 1995-2025
+  period_covered: ''
+  population_focus: ''
+  primary_texts: []
+  region: ''
+  region_focus: ''
+  scope: formal and informal evolution
+  scope_years: ''
+  series: web-technology-histories
+  stance: ''
+  structure: ''
+  subdiscipline: computing history and software systems
+  subject: ''
+  time_scope: ''
+  time_span: ''
+  topic: The Formal and Informal History of JavaScript (1995--2025)
+  type: report
+  version: r1
+  year: 2026
+report-no: '031'
+report-number: '031'
+report-year: '2026'
+report_no: 31
+report_number: 31
+report_year: 2026
+resources: []
+revision: r1
+rights: Released into the public domain under CC0-1.0.
+series: web-technology-histories
+series-number: 31
+series-title: Web Technology Histories
+series_number: 31
+series_title: Web Technology Histories
+sitemap:
+  changefreq: ''
+  filename: sitemap.xml
+  priority: 0
+slug: javascript-history-1995-2025
+status: draft
+subject:
+- JavaScript (Computer program language) -- History
+- Web browsers -- History
+- Web applications -- Development
+subjects:
+- JavaScript (Computer program language) -- History
+- ECMAScript -- Standards
+- Standards organizations -- TC39
+- World Wide Web -- Standards
+- Web browsers -- History
+- Software tools -- History
+- Open source software -- Communities
+subtitle: Standards, engines, frameworks, tooling, and culture across three decades
+summary: 'The formal and informal history of JavaScript (1995--2025): standards bodies and governance
+  (TC39/WHATWG/W3C/OpenJS), engine breakthroughs, platform APIs, tooling revolutions, framework epochs,
+  and JavaScript’s expansion beyond the browser—treated as a co-evolving technical, institutional, and
+  cultural system.'
+tags:
+- javascript
+- ecmascript
+- tc39
+- web
+- browser-wars
+- dom
+- ajax
+- json
+- v8
+- spidermonkey
+- nodejs
+- npm
+- frameworks
+- tooling
+- governance
+title: The Formal and Informal History of JavaScript (1995--2025)
+toc: true
+toc-depth: 3
+toc-title: Contents
+translationKey: ''
+type: report
+url: ''
+weight: 0
+...

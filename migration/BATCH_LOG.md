@@ -411,3 +411,19 @@ Imported conserving-radicalism provisionally. Separated institutional incorporat
 ## ART-0088 — 2026-12-23
 
 Imported css-history provisionally. Distinguished specification milestones from implementation and community practice. Checked W3C history and CSS1; full chronology audit remains pending.
+
+## ART-0089 — 2026-12-23
+
+Imported geometry-semantics provisionally. Historical periods and case studies screened; Erlangen source retrieval failed. Primary-text and quotation audit pending.
+
+## ART-0090 — 2026-12-23
+
+Imported homological-algebra provisionally. Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification.
+
+## ART-0091 — 2026-12-23
+
+Imported html-history provisionally. WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records.
+
+## ART-0092 — 2026-12-23
+
+Imported javascript-history provisionally. Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified.
