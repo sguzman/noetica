@@ -1526,6 +1526,69 @@
       "kind": "distinct-uses",
       "reason": "The first distinguishes drawing and motion quality. The second concerns what movement communicates.",
       "status": "provisional"
+    },
+    {
+      "a": "currency-faucet",
+      "b": "currency-sink",
+      "kind": "contrast",
+      "reason": "A faucet adds circulating units. A sink removes them.",
+      "status": "provisional"
+    },
+    {
+      "a": "currency-sink",
+      "b": "programmable-monetary-sink",
+      "kind": "specialization",
+      "reason": "A programmable sink makes removal conditional on a rule.",
+      "status": "provisional"
+    },
+    {
+      "a": "redemption-wall",
+      "b": "redemption-prohibition",
+      "kind": "distinction",
+      "reason": "A wall may be practical or formal. A prohibition is a rule against redemption.",
+      "status": "provisional"
+    },
+    {
+      "a": "redemption-scheduling",
+      "b": "temporal-redemption-structure",
+      "kind": "distinction",
+      "reason": "The structure specifies timing rules. Scheduling assigns claims within those rules.",
+      "status": "provisional"
+    },
+    {
+      "a": "aggregate-redemption-liability",
+      "b": "redemption-capacity-constraint",
+      "kind": "distinction",
+      "reason": "Liability measures obligations. Capacity measures how much can be fulfilled over a period.",
+      "status": "provisional"
+    },
+    {
+      "a": "multi-currency-specialization",
+      "b": "currency-layer-architecture",
+      "kind": "related",
+      "reason": "Specialization concerns functions. Architecture concerns the arrangement of balances and links.",
+      "status": "provisional"
+    },
+    {
+      "a": "monetary-topology",
+      "b": "currency-layer-architecture",
+      "kind": "distinction",
+      "reason": "Topology describes connections. Architecture may also specify governance and intended uses.",
+      "status": "provisional"
+    },
+    {
+      "a": "redemption-dilution",
+      "b": "monetization-dilution",
+      "kind": "distinction",
+      "reason": "One concerns weakened redemption claims. The other proposes a loss of function following monetization.",
+      "status": "provisional"
+    },
+    {
+      "a": "noncirculating-dilution",
+      "b": "redemption-dilution",
+      "kind": "related",
+      "reason": "Noncirculation and changes to redemption terms can affect value through different mechanisms.",
+      "status": "provisional"
     }
   ]
 }

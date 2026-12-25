@@ -1,5 +1,11 @@
 # Continuation state
 
+## Currency and redemption
+
+The catalog contains 171 provisional definitions across 912 concepts. This pass developed 19 existing registry identities concerning issuance, sinks, currency layers and redemption. It added 11 local relationships with rationales and 9 provisional reviews. Totals are 90 local relationships and 227 reviews.
+
+Definitions are local interpretations of the public registry. Proposed dilution mechanisms remain conditional. No articles were created. Continue with coherent groups using the existing public catalog and preserve source exclusions. Article cleanup C04 and C05 remains separate.
+
 ## Character and motion
 
 The catalog contains 152 provisional definitions across 912 concepts. This pass developed 17 concepts concerning expressive movement, character recognition, animation and audiovisual editing. It added 11 local relationships with rationales and 9 provisional reviews. Totals are 79 local relationships and 218 reviews.

@@ -13210,8 +13210,21 @@
       "term": "Redemption dilution",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A weakening of a redemption claim through changes to its terms or backing.",
+      "scope_note": "Specify whether the loss concerns value, eligibility or access.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-affect",
+          "target": "aggregate-redemption-liability",
+          "reason": "Changes to claim terms can alter the issuer's total obligation."
+        }
+      ]
     },
     {
       "id": "currency-pathology-by-topology",
@@ -13816,8 +13829,14 @@
       "term": "Monetary topology",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A description of the connections through which monetary balances can move or convert.",
+      "scope_note": "Connections may be directional and subject to conditions.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "sovereign-monetary-self-discipline",
@@ -13864,16 +13883,28 @@
       "term": "Currency faucet",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A source that introduces units of a currency into circulation.",
+      "scope_note": "Measure gross issuance separately from transfers between existing holders.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "currency-sink",
       "term": "Currency sink",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A mechanism that removes units from circulation.",
+      "scope_note": "A payment to an issuer is a sink only if those units cease circulating.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "emission-architecture",
@@ -13896,8 +13927,21 @@
       "term": "Programmable monetary sink",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A currency removal rule whose execution depends on specified conditions.",
+      "scope_note": "The rule must specify whether removed units can later be reissued.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "specializes",
+          "target": "currency-sink",
+          "reason": "The removal mechanism is governed by conditions encoded in a rule."
+        }
+      ]
     },
     {
       "id": "behavior-contingent-issuance",
@@ -13912,24 +13956,63 @@
       "term": "Behavior-contingent redemption",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A redemption arrangement in which eligibility or terms depend on a holder's behavior.",
+      "scope_note": "Identify the observed behavior and how eligibility is checked.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "purpose-bound-currency",
+          "reason": "Behavioral eligibility can restrict access to a purpose-bound balance."
+        }
+      ]
     },
     {
       "id": "multi-currency-specialization",
       "term": "Multi-currency specialization",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "The division of monetary functions among several currencies or balances.",
+      "scope_note": "The functions can overlap and change over time.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "currency-layer-architecture",
+          "reason": "Layered conversion rules can support different functions for different balances."
+        }
+      ]
     },
     {
       "id": "currency-layer-architecture",
       "term": "Currency-layer architecture",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "An arrangement of monetary layers with different uses or rules for moving between them.",
+      "scope_note": "Specify conversion rights and who controls each layer.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-be-described-by",
+          "target": "monetary-topology",
+          "reason": "A map of transfer and conversion links makes the layers explicit."
+        }
+      ]
     },
     {
       "id": "reimbursement-currency",
@@ -14015,16 +14098,35 @@
       "term": "Redemption prohibition",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A rule that disallows exchanging a balance for a specified asset or benefit.",
+      "scope_note": "A prohibition may cover only one direction of exchange.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-create",
+          "target": "redemption-wall",
+          "reason": "A formal prohibition can be one barrier to a particular conversion."
+        }
+      ]
     },
     {
       "id": "redemption-wall",
       "term": "Redemption wall",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A barrier separating a balance from a form of redemption available elsewhere in the system.",
+      "scope_note": "Distinguish a formal ban from a practical obstacle.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "external-value-membrane",
@@ -14117,16 +14219,35 @@
       "term": "Noncirculating dilution",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A proposed loss of monetary value associated with balances that do not circulate.",
+      "scope_note": "Noncirculation alone does not establish dilution. Identify the valuation mechanism.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "monetization-dilution",
       "term": "Monetization dilution",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A proposed weakening of an existing monetary function when a balance is made exchangeable for money.",
+      "scope_note": "The effect depends on the new conversion rights and the behavior they induce.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-affect",
+          "target": "currency-boundary-failure",
+          "reason": "New exchange rights can undermine a boundary if they permit unintended transfers."
+        }
+      ]
     },
     {
       "id": "synthetic-demand-problem",
@@ -14409,8 +14530,14 @@
       "term": "Purpose-bound currency",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "Units usable only for a defined class of purposes.",
+      "scope_note": "Restrictions may apply to purchase, transfer or redemption.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "entitlement-currency",
@@ -14725,8 +14852,14 @@
       "term": "Tax-backed redemption",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "An arrangement in which a currency can discharge an obligation to a public authority.",
+      "scope_note": "The value and scope depend on the taxes and acceptance rules involved.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "tax-value-floor",
@@ -14869,8 +15002,21 @@
       "term": "Aggregate redemption liability",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "The total obligation an issuer would face under specified redemption assumptions.",
+      "scope_note": "Separate maximum contractual exposure from expected claims.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "informs",
+          "target": "redemption-capacity-constraint",
+          "reason": "Total obligations help estimate required capacity once timing assumptions are stated."
+        }
+      ]
     },
     {
       "id": "promise-overhang",
@@ -14885,8 +15031,21 @@
       "term": "Redemption-capacity constraint",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A limit on the redemptions an issuer can fulfill over a given period.",
+      "scope_note": "Capacity may depend on reserves, processing or service delivery.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "limits",
+          "target": "redemption-scheduling",
+          "reason": "A schedule must account for the amount that can be fulfilled in each period."
+        }
+      ]
     },
     {
       "id": "sovereign-insurer-model",
@@ -14957,16 +15116,35 @@
       "term": "Temporal redemption structure",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "The rules governing when balances can be redeemed.",
+      "scope_note": "Expiry, waiting periods and settlement windows are distinct conditions.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "redemption-scheduling",
       "term": "Redemption scheduling",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "The allocation of redemptions across time under a stated rule.",
+      "scope_note": "A schedule can manage timing without reducing total obligations.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-implement",
+          "target": "temporal-redemption-structure",
+          "reason": "A schedule can allocate claims within permitted settlement windows."
+        }
+      ]
     },
     {
       "id": "maturity-structured-entitlement",
@@ -14997,8 +15175,21 @@
       "term": "Currency-boundary failure",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "monetary systems"
+      ],
+      "relations": [],
+      "gloss": "A breakdown in the intended separation between currency uses or markets.",
+      "scope_note": "Identify the boundary and the observed route across it.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-affect",
+          "target": "monetary-topology",
+          "reason": "An unintended conversion route adds a connection to the intended map."
+        }
+      ]
     },
     {
       "id": "convertibility-pressure",
