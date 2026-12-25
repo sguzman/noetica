@@ -1,5 +1,13 @@
 # Continuation state
 
+## Specialization relationship audit
+
+The catalog audit found one strongly connected group containing Fallen, Rising Fallen and Established Fallen. Four inherited claims point in conflicting specialization directions. The existing provisional reviews support treating the latter two as subtypes of Fallen. The inherited claims and all identities remain intact.
+
+Added a deterministic audit report, five regression tests and a Nix build check. The audit normalizes inverse `generalizes` claims and distinguishes source from local claims. It detects strict specialization cycles, not every semantic inconsistency. See `concepts/RELATIONSHIP-REVIEW.md` for the interpretation.
+
+Catalog totals remain 912 concepts, 424 definitions, 185 local relationships and 301 reviews. No private source entries or articles were imported. Continue useful public catalog review while preserving exclusions. C04 and C05 article cleanup remains separate.
+
 ## Signs, visual grammar, remix and attention
 
 This pass developed 66 provisional definitions and scope notes using existing public registry identities. It added 33 local relationships with rationales and 25 provisional reviews. Totals are 912 concepts, 424 definitions, 185 local relationships and 301 reviews.

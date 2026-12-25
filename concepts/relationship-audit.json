@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "interpretation": "Cycles flag potentially conflicting specialization claims; they do not establish equivalence.",
+  "cycles": [
+    {
+      "members": [
+        "established-fallen",
+        "fallen",
+        "rising-fallen"
+      ],
+      "arcs": [
+        {
+          "narrower": "established-fallen",
+          "broader": "fallen",
+          "claims": [
+            {
+              "origin": "source",
+              "subject": "established-fallen",
+              "type": "specializes",
+              "target": "fallen"
+            }
+          ]
+        },
+        {
+          "narrower": "fallen",
+          "broader": "established-fallen",
+          "claims": [
+            {
+              "origin": "source",
+              "subject": "fallen",
+              "type": "specializes",
+              "target": "established-fallen"
+            }
+          ]
+        },
+        {
+          "narrower": "fallen",
+          "broader": "rising-fallen",
+          "claims": [
+            {
+              "origin": "source",
+              "subject": "fallen",
+              "type": "specializes",
+              "target": "rising-fallen"
+            }
+          ]
+        },
+        {
+          "narrower": "rising-fallen",
+          "broader": "fallen",
+          "claims": [
+            {
+              "origin": "source",
+              "subject": "rising-fallen",
+              "type": "specializes",
+              "target": "fallen"
+            }
+          ]
+        }
+      ],
+      "review_pairs": [
+        {
+          "a": "established-fallen",
+          "b": "fallen",
+          "kind": "specialization"
+        },
+        {
+          "a": "rising-fallen",
+          "b": "established-fallen",
+          "kind": "contrast"
+        },
+        {
+          "a": "rising-fallen",
+          "b": "fallen",
+          "kind": "specialization"
+        }
+      ]
+    }
+  ]
+}

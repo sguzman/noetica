@@ -21,3 +21,9 @@ Concepts can remain registered indefinitely. A separate research proposal is app
 A registered concept can have a provisional gloss, scope note and example without becoming a full entry. These fields are local syntheses of the available descriptions. Revise them when a better interpretation emerges.
 
 The catalog preserves original domain labels in `source_domains` when normalizing their spelling. `domain_basis` distinguishes normalized source labels from provisional local placement. Local relationships carry a reason and appear alongside inherited relationships in the graph with their origin marked.
+
+## Specialization audit
+
+Run `python3 tooling/audit_relationships.py` to print the current strict specialization cycles. Use `--check` to compare the result with `concepts/relationship-audit.json`. After changing specialization claims, regenerate the report and review changes before committing.
+
+The audit normalizes `specializes` and `generalizes` into narrower-to-broader directions. It reports source and local claims separately. A cycle is a review signal and does not establish equivalence. Existing source claims remain intact. Run `python3 tooling/test_relationship_audit.py` for the regression tests.
