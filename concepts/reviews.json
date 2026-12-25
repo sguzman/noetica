@@ -1932,6 +1932,181 @@
       "kind": "related",
       "reason": "Closure describes a restriction. The proposed chain describes how acknowledging experience could change that restriction.",
       "status": "provisional"
+    },
+    {
+      "a": "intentional-signifier",
+      "b": "imposed-signifier",
+      "kind": "contrast",
+      "reason": "One is chosen to communicate a meaning. The other receives a meaning from observers.",
+      "status": "provisional"
+    },
+    {
+      "a": "allegiance-inference",
+      "b": "coalitional-readability",
+      "kind": "distinction",
+      "reason": "Readability concerns the ease of interpreting a cue. Inference is the conclusion drawn.",
+      "status": "provisional"
+    },
+    {
+      "a": "content-bypass",
+      "b": "allegiance-inference",
+      "kind": "process-and-result",
+      "reason": "An affiliation inference can redirect attention away from a message's substance.",
+      "status": "provisional"
+    },
+    {
+      "a": "identity-conditions",
+      "b": "internal-definition",
+      "kind": "distinction",
+      "reason": "Conditions specify membership criteria. An internal definition describes organizing features.",
+      "status": "provisional"
+    },
+    {
+      "a": "iconographic-survival",
+      "b": "museum-piece-preservation",
+      "kind": "related",
+      "reason": "Signs can survive without deliberate preservation as historical exemplars.",
+      "status": "provisional"
+    },
+    {
+      "a": "prototype-capture",
+      "b": "prototype-inversion",
+      "kind": "process-and-result",
+      "reason": "A prominent example can become the lens through which earlier examples are read.",
+      "status": "provisional"
+    },
+    {
+      "a": "ontological-migration",
+      "b": "genre-label-conversion",
+      "kind": "related",
+      "reason": "A shift in the kind of category can contribute to broad genre-like use.",
+      "status": "provisional"
+    },
+    {
+      "a": "formal-operator",
+      "b": "medium-primitive",
+      "kind": "distinction",
+      "reason": "An operator transforms an element. A primitive is a basic element or operation at the chosen level.",
+      "status": "provisional"
+    },
+    {
+      "a": "temporal-punctuation",
+      "b": "spatial-punctuation",
+      "kind": "distinction",
+      "reason": "One organizes emphasis through timing. The other uses spatial arrangement.",
+      "status": "provisional"
+    },
+    {
+      "a": "state-change-marker",
+      "b": "formal-operator",
+      "kind": "distinction",
+      "reason": "A marker signals a change. An operator performs a transformation.",
+      "status": "provisional"
+    },
+    {
+      "a": "cartoon-causality",
+      "b": "local-visual-physics",
+      "kind": "specialization",
+      "reason": "Expressive cause and effect can be one part of a depiction's local interaction rules.",
+      "status": "provisional"
+    },
+    {
+      "a": "kinetic-ideography",
+      "b": "morphological-semantics",
+      "kind": "related",
+      "reason": "Movement and shape change can jointly convey meaning.",
+      "status": "provisional"
+    },
+    {
+      "a": "additive-diversity",
+      "b": "substitutive-diversity",
+      "kind": "contrast",
+      "reason": "Addition expands the set. Substitution changes it by replacing some offerings.",
+      "status": "provisional"
+    },
+    {
+      "a": "incumbent-audience-discount",
+      "b": "incumbent-audience-extraction",
+      "kind": "distinction",
+      "reason": "Discounting reduces the weight given to preferences. Extraction concerns how demand supports other allocations.",
+      "status": "provisional"
+    },
+    {
+      "a": "moralized-market-reallocation",
+      "b": "moralized-portfolio-substitution",
+      "kind": "specialization",
+      "reason": "Portfolio substitution is one possible form of morally motivated reallocation.",
+      "status": "provisional"
+    },
+    {
+      "a": "diegetic-grafting",
+      "b": "vernacular-transplantation",
+      "kind": "distinction",
+      "reason": "A graft inserts material into a fictional setting. Transplantation concerns a register or convention.",
+      "status": "provisional"
+    },
+    {
+      "a": "register-incongruity",
+      "b": "vernacular-naturalization",
+      "kind": "contrast",
+      "reason": "Incongruity concerns a mismatch. Naturalization makes the register plausible in context.",
+      "status": "provisional"
+    },
+    {
+      "a": "actor-body",
+      "b": "remix-actorhood",
+      "kind": "related",
+      "reason": "The body supplies recorded gestures. Actorhood concerns their use as an expressive resource.",
+      "status": "provisional"
+    },
+    {
+      "a": "reaction-grammar",
+      "b": "constructive-puppetry",
+      "kind": "related",
+      "reason": "Reaction grammar organizes cues. Constructive puppetry assembles them into a performance.",
+      "status": "provisional"
+    },
+    {
+      "a": "social-re-indexing",
+      "b": "social-overwrite",
+      "kind": "distinction",
+      "reason": "Re-indexing changes a sign's associations. Overwrite assigns a new social identity to a figure.",
+      "status": "provisional"
+    },
+    {
+      "a": "motor-intent-boundary",
+      "b": "expressive-animation",
+      "kind": "distinction",
+      "reason": "The boundary connects intention and execution. Expressive animation concerns visible communication.",
+      "status": "provisional"
+    },
+    {
+      "a": "closure-pressure",
+      "b": "deliberate-closure",
+      "kind": "distinction",
+      "reason": "Pressure is a demand for resolution. Deliberate closure is a decision to stop.",
+      "status": "provisional"
+    },
+    {
+      "a": "open-object",
+      "b": "absorption-remainder",
+      "kind": "related",
+      "reason": "A remainder of engagement can make an experience feel unfinished.",
+      "status": "provisional"
+    },
+    {
+      "a": "mood-congruent-selection",
+      "b": "motivational-admissibility",
+      "kind": "distinction",
+      "reason": "Mood alignment concerns selection. Admissibility concerns whether an option is acceptable.",
+      "status": "provisional"
+    },
+    {
+      "a": "friction-premium",
+      "b": "luxury-friction",
+      "kind": "distinction",
+      "reason": "The premium is a proposed value effect. Luxury friction is a form of imposed effort.",
+      "status": "provisional"
     }
   ]
 }

@@ -284,6 +284,16 @@
           "type": "uses",
           "target": "aesthetic-allocation"
         }
+      ],
+      "gloss": "An increase in the range of offerings without requiring removal of existing ones.",
+      "scope_note": "Assess availability as well as the number of offerings.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "audience-reallocation",
+          "reason": "New offerings may attract attention from different audiences without removing old ones."
+        }
       ]
     },
     {
@@ -468,7 +478,10 @@
         "ai",
         "game-ai"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Systems whose components select actions in response to information and goals.",
+      "scope_note": "Specify the degree of autonomy and the source of goals.",
+      "definition_status": "provisional"
     },
     {
       "id": "american-horror-through-japanese-eyes",
@@ -594,6 +607,16 @@
         {
           "type": "generalizes",
           "target": "moralized-market-reallocation"
+        }
+      ],
+      "gloss": "A shift in how attention or access is distributed across audiences.",
+      "scope_note": "Identify the resource being reallocated and the relevant period.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-follow",
+          "target": "moralized-portfolio-substitution",
+          "reason": "Replacing offerings can change the distribution of attention across audiences."
         }
       ]
     },
@@ -731,7 +754,10 @@
           "type": "characterizes",
           "target": "prestige-without-specificity"
         }
-      ]
+      ],
+      "gloss": "A name, image or other cue that identifies a brand.",
+      "scope_note": "Recognition does not establish the internal identity of a work.",
+      "definition_status": "provisional"
     },
     {
       "id": "bring-your-own-model",
@@ -822,7 +848,10 @@
         "attention",
         "games"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A tendency or demand to resolve an unfinished experience or decision.",
+      "scope_note": "The pressure can arise from the task or the observer.",
+      "definition_status": "provisional"
     },
     {
       "id": "conspicuous-abstention",
@@ -995,7 +1024,10 @@
         "culture-war",
         "cultural-consumption"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The study of how goods and consumption practices communicate meanings.",
+      "scope_note": "Interpretation varies with audience and context.",
+      "definition_status": "provisional"
     },
     {
       "id": "contestability",
@@ -1083,7 +1115,17 @@
         "generative-systems",
         "architecture"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed architecture joining perception, decision and expression within a simulation.",
+      "scope_note": "The connections and update rules determine how the components interact.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-coordinate",
+          "target": "motor-intent-boundary",
+          "reason": "A shared interface can coordinate intentions with their execution."
+        }
+      ]
     },
     {
       "id": "corporate-moral-fog",
@@ -2227,7 +2269,17 @@
         "design",
         "consumption"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed increase in perceived value associated with effort or difficulty of access.",
+      "scope_note": "Difficulty can also reduce value.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-motivate",
+          "target": "luxury-friction",
+          "reason": "Expected value from effort can motivate an intentionally demanding experience."
+        }
+      ]
     },
     {
       "id": "functional-haunting",
@@ -2308,7 +2360,17 @@
         "game-ai",
         "world-building"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed simulation of a settlement using rules to generate inhabitants and interactions.",
+      "scope_note": "Generated behavior should be evaluated against the intended simulation scope.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "autonomous-agents",
+          "reason": "A settlement simulation can generate interactions among action-selecting inhabitants."
+        }
+      ]
     },
     {
       "id": "genre-label-conversion",
@@ -2339,7 +2401,10 @@
           "type": "threatens",
           "target": "franchise-specificity"
         }
-      ]
+      ],
+      "gloss": "A shift in which a formerly specific label functions more like a broad genre label.",
+      "scope_note": "Assess what expectations the label still excludes.",
+      "definition_status": "provisional"
     },
     {
       "id": "genre-lock",
@@ -2567,7 +2632,10 @@
           "type": "associated-with",
           "target": "museum-piece-preservation"
         }
-      ]
+      ],
+      "gloss": "An experience organized around recognition of a valued past form.",
+      "scope_note": "A heritage presentation can reinterpret as well as preserve.",
+      "definition_status": "provisional"
     },
     {
       "id": "horror-estrangement",
@@ -2640,7 +2708,10 @@
           "type": "contrasts-with",
           "target": "franchise-identity-collapse"
         }
-      ]
+      ],
+      "gloss": "The persistence of recognizable visual signs across changes in context.",
+      "scope_note": "A surviving sign may acquire a different function.",
+      "definition_status": "provisional"
     },
     {
       "id": "identity-conditions",
@@ -2671,7 +2742,10 @@
           "type": "threatened-by",
           "target": "semantic-dilution"
         }
-      ]
+      ],
+      "gloss": "The criteria used to determine whether something belongs to a category.",
+      "scope_note": "Criteria can be disputed or revised.",
+      "definition_status": "provisional"
     },
     {
       "id": "ideological-brokerage",
@@ -2806,6 +2880,16 @@
           "type": "associated-with",
           "target": "moralized-market-reallocation"
         }
+      ],
+      "gloss": "A proposed reduction in the weight given to an existing audience's preferences.",
+      "scope_note": "A change in offerings alone does not establish such a discount.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-contribute-to",
+          "target": "substitutive-diversity",
+          "reason": "Giving existing preferences less weight can favor replacement over addition."
+        }
       ]
     },
     {
@@ -2838,7 +2922,10 @@
           "type": "associated-with",
           "target": "moralized-market-reallocation"
         }
-      ]
+      ],
+      "gloss": "A proposed use of an existing audience's demand to support a different allocation of resources.",
+      "scope_note": "The mechanism requires evidence about revenue and allocation.",
+      "definition_status": "provisional"
     },
     {
       "id": "institutional-legibility",
@@ -2918,7 +3005,10 @@
           "type": "depends-on",
           "target": "franchise-ontology"
         }
-      ]
+      ],
+      "gloss": "An account of a category in terms of its organizing features.",
+      "scope_note": "A category may have several competing internal definitions.",
+      "definition_status": "provisional"
     },
     {
       "id": "internalized-governor",
@@ -3114,7 +3204,17 @@
         "post-scarcity",
         "design"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Deliberate inconvenience or effort associated with a premium experience.",
+      "scope_note": "The effect depends on who bears the cost.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "synthetic-friction",
+          "reason": "A premium experience may deliberately introduce effort or inconvenience."
+        }
+      ]
     },
     {
       "id": "mastery-over-pleasure",
@@ -3227,7 +3327,10 @@
           "type": "supported-by",
           "target": "moral-coefficient-of-preference"
         }
-      ]
+      ],
+      "gloss": "A proposed shift in market resources guided by judgments about which preferences deserve support.",
+      "scope_note": "Separate stated moral reasons from observed allocation decisions.",
+      "definition_status": "provisional"
     },
     {
       "id": "moralized-portfolio-substitution",
@@ -3255,7 +3358,10 @@
           "type": "enabled-by",
           "target": "moral-coefficient-of-preference"
         }
-      ]
+      ],
+      "gloss": "A proposed replacement of offerings within a portfolio on grounds of moral evaluation.",
+      "scope_note": "A portfolio change can have several causes.",
+      "definition_status": "provisional"
     },
     {
       "id": "motor-intent-boundary",
@@ -3290,7 +3396,10 @@
         "simulation",
         "architecture"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An interface between an intended action and its physical or animated execution.",
+      "scope_note": "Specify what information passes across the interface.",
+      "definition_status": "provisional"
     },
     {
       "id": "museum-piece-preservation",
@@ -3320,6 +3429,16 @@
         {
           "type": "uses",
           "target": "prototype-cues"
+        }
+      ],
+      "gloss": "The retention of an object or form primarily as a historical exemplar.",
+      "scope_note": "Preservation can alter its relation to ordinary use.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "iconographic-survival",
+          "reason": "Preserving a historical exemplar can keep its visual signs available."
         }
       ]
     },
@@ -3457,6 +3576,16 @@
         {
           "type": "changes",
           "target": "identity-conditions"
+        }
+      ],
+      "gloss": "A proposed shift in the kind of thing a category is understood to identify.",
+      "scope_note": "A change in examples need not change the category's organizing kind.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-enable",
+          "target": "genre-label-conversion",
+          "reason": "A change in the category's organizing kind may broaden its use."
         }
       ]
     },
@@ -3838,6 +3967,16 @@
           "type": "uses",
           "target": "heritage-experience"
         }
+      ],
+      "gloss": "A label used primarily to signal recognized quality or status.",
+      "scope_note": "The label's prestige and its descriptive content can vary independently.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-coexist-with",
+          "target": "prestige-without-specificity",
+          "reason": "A label can signal status even when it distinguishes few features."
+        }
       ]
     },
     {
@@ -3934,7 +4073,10 @@
           "type": "supports",
           "target": "prestige-certification-mark"
         }
-      ]
+      ],
+      "gloss": "Recognition that conveys status while providing little information about distinctive features.",
+      "scope_note": "Assess prestige separately from the range of things the label covers.",
+      "definition_status": "provisional"
     },
     {
       "id": "primitive-vocabulary",
@@ -3971,7 +4113,10 @@
         "procedural-generation",
         "design"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A set of basic elements available for composing more complex structures.",
+      "scope_note": "Primitives depend on the chosen level of description.",
+      "definition_status": "provisional"
     },
     {
       "id": "procedural-visual-language",
@@ -4064,7 +4209,10 @@
           "type": "intensifies",
           "target": "semantic-drift"
         }
-      ]
+      ],
+      "gloss": "A process by which a prominent example becomes the default model of a category.",
+      "scope_note": "Other members can remain valid despite receiving less attention.",
+      "definition_status": "provisional"
     },
     {
       "id": "prototype-cues",
@@ -4094,6 +4242,16 @@
         {
           "type": "used-by",
           "target": "franchise-as-attraction"
+        }
+      ],
+      "gloss": "Features used to recognize or infer a category's typical example.",
+      "scope_note": "Cues can be learned from a narrow sample.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "prototype-inversion",
+          "reason": "Recognition cues can make a later exemplar the default interpretive lens."
         }
       ]
     },
@@ -4126,7 +4284,10 @@
           "type": "changes",
           "target": "franchise-personality"
         }
-      ]
+      ],
+      "gloss": "A shift in which a later exemplar becomes the lens for interpreting earlier members.",
+      "scope_note": "The earlier works need not change.",
+      "definition_status": "provisional"
     },
     {
       "id": "quality-legitimized-semantic-drift",
@@ -4909,7 +5070,10 @@
           "type": "generalizes",
           "target": "moralized-portfolio-substitution"
         }
-      ]
+      ],
+      "gloss": "A change in the mix of offerings that replaces some existing options with others.",
+      "scope_note": "The result depends on the market or collection being compared.",
+      "definition_status": "provisional"
     },
     {
       "id": "synthetic-friction",
@@ -5021,7 +5185,10 @@
         "design",
         "post-scarcity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The surrounding conditions that make particular short-term rewards salient or accessible.",
+      "scope_note": "Effects depend on the person's goals and alternatives.",
+      "definition_status": "provisional"
     },
     {
       "id": "trustworthiness-under-adversarial-reality-testing",
@@ -5138,7 +5305,17 @@
         "\"generative-systems\"",
         "\"agents\""
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Components that select actions with some independence within an environment.",
+      "scope_note": "Autonomy remains bounded by the available actions and information.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "motor-intent-boundary",
+          "reason": "An agent can pass an intended action to an execution component."
+        }
+      ]
     },
     {
       "id": "belief-revision-calibration-failure",
@@ -6856,7 +7033,10 @@
         "attention",
         "affect"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Selection of material that aligns with a current mood.",
+      "scope_note": "Alignment is a hypothesis about the selection process.",
+      "definition_status": "provisional"
     },
     {
       "id": "motivational-admissibility",
@@ -6899,7 +7079,17 @@
         "media-consumption",
         "motivation"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The conditions under which an option feels acceptable to pursue.",
+      "scope_note": "The conditions may change with goals and circumstances.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-constrain",
+          "target": "mood-congruent-selection",
+          "reason": "A mood-aligned option may still be excluded by other goals."
+        }
+      ]
     },
     {
       "id": "latent-feature-bundle",
@@ -7026,7 +7216,10 @@
         "media-consumption",
         "projects"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An experience or task regarded as unfinished and available for further engagement.",
+      "scope_note": "The boundary of completion depends on the goal.",
+      "definition_status": "provisional"
     },
     {
       "id": "deliberate-closure",
@@ -7061,7 +7254,17 @@
         "projects",
         "self-regulation"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An intentional decision to treat an experience or task as sufficiently complete.",
+      "scope_note": "Closure can be provisional.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-reduce",
+          "target": "closure-pressure",
+          "reason": "A decision to stop can resolve a task's demand for further engagement."
+        }
+      ]
     },
     {
       "id": "absorption-remainder",
@@ -7096,7 +7299,17 @@
         "learning",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed remainder of attention or engagement after an experience ends.",
+      "scope_note": "Its duration and effects require observation.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-intensify",
+          "target": "closure-pressure",
+          "reason": "Continuing engagement may contribute to a sense of unfinished experience."
+        }
+      ]
     },
     {
       "id": "affective-reinforcement",
@@ -7196,7 +7409,17 @@
         "media-theory",
         "cultural-consumption"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A sign chosen by an actor to communicate a meaning or affiliation.",
+      "scope_note": "The intended meaning may differ from the audience's reading.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-enable",
+          "target": "allegiance-inference",
+          "reason": "A chosen sign may prompt an inference about affiliation."
+        }
+      ]
     },
     {
       "id": "imposed-signifier",
@@ -7233,7 +7456,17 @@
         "media-theory",
         "cultural-consumption"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A sign whose social meaning is assigned to an actor by others.",
+      "scope_note": "The actor may reject the assigned meaning.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-enable",
+          "target": "allegiance-inference",
+          "reason": "Observers may infer affiliation from a meaning they assigned themselves."
+        }
+      ]
     },
     {
       "id": "allegiance-inference",
@@ -7268,7 +7501,10 @@
         "cultural-consumption",
         "culture-war"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An inference about affiliation drawn from a sign or practice.",
+      "scope_note": "A sign alone may provide weak evidence of commitment.",
+      "definition_status": "provisional"
     },
     {
       "id": "content-bypass",
@@ -7303,7 +7539,10 @@
         "semiotics",
         "cultural-consumption"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The displacement of attention from a message's substance toward its inferred affiliation.",
+      "scope_note": "Affiliation can also be relevant to interpreting a message.",
+      "definition_status": "provisional"
     },
     {
       "id": "coalitional-readability",
@@ -7338,7 +7577,17 @@
         "cultural-consumption",
         "culture-war"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The ease with which observers interpret a sign as indicating group affiliation.",
+      "scope_note": "Readability depends on shared conventions.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-intensify",
+          "target": "content-bypass",
+          "reason": "Easy affiliation cues can draw attention away from substantive claims."
+        }
+      ]
     },
     {
       "id": "semiotic-capture",
@@ -7377,7 +7626,17 @@
         "cultural-consumption",
         "culture-war"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed process in which a group gains disproportionate control over a sign's public meaning.",
+      "scope_note": "Competing interpretations may remain available.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-shape",
+          "target": "imposed-signifier",
+          "reason": "Control over a public meaning can constrain how others interpret a sign."
+        }
+      ]
     },
     {
       "id": "status-threat",
@@ -9547,7 +9806,10 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A pattern of transitions that viewers may interpret as rules of the depicted world.",
+      "scope_note": "A repeated technique can remain a presentational convention.",
+      "definition_status": "provisional"
     },
     {
       "id": "cartoon-causality",
@@ -9576,7 +9838,10 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A convention in which depicted effects follow expressive rules that can depart from ordinary physics.",
+      "scope_note": "The rules can be consistent within a work.",
+      "definition_status": "provisional"
     },
     {
       "id": "local-visual-physics",
@@ -9605,7 +9870,17 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The rules of movement and interaction that hold in a particular depiction.",
+      "scope_note": "Rules may vary between scenes or works.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-constrain",
+          "target": "ontologized-transition-grammar",
+          "reason": "Local interaction rules can constrain the transformations viewers expect."
+        }
+      ]
     },
     {
       "id": "semantic-continuity",
@@ -10221,7 +10496,17 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed effect in which the means of depiction become part of the depicted action.",
+      "scope_note": "A work can expose its framing without abandoning its fictional world.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-enable",
+          "target": "self-editing-character",
+          "reason": "An exposed means of depiction can become part of a character's action."
+        }
+      ]
     },
     {
       "id": "kinetic-ideography",
@@ -10250,7 +10535,10 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The use of movement patterns as recognizable signs of meaning.",
+      "scope_note": "Interpretation depends on the conventions available to viewers.",
+      "definition_status": "provisional"
     },
     {
       "id": "visual-syntax",
@@ -10382,7 +10670,17 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Meaning conveyed through changes in the shape or structure of a depicted body.",
+      "scope_note": "A shape change can also serve a purely decorative function.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "kinetic-ideography",
+          "reason": "A shape change can communicate meaning through motion."
+        }
+      ]
     },
     {
       "id": "temporal-punctuation",
@@ -10415,7 +10713,17 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The use of timing, pauses or temporal cuts to organize emphasis.",
+      "scope_note": "A pause can mark a boundary without changing the depicted action.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "formal-operator",
+          "reason": "A timed cut or pause can be treated as an operation on a sequence."
+        }
+      ]
     },
     {
       "id": "spatial-punctuation",
@@ -10448,7 +10756,17 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The use of framing or spatial arrangement to mark emphasis or separation.",
+      "scope_note": "Its effect depends on the surrounding composition.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "formal-operator",
+          "reason": "A change in framing can mark a boundary in the composition."
+        }
+      ]
     },
     {
       "id": "narrative-compression-through-motion",
@@ -10509,7 +10827,10 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A cue that signals a change in a depicted state.",
+      "scope_note": "The cue need not show every intermediate step.",
+      "definition_status": "provisional"
     },
     {
       "id": "representational-regime",
@@ -10957,7 +11278,17 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A defined operation that transforms an element of a representational system.",
+      "scope_note": "Specify the input, output and conditions of application.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-produce",
+          "target": "state-change-marker",
+          "reason": "An operation can create a cue that marks a transition."
+        }
+      ]
     },
     {
       "id": "medium-primitive",
@@ -10982,7 +11313,10 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A basic element or operation available in a medium's working vocabulary.",
+      "scope_note": "The choice of primitive depends on the level of analysis.",
+      "definition_status": "provisional"
     },
     {
       "id": "formal-invariant",
@@ -11011,7 +11345,17 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A property preserved under a specified transformation.",
+      "scope_note": "State which transformations are allowed before claiming invariance.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "identity-invariance-under-representation-change",
+          "reason": "A preserved property can provide a cue to identity across changes."
+        }
+      ]
     },
     {
       "id": "animation-grammar",
@@ -11144,7 +11488,17 @@
         "remix",
         "cultural-aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The insertion of material into a fictional setting so that it functions within the scene.",
+      "scope_note": "A graft can remain visibly foreign to the setting.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "vernacular-naturalization",
+          "reason": "A grafted element can be made plausible through the scene's speech conventions."
+        }
+      ]
     },
     {
       "id": "vernacular-transplantation",
@@ -11177,7 +11531,10 @@
         "remix",
         "cultural-aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The movement of a speech style or cultural convention into a new representational context.",
+      "scope_note": "The transplanted register can change its social associations.",
+      "definition_status": "provisional"
     },
     {
       "id": "register-incongruity",
@@ -11206,7 +11563,17 @@
         "remix",
         "cultural-aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A mismatch between the expected social register of a scene and the register used in it.",
+      "scope_note": "The mismatch may be deliberate and expressive.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-result-from",
+          "target": "vernacular-transplantation",
+          "reason": "A transplanted register can conflict with the expected setting."
+        }
+      ]
     },
     {
       "id": "vernacular-naturalization",
@@ -11239,7 +11606,17 @@
         "remix",
         "cultural-aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The establishment of a transplanted register as plausible within a new scene.",
+      "scope_note": "Plausibility depends on the audience's conventions.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-reduce",
+          "target": "register-incongruity",
+          "reason": "Repeated contextual cues can make a transplanted register feel plausible."
+        }
+      ]
     },
     {
       "id": "actor-body",
@@ -11272,7 +11649,10 @@
         "remix",
         "character"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A recorded body or gesture used as material for a new performance.",
+      "scope_note": "The original performer's actions constrain what can be inferred.",
+      "definition_status": "provisional"
     },
     {
       "id": "reaction-grammar",
@@ -11305,7 +11685,10 @@
         "remix",
         "character"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Recurring conventions for arranging reactions in audiovisual material.",
+      "scope_note": "A reaction's apparent cause can depend on the adjacent shot.",
+      "definition_status": "provisional"
     },
     {
       "id": "visual-sampling",
@@ -11381,7 +11764,17 @@
         "remix",
         "cultural-aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The reassignment of social associations to a sign in a new context.",
+      "scope_note": "The earlier association can remain recognizable.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "social-overwrite",
+          "reason": "Changed associations can contribute to a new reading of a character's identity."
+        }
+      ]
     },
     {
       "id": "cultural-omnivory",
@@ -11414,7 +11807,17 @@
         "remix",
         "cultural-aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A pattern of engagement with material from multiple cultural categories.",
+      "scope_note": "Breadth does not imply equal appreciation of every category.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "vernacular-transplantation",
+          "reason": "Familiarity with several registers can expand the material available for transplantation."
+        }
+      ]
     },
     {
       "id": "universal-visual-substrate",
@@ -11443,7 +11846,10 @@
         "remix",
         "cultural-aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed set of visible cues usable across different representational contexts.",
+      "scope_note": "Universality would require evidence across audiences and conventions.",
+      "definition_status": "provisional"
     },
     {
       "id": "seam-collapse",
@@ -11562,7 +11968,17 @@
         "remix",
         "character"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The assembly of recorded gestures into the appearance of a new performance.",
+      "scope_note": "Timing and framing can change the apparent intention.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "reaction-grammar",
+          "reason": "Arranged reactions can suggest a new performance."
+        }
+      ]
     },
     {
       "id": "social-overwrite",
@@ -11595,7 +12011,10 @@
         "remix",
         "character"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A reinterpretation that assigns a depicted figure a different social identity.",
+      "scope_note": "The source cues may continue to support other readings.",
+      "definition_status": "provisional"
     },
     {
       "id": "character-substrate",
@@ -12044,7 +12463,17 @@
         "remix",
         "character"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The use of recorded performance as an expressive resource in a remix.",
+      "scope_note": "Distinguish the source performance from the editor's contribution.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "actor-body",
+          "reason": "Recorded gestures can serve as material for the editor's performance."
+        }
+      ]
     },
     {
       "id": "vernacular-audiovisual-recomposition",

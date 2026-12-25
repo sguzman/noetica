@@ -1,5 +1,13 @@
 # Continuation state
 
+## Signs, visual grammar, remix and attention
+
+This pass developed 66 provisional definitions and scope notes using existing public registry identities. It added 33 local relationships with rationales and 25 provisional reviews. Totals are 912 concepts, 424 definitions, 185 local relationships and 301 reviews.
+
+The catalog validator loaded all records. The identity sequence is unchanged, and no duplicate local edges or review pairs were found. The wording-based suggestion generator returned zero unreviewed candidates. These checks do not establish semantic completeness. Proposed explanations remain provisional.
+
+No private source entries were imported and no articles were created. Continue with useful public catalog groups while preserving exclusions. Article cleanup C04 and C05 remains separate.
+
 ## Institutional dependence and limits on authority
 
 This pass developed 39 provisional definitions and scope notes using existing public registry identities. It added 15 local relationships with rationales and 15 provisional reviews. Totals are 912 concepts, 358 definitions, 152 local relationships and 276 reviews.
