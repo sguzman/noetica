@@ -4,6 +4,11 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
+if __package__:
+    from .audit_relationships import specialization_cycles
+else:
+    from audit_relationships import specialization_cycles
+
 KINDS = {"likely-duplicate", "compressed-expression", "near-equivalent", "process-and-state",
          "specialization", "process-and-result", "failure-mode", "contrast", "distinction",
          "corollary", "related", "distinct-uses"}
@@ -98,13 +103,30 @@ def render_concepts(root, out, write, layout, esc):
         domain_html += f'<section><h2>{esc(domain)}</h2><ul>' + "".join(f'<li>{link(cid, "../../")}</li>' for cid in sorted(members, key=lambda x: by_id[x]["term"].casefold())) + '</ul></section>'
     write(out, "concepts/domains/index.html", layout("Concept domains", domain_html, "../../"))
     candidates = hygiene_candidates(concepts, decisions)
+    cycles = specialization_cycles(concepts, decisions)
+    cycle_members = {cid for cycle in cycles for cid in cycle["members"]}
+    cycle_html = '<h2 id="specialization-cycles">Specialization cycles</h2><p>Cycles flag conflicting strict specialization claims. They do not establish equivalence.</p>'
+    for cycle in cycles:
+        cycle_html += '<article class="entry"><h3>' + ' · '.join(link(cid, "../../") for cid in cycle["members"]) + '</h3><ul>'
+        for arc in cycle["arcs"]:
+            origins = ", ".join(sorted({claim["origin"] for claim in arc["claims"]}))
+            cycle_html += f'<li>{link(arc["narrower"], "../../")} specializes {link(arc["broader"], "../../")} <span class="muted">({esc(origins)})</span></li>'
+        cycle_html += '</ul>'
+        if cycle["review_pairs"]:
+            cycle_html += '<p>Existing provisional reviews</p><ul>'
+            for review in cycle["review_pairs"]:
+                cycle_html += f'<li>{link(review["a"], "../../")} · {link(review["b"], "../../")} · {esc(review["kind"])}</li>'
+            cycle_html += '</ul>'
+        cycle_html += '</article>'
+    if not cycles:
+        cycle_html += '<p>No strict specialization cycles detected.</p>'
     reviewed_html = '<h2>Reviewed relationships</h2><p>These judgments remain provisional.</p>'
     for r in decisions:
         reviewed_html += f'<article class="entry"><h3>{link(r["a"], "../../")} · {link(r["b"], "../../")}</h3><p>{esc(r["kind"].replace("-", " "))} · {esc(r["reason"])}</p></article>'
     pending_html = '<h2>Awaiting review</h2><p>Suggestions come from source relationships or similar wording. Each needs a semantic review before a merge or new claim.</p>'
     for a, b, reasons in candidates:
         pending_html += f'<article class="entry" data-search="{esc(by_id[a]["term"] + " " + by_id[b]["term"])}"><h3>{link(a, "../../")} · {link(b, "../../")}</h3><p class="muted">{esc(", ".join(reasons))}</p></article>'
-    write(out, "concepts/hygiene/index.html", layout("Concept review", f'<h1>Concept review</h1><p>{len(decisions)} provisional decisions and {len(candidates)} suggested pairs.</p>' + reviewed_html + pending_html, "../../"))
+    write(out, "concepts/hygiene/index.html", layout("Concept review", f'<h1>Concept review</h1><p>{len(decisions)} provisional decisions and {len(candidates)} suggested pairs.</p>' + cycle_html + reviewed_html + pending_html, "../../"))
     for c in concepts:
         cid = c["id"]
         out_edges = "".join(f'<li>{esc(e["type"])} → {link(e["target"], "../../")}</li>' for e in c["relations"])
@@ -124,11 +146,13 @@ def render_concepts(root, out, write, layout, esc):
             body += f'<p>Source type: {esc(c["source_type"])}</p>'
         body += '<h2>Outgoing relations</h2>' + (f'<ul>{out_edges}</ul>' if out_edges else '<p>No recorded outgoing relations.</p>')
         body += '<h2>Incoming relations</h2>' + (f'<ul>{in_edges}</ul>' if in_edges else '<p>No recorded incoming relations.</p>')
+        if cid in cycle_members:
+            body += '<p><a href="../hygiene/index.html#specialization-cycles">This concept appears in a specialization cycle</a>.</p>'
         if review_html:
             body += f'<h2>Provisional review</h2><ul>{review_html}</ul>'
         write(out, f"concepts/{cid}/index.html", layout(c["term"], body, "../../"))
     graph = {"nodes": [{"id": c["id"], "term": c["term"], "domains": c["domains"], **({"gloss": c["gloss"]} if c.get("gloss") else {})} for c in concepts],
              "edges": [{"source": c["id"], "basis": "source", **e} for c in concepts for e in c["relations"]]
                       + [{"source": c["id"], "basis": "local-review", **e} for c in concepts for e in c.get("local_relations", [])],
-             "provisional_reviews": decisions}
+             "provisional_reviews": decisions, "specialization_cycles": cycles}
     write(out, "concepts/graph.json", json.dumps(graph, ensure_ascii=False, indent=2) + "\n")

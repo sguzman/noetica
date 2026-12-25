@@ -1,5 +1,9 @@
 """Regression tests for specialization cycle reporting."""
 import unittest
+from unittest.mock import patch
+import json
+from pathlib import Path
+import concept_catalog
 from audit_relationships import specialization_cycles
 
 
@@ -41,6 +45,22 @@ class SpecializationTests(unittest.TestCase):
         concepts = [concept(str(i), [edge("specializes", str(i + 1))]) for i in range(1500)]
         concepts.append(concept("1500"))
         self.assertEqual(specialization_cycles(concepts, []), [])
+
+    def test_cycle_appears_in_catalog_views(self):
+        concepts = [concept("a", [edge("specializes", "b")]),
+                    concept("b", [edge("specializes", "a")])]
+        for c in concepts:
+            c.update(term=c["id"], domains=[], source_materialization="entry")
+        pages = {}
+        def write(out, path, content):
+            pages[path] = content
+        def layout(title, body, prefix):
+            return body
+        with patch.object(concept_catalog, "load_concepts", return_value=(concepts, [])):
+            concept_catalog.render_concepts(Path("."), Path("."), write, layout, str)
+        self.assertIn('id="specialization-cycles"', pages["concepts/hygiene/index.html"])
+        self.assertIn("specialization cycle", pages["concepts/a/index.html"])
+        self.assertEqual(json.loads(pages["concepts/graph.json"])["specialization_cycles"][0]["members"], ["a", "b"])
 
     def test_unrelated_edge_types_do_not_create_cycle(self):
         concepts = [concept("a", [edge("specializes", "b")]),

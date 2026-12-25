@@ -1,5 +1,13 @@
 # Continuation state
 
+## Specialization audit in the public catalog
+
+The concept review page now displays strict specialization cycles, their source or local claims, and existing provisional reviews. Affected concept pages link to the review section. The graph export includes the same cycle data as the committed audit report.
+
+The site checker compares the graph with the audit report and checks the review section. Six relationship regression tests passed locally, including the view integration test. The saved audit matches the current registry. Full site build and deployment are pending CI verification for this change.
+
+Catalog totals remain 912 concepts, 424 definitions, 185 local relationships and 301 reviews. No identities, source claims or articles changed. Continue public catalog review while preserving exclusions.
+
 ## Specialization relationship audit
 
 The catalog audit found one strongly connected group containing Fallen, Rising Fallen and Established Fallen. Four inherited claims point in conflicting specialization directions. The existing provisional reviews support treating the latter two as subtypes of Fallen. The inherited claims and all identities remain intact.

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check built page coverage, internal local links, draft labels and safe HTML handling."""
 import argparse
+import json
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -33,6 +34,11 @@ def check(root, site):
     concepts, _ = load_concepts(root)
     for name in ("concepts/index.html", "concepts/domains/index.html", "concepts/hygiene/index.html", "concepts/graph.json"):
         require((site/name).is_file(), f"Missing concept output {name}")
+    graph = json.loads((site / "concepts/graph.json").read_text(encoding="utf-8"))
+    audit = json.loads((root / "concepts/relationship-audit.json").read_text(encoding="utf-8"))
+    require(graph.get("specialization_cycles") == audit["cycles"], "Graph specialization audit mismatch")
+    hygiene = (site / "concepts/hygiene/index.html").read_text(encoding="utf-8")
+    require('id="specialization-cycles"' in hygiene, "Missing specialization cycle view")
     for concept in concepts:
         require((site/"concepts"/concept["id"]/"index.html").is_file(), f"Missing concept page {concept['id']}")
     queue_page = (site/"research/index.html").read_text()
