@@ -939,7 +939,10 @@
           "target": "mastery-over-pleasure",
           "reason": "Visible abstention can be read as restraint, though the motive is not directly observable."
         }
-      ]
+      ],
+      "gloss": "Visible restraint that observers may interpret as a signal of status or self-control.",
+      "scope_note": "The signal does not establish the actor's motive.",
+      "definition_status": "provisional"
     },
     {
       "id": "constraint-substitution",
@@ -1022,7 +1025,17 @@
         "character-design",
         "procedural-generation"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A representation whose parts are assembled to produce an apparent figure or performance.",
+      "scope_note": "Distinguish the constructed figure from the editing process that animates it.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "primitive-vocabulary",
+          "reason": "A constructed figure can be assembled from a defined set of basic components."
+        }
+      ]
     },
     {
       "id": "consumer-semiotics",
@@ -1507,7 +1520,17 @@
         "modeling",
         "generative-systems"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Specifying desired properties and constraints so that a procedure can generate a concrete result.",
+      "scope_note": "A declaration still needs rules that resolve conflicts and unspecified properties.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "predicate-presence",
+          "reason": "A generator can treat a property as a constraint without instantiating it as a separate entity."
+        }
+      ]
     },
     {
       "id": "diegetic-cultural-setting",
@@ -1710,7 +1733,10 @@
         "temporality",
         "social-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The persistence of past exposures and practices in a person's present bodily condition.",
+      "scope_note": "A bodily outcome alone cannot identify the experiences that produced it.",
+      "definition_status": "provisional"
     },
     {
       "id": "epistemic-chain-of-custody",
@@ -1896,7 +1922,10 @@
           "type": "produces",
           "target": "haunted-reflexive-estrangement"
         }
-      ]
+      ],
+      "gloss": "A proposed arrangement of representational techniques that makes familiar cultural material appear unfamiliar.",
+      "scope_note": "Identify the techniques and the audience for whom the effect occurs.",
+      "definition_status": "provisional"
     },
     {
       "id": "expressive-animation",
@@ -1976,7 +2005,10 @@
         "political-theory",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed broad status category for actors defined by their relationship to a changing hierarchy.",
+      "scope_note": "Rising Fallen and Established Fallen distinguish different positions within the proposed category.",
+      "definition_status": "provisional"
     },
     {
       "id": "fallen-village",
@@ -4179,7 +4211,14 @@
       "domain_basis": "normalized-source",
       "gloss": "A shift in the features or practices that carry recognized status.",
       "scope_note": "A shift in status can coexist with continued value in the earlier feature.",
-      "definition_status": "provisional"
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-encourage",
+          "target": "conspicuous-abstention",
+          "reason": "If restraint gains recognition, observers may see visible abstention more often."
+        }
+      ]
     },
     {
       "id": "prestige-without-specificity",
@@ -5131,7 +5170,17 @@
         "political-theory",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A difference between a person's expected or claimed standing and the standing recognized in a specified setting.",
+      "scope_note": "The comparison requires a reference group and period.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-contribute-to",
+          "target": "status-threat",
+          "reason": "A gap in expected and recognized standing can be experienced as a threat."
+        }
+      ]
     },
     {
       "id": "structural-anti-male-bias",
@@ -5415,7 +5464,10 @@
         "political-theory",
         "anthropology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed model of community organized around enduring local relationships and reciprocal practices.",
+      "scope_note": "The term names an analytical pole and need not denote a literal settlement.",
+      "definition_status": "provisional"
     },
     {
       "id": "autonomous-agents",
@@ -5588,7 +5640,10 @@
         "animation",
         "procedural-generation"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A design principle that makes a character's traits legible through posture, movement and gesture.",
+      "scope_note": "Visible behavior can suggest a trait without uniquely establishing it.",
+      "definition_status": "provisional"
     },
     {
       "id": "causal-legibility",
@@ -6128,7 +6183,17 @@
         "political-theory",
         "social engineering"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed form of intervention that reorganizes social life through categories used to describe a population.",
+      "scope_note": "Assess the actual intervention and its effects before attributing a general mechanism.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-threaten",
+          "target": "village-continuity",
+          "reason": "An intervention based on administrative categories can disrupt relationships it fails to represent."
+        }
+      ]
     },
     {
       "id": "false-precision",
@@ -6209,7 +6274,10 @@
         "anthropology",
         "identity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The proposition that being regarded as a foreigner depends partly on one's relationship to a community.",
+      "scope_note": "Legal nationality and local belonging can differ.",
+      "definition_status": "provisional"
     },
     {
       "id": "gaslighting-epistemic-fraud",
@@ -6294,7 +6362,17 @@
         "generative-systems",
         "modeling"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The construction of models whose rules generate instances or behaviors from specified inputs.",
+      "scope_note": "A model's range depends on the rules and inputs it permits.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "declarative-character",
+          "reason": "Generation rules can realize a character from specified attributes."
+        }
+      ]
     },
     {
       "id": "institutional-mediation",
@@ -6432,7 +6510,17 @@
         "social-theory",
         "political-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed measure of the availability of routes into different positions of status.",
+      "scope_note": "Specify which routes are feasible and how their accessibility is compared.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-reduce",
+          "target": "status-discrepancy",
+          "reason": "Accessible routes to valued positions can reduce a gap when the routes confer the expected standing."
+        }
+      ]
     },
     {
       "id": "managed-dependency",
@@ -6555,7 +6643,17 @@
         "research-infrastructure",
         "ontology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed step in which a represented category becomes an explicit entity or structure in a model.",
+      "scope_note": "Distinguish an entity in the model from an attribute used to classify it.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-change",
+          "target": "predicate-presence",
+          "reason": "Making a property an explicit entity changes how the model represents it."
+        }
+      ]
     },
     {
       "id": "political-domestication",
@@ -6594,7 +6692,17 @@
         "liberalism",
         "governance"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed process by which institutions channel political activity into forms they can administer.",
+      "scope_note": "The claim requires identifying the institution, channel and excluded alternatives.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "institutional-mediation",
+          "reason": "Institutional channels can make some forms of political activity easier to administer."
+        }
+      ]
     },
     {
       "id": "political-morality-as-a-status-ordering-technology",
@@ -6633,7 +6741,17 @@
         "morality",
         "status and prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed account of moral language as a means of ranking political actors or groups.",
+      "scope_note": "A moral argument can express genuine principles while also affecting status.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-shape",
+          "target": "status-threat",
+          "reason": "Moral ranking can make a change in standing salient to those affected."
+        }
+      ]
     },
     {
       "id": "predicate-presence",
@@ -6664,7 +6782,10 @@
         "research-infrastructure",
         "ontology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The presence of a property or classification in a representation without a separate entity for it.",
+      "scope_note": "The distinction depends on the model's chosen representation.",
+      "definition_status": "provisional"
     },
     {
       "id": "pressure-valves",
@@ -6760,7 +6881,10 @@
         "institutional-design",
         "status and prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed status group whose position creates persistent costs of maintaining recognition or expectations.",
+      "scope_note": "Identify the costs and evidence of their distribution rather than assuming a shared psychology.",
+      "definition_status": "provisional"
     },
     {
       "id": "reciprocal-morality",
@@ -6803,7 +6927,10 @@
         "social-theory",
         "anthropology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A moral orientation in which obligations are shaped by repeated exchanges and mutual expectations.",
+      "scope_note": "Reciprocity can coexist with unequal power or disputed obligations.",
+      "definition_status": "provisional"
     },
     {
       "id": "seamless-replacement-of-disproven-explanations",
@@ -6931,7 +7058,10 @@
         "media-theory",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The use of one sign or object in place of another to represent a meaning or satisfy a perceived need.",
+      "scope_note": "The substitution can change the experience without providing the original object or outcome.",
+      "definition_status": "provisional"
     },
     {
       "id": "totalization",
@@ -7058,7 +7188,10 @@
         "anthropology",
         "resilience"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The persistence of valued local relationships and practices through changes in their arrangements.",
+      "scope_note": "Specify which relationships persist and which have been replaced.",
+      "definition_status": "provisional"
     },
     {
       "id": "tone-lock",
@@ -7848,7 +7981,10 @@
         "political-theory",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A perceived or actual challenge to a person's or group's recognized standing.",
+      "scope_note": "Perceived threat and observed loss of status are distinct.",
+      "definition_status": "provisional"
     },
     {
       "id": "status-broker",
@@ -7941,7 +8077,10 @@
         "social-theory",
         "political-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A community whose members' activities depend substantially on continuing local relationships.",
+      "scope_note": "The degree of embeddedness can differ across activities.",
+      "definition_status": "provisional"
     },
     {
       "id": "village-rebellion-vs-revolution",
@@ -8152,7 +8291,10 @@
         "anthropology",
         "political-economy"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The priority given to maintaining reliable access to the means of everyday living.",
+      "scope_note": "Specify whose security is protected and which competing goals are deferred.",
+      "definition_status": "provisional"
     },
     {
       "id": "local-embeddedness",
@@ -8195,7 +8337,17 @@
         "anthropology",
         "networks"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The extent to which an actor or activity is integrated into local relationships.",
+      "scope_note": "Residence alone does not establish reciprocal ties.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "village-continuity",
+          "reason": "Continuing local ties can sustain practices through institutional change."
+        }
+      ]
     },
     {
       "id": "repeated-reciprocity",
@@ -8238,7 +8390,17 @@
         "anthropology",
         "cooperation"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A pattern of exchange in which participants expect responses across multiple interactions.",
+      "scope_note": "Repeated exchange can be unequal or coercive.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "reciprocal-morality",
+          "reason": "Repeated exchanges can sustain expectations of mutual obligation."
+        }
+      ]
     },
     {
       "id": "ascetic-laundering",
@@ -8271,7 +8433,10 @@
         "moral psychology",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed use of renunciation to obscure the origins of an advantage or responsibility.",
+      "scope_note": "Renunciation alone does not establish concealment.",
+      "definition_status": "provisional"
     },
     {
       "id": "ascetic-paradox",
@@ -8304,7 +8469,10 @@
         "moral psychology",
         "status and prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed tension in which renouncing status or pleasure can itself become a source of status.",
+      "scope_note": "The tension depends on how the renunciation is recognized.",
+      "definition_status": "provisional"
     },
     {
       "id": "border-constitutionalism",
@@ -8807,7 +8975,10 @@
         "social theory",
         "moral psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The proposition that a change of status cannot erase the historical fact of a prior position.",
+      "scope_note": "Later conduct can still change obligations and relationships.",
+      "definition_status": "provisional"
     },
     {
       "id": "internal-despotism",
@@ -8840,7 +9011,10 @@
         "fallen-village theory",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A metaphor for self-regulation in which one internal standard exercises unchecked authority over other concerns.",
+      "scope_note": "The metaphor does not identify a clinical condition.",
+      "definition_status": "provisional"
     },
     {
       "id": "models-dont-confer-title",
@@ -8912,7 +9086,10 @@
         "social theory",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The loss of distinctions between moral categories that serve different evaluative purposes.",
+      "scope_note": "A shared standard is not a collapse when the distinction is irrelevant to the decision.",
+      "definition_status": "provisional"
     },
     {
       "id": "moral-equality-moral-non-equivalence",
@@ -8945,7 +9122,17 @@
         "social theory",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The distinction between equal moral standing and equal evaluation of every action or claim.",
+      "scope_note": "Specify the kind of equality and the grounds for differing evaluations.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-counter",
+          "target": "moral-category-collapse",
+          "reason": "Distinguishing standing from evaluation can preserve a relevant moral distinction."
+        }
+      ]
     },
     {
       "id": "prestige-without-sovereignty",
@@ -9058,7 +9245,17 @@
         "anti-domination",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed capacity to retain authority over one's choices while examining one's motives and self-descriptions.",
+      "scope_note": "The term does not imply complete knowledge or control of mental life.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "interpretive-sovereignty",
+          "reason": "Authority over one's choices can include rejecting an interpretation of oneself."
+        }
+      ]
     },
     {
       "id": "recognition-hunger-recognition-terror",
@@ -9091,7 +9288,17 @@
         "moral psychology",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed tension between seeking recognition and fearing the exposure that recognition can bring.",
+      "scope_note": "The two responses need not occur together in every case.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-intensify",
+          "target": "fallen-humiliation-hazard",
+          "reason": "A conflict over recognition may heighten sensitivity to status loss."
+        }
+      ]
     },
     {
       "id": "reflexive-surplus",
@@ -9203,7 +9410,10 @@
         "asceticism",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The deliberate relinquishment or suppression of one's own interests or claims.",
+      "scope_note": "Distinguish voluntary restraint from pressure to deny one's standing.",
+      "definition_status": "provisional"
     },
     {
       "id": "submission-to-correction",
@@ -9384,7 +9594,10 @@
         "anti-domination",
         "moral psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed contrast between personal authority over self-interpretation and shared rules for external relationships.",
+      "scope_note": "The metaphor does not justify unilateral authority over other people.",
+      "definition_status": "provisional"
     },
     {
       "id": "fallen-humiliation-hazard",
@@ -9417,7 +9630,10 @@
         "moral psychology",
         "status and prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed risk that status loss and humiliation can obstruct constructive correction.",
+      "scope_note": "The risk is contingent and does not establish an individual's motives.",
+      "definition_status": "provisional"
     },
     {
       "id": "humiliation-to-monster-pathway",
@@ -9444,7 +9660,10 @@
           "type": "counteracted-by",
           "target": "fallen-corrigibility"
         }
-      ]
+      ],
+      "gloss": "A proposed sequence in which humiliation may contribute to harmful responses under additional conditions.",
+      "scope_note": "Humiliation does not inevitably produce harm. Specify intermediate mechanisms.",
+      "definition_status": "provisional"
     },
     {
       "id": "correction-without-self-abnegation",
@@ -9528,7 +9747,17 @@
         "moral psychology",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed attempt to resolve responsibility for past status by denying one's present standing.",
+      "scope_note": "The framework distinguishes accountability from loss of agency.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-produce",
+          "target": "internal-despotism",
+          "reason": "A rule demanding self-erasure can subordinate other concerns to a single standard."
+        }
+      ]
     },
     {
       "id": "fallen-constitutionalism",
@@ -9637,7 +9866,10 @@
         "anti-domination",
         "moral psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A metaphor for the relation between internal capacity and boundaries on its exercise toward others.",
+      "scope_note": "Interpret the metaphor through the specific boundary being proposed.",
+      "definition_status": "provisional"
     },
     {
       "id": "psychic-sovereignty-epistemic-submission-social-non-domination",
@@ -13212,8 +13444,14 @@
       "term": "Moralized grievance",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "moral psychology"
+      ],
+      "relations": [],
+      "gloss": "A grievance framed as a violation of a moral obligation or entitlement.",
+      "scope_note": "The moral framing does not by itself establish the validity of the claim.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "compensatory-transgression",
@@ -15020,7 +15258,14 @@
       "gloss": "A medium of exchange or accounting used within a game economy.",
       "scope_note": "Games differ in who controls issuance, transfer and redemption.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "monetary-topology",
+          "reason": "A game economy can be described by the connections through which its balances move."
+        }
+      ]
     },
     {
       "id": "game-money",
@@ -15114,7 +15359,14 @@
       "gloss": "Control over the rules for issuing, changing, redeeming or ending a monetary system.",
       "scope_note": "Authority can be divided among institutions and holders. The term does not assume a single sovereign actor.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-be-described-by",
+          "target": "currency-sovereignty",
+          "reason": "The distribution of authority over a particular currency can clarify who controls its monetary rules."
+        }
+      ]
     },
     {
       "id": "currency-sovereignty",
@@ -15128,7 +15380,14 @@
       "gloss": "The distribution of authority over a currency's creation, transfer and redemption.",
       "scope_note": "The relevant powers can differ by currency and by the rights held by users.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-vary-with",
+          "target": "redemption-asymmetry",
+          "reason": "Different acquisition and redemption rights can distribute control unevenly."
+        }
+      ]
     },
     {
       "id": "issuer-sovereignty",
@@ -15324,7 +15583,14 @@
       "gloss": "A source that introduces units of a currency into circulation.",
       "scope_note": "Measure gross issuance separately from transfers between existing holders.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "contrasts-with",
+          "target": "currency-sink",
+          "reason": "Issuance adds circulating units, while a sink removes them."
+        }
+      ]
     },
     {
       "id": "currency-sink",
@@ -15660,7 +15926,14 @@
       "gloss": "A proposed loss of monetary value associated with balances that do not circulate.",
       "scope_note": "Noncirculation alone does not establish dilution. Identify the valuation mechanism.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-be-compared-with",
+          "target": "redemption-dilution",
+          "reason": "A claim about noncirculation needs a separate account of how redemption value changes."
+        }
+      ]
     },
     {
       "id": "monetization-dilution",
@@ -15768,7 +16041,14 @@
       "gloss": "Game currency whose ownership or usable balance can persist beyond the operator that issued it.",
       "scope_note": "A transferable token alone does not guarantee acceptance or useful purchasing power elsewhere.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "currency-layer-architecture",
+          "reason": "Portability may require rules for transferring balances between systems."
+        }
+      ]
     },
     {
       "id": "operator-independent-game-ownership",
@@ -15799,7 +16079,14 @@
       "gloss": "A division of monetary control in which an operator manages the system while holders retain meaningful ownership or transfer rights.",
       "scope_note": "The arrangement depends on which rights remain enforceable when the operator changes its rules.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "currency-sovereignty-hierarchy",
+          "reason": "A division of control provides dimensions for comparing holder discretion."
+        }
+      ]
     },
     {
       "id": "game-state-asset-sovereignty-split",
@@ -15957,7 +16244,14 @@
       "gloss": "An ordering of currencies by the discretion their holders have over use, transfer and redemption.",
       "scope_note": "The ordering depends on the powers being compared. Different rights may produce different rankings.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "monetary-topology",
+          "reason": "Transfer and conversion links help specify which choices holders have."
+        }
+      ]
     },
     {
       "id": "purpose-bound-currency",
@@ -16293,7 +16587,14 @@
       "gloss": "An arrangement in which a currency can discharge an obligation to a public authority.",
       "scope_note": "The value and scope depend on the taxes and acceptance rules involved.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-be-compared-with",
+          "target": "redemption-prohibition",
+          "reason": "Acceptance for a tax obligation defines one redemption route whose limits can be stated."
+        }
+      ]
     },
     {
       "id": "tax-value-floor",
@@ -16637,7 +16938,14 @@
       "gloss": "Persistent demand to exchange claims between systems that restrict how those claims can be used.",
       "scope_note": "Demand for conversion can exist even when the issuer refuses it.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-follow",
+          "target": "redemption-asymmetry",
+          "reason": "An imbalance in exchange rights can generate demand for conversion under some conditions."
+        }
+      ]
     },
     {
       "id": "sovereign-exchange-institutionalization",
@@ -17032,7 +17340,14 @@
       "gloss": "The principle that a claim or experience can deserve a hearing without granting its bearer final control.",
       "scope_note": "A hearing may affect a decision even when the claimant has no veto.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-clarify",
+          "target": "internal-standing",
+          "reason": "An internal voice can receive consideration without final decision authority."
+        }
+      ]
     },
     {
       "id": "internal-sovereignty",
@@ -17366,8 +17681,14 @@
       "term": "Interpretive sovereignty",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology"
+      ],
+      "relations": [],
+      "gloss": "Authority to accept, revise or reject interpretations of one's experience.",
+      "scope_note": "Interpretive authority does not make every interpretation factually correct.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "epistemic-sovereignty",
@@ -17396,8 +17717,14 @@
       "term": "Sovereignty problem",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "political theory"
+      ],
+      "relations": [],
+      "gloss": "A question about who has final authority over a decision or domain.",
+      "scope_note": "Specify the decision, the parties and the limits of authority.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "authorship-threat",
@@ -17468,8 +17795,21 @@
       "term": "Self-interrogation",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self knowledge"
+      ],
+      "relations": [],
+      "gloss": "The practice of questioning one's own reasons, beliefs or motives.",
+      "scope_note": "The inquiry can be bounded by relevance and stopping rules.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "analytical-exposure",
+          "reason": "Making a premise explicit permits examination of its role in a self-interpretation."
+        }
+      ],
+      "domain_basis": "local-provisional"
     },
     {
       "id": "self-audit",
@@ -18421,7 +18761,14 @@
       "gloss": "The recognized place of an internal voice in making a claim or speaking for the self.",
       "scope_note": "Its authority can vary with the decision. Being heard need not grant final control.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-coexist-with",
+          "target": "containment",
+          "reason": "Acknowledging an internal state can coexist with limits on its actions."
+        }
+      ]
     },
     {
       "id": "internal-jurisdiction",
@@ -18584,7 +18931,14 @@
       "gloss": "An alternate formulation emphasizing the firmness of a limit placed on an internal state’s behavior.",
       "scope_note": "The wording appears close to containment and should be preserved as an alternate pending review.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-clarify",
+          "target": "containment-without-cruelty",
+          "reason": "A firm limit can be distinguished from punitive treatment of the underlying experience."
+        }
+      ]
     },
     {
       "id": "containment-without-cruelty",
@@ -18694,16 +19048,35 @@
       "term": "Analytical exposure",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "epistemology"
+      ],
+      "relations": [],
+      "gloss": "Making an assumption or reasoning process available for examination.",
+      "scope_note": "Exposure alone does not establish that the exposed claim is false.",
+      "definition_status": "provisional",
+      "domain_basis": "local-provisional"
     },
     {
       "id": "no-diplomatic-immunity-for-the-self",
       "term": "No diplomatic immunity for the self",
       "materialization": "registry-only",
       "source_materialization": "registry-only",
-      "domains": [],
-      "relations": []
+      "domains": [
+        "self knowledge"
+      ],
+      "relations": [],
+      "gloss": "A proposed rule that self-interpretations remain open to scrutiny.",
+      "scope_note": "The rule does not require unbounded or punitive self-examination.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-constrain",
+          "target": "self-exemption",
+          "reason": "The proposed rule rejects an automatic exemption for one's own self-model."
+        }
+      ],
+      "domain_basis": "local-provisional"
     },
     {
       "id": "subpoena-power-of-introspection",
@@ -19165,7 +19538,10 @@
         "phenomenology",
         "intellectual-history"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A metaphor for bringing previously unexamined aspects of experience into conscious reflection.",
+      "scope_note": "Greater awareness does not imply complete control.",
+      "definition_status": "provisional"
     },
     {
       "id": "psychological-territory",
@@ -20133,7 +20509,10 @@
         "philosophy-of-mind",
         "self-governance"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The proposed capacity to make deliberate choices with the information available to conscious reflection.",
+      "scope_note": "Distinguish decision authority from accurate access to every motive.",
+      "definition_status": "provisional"
     },
     {
       "id": "retreating-frontier",
@@ -20254,7 +20633,10 @@
         "religion",
         "literature"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed historical shift toward practices that examine inner experience and motives.",
+      "scope_note": "Its timing and extent depend on the traditions and sources examined.",
+      "definition_status": "provisional"
     },
     {
       "id": "protestant-recursive-examination",
@@ -20371,7 +20753,10 @@
         "religion",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed transfer of practices of self-examination from religious to other settings.",
+      "scope_note": "Identify specific practices and evidence of transmission.",
+      "definition_status": "provisional"
     },
     {
       "id": "making-the-self-available-to-itself",
@@ -20576,6 +20961,16 @@
         {
           "type": "constrained-by",
           "target": "self-opacity"
+        }
+      ],
+      "gloss": "The distinction between finding existing features of oneself and forming new ones through reflection or action.",
+      "scope_note": "A process may involve both discovery and creation.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-inform",
+          "target": "psychological-refactoring",
+          "reason": "A revision may reveal existing habits while creating new ones."
         }
       ]
     },
@@ -21261,7 +21656,14 @@
       "gloss": "A proposal to assign different decisions to internal constituencies according to the stage and kind of work involved.",
       "scope_note": "The assignment is a practical rule to examine and revise. It does not establish separate persons.",
       "definition_status": "provisional",
-      "domain_basis": "local-provisional"
+      "domain_basis": "local-provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "standing-is-not-sovereignty",
+          "reason": "Assigning decision authority by task can distinguish a hearing from a final decision."
+        }
+      ]
     },
     {
       "id": "constitutional-creative-order",

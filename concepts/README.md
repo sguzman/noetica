@@ -33,3 +33,9 @@ The audit normalizes `specializes` and `generalizes` into narrower-to-broader di
 `corollaries.json` records local arguments linked to existing concepts. Each record states its assumptions, conclusion and derivation. The conclusion is conditional on the assumptions and does not establish that they hold in a particular case. The catalog displays these arguments on a dedicated page and links them from the associated concepts. They are included in the graph export.
 
 Run `python3 tooling/test_concept_corollaries.py` for schema and rendering tests. The Nix build also validates the records and checks the exported graph.
+
+## Development coverage
+
+The catalog's coverage page separates records with provisional definitions, records with public context but no definition, and label-only records. The classification uses existing public metadata and source links. Label-only records are not assigned meanings from their names alone. Further development requires adequate authorized context.
+
+The graph export includes the same partition. Run `python3 tooling/test_catalog_coverage.py` for regression tests.

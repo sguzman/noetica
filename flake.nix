@@ -19,6 +19,7 @@
           PYTHONDONTWRITEBYTECODE=1 python "$src/tooling/test_revisions.py"
           PYTHONDONTWRITEBYTECODE=1 python "$src/tooling/test_relationship_audit.py"
           PYTHONDONTWRITEBYTECODE=1 python "$src/tooling/test_concept_corollaries.py"
+          PYTHONDONTWRITEBYTECODE=1 python "$src/tooling/test_catalog_coverage.py"
           PYTHONDONTWRITEBYTECODE=1 python "$src/tooling/audit_relationships.py" --root "$src" --check
           python "$src/tooling/build.py" --root "$src" --out "$out"
           python "$src/tooling/check.py" --root "$src" --site "$out"

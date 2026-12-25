@@ -32,13 +32,16 @@ def check(root, site):
                 require("Evidence and limitations ledger" in content and "Inherited revision history" not in content,
                         "Incorrect native research panels")
     concepts, _ = load_concepts(root)
-    for name in ("concepts/index.html", "concepts/domains/index.html", "concepts/hygiene/index.html", "concepts/graph.json", "concepts/corollaries/index.html"):
+    for name in ("concepts/index.html", "concepts/domains/index.html", "concepts/hygiene/index.html", "concepts/graph.json", "concepts/corollaries/index.html", "concepts/coverage/index.html"):
         require((site/name).is_file(), f"Missing concept output {name}")
     graph = json.loads((site / "concepts/graph.json").read_text(encoding="utf-8"))
     audit = json.loads((root / "concepts/relationship-audit.json").read_text(encoding="utf-8"))
     require(graph.get("specialization_cycles") == audit["cycles"], "Graph specialization audit mismatch")
     corollaries = json.loads((root / "concepts/corollaries.json").read_text(encoding="utf-8"))["corollaries"]
     require(graph.get("conditional_corollaries") == corollaries, "Graph corollary mismatch")
+    coverage = graph.get("development_coverage", {})
+    require(set(coverage) == {"defined", "context-available", "label-only"}, "Missing coverage groups")
+    require(sorted(cid for group in coverage.values() for cid in group) == sorted(c["id"] for c in concepts), "Coverage must partition concept IDs")
     hygiene = (site / "concepts/hygiene/index.html").read_text(encoding="utf-8")
     require('id="specialization-cycles"' in hygiene, "Missing specialization cycle view")
     for concept in concepts:

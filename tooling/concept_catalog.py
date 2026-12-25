@@ -7,9 +7,11 @@ from pathlib import Path
 if __package__:
     from .audit_relationships import specialization_cycles
     from .concept_corollaries import load_corollaries
+    from .catalog_coverage import coverage_groups
 else:
     from audit_relationships import specialization_cycles
     from concept_corollaries import load_corollaries
+    from catalog_coverage import coverage_groups
 
 KINDS = {"likely-duplicate", "compressed-expression", "near-equivalent", "process-and-state",
          "specialization", "process-and-result", "failure-mode", "contrast", "distinction",
@@ -78,6 +80,7 @@ def hygiene_candidates(concepts, decisions):
 def render_concepts(root, out, write, layout, esc):
     concepts, decisions = load_concepts(root)
     by_id = {c["id"]: c for c in concepts}
+    coverage = coverage_groups(concepts)
     corollaries = load_corollaries(root, set(by_id))
     corollary_links = defaultdict(list)
     for item in corollaries:
@@ -103,7 +106,7 @@ def render_concepts(root, out, write, layout, esc):
         gloss = f'<p>{esc(c["gloss"])}</p>' if c.get("gloss") else ""
         return f'<article class="entry" data-search="{search}"><h2>{link(c["id"], prefix)}</h2>{gloss}<p class="muted">{esc(c["id"])}</p></article>'
     search = '<label class="search">Filter concepts<input id="filter" type="search" autocomplete="off" placeholder="Search…"></label><p id="result-count" aria-live="polite"></p>'
-    intro = f'<h1>Concepts</h1><p>{len(concepts)} registered concepts. Browse their relationships and review possible overlaps.</p><p><a href="domains/index.html">Browse domains</a> · <a href="hygiene/index.html">Concept review</a> · <a href="corollaries/index.html">Conditional corollaries</a></p>'
+    intro = f'<h1>Concepts</h1><p>{len(concepts)} registered concepts. Browse their relationships and review possible overlaps.</p><p><a href="domains/index.html">Browse domains</a> · <a href="hygiene/index.html">Concept review</a> · <a href="corollaries/index.html">Conditional corollaries</a> · <a href="coverage/index.html">Development coverage</a></p>'
     write(out, "concepts/index.html", layout("Concepts", intro + search + "".join(card(c, "../") for c in sorted(concepts, key=lambda c: c["term"].casefold())), "../"))
     domain_html = '<h1>Concept domains</h1><p>Domains include normalized source labels and provisional local classifications.</p>'
     for domain, members in sorted(domains.items()):
@@ -134,6 +137,12 @@ def render_concepts(root, out, write, layout, esc):
     for a, b, reasons in candidates:
         pending_html += f'<article class="entry" data-search="{esc(by_id[a]["term"] + " " + by_id[b]["term"])}"><h3>{link(a, "../../")} · {link(b, "../../")}</h3><p class="muted">{esc(", ".join(reasons))}</p></article>'
     write(out, "concepts/hygiene/index.html", layout("Concept review", f'<h1>Concept review</h1><p>{len(decisions)} provisional decisions and {len(candidates)} suggested pairs.</p>' + cycle_html + reviewed_html + pending_html, "../../"))
+    coverage_html = '<h1>Development coverage</h1><p>Definitions are provisional. Label-only records need additional authorized context before their meanings can be assessed.</p>'
+    labels = {"defined": "Provisional definitions", "context-available": "Public context available", "label-only": "Label only"}
+    for group, members in coverage.items():
+        coverage_html += f'<section><h2>{esc(labels[group])} · {len(members)}</h2><ul>'
+        coverage_html += ''.join(f'<li>{link(cid, "../../")}</li>' for cid in members) + '</ul></section>'
+    write(out, "concepts/coverage/index.html", layout("Development coverage", coverage_html, "../../"))
     cor_html = '<h1>Conditional corollaries</h1><p>Local arguments whose conclusions depend on the stated assumptions. They do not establish that the assumptions hold in practice.</p>'
     for item in corollaries:
         cor_html += f'<article class="entry" id="{esc(item["id"])}"><h2>{esc(item["conclusion"])}</h2><p>Concepts: ' + ' · '.join(link(cid, "../../") for cid in item["concepts"]) + '</p><h3>Assumptions</h3><ul>'
@@ -171,5 +180,5 @@ def render_concepts(root, out, write, layout, esc):
     graph = {"nodes": [{"id": c["id"], "term": c["term"], "domains": c["domains"], **({"gloss": c["gloss"]} if c.get("gloss") else {})} for c in concepts],
              "edges": [{"source": c["id"], "basis": "source", **e} for c in concepts for e in c["relations"]]
                       + [{"source": c["id"], "basis": "local-review", **e} for c in concepts for e in c.get("local_relations", [])],
-             "provisional_reviews": decisions, "specialization_cycles": cycles, "conditional_corollaries": corollaries}
+             "provisional_reviews": decisions, "specialization_cycles": cycles, "conditional_corollaries": corollaries, "development_coverage": coverage}
     write(out, "concepts/graph.json", json.dumps(graph, ensure_ascii=False, indent=2) + "\n")

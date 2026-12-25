@@ -2205,6 +2205,174 @@
       "kind": "process-and-result",
       "reason": "The proposed pipeline concerns the steps from values to design. Allocation is one possible decision in that sequence.",
       "status": "provisional"
+    },
+    {
+      "a": "fallen",
+      "b": "village",
+      "kind": "contrast",
+      "reason": "The proposed model contrasts status displacement with locally sustained continuity. Neither pole describes every person or settlement.",
+      "status": "provisional"
+    },
+    {
+      "a": "status-discrepancy",
+      "b": "status-threat",
+      "kind": "distinction",
+      "reason": "Discrepancy is a gap in standing. Threat concerns a possible loss or perceived challenge.",
+      "status": "provisional"
+    },
+    {
+      "a": "local-embeddedness",
+      "b": "embedded-community",
+      "kind": "distinction",
+      "reason": "Embeddedness describes the degree of integration. A community is the setting in which ties are maintained.",
+      "status": "provisional"
+    },
+    {
+      "a": "repeated-reciprocity",
+      "b": "reciprocal-morality",
+      "kind": "process-and-result",
+      "reason": "Repeated exchange can sustain reciprocal expectations, although exchange alone does not establish a moral norm.",
+      "status": "provisional"
+    },
+    {
+      "a": "village-continuity",
+      "b": "adaptive-continuity",
+      "kind": "specialization",
+      "reason": "The first concerns local relationships and practices. The second can apply to a wider range of arrangements.",
+      "status": "provisional"
+    },
+    {
+      "a": "constructive-puppet",
+      "b": "constructive-puppetry",
+      "kind": "distinction",
+      "reason": "The puppet is the assembled figure. Puppetry concerns the process of making recorded elements perform.",
+      "status": "provisional"
+    },
+    {
+      "a": "predicate-presence",
+      "b": "ontological-materialization",
+      "kind": "distinction",
+      "reason": "A predicate can classify an object without being represented as a separate entity.",
+      "status": "provisional"
+    },
+    {
+      "a": "psychic-sovereignty",
+      "b": "conscious-sovereignty",
+      "kind": "distinction",
+      "reason": "The former concerns authority over self-interpretation. The latter emphasizes deliberate choice under limited awareness.",
+      "status": "provisional"
+    },
+    {
+      "a": "internal-despotism",
+      "b": "self-abnegation",
+      "kind": "related",
+      "reason": "A dominating internal standard can demand self-abnegation, but restraint alone does not establish domination.",
+      "status": "provisional"
+    },
+    {
+      "a": "ascetic-paradox",
+      "b": "ascetic-laundering",
+      "kind": "distinction",
+      "reason": "Status gained through renunciation differs from using renunciation to obscure provenance.",
+      "status": "provisional"
+    },
+    {
+      "a": "moral-category-collapse",
+      "b": "moral-equality-moral-non-equivalence",
+      "kind": "contrast",
+      "reason": "Distinguishing equal standing from differing evaluations can prevent an inappropriate collapse of categories.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen-humiliation-hazard",
+      "b": "humiliation-to-monster-pathway",
+      "kind": "related",
+      "reason": "The hazard identifies a possible risk. The pathway proposes intermediate steps toward harmful responses.",
+      "status": "provisional"
+    },
+    {
+      "a": "discovery-versus-creation-of-the-self",
+      "b": "psychological-refactoring",
+      "kind": "related",
+      "reason": "Revision can involve discovering existing patterns and forming new ones.",
+      "status": "provisional"
+    },
+    {
+      "a": "moralized-grievance",
+      "b": "closureless-grievance",
+      "kind": "distinction",
+      "reason": "Moral framing concerns the kind of claim. Closurelessness concerns whether a settlement condition is accepted.",
+      "status": "provisional"
+    },
+    {
+      "a": "symbolic-substitution",
+      "b": "compensatory-use",
+      "kind": "distinction",
+      "reason": "Substitution concerns a sign standing in for something else. Compensatory use concerns the purpose for which an activity is used.",
+      "status": "provisional"
+    },
+    {
+      "a": "monetary-sovereignty",
+      "b": "currency-sovereignty",
+      "kind": "distinction",
+      "reason": "The first emphasizes control over a monetary system's rules. The second focuses on how authority over a currency is distributed.",
+      "status": "provisional"
+    },
+    {
+      "a": "portable-game-currency",
+      "b": "hybrid-monetary-sovereignty",
+      "kind": "related",
+      "reason": "Portability can give holders additional transfer rights, while hybrid control concerns the wider distribution of authority.",
+      "status": "provisional"
+    },
+    {
+      "a": "convertibility-pressure",
+      "b": "redemption-asymmetry",
+      "kind": "related",
+      "reason": "Unequal exchange rights can motivate conversion demand. Actual pressure also depends on incentives and available alternatives.",
+      "status": "provisional"
+    },
+    {
+      "a": "tax-backed-redemption",
+      "b": "redemption-prohibition",
+      "kind": "distinction",
+      "reason": "Acceptance for one public obligation does not establish unrestricted redemption into other assets.",
+      "status": "provisional"
+    },
+    {
+      "a": "standing-is-not-sovereignty",
+      "b": "internal-standing",
+      "kind": "distinction",
+      "reason": "Standing grants consideration. Sovereignty concerns final decision authority.",
+      "status": "provisional"
+    },
+    {
+      "a": "internal-standing",
+      "b": "containment",
+      "kind": "related",
+      "reason": "A state can receive consideration while limits apply to action.",
+      "status": "provisional"
+    },
+    {
+      "a": "firm-containment",
+      "b": "containment-without-cruelty",
+      "kind": "related",
+      "reason": "Firmness concerns the limit. The second formulation also specifies how the underlying experience is treated.",
+      "status": "provisional"
+    },
+    {
+      "a": "jurisdiction-of-selves",
+      "b": "standing-is-not-sovereignty",
+      "kind": "related",
+      "reason": "Allocation of decision roles can apply the distinction between being heard and deciding.",
+      "status": "provisional"
+    },
+    {
+      "a": "hybrid-monetary-sovereignty",
+      "b": "currency-sovereignty",
+      "kind": "specialization",
+      "reason": "Hybrid control describes one possible distribution of currency authority.",
+      "status": "provisional"
     }
   ]
 }
