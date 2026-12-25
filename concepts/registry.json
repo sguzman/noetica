@@ -328,7 +328,17 @@
         "ai",
         "research-methods"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Checking a claim by actively seeking conditions under which it would fail.",
+      "scope_note": "A failed attempt to refute a claim does not prove it.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-counter",
+          "target": "narrative-coherence-pressure",
+          "reason": "Testing counterexamples can expose gaps in a coherent explanation."
+        }
+      ]
     },
     {
       "id": "aesthetic-allocation",
@@ -735,7 +745,10 @@
           "type": "motivates",
           "target": "adversarial-verification"
         }
-      ]
+      ],
+      "gloss": "An interaction in which participants supply different assumptions or models for interpreting a question.",
+      "scope_note": "Make the assumptions explicit before comparing conclusions.",
+      "definition_status": "provisional"
     },
     {
       "id": "canonical-adhesion",
@@ -2459,7 +2472,10 @@
         "narration",
         "mathematics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed shift toward interpreting claims through individually supplied perspectives.",
+      "scope_note": "The scale and causes of such a shift require evidence.",
+      "definition_status": "provisional"
     },
     {
       "id": "haunted-reflexive-estrangement",
@@ -3306,7 +3322,10 @@
           "type": "overlaps-with",
           "target": "paranoid-totalization"
         }
-      ]
+      ],
+      "gloss": "A tendency to favor a coherent explanation even when evidence leaves gaps.",
+      "scope_note": "Coherence can be useful when it remains answerable to evidence.",
+      "definition_status": "provisional"
     },
     {
       "id": "non-self-correcting-dilution",
@@ -3379,7 +3398,10 @@
         "social-ai",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Drawing conclusions about others' intentions from observable cues and context.",
+      "scope_note": "The inference can remain uncertain.",
+      "definition_status": "provisional"
     },
     {
       "id": "ontological-migration",
@@ -3484,7 +3506,10 @@
           "type": "produces",
           "target": "narrative-coherence-pressure"
         }
-      ]
+      ],
+      "gloss": "A proposed interpretive pattern in which disparate events are assimilated into a single threatening explanation.",
+      "scope_note": "The term describes a reasoning pattern and does not diagnose a person.",
+      "definition_status": "provisional"
     },
     {
       "id": "pleasure-ecology",
@@ -5084,7 +5109,10 @@
           "type": "tested-by",
           "target": "trustworthiness-under-adversarial-reality-testing"
         }
-      ]
+      ],
+      "gloss": "A mismatch between the strength of new evidence and the amount of belief revision.",
+      "scope_note": "Both excessive and insufficient revision can qualify.",
+      "definition_status": "provisional"
     },
     {
       "id": "blocked-mobility",
@@ -5485,7 +5513,10 @@
           "type": "constrains",
           "target": "causal-legibility"
         }
-      ]
+      ],
+      "gloss": "What holds in a fictional world under the work's rules and events.",
+      "scope_note": "A narrator's assertion may be mistaken within that world.",
+      "definition_status": "provisional"
     },
     {
       "id": "elite-overproduction",
@@ -5700,6 +5731,16 @@
         {
           "type": "contrasts-with",
           "target": "causal-legibility"
+        }
+      ],
+      "gloss": "An appearance of exactness that exceeds the support provided by the evidence or method.",
+      "scope_note": "Numerical detail can be justified when measurement supports it.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-obscure",
+          "target": "belief-revision-calibration-failure",
+          "reason": "Unwarranted exactness can conceal uncertainty in a revision."
         }
       ]
     },
@@ -6039,6 +6080,16 @@
           "type": "supports",
           "target": "epistemic-chain-of-custody"
         }
+      ],
+      "gloss": "The information available to a narrator at a specified point in a narrative.",
+      "scope_note": "Access can change over the course of a work.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-constrain",
+          "target": "diegetic-truth",
+          "reason": "A narrator's access limits what their report can establish about the fictional world."
+        }
       ]
     },
     {
@@ -6357,7 +6408,17 @@
         "reasoning",
         "language-models"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Replacing a rejected explanation without acknowledging the change or accounting for the earlier error.",
+      "scope_note": "A revised explanation can be legitimate when the revision is documented.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-follow",
+          "target": "narrative-coherence-pressure",
+          "reason": "A preference for continuity can encourage unacknowledged changes of explanation."
+        }
+      ]
     },
     {
       "id": "state-legibility",
@@ -6475,7 +6536,10 @@
         "psychology",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The attempt to organize a wide range of phenomena under one explanatory account.",
+      "scope_note": "Breadth alone does not establish that the account is unfalsifiable.",
+      "definition_status": "provisional"
     },
     {
       "id": "treating-people-as-components",
@@ -7892,7 +7956,10 @@
         "social theory",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed failure in which a system's defenses undermine the capacities they protect.",
+      "scope_note": "The application depends on specifying the system and its defenses.",
+      "definition_status": "provisional"
     },
     {
       "id": "fallen-corrigibility",
@@ -7929,7 +7996,17 @@
         "epistemology",
         "moral psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The capacity of a fallible decision maker to accept correction while retaining the ability to act.",
+      "scope_note": "Correction need not require abandonment of the decision maker's standing.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "procedural-self-analysis",
+          "reason": "Explicit review procedures can permit correction while preserving agency."
+        }
+      ]
     },
     {
       "id": "fallen-dissident",
@@ -8116,7 +8193,10 @@
         "epistemology",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The exercise of authority beyond the domain in which it is justified.",
+      "scope_note": "The judgment depends on identifying the source and limits of authority.",
+      "definition_status": "provisional"
     },
     {
       "id": "impossibility-of-de-fallening",
@@ -8219,7 +8299,17 @@
         "epistemology",
         "modeling"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The principle that describing something does not establish a right to control it.",
+      "scope_note": "A separate argument would be needed for a grant of authority.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-constrain",
+          "target": "psychic-imperialism",
+          "reason": "A self-model's descriptive reach alone does not justify authority over the person."
+        }
+      ]
     },
     {
       "id": "moral-category-collapse",
@@ -8351,7 +8441,10 @@
         "epistemology",
         "moral psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed pattern in which one interpretive role claims authority over other aspects of self-understanding.",
+      "scope_note": "The metaphor concerns the scope of a model's authority.",
+      "definition_status": "provisional"
     },
     {
       "id": "psychic-sovereignty",
@@ -8454,7 +8547,10 @@
         "epistemology",
         "moral psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The additional questions or capacities generated by reflection on an existing account.",
+      "scope_note": "Additional reflection need not produce a net benefit.",
+      "definition_status": "provisional"
     },
     {
       "id": "renunciation-does-not-erase-provenance",
@@ -8599,7 +8695,10 @@
         "moral psychology",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The principle that revising a self-description need not threaten the continuity of the person described.",
+      "scope_note": "This is a normative formulation.",
+      "definition_status": "provisional"
     },
     {
       "id": "unused-exit-remains-an-exit",
@@ -9029,7 +9128,10 @@
         "epistemology",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed maxim granting a person authority to revise or reject a model of themselves.",
+      "scope_note": "The maxim does not make every preferred description accurate.",
+      "definition_status": "provisional"
     },
     {
       "id": "transition-semantics",
@@ -12894,7 +12996,17 @@
         "anti-domination",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The transfer of a rule or authority from its original domain into another without adequate justification.",
+      "scope_note": "Some transfers are justified when their conditions are established.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-produce",
+          "target": "imperium-without-jurisdiction",
+          "reason": "An unjustified transfer can extend authority beyond its basis."
+        }
+      ]
     },
     {
       "id": "temporal-laundering-of-legitimacy",
@@ -16869,7 +16981,10 @@
         "epistemology",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The act of disclosing something about oneself that was previously withheld.",
+      "scope_note": "A disclosure may be voluntary, compelled or shaped by an audience.",
+      "definition_status": "provisional"
     },
     {
       "id": "confessional-self-analysis",
@@ -16906,7 +17021,10 @@
         "epistemology",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Self-examination organized around articulating experiences or motives through disclosure.",
+      "scope_note": "Disclosure alone does not establish the accuracy of an interpretation.",
+      "definition_status": "provisional"
     },
     {
       "id": "self-interpretation",
@@ -17006,7 +17124,17 @@
         "self-knowledge",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Excluding one's own conduct or beliefs from a standard applied elsewhere.",
+      "scope_note": "A justified difference in circumstances need not be an exemption.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-obscure",
+          "target": "investigating-the-investigator",
+          "reason": "Exempting the observer can prevent review of the standards applied."
+        }
+      ]
     },
     {
       "id": "the-investigator-inside-the-investigation",
@@ -17122,7 +17250,17 @@
         "psychology",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed inquiry into how earlier experiences shaped present habits and interpretations.",
+      "scope_note": "Reconstructed origins remain hypotheses without corroboration.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-examine",
+          "target": "inherited-internal-rule",
+          "reason": "Earlier experiences can be investigated as possible sources of current rules."
+        }
+      ]
     },
     {
       "id": "mental-note",
@@ -17155,7 +17293,10 @@
         "self-knowledge",
         "memory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A remembered conclusion or instruction formed in response to an experience.",
+      "scope_note": "The note may be implicit and need not be a literal remembered sentence.",
+      "definition_status": "provisional"
     },
     {
       "id": "inherited-internal-rule",
@@ -17192,7 +17333,10 @@
         "self-governance",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A rule carried forward from an earlier environment into current self-regulation.",
+      "scope_note": "Its original usefulness and present usefulness can differ.",
+      "definition_status": "provisional"
     },
     {
       "id": "stale-proposition",
@@ -17225,7 +17369,17 @@
         "psychology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A belief or rule retained after the conditions supporting it have changed.",
+      "scope_note": "Age alone does not make a proposition stale.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-motivate",
+          "target": "reopening-the-case",
+          "reason": "A rule whose supporting circumstances changed may warrant reconsideration."
+        }
+      ]
     },
     {
       "id": "provenance-of-belief",
@@ -17345,7 +17499,10 @@
         "epistemology",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Reconsidering a settled judgment when its grounds or circumstances change.",
+      "scope_note": "Specify what new information would justify revisiting the judgment.",
+      "definition_status": "provisional"
     },
     {
       "id": "internal-republic",
@@ -17441,7 +17598,10 @@
         "self-knowledge",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Self-evaluation organized as an attempt to establish personal fault.",
+      "scope_note": "The term describes a pattern of interpretation, not a diagnosis.",
+      "definition_status": "provisional"
     },
     {
       "id": "internal-inquisition",
@@ -17478,7 +17638,10 @@
         "self-knowledge",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed pattern of repeated self-questioning directed toward finding hidden fault.",
+      "scope_note": "Ordinary persistent inquiry can have different aims and stopping rules.",
+      "definition_status": "provisional"
     },
     {
       "id": "analytical-cruelty",
@@ -17515,7 +17678,10 @@
         "psychology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The use of analysis in ways that demean or punish the person being examined.",
+      "scope_note": "Criticism can be rigorous without being degrading.",
+      "definition_status": "provisional"
     },
     {
       "id": "firm-containment",
@@ -17606,7 +17772,17 @@
         "epistemology",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Disclosure that does not grant the listener authority to determine its meaning or consequences.",
+      "scope_note": "The distinction concerns authority over interpretation.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-constrain",
+          "target": "internal-prosecution",
+          "reason": "Disclosure can occur without accepting a punitive judgment."
+        }
+      ]
     },
     {
       "id": "authorship-of-interpretation",
@@ -17675,7 +17851,10 @@
         "epistemology",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed permission to examine any part of one's experience or reasoning.",
+      "scope_note": "Permission to examine does not require constant examination.",
+      "definition_status": "provisional"
     },
     {
       "id": "no-torture-authority",
@@ -17810,7 +17989,10 @@
         "self-knowledge",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A framework that treats self-disclosure and reflection as sources of knowledge about oneself.",
+      "scope_note": "Reports require interpretation and can be mistaken.",
+      "definition_status": "provisional"
     },
     {
       "id": "recursive-analysis",
@@ -17855,7 +18037,10 @@
         "self-knowledge",
         "development"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A later reassessment of conclusions formed during childhood.",
+      "scope_note": "Avoid assuming that the earlier conclusion was irrational in its original setting.",
+      "definition_status": "provisional"
     },
     {
       "id": "legacy-psychological-code",
@@ -17892,7 +18077,10 @@
         "self-governance",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A metaphor for learned rules that continue to guide responses across situations.",
+      "scope_note": "The metaphor does not imply a literal program in the mind.",
+      "definition_status": "provisional"
     },
     {
       "id": "psychological-refactoring",
@@ -17929,7 +18117,17 @@
         "self-governance",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed revision of learned rules while preserving useful functions they perform.",
+      "scope_note": "Change can be gradual and its effects uncertain.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-revise",
+          "target": "legacy-psychological-code",
+          "reason": "A proposed revision can retain useful functions while changing a learned rule."
+        }
+      ]
     },
     {
       "id": "interior-historiography",
@@ -18006,7 +18204,10 @@
         "anti-domination",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The principle that discovering a thought or motive does not by itself establish moral blame.",
+      "scope_note": "Evaluation may still consider conduct and its consequences.",
+      "definition_status": "provisional"
     },
     {
       "id": "expansion-of-the-conscious-mind",
@@ -18039,7 +18240,10 @@
         "phenomenology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An increase in the range of experiences or motives a person can notice and describe.",
+      "scope_note": "Greater awareness does not guarantee control.",
+      "definition_status": "provisional"
     },
     {
       "id": "colonization-of-the-subconscious",
@@ -18105,7 +18309,10 @@
         "phenomenology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A metaphor for the range of experience, motives and possibilities included in a person's self-understanding.",
+      "scope_note": "The boundary depends on the model being used.",
+      "definition_status": "provisional"
     },
     {
       "id": "admissible-self-model",
@@ -18138,7 +18345,10 @@
         "self-knowledge",
         "identity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An account of oneself whose contents are permitted within a given interpretive framework.",
+      "scope_note": "Admissibility may reflect social or personal rules.",
+      "definition_status": "provisional"
     },
     {
       "id": "psychological-closure",
@@ -18175,7 +18385,10 @@
         "self-knowledge",
         "identity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed restriction on which experiences or interpretations enter a self-model.",
+      "scope_note": "The term does not establish the cause of any restriction.",
+      "definition_status": "provisional"
     },
     {
       "id": "opening",
@@ -18224,7 +18437,17 @@
         "phenomenology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed expansion in what a person can acknowledge within self-understanding.",
+      "scope_note": "Distinguish acknowledgment from acting on an impulse.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "durable-expansion-of-the-self-model",
+          "reason": "Acknowledging an experience may contribute to a lasting change in self-understanding."
+        }
+      ]
     },
     {
       "id": "maintenance",
@@ -18253,7 +18476,17 @@
         "self-knowledge",
         "self-regulation"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The continued use and revision of an existing self-understanding.",
+      "scope_note": "Maintenance may include small discoveries.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "durable-expansion-of-the-self-model",
+          "reason": "Continued use can help sustain a revised self-description."
+        }
+      ]
     },
     {
       "id": "diminishing-returns-of-opening",
@@ -18286,7 +18519,10 @@
         "self-knowledge",
         "development"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The hypothesis that further self-examination can yield less additional insight after a point.",
+      "scope_note": "The point depends on the purpose and circumstances of inquiry.",
+      "definition_status": "provisional"
     },
     {
       "id": "boundary-of-the-search-space",
@@ -18323,7 +18559,10 @@
         "self-knowledge",
         "cognition"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The limit of possibilities considered in a particular inquiry.",
+      "scope_note": "A search can be broadened by changing its assumptions.",
+      "definition_status": "provisional"
     },
     {
       "id": "disinhibition",
@@ -18352,7 +18591,10 @@
         "self-regulation",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A reduction in constraints on the expression or performance of behavior.",
+      "scope_note": "It does not necessarily increase self-understanding.",
+      "definition_status": "provisional"
     },
     {
       "id": "durable-expansion-of-the-self-model",
@@ -18389,7 +18631,10 @@
         "self-knowledge",
         "identity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A lasting change in the range of experiences a person can recognize and interpret.",
+      "scope_note": "Durability requires evidence across time.",
+      "definition_status": "provisional"
     },
     {
       "id": "provenance-legitimacy-distinction",
@@ -18444,7 +18689,10 @@
         "religion",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The adoption of external standards or practices as part of one's internal self-regulation.",
+      "scope_note": "The term has several historical and psychological uses.",
+      "definition_status": "provisional"
     },
     {
       "id": "interior-surveillance",
@@ -18481,7 +18729,17 @@
         "religion",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A pattern of monitoring one's own thoughts or conduct against internal standards.",
+      "scope_note": "Its function can range from ordinary reflection to burdensome checking.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-intensify",
+          "target": "internal-inquisition",
+          "reason": "Repeated monitoring can become fault-seeking when judgment is organized around blame."
+        }
+      ]
     },
     {
       "id": "recursive-introspection",
@@ -18518,7 +18776,17 @@
         "epistemology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Reflection that takes a prior act of reflection as its object.",
+      "scope_note": "The recursion can stop without resolving every question.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-generate",
+          "target": "retreating-frontier",
+          "reason": "A reflection on an earlier judgment can raise a further question."
+        }
+      ]
     },
     {
       "id": "the-investigator",
@@ -18555,7 +18823,10 @@
         "self-knowledge",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The observing or judging role within a model of self-examination.",
+      "scope_note": "This is an analytical role, not a separate person or entity.",
+      "definition_status": "provisional"
     },
     {
       "id": "investigating-the-investigator",
@@ -18592,7 +18863,17 @@
         "epistemology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Examining the assumptions and incentives of the observer in self-analysis.",
+      "scope_note": "The observer's limits can be studied without requiring an infinite regress.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-reveal",
+          "target": "self-opacity",
+          "reason": "Examining the observer can reveal limits in the assumptions used for self-analysis."
+        }
+      ]
     },
     {
       "id": "internal-tribunal",
@@ -18629,7 +18910,10 @@
         "self-knowledge",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A metaphor for self-evaluation organized through roles of accusation, defense and judgment.",
+      "scope_note": "The model is illustrative and need not describe every form of reflection.",
+      "definition_status": "provisional"
     },
     {
       "id": "procedural-self-analysis",
@@ -18666,7 +18950,17 @@
         "epistemology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Self-examination governed by explicit rules for evidence, fairness and stopping.",
+      "scope_note": "The rules remain open to revision.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-limit",
+          "target": "analytical-cruelty",
+          "reason": "Evidence and stopping rules can help identify degrading uses of analysis."
+        }
+      ]
     },
     {
       "id": "cruelty-in-the-tribunal",
@@ -18703,7 +18997,10 @@
         "self-knowledge",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A failure of self-evaluation in which judgment becomes punitive or degrading.",
+      "scope_note": "The metaphor does not identify a clinical condition.",
+      "definition_status": "provisional"
     },
     {
       "id": "no-part-of-me-gets-to-say-do-not-investigate-me",
@@ -18740,7 +19037,10 @@
         "epistemology",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed rule against exempting a self-interpretation from all scrutiny.",
+      "scope_note": "Scrutiny can be bounded by privacy, relevance and practical limits.",
+      "definition_status": "provisional"
     },
     {
       "id": "recursive-expansion",
@@ -18777,7 +19077,10 @@
         "epistemology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The proposed growth of available self-descriptions through examining earlier descriptions.",
+      "scope_note": "Additional descriptions need not improve accuracy.",
+      "definition_status": "provisional"
     },
     {
       "id": "legibility",
@@ -18901,7 +19204,10 @@
         "self-knowledge",
         "self-governance"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The use of self-knowledge to guide decisions and revise habits.",
+      "scope_note": "Self-management remains limited by uncertainty and circumstances.",
+      "definition_status": "provisional"
     },
     {
       "id": "conscious-sovereignty",
@@ -18975,7 +19281,10 @@
         "epistemology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The idea that new questions about oneself can emerge as earlier questions are answered.",
+      "scope_note": "This does not imply that all questions must be pursued.",
+      "definition_status": "provisional"
     },
     {
       "id": "self-opacity",
@@ -19016,7 +19325,10 @@
         "epistemology",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Limits on a person's access to the causes or meaning of their own behavior.",
+      "scope_note": "Some limits may be reduced through observation or feedback.",
+      "definition_status": "provisional"
     },
     {
       "id": "early-modern-inward-turn",
@@ -19090,7 +19402,10 @@
         "intellectual-history",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed historical link between certain Protestant practices and repeated scrutiny of one's motives.",
+      "scope_note": "The claim requires attention to denomination, period and evidence.",
+      "definition_status": "provisional"
     },
     {
       "id": "fallen-investigator-problem",
@@ -19127,7 +19442,10 @@
         "religion",
         "self-knowledge"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The proposed problem of evaluating an observer who may share the biases being investigated.",
+      "scope_note": "The historical terminology does not establish a universal religious view.",
+      "definition_status": "provisional"
     },
     {
       "id": "secularization-of-introspective-machinery",
@@ -19201,7 +19519,10 @@
         "intellectual-history",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The development of practices that make one's experiences and motives available for reflection.",
+      "scope_note": "The formulation is a philosophical description.",
+      "definition_status": "provisional"
     },
     {
       "id": "history-of-inward-instrumentation",
@@ -19246,7 +19567,10 @@
         "self-knowledge",
         "history-of-ideas"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed history of the practices and tools used to examine inner experience.",
+      "scope_note": "Specific historical connections require source-based study.",
+      "definition_status": "provisional"
     },
     {
       "id": "being-a-problem-to-oneself",
@@ -19283,7 +19607,10 @@
         "psychology",
         "intellectual-history"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The experience of treating one's own motives or identity as a question requiring interpretation.",
+      "scope_note": "The formulation can describe a philosophical stance without implying illness.",
+      "definition_status": "provisional"
     },
     {
       "id": "psychological-cartography",
@@ -19320,7 +19647,17 @@
         "self-knowledge",
         "knowledge-representation"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The attempt to map relationships among experiences, habits and self-interpretations.",
+      "scope_note": "A map is selective and may change with new observations.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "psychological-archaeology",
+          "reason": "A map of current patterns may include hypotheses about their origins."
+        }
+      ]
     },
     {
       "id": "discovery-versus-creation-of-the-self",
@@ -19404,7 +19741,10 @@
         "self-knowledge",
         "epistemology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed sequence linking acknowledgment of experience to a more articulated self-model.",
+      "scope_note": "The stages can overlap and need not occur in a fixed order.",
+      "definition_status": "provisional"
     },
     {
       "id": "agentic-permission-structure",

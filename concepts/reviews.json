@@ -1722,6 +1722,111 @@
       "kind": "distinction",
       "reason": "Organization and finish describe different aspects of a work.",
       "status": "provisional"
+    },
+    {
+      "a": "confession",
+      "b": "confessional-self-analysis",
+      "kind": "distinction",
+      "reason": "Disclosure is an act. Self-analysis is an inquiry that may use disclosure.",
+      "status": "provisional"
+    },
+    {
+      "a": "mental-note",
+      "b": "inherited-internal-rule",
+      "kind": "process-and-result",
+      "reason": "A conclusion formed in one setting may later function as a rule.",
+      "status": "provisional"
+    },
+    {
+      "a": "inherited-internal-rule",
+      "b": "stale-proposition",
+      "kind": "distinction",
+      "reason": "An inherited rule may remain useful. Staleness concerns changed supporting conditions.",
+      "status": "provisional"
+    },
+    {
+      "a": "internal-prosecution",
+      "b": "internal-inquisition",
+      "kind": "related",
+      "reason": "Prosecution aims to establish fault. Inquisition emphasizes repeated searching for it.",
+      "status": "provisional"
+    },
+    {
+      "a": "confession-without-submission",
+      "b": "confessional-epistemology",
+      "kind": "distinction",
+      "reason": "One limits authority following disclosure. The other treats disclosure as a source of knowledge.",
+      "status": "provisional"
+    },
+    {
+      "a": "opening",
+      "b": "durable-expansion-of-the-self-model",
+      "kind": "process-and-result",
+      "reason": "An opening may be temporary. Durability concerns a change that persists.",
+      "status": "provisional"
+    },
+    {
+      "a": "recursive-introspection",
+      "b": "investigating-the-investigator",
+      "kind": "specialization",
+      "reason": "Examining the observer's assumptions is one form of reflection on reflection.",
+      "status": "provisional"
+    },
+    {
+      "a": "internal-tribunal",
+      "b": "procedural-self-analysis",
+      "kind": "distinction",
+      "reason": "The tribunal is a metaphor for roles. Procedural analysis specifies rules for inquiry.",
+      "status": "provisional"
+    },
+    {
+      "a": "self-opacity",
+      "b": "retreating-frontier",
+      "kind": "related",
+      "reason": "Limits on self-knowledge may remain even as new questions emerge.",
+      "status": "provisional"
+    },
+    {
+      "a": "psychological-cartography",
+      "b": "psychological-archaeology",
+      "kind": "distinction",
+      "reason": "Mapping describes relationships among patterns. Archaeology proposes accounts of their origins.",
+      "status": "provisional"
+    },
+    {
+      "a": "diegetic-truth",
+      "b": "narrator-information-set",
+      "kind": "distinction",
+      "reason": "What holds in the fictional world can exceed what its narrator knows.",
+      "status": "provisional"
+    },
+    {
+      "a": "narrative-coherence-pressure",
+      "b": "seamless-replacement-of-disproven-explanations",
+      "kind": "process-and-result",
+      "reason": "A preference for coherence can motivate replacing an explanation without recording the change.",
+      "status": "provisional"
+    },
+    {
+      "a": "models-dont-confer-title",
+      "b": "imperium-without-jurisdiction",
+      "kind": "related",
+      "reason": "The principle limits an inference from description to authority. The latter names an exercise beyond justified authority.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen-corrigibility",
+      "b": "fallen-autoimmunity",
+      "kind": "contrast",
+      "reason": "Corrigibility permits revision. Autoimmunity describes a proposed failure of protective mechanisms.",
+      "status": "provisional"
+    },
+    {
+      "a": "adversarial-verification",
+      "b": "paranoid-totalization",
+      "kind": "contrast",
+      "reason": "Verification seeks conditions of failure. Totalizing interpretations may absorb challenges into the explanation.",
+      "status": "provisional"
     }
   ]
 }

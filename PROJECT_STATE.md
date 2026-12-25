@@ -1,5 +1,13 @@
 # Continuation state
 
+## Self-knowledge and epistemology
+
+This pass developed 69 provisional definitions and scope notes using existing public registry identities. It added 19 local relationships with rationales and 15 provisional reviews. Totals are 912 concepts, 319 definitions, 137 local relationships and 261 reviews.
+
+The catalog validator loaded all records, the identity sequence is unchanged, and the current suggestion generator returned zero unreviewed wording or structural candidates. This does not establish semantic completeness. Psychological and historical formulations are interpretive proposals, not diagnoses or verified historical findings.
+
+No private source entries were imported and no articles were created. Continue with useful public catalog groups while preserving exclusions and source boundaries. Article cleanup C04 and C05 remains separate.
+
 ## Fiscal rights, social mobility, cultural interpretation and visual form
 
 This pass developed 79 provisional definitions and scope notes from existing public registry identities. It added 28 local relationships with rationales and 19 provisional reviews. The catalog now has 912 concepts, 250 definitions, 118 local relationships and 246 reviews.
