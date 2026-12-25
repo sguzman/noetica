@@ -1,5 +1,13 @@
 # Continuation state
 
+## Approved provisional definitions
+
+The owner approved the exact public wording of 47 provisional definitions and scope notes for existing catalog identities. This change adds those fields only. No identities, relationships, reviews or articles were changed.
+
+Catalog totals are 912 concepts, 561 definitions, 235 local relationships and 339 reviews. The remaining 351 records are label-only. Catalog coverage is derived from the registry. Full build and deployment verification are pending CI for this change.
+
+Continue substantive public catalog review where context supports it. Further release of private material requires approval of the exact public version.
+
 ## Catalog coverage and remaining context
 
 This pass developed 51 provisional definitions using existing public registry context, added 33 local relationships and 24 provisional reviews, and connected previously isolated defined concepts where a relationship could be explained. Six records received explicitly local domain placements.

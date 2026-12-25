@@ -14749,7 +14749,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A reconstruction of how a currency's design inherits and changes mechanisms from earlier monetary forms.",
+      "scope_note": "Distinguish documented transmission from a resemblance between independently developed designs.",
+      "definition_status": "provisional"
     },
     {
       "id": "monetary-evolutionary-lineage",
@@ -14757,7 +14760,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A branching history of monetary designs in which later forms retain, alter or discard features of earlier ones.",
+      "scope_note": "A lineage requires a basis for connecting successive forms.",
+      "definition_status": "provisional"
     },
     {
       "id": "monetary-solution-space",
@@ -14765,7 +14771,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "The set of monetary arrangements compatible with specified rules about issuance, use, transfer and redemption.",
+      "scope_note": "Changing the rules changes which arrangements are feasible.",
+      "definition_status": "provisional"
     },
     {
       "id": "sovereignty-as-a-design-knob",
@@ -14789,7 +14798,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "An issuer's unit that holders redeem or use without routinely transferring it to one another.",
+      "scope_note": "Check whether transfers between holders are prohibited or simply uncommon.",
+      "definition_status": "provisional"
     },
     {
       "id": "circulating-virtual-money",
@@ -14797,7 +14809,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A virtual monetary balance that can pass between participants in the issuing environment.",
+      "scope_note": "Circulation within a game does not establish redemption outside it.",
+      "definition_status": "provisional"
     },
     {
       "id": "circulation-disciplines-the-sovereign",
@@ -14821,7 +14836,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "The division of monetary functions among instruments with different rules of use.",
+      "scope_note": "Specialization can reduce interchangeability while preserving overlap in some functions.",
+      "definition_status": "provisional"
     },
     {
       "id": "compensation-currency",
@@ -14829,7 +14847,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A unit used to settle compensation claims arising from a specified activity or loss.",
+      "scope_note": "Specify the eligible claims and the goods or payments available in exchange.",
+      "definition_status": "provisional"
     },
     {
       "id": "internal-clearing-mechanism",
@@ -14845,7 +14866,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed account of the taxation, spending and budget rules supporting a virtual economy.",
+      "scope_note": "Identify which rules belong to the operator and which are exercised by participants.",
+      "definition_status": "provisional"
     },
     {
       "id": "one-way-monetary-membrane",
@@ -14904,7 +14928,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposal to explain monetary failures through the connections and barriers governing circulation and redemption.",
+      "scope_note": "Assess the relevant routes and constraints alongside the quantity of money.",
+      "definition_status": "provisional"
     },
     {
       "id": "scarcity-without-economy",
@@ -14920,7 +14947,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A token whose surrounding economy offers too few useful goods, services or redemption opportunities to sustain demand for it.",
+      "scope_note": "Demand can also arise from expectations of resale or other uses.",
+      "definition_status": "provisional"
     },
     {
       "id": "utility-native-demand",
@@ -14952,7 +14982,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "An arrangement with multiple monetary tiers that have different use or conversion rules.",
+      "scope_note": "The tiers may differ in transfer rights, redemption or eligible purchases.",
+      "definition_status": "provisional"
     },
     {
       "id": "monetary-sovereignty-stack",
@@ -14960,7 +14993,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed ordering of monetary arrangements by the distribution of control between issuers and holders.",
+      "scope_note": "Specify the rights being compared. Different rights need not vary together.",
+      "definition_status": "provisional"
     },
     {
       "id": "opinionated-money",
@@ -14968,7 +15004,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed monetary design whose rules favor particular uses or policy outcomes.",
+      "scope_note": "Identify the rule and the behavior it is intended to encourage.",
+      "definition_status": "provisional"
     },
     {
       "id": "market-as-sovereign",
@@ -14976,7 +15015,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A metaphor for treating market outcomes as the final authority over allocation.",
+      "scope_note": "Market rules and the institutions that enforce them still require separate analysis.",
+      "definition_status": "provisional"
     },
     {
       "id": "market-as-algorithm",
@@ -14984,7 +15026,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A view of a market as a procedure that aggregates offers and produces allocation or price signals.",
+      "scope_note": "The procedure depends on the rules governing participation and exchange.",
+      "definition_status": "provisional"
     },
     {
       "id": "defeating-the-market-as-sovereign",
@@ -14992,7 +15037,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "The proposed removal of a market outcome's authority to settle a policy decision by itself.",
+      "scope_note": "A policy may still use prices as information.",
+      "definition_status": "provisional"
     },
     {
       "id": "preserving-markets-as-algorithms",
@@ -15000,7 +15048,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "The proposal to retain market signals and exchange procedures within a separately chosen policy framework.",
+      "scope_note": "Specify which decisions remain with participants and which constraints the framework imposes.",
+      "definition_status": "provisional"
     },
     {
       "id": "reverse-amazon",
@@ -15086,7 +15137,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed common operation for discharging eligible tax liabilities with accepted monetary units.",
+      "scope_note": "Universality depends on which taxes, holders and units the rule covers.",
+      "definition_status": "provisional"
     },
     {
       "id": "multidimensional-wealth",
@@ -15118,7 +15172,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A view of an issued claim in terms of what its holder can expect to obtain later.",
+      "scope_note": "The promised outcome may depend on explicit redemption terms or on broader expectations.",
+      "definition_status": "provisional"
     },
     {
       "id": "entitlement-solvency",
@@ -15142,7 +15199,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposal to use outstanding claims and unmet redemptions as information about demand and fulfillment capacity.",
+      "scope_note": "Balances can have several causes. Interpret them alongside records of issuance and redemption.",
+      "definition_status": "provisional"
     },
     {
       "id": "current-entitlement-stored-entitlement",
@@ -15158,7 +15218,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A method of examining unofficial exchanges for evidence of unmet demand or restrictive official rules.",
+      "scope_note": "An unofficial price alone does not identify the cause of the gap.",
+      "definition_status": "provisional"
     },
     {
       "id": "arbitrage-as-ontology-feedback",
@@ -15273,7 +15336,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A medium used to price, exchange or account for goods and activities within a game.",
+      "scope_note": "Different game monies can have different transfer and redemption rules.",
+      "definition_status": "provisional"
     },
     {
       "id": "closed-loop-private-money",
@@ -15281,7 +15347,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A privately issued balance whose permitted uses remain within an issuer's network.",
+      "scope_note": "Check whether outside transfer or redemption is actually prohibited.",
+      "definition_status": "provisional"
     },
     {
       "id": "game-money-lineage",
@@ -15289,7 +15358,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "An account of how game monetary systems inherit and modify earlier design choices.",
+      "scope_note": "Separate historical influence from independently similar mechanics.",
+      "definition_status": "provisional"
     },
     {
       "id": "monetary-genealogy",
@@ -15297,7 +15369,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "An account of the historical ancestry and branching development of monetary mechanisms.",
+      "scope_note": "A shared feature is insufficient by itself to establish ancestry.",
+      "definition_status": "provisional"
     },
     {
       "id": "proto-cryptocurrency",
@@ -15305,7 +15380,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed precursor to some cryptocurrency features, such as transferable digital scarcity.",
+      "scope_note": "Identify the specific shared feature. Similarity does not establish direct ancestry.",
+      "definition_status": "provisional"
     },
     {
       "id": "parallel-monetary-evolution",
@@ -15313,7 +15391,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "The development of similar monetary mechanisms in different settings without an established direct lineage.",
+      "scope_note": "A parallel explanation remains provisional until transmission is examined.",
+      "definition_status": "provisional"
     },
     {
       "id": "divergent-monetary-trajectory",
@@ -15321,7 +15402,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A path in which monetary forms with a common starting feature develop different rules or functions.",
+      "scope_note": "Specify the shared starting point and the later divergence.",
+      "definition_status": "provisional"
     },
     {
       "id": "sovereignty-conditioned-solution-space",
@@ -15411,7 +15495,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed arrangement in which currency control is used to favor specified purposes.",
+      "scope_note": "Distinguish authority to set rules from evidence that the desired outcome follows.",
+      "definition_status": "provisional"
     },
     {
       "id": "god-sovereign-currency",
@@ -15483,7 +15570,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A design approach that begins by specifying who controls issuance, transfer and redemption.",
+      "scope_note": "The allocation of control can constrain later choices about monetary functions.",
+      "definition_status": "provisional"
     },
     {
       "id": "function-first-money",
@@ -15491,7 +15581,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A design approach that begins with the monetary tasks an instrument should perform.",
+      "scope_note": "Different distributions of authority may support the same task.",
+      "definition_status": "provisional"
     },
     {
       "id": "issuer-user-issuer-loop",
@@ -15537,7 +15630,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposal that an issuer bind its own monetary decisions to stated limits.",
+      "scope_note": "Specify how the limits can be changed and who can enforce them.",
+      "definition_status": "provisional"
     },
     {
       "id": "infinite-nominal-issuance-finite-real-purchasing-power",
@@ -15649,7 +15745,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "Issuance of units conditional on an observed action or outcome.",
+      "scope_note": "The rule needs a way to verify eligibility.",
+      "definition_status": "provisional"
     },
     {
       "id": "behavior-contingent-redemption",
@@ -15744,7 +15843,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "The use of a common monetary unit to compare or compensate harms that differ in kind.",
+      "scope_note": "A common payment measure does not establish that the harms are equivalent.",
+      "definition_status": "provisional"
     },
     {
       "id": "internal-debt-settlement",
@@ -15768,7 +15870,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "The role of an in-game treasury in receiving, allocating or removing monetary units.",
+      "scope_note": "Receiving a unit does not necessarily remove it from circulation.",
+      "definition_status": "provisional"
     },
     {
       "id": "fiscal-state-behind-the-currency",
@@ -15776,7 +15881,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A view of a currency in terms of the issuer's obligations, resources and budget decisions.",
+      "scope_note": "Specify the issuer and which obligations it recognizes.",
+      "definition_status": "provisional"
     },
     {
       "id": "one-way-convertibility",
@@ -15970,7 +16078,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed currency whose usefulness rests on goods, services or activities available in its surrounding economy.",
+      "scope_note": "A useful environment need not imply a fixed redemption promise.",
+      "definition_status": "provisional"
     },
     {
       "id": "economically-embedded-currency",
@@ -15978,7 +16089,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A currency integrated into recurring production, exchange or settlement activities.",
+      "scope_note": "The degree of integration depends on actual use.",
+      "definition_status": "provisional"
     },
     {
       "id": "speculation-native-demand",
@@ -15994,7 +16108,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A design emphasis on limiting token supply as a primary source of value.",
+      "scope_note": "A supply limit alone does not establish demand or monetary usefulness.",
+      "definition_status": "provisional"
     },
     {
       "id": "sovereignty-first-failure",
@@ -16010,7 +16127,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed shortfall between a token's design properties and its performance as a medium of exchange, unit of account or store of value.",
+      "scope_note": "Specify which monetary function is weak and under what conditions.",
+      "definition_status": "provisional"
     },
     {
       "id": "game-money-embarrassment-test",
@@ -16026,7 +16146,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed game monetary arrangement combining operator authority with holder rights over balances or assets.",
+      "scope_note": "Specify which rights survive changes to the operator's rules.",
+      "definition_status": "provisional"
     },
     {
       "id": "portable-game-currency",
@@ -16056,7 +16179,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed form of ownership in which a holder's rights can persist beyond a game operator's control.",
+      "scope_note": "Persistence depends on the actual technical and legal arrangements.",
+      "definition_status": "provisional"
     },
     {
       "id": "portable-virtual-wallet",
@@ -16094,7 +16220,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "The distinction between control over a game's state and control over an asset associated with it.",
+      "scope_note": "An asset right can persist even when the game no longer recognizes its use.",
+      "definition_status": "provisional"
     },
     {
       "id": "virtual-polity-threshold",
@@ -16166,7 +16295,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "An earlier concept that contributes a mechanism, problem or structure to a later concept.",
+      "scope_note": "Distinguish documented influence from a comparison made after the fact.",
+      "definition_status": "provisional"
     },
     {
       "id": "conceptual-descendant",
@@ -16174,7 +16306,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A later concept that develops or modifies some structure of an earlier concept.",
+      "scope_note": "The inherited feature and the change should both be identified.",
+      "definition_status": "provisional"
     },
     {
       "id": "intellectual-trajectory",
@@ -16353,7 +16488,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "The use of issuance, transfer and redemption rules to express policy objectives.",
+      "scope_note": "A stated objective does not establish that the rules achieve it.",
+      "definition_status": "provisional"
     },
     {
       "id": "government-as-currency-god",
@@ -16812,7 +16950,10 @@
       "materialization": "registry-only",
       "source_materialization": "registry-only",
       "domains": [],
-      "relations": []
+      "relations": [],
+      "gloss": "A proposed use of monetary balances and unmet claims to observe future obligations and possible capacity gaps.",
+      "scope_note": "Separate information about demand from effects of the rules that create the balances.",
+      "definition_status": "provisional"
     },
     {
       "id": "current-entitlement",
