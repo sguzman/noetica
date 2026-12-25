@@ -1,5 +1,11 @@
 # Continuation state
 
+## Character and motion
+
+The catalog contains 152 provisional definitions across 912 concepts. This pass developed 17 concepts concerning expressive movement, character recognition, animation and audiovisual editing. It added 11 local relationships with rationales and 9 provisional reviews. Totals are 79 local relationships and 218 reviews.
+
+The interpretations remain provisional. No articles were created. Continue with coherent groups using the existing public catalog and preserve source exclusions. Article cleanup C04 and C05 remains separate.
+
 ## Franchise identity and semantic change
 
 The catalog contains 135 provisional definitions across 912 concepts. This pass developed 16 concepts covering franchise identity, category change, dilution and heritage packaging. It added 12 local relationships with rationales and 10 provisional reviews, bringing totals to 68 local relationships and 209 reviews.

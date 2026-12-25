@@ -1463,6 +1463,69 @@
       "kind": "contrast",
       "reason": "The first concerns a departure's limited lasting influence. The second concerns the quality of works that broaden the category.",
       "status": "provisional"
+    },
+    {
+      "a": "semantic-motion",
+      "b": "state-transition-animation",
+      "kind": "distinction",
+      "reason": "Semantic motion describes what movement communicates. State-transition animation organizes a sequence around changes of state.",
+      "status": "provisional"
+    },
+    {
+      "a": "character-substrate",
+      "b": "character-anchoring",
+      "kind": "process-and-result",
+      "reason": "Recognizable features make anchoring possible. Anchoring is their use to orient the viewer.",
+      "status": "provisional"
+    },
+    {
+      "a": "motion-punctuation",
+      "b": "narrative-compression-through-motion",
+      "kind": "related",
+      "reason": "Punctuation marks boundaries or emphasis. Compression conveys more developments in less screen time.",
+      "status": "provisional"
+    },
+    {
+      "a": "expressive-animation",
+      "b": "emotional-systems",
+      "kind": "distinction",
+      "reason": "Expression is visible behavior. An emotional system can generate it from persistent simulated states.",
+      "status": "provisional"
+    },
+    {
+      "a": "motion-theory",
+      "b": "coherent-metaphysics-of-animation",
+      "kind": "distinction",
+      "reason": "A theory describes movement. Consistent transformations can also suggest rules about the depicted world.",
+      "status": "provisional"
+    },
+    {
+      "a": "non-euclidean-character-animation",
+      "b": "self-editing-character",
+      "kind": "related",
+      "reason": "Spatial discontinuity can enable self-editing effects. A self-editing character can also move continuously.",
+      "status": "provisional"
+    },
+    {
+      "a": "audiovisual-recharacterization",
+      "b": "vernacular-audiovisual-recomposition",
+      "kind": "specialization",
+      "reason": "Changing a character's apparent identity can be one part of a broader audiovisual reconstruction.",
+      "status": "provisional"
+    },
+    {
+      "a": "character-first-experimental-animation",
+      "b": "character-anchoring",
+      "kind": "related",
+      "reason": "Character-first experimentation organizes the work around characters. Anchoring uses their recognizability to orient viewers.",
+      "status": "provisional"
+    },
+    {
+      "a": "draftsmanship-animation-decoupling",
+      "b": "expressive-animation",
+      "kind": "distinct-uses",
+      "reason": "The first distinguishes drawing and motion quality. The second concerns what movement communicates.",
+      "status": "provisional"
     }
   ]
 }

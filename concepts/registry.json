@@ -1736,7 +1736,17 @@
         "simulation",
         "game-ai"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Animation in which movement makes a character's intentions, effort or emotional state perceptible.",
+      "scope_note": "An observer may infer a state incorrectly. Movement need not reveal the full simulation state.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "semantic-motion",
+          "reason": "A meaningful change in movement can make an intention easier to infer."
+        }
+      ]
     },
     {
       "id": "fallen",
@@ -5187,7 +5197,10 @@
         "generative-systems",
         "simulation"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A character specified by attributes and relationships from which a system generates appearance and behavior.",
+      "scope_note": "The declaration may coexist with manually authored details.",
+      "definition_status": "provisional"
     },
     {
       "id": "decommodification",
@@ -5387,7 +5400,17 @@
         "emotion",
         "generative-systems"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Simulation components that maintain affective states and allow them to influence decisions and expression.",
+      "scope_note": "The model need not claim to reproduce human emotion.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-inform",
+          "target": "semantic-motion",
+          "reason": "An affective state can supply a reason for a visible transition."
+        }
+      ]
     },
     {
       "id": "epistemic-state",
@@ -8910,7 +8933,10 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Movement organized to convey a meaningful change in a scene or character.",
+      "scope_note": "Physical realism can support the message but is not a requirement.",
+      "definition_status": "provisional"
     },
     {
       "id": "semantic-tweening",
@@ -9202,7 +9228,17 @@
         "animation",
         "media-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An animation approach that connects significant states through chosen transformations.",
+      "scope_note": "Intermediate poses may be omitted when the transition remains legible.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "narrative-compression-through-motion",
+          "reason": "A transition can skip intermediate actions when the change remains understandable."
+        }
+      ]
     },
     {
       "id": "topological-animation",
@@ -9259,7 +9295,17 @@
         "animation",
         "media-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Expressive character movement that departs from ordinary spatial continuity.",
+      "scope_note": "The label describes a style of depiction and need not imply a mathematical geometry.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "self-editing-character",
+          "reason": "Discontinuous transformations can let a character enact changes of framing."
+        }
+      ]
     },
     {
       "id": "temporal-draftsmanship",
@@ -9342,7 +9388,17 @@
         "media-theory",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The distinction between the quality of individual drawings and the quality of movement across frames.",
+      "scope_note": "The dimensions can interact even when one does not guarantee the other.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-inform",
+          "target": "character-first-experimental-animation",
+          "reason": "Separating drawing quality from motion quality allows experiments with simple designs."
+        }
+      ]
     },
     {
       "id": "frame-vocabulary",
@@ -9618,7 +9674,17 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A character whose body performs transformations resembling cuts, masks or changes of framing.",
+      "scope_note": "The character's actions can make the editing operation part of the scene.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "motion-punctuation",
+          "reason": "A self-performed cut or mask can mark a change in the scene."
+        }
+      ]
     },
     {
       "id": "representational-machinery-collapse",
@@ -9769,7 +9835,17 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An account of how movement conveys structure, intention and change over time.",
+      "scope_note": "The account may concern an individual work or a broader practice.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-describe",
+          "target": "coherent-metaphysics-of-animation",
+          "reason": "An account of recurring transitions can help articulate the rules viewers infer."
+        }
+      ]
     },
     {
       "id": "morphological-semantics",
@@ -9893,7 +9969,10 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A transformation that conveys several narrative developments in a short span of movement.",
+      "scope_note": "The omitted steps must remain inferable for the intended audience.",
+      "definition_status": "provisional"
     },
     {
       "id": "state-change-marker",
@@ -10212,7 +10291,10 @@
         "media-theory",
         "narrative"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Using a recognizable character to orient viewers while other aspects of presentation change.",
+      "scope_note": "The stable cues can be visual, behavioral or contextual.",
+      "definition_status": "provisional"
     },
     {
       "id": "semantic-anchor",
@@ -10274,7 +10356,10 @@
         "media-theory",
         "narrative"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Formal experimentation organized around characters and their experiences.",
+      "scope_note": "Abstract movement can still play a substantial role.",
+      "definition_status": "provisional"
     },
     {
       "id": "world-acquired-language",
@@ -10483,7 +10568,10 @@
         "media-theory",
         "visual-language"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A consistent pattern of transformations that suggests rules governing a depicted world.",
+      "scope_note": "Consistency can emerge through repeated exceptions as well as ordinary transitions.",
+      "definition_status": "provisional"
     },
     {
       "id": "diegetic-grafting",
@@ -10970,7 +11058,17 @@
         "remix",
         "character"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The features that let viewers recognize a character across changes in setting, tone or presentation.",
+      "scope_note": "Which features matter depends on the work and its audience.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "character-anchoring",
+          "reason": "Persistent cues can orient viewers when presentation changes."
+        }
+      ]
     },
     {
       "id": "audiovisual-recharacterization",
@@ -11003,7 +11101,17 @@
         "remix",
         "character"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The creation of a different reading of a character through changes to sound, dialogue or the arrangement of shots.",
+      "scope_note": "The degree of change depends on what the original images still communicate.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "character-substrate",
+          "reason": "Retaining some recognizable cues can make a changed personality apparent."
+        }
+      ]
     },
     {
       "id": "editing-as-performance",
@@ -11102,7 +11210,17 @@
         "remix",
         "editing"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The use of movement or a visual transition to mark emphasis, interruption or closure.",
+      "scope_note": "The comparison with punctuation describes a function rather than a fixed vocabulary.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "narrative-compression-through-motion",
+          "reason": "A marked pause or impact can help separate developments within a compressed sequence."
+        }
+      ]
     },
     {
       "id": "surrealist-recombination",
@@ -11365,7 +11483,17 @@
         "editing",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The rearrangement of audiovisual elements into a scene whose speech, gestures and conventions suggest a shared social setting.",
+      "scope_note": "The result may retain recognizable traces of several source contexts.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "motion-punctuation",
+          "reason": "Timing and visual emphasis can help disparate elements read as one scene."
+        }
+      ]
     },
     {
       "id": "analysis-semantics",
