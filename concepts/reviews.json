@@ -1827,6 +1827,111 @@
       "kind": "contrast",
       "reason": "Verification seeks conditions of failure. Totalizing interpretations may absorb challenges into the explanation.",
       "status": "provisional"
+    },
+    {
+      "a": "decommodification",
+      "b": "defamilialization",
+      "kind": "distinction",
+      "reason": "The first concerns market dependence. The second concerns dependence on family relationships.",
+      "status": "provisional"
+    },
+    {
+      "a": "unused-exit-remains-an-exit",
+      "b": "voluntary-dependency-is-not-structural-dependency",
+      "kind": "related",
+      "reason": "A feasible unused exit can make reliance voluntary, provided the option remains accessible.",
+      "status": "provisional"
+    },
+    {
+      "a": "distinction-without-dominion",
+      "b": "prestige-without-sovereignty",
+      "kind": "specialization",
+      "reason": "Prestige is one form of distinction. The broader principle separates distinction from governing power.",
+      "status": "provisional"
+    },
+    {
+      "a": "abundance-politics",
+      "b": "sovereignty-over-abundance",
+      "kind": "distinction",
+      "reason": "The first is an account of governance under abundance. The second concerns a capacity for self-governance.",
+      "status": "provisional"
+    },
+    {
+      "a": "constraint-substitution",
+      "b": "synthetic-friction",
+      "kind": "specialization",
+      "reason": "An intentionally introduced cost can be one way to replace a removed constraint.",
+      "status": "provisional"
+    },
+    {
+      "a": "contestability",
+      "b": "revocation-asymmetry",
+      "kind": "distinction",
+      "reason": "Review concerns challenges to decisions. Asymmetry concerns unequal powers to withdraw.",
+      "status": "provisional"
+    },
+    {
+      "a": "infinite-license",
+      "b": "unbounded-claim",
+      "kind": "distinction",
+      "reason": "A license claims permission. A claim can assert other forms of entitlement.",
+      "status": "provisional"
+    },
+    {
+      "a": "warrant-unbounding",
+      "b": "unbounded-claim",
+      "kind": "process-and-result",
+      "reason": "Removing limits from a justification can yield an unbounded claim.",
+      "status": "provisional"
+    },
+    {
+      "a": "unbounded-revanchism",
+      "b": "status-reversal-entitlement",
+      "kind": "related",
+      "reason": "A claim to reverse status can support revanchism when the proposed remedy has no effective limit.",
+      "status": "provisional"
+    },
+    {
+      "a": "closureless-grievance",
+      "b": "settlement-refusal",
+      "kind": "distinction",
+      "reason": "A grievance can lack an accepted endpoint. Refusal is a response to a particular settlement.",
+      "status": "provisional"
+    },
+    {
+      "a": "revanchist-ratchet",
+      "b": "inherited-revanchist-warrant",
+      "kind": "distinction",
+      "reason": "The ratchet concerns expanding demands. Inheritance concerns transmission of the justification.",
+      "status": "provisional"
+    },
+    {
+      "a": "fallen-dissident",
+      "b": "fallen-privilege",
+      "kind": "distinction",
+      "reason": "A dissident is an actor who challenges an order. A residual privilege is an advantage that may persist.",
+      "status": "provisional"
+    },
+    {
+      "a": "constitutionalized-border-crossing",
+      "b": "contestability",
+      "kind": "related",
+      "reason": "A procedure for crossing boundaries can include review, though review has wider applications.",
+      "status": "provisional"
+    },
+    {
+      "a": "expansion-of-the-conscious-mind",
+      "b": "psychological-territory",
+      "kind": "distinction",
+      "reason": "Expansion describes a change in awareness. Territory names the range of experience represented in a self-model.",
+      "status": "provisional"
+    },
+    {
+      "a": "psychological-closure",
+      "b": "psychological-opening-to-self-legibility-chain",
+      "kind": "related",
+      "reason": "Closure describes a restriction. The proposed chain describes how acknowledging experience could change that restriction.",
+      "status": "provisional"
     }
   ]
 }

@@ -132,7 +132,10 @@
         "post-scarcity",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed account of governance when scarcity alone gives limited guidance for choices.",
+      "scope_note": "Specify which resources are abundant and which constraints remain.",
+      "definition_status": "provisional"
     },
     {
       "id": "abundance-sorting",
@@ -243,7 +246,17 @@
         "anthropology",
         "resilience"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The preservation of valued relationships or practices while adapting their arrangements to change.",
+      "scope_note": "Identify what is retained and what can be revised.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "institutional-mediation",
+          "reason": "Institutions can help preserve practices while changing their arrangements."
+        }
+      ]
     },
     {
       "id": "additive-diversity",
@@ -883,7 +896,10 @@
         "self-regulation",
         "post-scarcity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The replacement of a removed constraint with another form of structure or limitation.",
+      "scope_note": "The replacement may serve a different purpose from the original.",
+      "definition_status": "provisional"
     },
     {
       "id": "constructive-puppet",
@@ -1018,7 +1034,17 @@
         "systems",
         "ai"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The availability of meaningful ways to challenge a decision and obtain review.",
+      "scope_note": "A nominal appeal route may be ineffective in practice.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-limit",
+          "target": "managed-dependency",
+          "reason": "Effective review can constrain a provider's discretion over access."
+        }
+      ]
     },
     {
       "id": "convergent-architecture",
@@ -3624,7 +3650,10 @@
         "political-theory",
         "social-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Multiple routes through which people can gain status or access to positions.",
+      "scope_note": "Different routes need not confer equal recognition.",
+      "definition_status": "provisional"
     },
     {
       "id": "political-authorship",
@@ -4555,7 +4584,17 @@
         "liberalism",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A dependence that moves from one relationship or provider to another.",
+      "scope_note": "Compare the practical exit options before and after the shift.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-follow",
+          "target": "defamilialization",
+          "reason": "A move away from family provision can create reliance on another provider."
+        }
+      ]
     },
     {
       "id": "social-disembedding",
@@ -4588,7 +4627,10 @@
         "institutions",
         "liberalism"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The separation of activities or relationships from the social settings that previously organized them.",
+      "scope_note": "The degree and direction of separation depend on the case.",
+      "definition_status": "provisional"
     },
     {
       "id": "social-function-stripping",
@@ -4698,7 +4740,10 @@
         "systems",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed role for people who can create or alter the systems governing their choices.",
+      "scope_note": "The ability to build a system does not imply unrestricted authority over others.",
+      "definition_status": "provisional"
     },
     {
       "id": "sovereignty-over-abundance",
@@ -4731,7 +4776,17 @@
         "anti-domination",
         "post-scarcity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The capacity to govern one's choices when resources or options are plentiful.",
+      "scope_note": "Abundance can expand options without guaranteeing self-governance.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "constraint-substitution",
+          "reason": "Chosen limits can help organize choices when resources are plentiful."
+        }
+      ]
     },
     {
       "id": "status-discrepancy",
@@ -4889,7 +4944,17 @@
         "post-scarcity",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An intentionally introduced obstacle or cost in a system.",
+      "scope_note": "Its effects depend on who bears the cost and what behavior it changes.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-implement",
+          "target": "constraint-substitution",
+          "reason": "An introduced cost can replace a constraint that was removed."
+        }
+      ]
     },
     {
       "id": "taste-hierarchy",
@@ -5353,7 +5418,10 @@
         "political-economy",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed pattern in which a system benefits from cultural practices while weakening their reproduction.",
+      "scope_note": "Specify the benefit and the mechanism of depletion.",
+      "definition_status": "provisional"
     },
     {
       "id": "declarative-character",
@@ -5438,7 +5506,17 @@
         "political-economy",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The reduction of dependence on market purchase or sale for access to a good or service.",
+      "scope_note": "Its extent depends on the eligibility and provision rules.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "managed-dependency",
+          "reason": "Nonmarket provision can still leave access dependent on an institution's rules."
+        }
+      ]
     },
     {
       "id": "defamilialization",
@@ -5481,7 +5559,17 @@
         "family",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The reduction of dependence on family relationships for income, care or support.",
+      "scope_note": "Provision can shift dependence to public institutions or other providers.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "institutional-mediation",
+          "reason": "Institutional provision can reduce reliance on family support."
+        }
+      ]
     },
     {
       "id": "diegetic-truth",
@@ -5905,7 +5993,10 @@
         "social-theory",
         "bureaucracy"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The organization of access or interaction through institutional rules and roles.",
+      "scope_note": "Mediation can enable access while also setting conditions on it.",
+      "definition_status": "provisional"
     },
     {
       "id": "ladder-closure",
@@ -6040,7 +6131,10 @@
         "dependency",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A dependence whose terms are substantially set by an organization or authority.",
+      "scope_note": "Specify the alternatives and the conditions under which support can be withdrawn.",
+      "definition_status": "provisional"
     },
     {
       "id": "misandric-permission-structure",
@@ -6578,7 +6672,10 @@
         "ethics",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Organizing decisions around people's assigned system functions while disregarding their agency.",
+      "scope_note": "The relevant issue is the treatment of agency, not the mere use of a model.",
+      "definition_status": "provisional"
     },
     {
       "id": "village-continuity",
@@ -7063,7 +7160,10 @@
         "institutions",
         "media-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A system's reliance on practices or resources that sustain its continued operation.",
+      "scope_note": "Identify who reproduces those resources and at what cost.",
+      "definition_status": "provisional"
     },
     {
       "id": "intentional-signifier",
@@ -7536,7 +7636,10 @@
         "morality",
         "status and prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed process in which excluded actors articulate principles applicable beyond their own group.",
+      "scope_note": "The breadth of a principle and its practical application can differ.",
+      "definition_status": "provisional"
     },
     {
       "id": "customary-rights-orientation",
@@ -7575,7 +7678,10 @@
         "political-theory",
         "moral economy"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An orientation toward claims grounded in established local practices and reciprocal expectations.",
+      "scope_note": "Custom can be contested and may conflict with other rights.",
+      "definition_status": "provisional"
     },
     {
       "id": "subsistence-security-priority",
@@ -7846,7 +7952,17 @@
         "institutional design",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A procedure for crossing a boundary under explicit rules of authority and review.",
+      "scope_note": "The rules should specify who may cross and how decisions can be challenged.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "contestability",
+          "reason": "Review can constrain decisions about crossing a jurisdictional boundary."
+        }
+      ]
     },
     {
       "id": "distinction-without-dominion",
@@ -7883,7 +7999,17 @@
         "status and prestige",
         "moral philosophy"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The principle that differences in achievement or status need not confer authority over others.",
+      "scope_note": "Recognition and enforceable power can vary independently.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "prestige-without-sovereignty",
+          "reason": "Recognition can be separated from the authority to govern."
+        }
+      ]
     },
     {
       "id": "epistemic-submission",
@@ -8043,7 +8169,10 @@
         "anti-domination",
         "social theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A former holder of status or authority who challenges the order in which that status arose.",
+      "scope_note": "The category does not establish motives or the merits of the challenge.",
+      "definition_status": "provisional"
     },
     {
       "id": "fallen-non-innocence",
@@ -8076,7 +8205,17 @@
         "anti-domination",
         "moral philosophy"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The proposition that a change in status does not erase responsibility for earlier actions.",
+      "scope_note": "Responsibility requires evidence about actions and circumstances.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-constrain",
+          "target": "fallen-privilege",
+          "reason": "A status change does not erase responsibility for prior exercises of privilege."
+        }
+      ]
     },
     {
       "id": "fallen-privilege",
@@ -8113,7 +8252,10 @@
         "anti-domination",
         "moral psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed residual advantage associated with an earlier position of status.",
+      "scope_note": "Specify which advantages persist after the status change.",
+      "definition_status": "provisional"
     },
     {
       "id": "imperious-construction-submissive-correction",
@@ -8404,7 +8546,10 @@
         "anti-domination",
         "institutional design"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Recognition of achievement without a corresponding grant of governing power.",
+      "scope_note": "Informal influence may persist even where formal authority is absent.",
+      "definition_status": "provisional"
     },
     {
       "id": "psychic-imperialism",
@@ -8731,7 +8876,10 @@
         "dependency",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The principle that an available exit can matter even when it is not exercised.",
+      "scope_note": "Availability requires a feasible route and acceptable costs.",
+      "definition_status": "provisional"
     },
     {
       "id": "voluntary-dependency-is-not-structural-dependency",
@@ -8764,7 +8912,10 @@
         "dependency",
         "fallen-village theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A distinction between chosen reliance and reliance sustained by a lack of feasible alternatives.",
+      "scope_note": "A choice may be voluntary at entry and constrained later.",
+      "definition_status": "provisional"
     },
     {
       "id": "psychic-monarchy-external-republic",
@@ -9018,7 +9169,10 @@
         "anti-domination",
         "institutional design"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A normative maxim against treating loss of status as automatic exoneration.",
+      "scope_note": "Individual responsibility still requires examination.",
+      "definition_status": "provisional"
     },
     {
       "id": "the-dragon-and-the-property-line",
@@ -12551,7 +12705,10 @@
         "institutions",
         "status and prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A claimed permission whose scope is treated as having no effective limit.",
+      "scope_note": "Specify the permission's origin, domain and review conditions.",
+      "definition_status": "provisional"
     },
     {
       "id": "unbounded-claim",
@@ -12590,7 +12747,10 @@
         "anti-domination",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A claim presented without an effective limit on its scope or duration.",
+      "scope_note": "A broad claim can still have explicit boundaries.",
+      "definition_status": "provisional"
     },
     {
       "id": "unbounded-revanchism",
@@ -12647,7 +12807,10 @@
         "fallen-village theory",
         "status and prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed pattern in which a past grievance is used to justify open-ended restoration of status or power.",
+      "scope_note": "Distinguish specific remedies from claims to unrestricted authority.",
+      "definition_status": "provisional"
     },
     {
       "id": "warrant-unbounding",
@@ -12686,7 +12849,17 @@
         "moral reasoning",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The removal or neglect of limits attached to a justification.",
+      "scope_note": "Identify which original conditions no longer constrain the claim.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-produce",
+          "target": "unbounded-claim",
+          "reason": "Removing a justification's limits can expand the claimed entitlement."
+        }
+      ]
     },
     {
       "id": "closureless-grievance",
@@ -12721,7 +12894,10 @@
         "moral psychology",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A grievance for which no recognizable settlement condition is accepted.",
+      "scope_note": "A dispute may remain open because a remedy is unavailable.",
+      "definition_status": "provisional"
     },
     {
       "id": "revanchist-ratchet",
@@ -12756,7 +12932,10 @@
         "institutional dynamics",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed process in which successive demands expand the scope of a claimed remedy.",
+      "scope_note": "The pattern requires evidence that earlier settlements do not constrain later demands.",
+      "definition_status": "provisional"
     },
     {
       "id": "grievance-to-jurisdiction-conversion",
@@ -12840,7 +13019,17 @@
         "historical memory",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A claimed justification for restoration passed to people who did not experience the original event.",
+      "scope_note": "Transmission does not by itself establish or defeat the claim.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "status-reversal-entitlement",
+          "reason": "An inherited justification can be invoked to demand reversal of a status hierarchy."
+        }
+      ]
     },
     {
       "id": "status-reversal-entitlement",
@@ -12875,7 +13064,10 @@
         "anti-domination",
         "status and prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A claimed entitlement to reverse an earlier hierarchy of status.",
+      "scope_note": "A demand for equal standing can differ from a demand to dominate.",
+      "definition_status": "provisional"
     },
     {
       "id": "settlement-refusal",
@@ -12910,7 +13102,17 @@
         "conflict",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The rejection of a proposed resolution to a dispute.",
+      "scope_note": "Assess whether the proposed settlement addresses the stated grievance.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-intensify",
+          "target": "closureless-grievance",
+          "reason": "Repeated rejection can prolong a dispute when no settlement conditions are specified."
+        }
+      ]
     },
     {
       "id": "credential-to-jurisdiction-conversion",
@@ -13041,7 +13243,17 @@
         "anti-domination",
         "legitimacy"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed process in which the passage of time makes an authority appear justified without renewed scrutiny.",
+      "scope_note": "Long duration alone does not establish illegitimacy.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-stabilize",
+          "target": "revocation-asymmetry",
+          "reason": "Treating longstanding authority as self-justifying can obscure unequal powers of withdrawal."
+        }
+      ]
     },
     {
       "id": "revocation-asymmetry",
@@ -13080,7 +13292,17 @@
         "legitimacy",
         "status and prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An imbalance in the ability of different parties to withdraw a permission or commitment.",
+      "scope_note": "Compare the costs and procedures of revocation for each party.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-weaken",
+          "target": "contestability",
+          "reason": "A challenge may be ineffective if one party can withdraw access without review."
+        }
+      ]
     },
     {
       "id": "fiscal-provenance",

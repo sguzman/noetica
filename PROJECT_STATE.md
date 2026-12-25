@@ -1,5 +1,13 @@
 # Continuation state
 
+## Institutional dependence and limits on authority
+
+This pass developed 39 provisional definitions and scope notes using existing public registry identities. It added 15 local relationships with rationales and 15 provisional reviews. Totals are 912 concepts, 358 definitions, 152 local relationships and 276 reviews.
+
+The catalog validator loaded all records. The existing identity sequence is unchanged. A comparison of local edges and review pairs found no exact duplicates. The wording-based suggestion generator returned zero unreviewed candidates. These checks do not establish semantic completeness. Normative and historical formulations remain proposals.
+
+No private source entries were imported and no articles were created. Continue with useful public catalog groups while preserving exclusions. Article cleanup C04 and C05 remains separate.
+
 ## Self-knowledge and epistemology
 
 This pass developed 69 provisional definitions and scope notes using existing public registry identities. It added 19 local relationships with rationales and 15 provisional reviews. Totals are 912 concepts, 319 definitions, 137 local relationships and 261 reviews.
