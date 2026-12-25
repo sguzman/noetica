@@ -1,5 +1,15 @@
 # Continuation state
 
+## Conditional corollaries and catalog development
+
+This pass developed 39 provisional definitions and scope notes, added 17 local relationships with rationales and 14 provisional reviews. It also records eight conditional corollaries with explicit assumptions and derivations. These are local arguments from the existing public catalog, not verified empirical claims.
+
+Totals are 912 concepts, 463 definitions, 202 local relationships and 315 reviews. No identities were removed and no articles or private source entries were imported.
+
+Eleven regression tests passed locally. The audit matches the registry. A local catalog render produced 916 pages with all local links resolving, and the graph includes eight corollaries and one specialization cycle. The complete site build and deployment remain subject to CI verification.
+
+Continue useful public concept review while preserving exclusions and source boundaries. C04 and C05 article cleanup remains separate.
+
 ## Specialization audit in the public catalog
 
 The concept review page now displays strict specialization cycles, their source or local claims, and existing provisional reviews. Affected concept pages link to the review section. The graph export includes the same cycle data as the committed audit report.

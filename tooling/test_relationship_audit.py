@@ -56,7 +56,8 @@ class SpecializationTests(unittest.TestCase):
             pages[path] = content
         def layout(title, body, prefix):
             return body
-        with patch.object(concept_catalog, "load_concepts", return_value=(concepts, [])):
+        with (patch.object(concept_catalog, "load_concepts", return_value=(concepts, [])),
+              patch.object(concept_catalog, "load_corollaries", return_value=[])):
             concept_catalog.render_concepts(Path("."), Path("."), write, layout, str)
         self.assertIn('id="specialization-cycles"', pages["concepts/hygiene/index.html"])
         self.assertIn("specialization cycle", pages["concepts/a/index.html"])

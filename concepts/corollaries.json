@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "corollaries": [
+    {
+      "id": "redemption-capacity-bound",
+      "concepts": [
+        "aggregate-redemption-liability",
+        "redemption-capacity-constraint",
+        "redemption-scheduling"
+      ],
+      "assumptions": [
+        "All claims in the stated total fall due in the same period.",
+        "Each unit of capacity can fulfill one unit of claims and no other capacity is available.",
+        "Claims exceed that period's capacity."
+      ],
+      "conclusion": "The issuer cannot fulfill all claims within the period.",
+      "derivation": "Any schedule can fulfill at most the available capacity. The excess must be deferred, rejected or met with additional capacity.",
+      "status": "conditional-local"
+    },
+    {
+      "id": "currency-stock-accounting",
+      "concepts": [
+        "currency-faucet",
+        "currency-sink"
+      ],
+      "assumptions": [
+        "The accounting boundary and period are fixed.",
+        "All issuance and removal are recorded, and transfers stay within the boundary."
+      ],
+      "conclusion": "The closing circulating stock equals the opening stock plus issuance minus removal.",
+      "derivation": "Internal transfers add and subtract equal amounts across holders, so they cancel in the aggregate.",
+      "status": "conditional-local"
+    },
+    {
+      "id": "specialization-membership",
+      "concepts": [
+        "franchise-ontology",
+        "identity-conditions",
+        "franchise-specificity"
+      ],
+      "assumptions": [
+        "A category has an agreed necessary membership condition.",
+        "A candidate work fails that condition and no exception applies."
+      ],
+      "conclusion": "The candidate does not qualify under that definition.",
+      "derivation": "A necessary condition must hold for every member. Failure of that condition rules out membership under the stated rule.",
+      "status": "conditional-local"
+    },
+    {
+      "id": "semantic-change-without-dilution",
+      "concepts": [
+        "semantic-drift",
+        "semantic-dilution"
+      ],
+      "assumptions": [
+        "A label changes its extension over time.",
+        "The new extension excludes at least as many relevant alternatives under the chosen comparison."
+      ],
+      "conclusion": "The change need not reduce the label's specificity.",
+      "derivation": "A change in extension is sufficient for drift. Dilution additionally requires loss of informative distinction under the comparison.",
+      "status": "conditional-local"
+    },
+    {
+      "id": "local-cues-with-global-ambiguity",
+      "concepts": [
+        "micro-semantics",
+        "macro-narrative",
+        "micro-semantic-legibility-macro-narrative-opacity"
+      ],
+      "assumptions": [
+        "Each local action has a clear interpretation.",
+        "Two different larger narratives remain consistent with all those actions."
+      ],
+      "conclusion": "Local clarity does not determine a unique larger narrative.",
+      "derivation": "Both narratives satisfy the local observations, so the observations alone cannot select one.",
+      "status": "conditional-local"
+    },
+    {
+      "id": "review-requires-effective-access",
+      "concepts": [
+        "contestability",
+        "revocation-asymmetry",
+        "managed-dependency"
+      ],
+      "assumptions": [
+        "A review procedure exists on paper.",
+        "The dependent party cannot access it before an irreversible decision takes effect, and no effective later remedy exists."
+      ],
+      "conclusion": "That procedure does not provide an effective challenge to this decision.",
+      "derivation": "The procedure cannot prevent or remedy the decision in the stated circumstances.",
+      "status": "conditional-local"
+    },
+    {
+      "id": "pooled-funds-distinct-claims",
+      "concepts": [
+        "physical-pooling-legal-individuation",
+        "fiscal-provenance",
+        "continuing-fiscal-claim"
+      ],
+      "assumptions": [
+        "Funds are pooled in one account.",
+        "A governing rule independently preserves a specified claim and the records identify its holder."
+      ],
+      "conclusion": "Pooling alone does not extinguish that claim.",
+      "derivation": "The rule defines the claim's persistence independently of the physical separation of currency units.",
+      "status": "conditional-local"
+    },
+    {
+      "id": "additive-and-substitutive-change",
+      "concepts": [
+        "additive-diversity",
+        "substitutive-diversity"
+      ],
+      "assumptions": [
+        "The comparison uses the same set of offerings and period.",
+        "All previous offerings remain available and at least one new offering is added."
+      ],
+      "conclusion": "The observed change is additive under this comparison.",
+      "derivation": "The set grows without removing an existing member. Substitution would require replacement within the specified set.",
+      "status": "conditional-local"
+    }
+  ]
+}

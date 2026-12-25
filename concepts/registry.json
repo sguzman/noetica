@@ -25,6 +25,16 @@
           "type": "supports",
           "target": "structural-anti-male-bias"
         }
+      ],
+      "gloss": "A proposed reasoning pattern in which an abstract group advantage substitutes for evidence about a particular case.",
+      "scope_note": "Identify the group claim, the individual case and the missing inference.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-contribute-to",
+          "target": "dominance-discount",
+          "reason": "A group-level assumption can be used to discount an individual claim without case-specific evidence."
+        }
       ]
     },
     {
@@ -62,7 +72,11 @@
         "self-regulation",
         "post-scarcity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed form of self-regulation in which a person chooses limits amid plentiful options.",
+      "scope_note": "Specify which options are available and which limits are self-imposed.",
+      "definition_status": "provisional",
+      "example": "A person sets a stopping time for an activity that could otherwise continue."
     },
     {
       "id": "abundance-inversion",
@@ -95,7 +109,11 @@
         "post-scarcity",
         "social-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed reversal in the status value of plentiful and scarce experiences.",
+      "scope_note": "A reversal requires evidence that the relative valuation changed.",
+      "definition_status": "provisional",
+      "example": "An activity once prized for easy access becomes less prestigious as access expands."
     },
     {
       "id": "abundance-politics",
@@ -170,7 +188,10 @@
         "inequality",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed differentiation of people or practices by how they manage abundant options.",
+      "scope_note": "Sorting requires a defined outcome and a comparison group.",
+      "definition_status": "provisional"
     },
     {
       "id": "accumulated-precedent-redefinition",
@@ -318,7 +339,10 @@
           "type": "uses",
           "target": "moral-coefficient-of-preference"
         }
-      ]
+      ],
+      "gloss": "A proposed pattern of managing preferences through conflict between an institution's objectives and an audience's choices.",
+      "scope_note": "Identify the competing objectives and the means of intervention.",
+      "definition_status": "provisional"
     },
     {
       "id": "adversarial-verification",
@@ -389,7 +413,10 @@
           "type": "shaped-by",
           "target": "moral-coefficient-of-preference"
         }
-      ]
+      ],
+      "gloss": "A proposed account of how aesthetic opportunities and attention are distributed among audiences or works.",
+      "scope_note": "Specify what is allocated and by whom.",
+      "definition_status": "provisional"
     },
     {
       "id": "aesthetic-negative-prior",
@@ -413,7 +440,10 @@
           "type": "shapes",
           "target": "aesthetic-allocation"
         }
-      ]
+      ],
+      "gloss": "A proposed initial negative expectation about an aesthetic preference or presentation.",
+      "scope_note": "Identify whose expectation it is and what evidence changes it.",
+      "definition_status": "provisional"
     },
     {
       "id": "aesthetic-paternalism",
@@ -440,6 +470,16 @@
         {
           "type": "associated-with",
           "target": "aesthetic-negative-prior"
+        }
+      ],
+      "gloss": "A proposed practice of steering aesthetic choices on the grounds of another person's welfare or improvement.",
+      "scope_note": "Distinguish persuasion from restrictions on available choices.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "moral-coefficient-of-preference",
+          "reason": "A proposed weighting of preferences can make an intervention appear justified."
         }
       ]
     },
@@ -580,7 +620,10 @@
           "type": "associated-with",
           "target": "aesthetic-paternalism"
         }
-      ]
+      ],
+      "gloss": "An orientation that resists prescribing a single acceptable form of femininity.",
+      "scope_note": "The scope of the prescription and the alternatives matter.",
+      "definition_status": "provisional"
     },
     {
       "id": "audience-reallocation",
@@ -685,7 +728,10 @@
           "type": "associated-with",
           "target": "aesthetic-paternalism"
         }
-      ]
+      ],
+      "gloss": "A proposed norm favoring a wider range of recognized forms of beauty.",
+      "scope_note": "A stated norm does not establish how offerings are allocated.",
+      "definition_status": "provisional"
     },
     {
       "id": "behavioral-legibility-of-health",
@@ -886,7 +932,14 @@
         "post-scarcity",
         "consumption"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "local_relations": [
+        {
+          "type": "can-signal",
+          "target": "mastery-over-pleasure",
+          "reason": "Visible abstention can be read as restraint, though the motive is not directly observable."
+        }
+      ]
     },
     {
       "id": "constraint-substitution",
@@ -1157,7 +1210,10 @@
           "type": "supports",
           "target": "aesthetic-paternalism"
         }
-      ]
+      ],
+      "gloss": "A proposed ambiguity in the moral reasons offered for corporate decisions.",
+      "scope_note": "Distinguish unclear communication from evidence of deliberate concealment.",
+      "definition_status": "provisional"
     },
     {
       "id": "corporate-moral-merger",
@@ -1184,6 +1240,16 @@
         {
           "type": "shapes",
           "target": "aesthetic-allocation"
+        }
+      ],
+      "gloss": "A proposed blending of organizational interests with moral justifications.",
+      "scope_note": "The presence of both motives does not establish their relative influence.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-contribute-to",
+          "target": "corporate-moral-fog",
+          "reason": "Blended justifications can obscure which reasons shaped a decision."
         }
       ]
     },
@@ -1535,7 +1601,10 @@
           "type": "associated-with",
           "target": "moral-coefficient-of-preference"
         }
-      ]
+      ],
+      "gloss": "A proposed reduction in the weight given to a claim because its speaker is associated with a dominant group.",
+      "scope_note": "Distinguish evidence of the discount from disagreement with the claim.",
+      "definition_status": "provisional"
     },
     {
       "id": "double-estrangement",
@@ -2817,6 +2886,16 @@
           "type": "produces",
           "target": "beauty-diversity-norm"
         }
+      ],
+      "gloss": "A proposed sequence through which evaluative commitments influence concrete design choices.",
+      "scope_note": "Trace each decision before attributing a design feature to an ideology.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "aesthetic-allocation",
+          "reason": "Resource decisions can connect stated values to concrete design choices."
+        }
       ]
     },
     {
@@ -3041,7 +3120,17 @@
         "self-regulation",
         "post-scarcity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A metaphor for a self-regulatory rule that a person applies without immediate external enforcement.",
+      "scope_note": "The rule may be learned, chosen or revised.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "mastery-over-pleasure",
+          "reason": "A revisable stopping rule can help a person choose when to continue."
+        }
+      ]
     },
     {
       "id": "japan-dreaming-america",
@@ -3169,7 +3258,10 @@
         "post-scarcity",
         "inequality"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed form of differentiation by longevity-related outcomes or practices.",
+      "scope_note": "Health outcomes reflect many factors. Do not infer character from longevity.",
+      "definition_status": "provisional"
     },
     {
       "id": "luxury-friction",
@@ -3247,7 +3339,10 @@
         "prestige",
         "post-scarcity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed capacity to choose among pleasurable experiences without automatically pursuing each one.",
+      "scope_note": "The concept does not imply that pleasure is undesirable.",
+      "definition_status": "provisional"
     },
     {
       "id": "misandry-proper",
@@ -3271,7 +3366,10 @@
           "type": "intensifies",
           "target": "structural-anti-male-bias"
         }
-      ]
+      ],
+      "gloss": "A label for hostility or prejudice directed at men as men.",
+      "scope_note": "Distinguish individual hostility from a claim about institutional effects.",
+      "definition_status": "provisional"
     },
     {
       "id": "moral-coefficient-of-preference",
@@ -3299,7 +3397,10 @@
           "type": "associated-with",
           "target": "dominance-discount"
         }
-      ]
+      ],
+      "gloss": "A proposed weight assigned to preferences according to moral evaluation.",
+      "scope_note": "The weight is a conceptual device unless a measurement procedure is specified.",
+      "definition_status": "provisional"
     },
     {
       "id": "moralized-market-reallocation",
@@ -3703,7 +3804,17 @@
         "post-scarcity",
         "prestige"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A description of the opportunities, incentives and social settings through which pleasure is sought.",
+      "scope_note": "Specify the activities and population under consideration.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-shape",
+          "target": "abundance-sorting",
+          "reason": "The availability and social valuation of experiences can affect how differences emerge."
+        }
+      ]
     },
     {
       "id": "pleasure-saturation",
@@ -3742,7 +3853,17 @@
         "prestige",
         "consumption"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed reduction in the additional appeal of a repeatedly available pleasure.",
+      "scope_note": "The effect can vary by activity, person and time.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-contribute-to",
+          "target": "prestige-migration",
+          "reason": "Reduced appeal of a common experience could shift status toward alternatives."
+        }
+      ]
     },
     {
       "id": "plural-upward-ladders",
@@ -3866,7 +3987,10 @@
         "prestige",
         "social-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed account of how status signals change when some goods become widely available.",
+      "scope_note": "Identify the goods and institutions whose scarcity has changed.",
+      "definition_status": "provisional"
     },
     {
       "id": "posthumous-americana",
@@ -4005,6 +4129,16 @@
           "type": "shapes",
           "target": "aesthetic-allocation"
         }
+      ],
+      "gloss": "An account of the relationships through which status is assigned, recognized and changed.",
+      "scope_note": "Specify the institutions and audiences involved.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-shape",
+          "target": "taste-hierarchy",
+          "reason": "Institutions that recognize status can influence rankings of taste."
+        }
       ]
     },
     {
@@ -4042,7 +4176,10 @@
         "social-theory",
         "post-scarcity"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A shift in the features or practices that carry recognized status.",
+      "scope_note": "A shift in status can coexist with continued value in the earlier feature.",
+      "definition_status": "provisional"
     },
     {
       "id": "prestige-without-specificity",
@@ -4519,7 +4656,17 @@
         "scarcity",
         "self-regulation"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed pattern of restraint shaped by limited resources.",
+      "scope_note": "Constraints can produce hardship without developing self-regulation.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-differ-from",
+          "target": "abundance-discipline",
+          "reason": "A resource constraint and a chosen limit can produce similar behavior for different reasons."
+        }
+      ]
     },
     {
       "id": "secondhand-americana",
@@ -5008,7 +5155,10 @@
           "type": "supported-by",
           "target": "dominance-discount"
         }
-      ]
+      ],
+      "gloss": "A hypothesis that institutional rules or repeated practices disadvantage men in a specified setting.",
+      "scope_note": "Identify the setting, comparison group and evidence before drawing conclusions.",
+      "definition_status": "provisional"
     },
     {
       "id": "style-pack-franchise",
@@ -5146,7 +5296,10 @@
           "type": "shapes",
           "target": "aesthetic-allocation"
         }
-      ]
+      ],
+      "gloss": "An ordering of preferences or styles by perceived cultural standing.",
+      "scope_note": "Different audiences may maintain different orderings.",
+      "definition_status": "provisional"
     },
     {
       "id": "temptation-environment",
@@ -5514,7 +5667,17 @@
         "media-theory",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The use of an activity or object to address a perceived unmet need.",
+      "scope_note": "The proposed need and the effect of use require separate evidence.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "symbolic-substitution",
+          "reason": "A symbolic substitute can be used to address a perceived need."
+        }
+      ]
     },
     {
       "id": "counter-elite",
@@ -7342,7 +7505,17 @@
         "cultural-consumption",
         "media-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The strengthening of a behavior or interpretation through its emotional consequences.",
+      "scope_note": "An emotional association alone does not establish reinforcement.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-stabilize",
+          "target": "compensatory-use",
+          "reason": "An emotional consequence can reinforce repeated use if it increases the behavior."
+        }
+      ]
     },
     {
       "id": "system-level-reproductive-dependence",
@@ -9907,7 +10080,17 @@
         "animation",
         "media-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The preservation of a meaningful action or identity across changes in depiction.",
+      "scope_note": "The relevant meaning depends on the scene and audience.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "semantic-anchor",
+          "reason": "A stable meaning can orient viewers through a change in depiction."
+        }
+      ]
     },
     {
       "id": "geometric-continuity",
@@ -9930,7 +10113,10 @@
         "animation",
         "media-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The preservation of a spatially continuous trajectory or arrangement.",
+      "scope_note": "A depiction can preserve geometry while changing the apparent intention.",
+      "definition_status": "provisional"
     },
     {
       "id": "semantic-continuity-over-geometric-continuity",
@@ -9961,7 +10147,10 @@
         "animation",
         "media-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A design principle that gives intelligibility of meaning priority when it conflicts with spatial continuity.",
+      "scope_note": "The priority is conditional on the expressive goal.",
+      "definition_status": "provisional"
     },
     {
       "id": "state-transition-animation",
@@ -10092,7 +10281,17 @@
         "animation",
         "media-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The craft of organizing timing and changes across a sequence.",
+      "scope_note": "Assess timing in relation to the intended effect.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "semantic-continuity-over-geometric-continuity",
+          "reason": "Timing can preserve a legible action despite discontinuous positions."
+        }
+      ]
     },
     {
       "id": "spatial-draftsmanship",
@@ -10119,7 +10318,17 @@
         "animation",
         "media-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The craft of organizing shape and space within an image.",
+      "scope_note": "A strong individual image does not guarantee effective movement.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-coexist-with",
+          "target": "temporal-draftsmanship",
+          "reason": "A sequence can be well organized in individual images and across time."
+        }
+      ]
     },
     {
       "id": "draftsmanship-animation-decoupling",
@@ -11065,7 +11274,17 @@
         "media-theory",
         "narrative"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Meaning communicated by a small action, sign or transition.",
+      "scope_note": "The scale depends on the unit of analysis.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-coexist-with",
+          "target": "macro-narrative",
+          "reason": "Clear local actions can occur within an ambiguous larger plot."
+        }
+      ]
     },
     {
       "id": "macro-narrative",
@@ -11094,7 +11313,10 @@
         "media-theory",
         "narrative"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The organization of events and developments across a larger work.",
+      "scope_note": "A local cue can be clear while the larger sequence remains ambiguous.",
+      "definition_status": "provisional"
     },
     {
       "id": "micro-semantic-legibility-macro-narrative-opacity",
@@ -11123,7 +11345,10 @@
         "media-theory",
         "narrative"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed condition in which local cues are understandable while the larger narrative remains difficult to interpret.",
+      "scope_note": "Identify the cues and the unresolved larger questions.",
+      "definition_status": "provisional"
     },
     {
       "id": "character-anchoring",
@@ -11188,7 +11413,10 @@
         "media-theory",
         "narrative"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A cue that helps viewers maintain an interpretation across changes in presentation.",
+      "scope_note": "An anchor can be behavioral, visual or contextual.",
+      "definition_status": "provisional"
     },
     {
       "id": "character-first-experimental-animation",
@@ -11249,7 +11477,17 @@
         "media-theory",
         "narrative"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed vocabulary of expressive cues learned from the conventions of a depicted world.",
+      "scope_note": "Identify how the work establishes the conventions.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "semantic-anchor",
+          "reason": "Learned conventions can make recurring cues recognizable."
+        }
+      ]
     },
     {
       "id": "formal-operator",

@@ -27,3 +27,9 @@ The catalog preserves original domain labels in `source_domains` when normalizin
 Run `python3 tooling/audit_relationships.py` to print the current strict specialization cycles. Use `--check` to compare the result with `concepts/relationship-audit.json`. After changing specialization claims, regenerate the report and review changes before committing.
 
 The audit normalizes `specializes` and `generalizes` into narrower-to-broader directions. It reports source and local claims separately. A cycle is a review signal and does not establish equivalence. Existing source claims remain intact. Run `python3 tooling/test_relationship_audit.py` for the regression tests.
+
+## Conditional corollaries
+
+`corollaries.json` records local arguments linked to existing concepts. Each record states its assumptions, conclusion and derivation. The conclusion is conditional on the assumptions and does not establish that they hold in a particular case. The catalog displays these arguments on a dedicated page and links them from the associated concepts. They are included in the graph export.
+
+Run `python3 tooling/test_concept_corollaries.py` for schema and rendering tests. The Nix build also validates the records and checks the exported graph.

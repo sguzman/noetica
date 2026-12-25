@@ -2107,6 +2107,104 @@
       "kind": "distinction",
       "reason": "The premium is a proposed value effect. Luxury friction is a form of imposed effort.",
       "status": "provisional"
+    },
+    {
+      "a": "abundance-discipline",
+      "b": "scarcity-discipline",
+      "kind": "contrast",
+      "reason": "The first concerns chosen limits amid options. The second concerns restraint imposed by limited resources.",
+      "status": "provisional"
+    },
+    {
+      "a": "pleasure-ecology",
+      "b": "pleasure-saturation",
+      "kind": "process-and-result",
+      "reason": "An ecology describes the setting. Saturation is a possible change in the appeal of repeated exposure.",
+      "status": "provisional"
+    },
+    {
+      "a": "abundance-inversion",
+      "b": "prestige-migration",
+      "kind": "distinction",
+      "reason": "An inversion reverses relative values. Migration shifts the features that carry status without requiring reversal.",
+      "status": "provisional"
+    },
+    {
+      "a": "semantic-continuity",
+      "b": "geometric-continuity",
+      "kind": "distinction",
+      "reason": "Meaning can persist across a spatial jump, and spatial continuity can persist while meaning changes.",
+      "status": "provisional"
+    },
+    {
+      "a": "temporal-draftsmanship",
+      "b": "spatial-draftsmanship",
+      "kind": "distinction",
+      "reason": "The first concerns organization across time. The second concerns organization within an image.",
+      "status": "provisional"
+    },
+    {
+      "a": "micro-semantics",
+      "b": "macro-narrative",
+      "kind": "distinction",
+      "reason": "A local action's meaning and the organization of a whole narrative operate at different scales.",
+      "status": "provisional"
+    },
+    {
+      "a": "semantic-anchor",
+      "b": "world-acquired-language",
+      "kind": "related",
+      "reason": "A recurring cue can be learned through a work's conventions. An anchor can also be familiar before the work begins.",
+      "status": "provisional"
+    },
+    {
+      "a": "compensatory-use",
+      "b": "affective-reinforcement",
+      "kind": "distinction",
+      "reason": "Compensation concerns the need an activity is used to address. Reinforcement concerns its effect on repeated behavior.",
+      "status": "provisional"
+    },
+    {
+      "a": "structural-anti-male-bias",
+      "b": "misandry-proper",
+      "kind": "distinction",
+      "reason": "Institutional disadvantage is a claim about patterned effects. Hostility is an attitude or expression. Either requires evidence.",
+      "status": "provisional"
+    },
+    {
+      "a": "aesthetic-paternalism",
+      "b": "adversarial-preference-governance",
+      "kind": "related",
+      "reason": "Paternalism invokes another person's welfare. Conflict over preferences can occur without that justification.",
+      "status": "provisional"
+    },
+    {
+      "a": "corporate-moral-fog",
+      "b": "corporate-moral-merger",
+      "kind": "distinction",
+      "reason": "Ambiguity in a justification does not establish that organizational and moral motives were merged.",
+      "status": "provisional"
+    },
+    {
+      "a": "moral-coefficient-of-preference",
+      "b": "aesthetic-allocation",
+      "kind": "related",
+      "reason": "A proposed moral weight can influence allocation, but the allocation mechanism must be identified.",
+      "status": "provisional"
+    },
+    {
+      "a": "anti-prescriptive-femininity",
+      "b": "beauty-diversity-norm",
+      "kind": "related",
+      "reason": "Rejecting a single prescription can support wider recognition without establishing which forms are offered.",
+      "status": "provisional"
+    },
+    {
+      "a": "ideology-to-geometry-pipeline",
+      "b": "aesthetic-allocation",
+      "kind": "process-and-result",
+      "reason": "The proposed pipeline concerns the steps from values to design. Allocation is one possible decision in that sequence.",
+      "status": "provisional"
     }
   ]
 }

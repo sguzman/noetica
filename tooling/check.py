@@ -32,11 +32,13 @@ def check(root, site):
                 require("Evidence and limitations ledger" in content and "Inherited revision history" not in content,
                         "Incorrect native research panels")
     concepts, _ = load_concepts(root)
-    for name in ("concepts/index.html", "concepts/domains/index.html", "concepts/hygiene/index.html", "concepts/graph.json"):
+    for name in ("concepts/index.html", "concepts/domains/index.html", "concepts/hygiene/index.html", "concepts/graph.json", "concepts/corollaries/index.html"):
         require((site/name).is_file(), f"Missing concept output {name}")
     graph = json.loads((site / "concepts/graph.json").read_text(encoding="utf-8"))
     audit = json.loads((root / "concepts/relationship-audit.json").read_text(encoding="utf-8"))
     require(graph.get("specialization_cycles") == audit["cycles"], "Graph specialization audit mismatch")
+    corollaries = json.loads((root / "concepts/corollaries.json").read_text(encoding="utf-8"))["corollaries"]
+    require(graph.get("conditional_corollaries") == corollaries, "Graph corollary mismatch")
     hygiene = (site / "concepts/hygiene/index.html").read_text(encoding="utf-8")
     require('id="specialization-cycles"' in hygiene, "Missing specialization cycle view")
     for concept in concepts:
