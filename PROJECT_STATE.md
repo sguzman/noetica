@@ -1,5 +1,13 @@
 # Continuation state
 
+## Fiscal rights, social mobility, cultural interpretation and visual form
+
+This pass developed 79 provisional definitions and scope notes from existing public registry identities. It added 28 local relationships with rationales and 19 provisional reviews. The catalog now has 912 concepts, 250 definitions, 118 local relationships and 246 reviews.
+
+The public catalog validator loaded all records successfully. The identity sequence is unchanged. The current wording-based and structural candidate generator reports no unreviewed suggestions. This does not establish that all semantic duplicates have been found. Definitions and interpretations remain provisional, particularly the normative fiscal proposals and historical hypotheses.
+
+No private source entries were imported and no articles were created in this pass. Continue with other coherent public concept groups where useful, preserving exclusions and source boundaries. Article cleanup C04 and C05 remains separate.
+
 ## Currency and redemption
 
 The catalog contains 171 provisional definitions across 912 concepts. This pass developed 19 existing registry identities concerning issuance, sinks, currency layers and redemption. It added 11 local relationships with rationales and 9 provisional reviews. Totals are 90 local relationships and 227 reviews.

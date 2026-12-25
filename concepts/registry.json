@@ -477,7 +477,10 @@
           "type": "produces",
           "target": "reflexive-estrangement"
         }
-      ]
+      ],
+      "gloss": "A proposed lens for reading American horror motifs as reinterpreted through particular Japanese works.",
+      "scope_note": "Identify the works and conventions. National labels alone cannot explain the interpretation.",
+      "definition_status": "provisional"
     },
     {
       "id": "anti-domination",
@@ -601,7 +604,10 @@
           "type": "counteracted-by",
           "target": "implicit-cultural-authorship"
         }
-      ]
+      ],
+      "gloss": "The mistake of inferring a work's cultural perspective solely from its setting.",
+      "scope_note": "The distinction does not require treating cultures as homogeneous.",
+      "definition_status": "provisional"
     },
     {
       "id": "beauty-diversity-norm",
@@ -1130,7 +1136,10 @@
           "type": "enabled-by",
           "target": "cultural-confidence"
         }
-      ]
+      ],
+      "gloss": "The contribution of a cultural perspective to how a work selects and interprets its material.",
+      "scope_note": "The setting alone does not determine the perspective.",
+      "definition_status": "provisional"
     },
     {
       "id": "cultural-confidence",
@@ -1162,7 +1171,10 @@
           "type": "associated-with",
           "target": "representational-explicitness"
         }
-      ]
+      ],
+      "gloss": "A proposed willingness to reinterpret borrowed cultural material without extensive explanation.",
+      "scope_note": "Confidence is an interpretation of choices, not a measurable trait without further criteria.",
+      "definition_status": "provisional"
     },
     {
       "id": "cultural-estrangement",
@@ -1194,7 +1206,10 @@
           "type": "enabled-by",
           "target": "secondhand-americana"
         }
-      ]
+      ],
+      "gloss": "The experience of encountering familiar cultural material in an unfamiliar form.",
+      "scope_note": "Identify whose familiarity is assumed.",
+      "definition_status": "provisional"
     },
     {
       "id": "cultural-metabolism",
@@ -1226,7 +1241,10 @@
           "type": "produces",
           "target": "american-horror-through-japanese-eyes"
         }
-      ]
+      ],
+      "gloss": "The selective processing of borrowed cultural material into new forms.",
+      "scope_note": "Specify what is retained, changed or discarded.",
+      "definition_status": "provisional"
     },
     {
       "id": "cultural-refraction",
@@ -1257,6 +1275,16 @@
         {
           "type": "exemplified-by",
           "target": "american-horror-through-japanese-eyes"
+        }
+      ],
+      "gloss": "The transformation of a cultural image when it is interpreted through another perspective.",
+      "scope_note": "The effect depends on the particular work and audience.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-enable",
+          "target": "cultural-return-effect",
+          "reason": "A transformed representation can return to audiences familiar with the source."
         }
       ]
     },
@@ -1290,7 +1318,10 @@
           "type": "produces",
           "target": "cultural-estrangement"
         }
-      ]
+      ],
+      "gloss": "The return of a transformed cultural image to audiences familiar with its earlier form.",
+      "scope_note": "A return can prompt reinterpretation without guaranteeing it.",
+      "definition_status": "provisional"
     },
     {
       "id": "declarative-procedural-modeling",
@@ -1357,7 +1388,10 @@
           "type": "confused-with",
           "target": "cultural-authorship"
         }
-      ]
+      ],
+      "gloss": "The cultural environment represented inside a fictional world.",
+      "scope_note": "Distinguish the depicted community from the makers' perspective.",
+      "definition_status": "provisional"
     },
     {
       "id": "diegetization",
@@ -1452,7 +1486,10 @@
           "type": "expressed-by",
           "target": "japan-dreaming-america-having-a-nightmare"
         }
-      ]
+      ],
+      "gloss": "A proposed combination of cultural unfamiliarity and another form of disorientation.",
+      "scope_note": "Identify both effects and how they interact.",
+      "definition_status": "provisional"
     },
     {
       "id": "elite-circulation",
@@ -1489,7 +1526,10 @@
         "institutional-design",
         "historical-sociology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The movement of people into and out of positions of elite status or control.",
+      "scope_note": "Specify the institution and the criteria for elite membership.",
+      "definition_status": "provisional"
     },
     {
       "id": "embodied-history",
@@ -1671,7 +1711,10 @@
         "historical-sociology",
         "social-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed category for former challengers who have acquired an established position.",
+      "scope_note": "The label depends on the historical sequence and the relevant hierarchy.",
+      "definition_status": "provisional"
     },
     {
       "id": "estrangement-machine",
@@ -1822,7 +1865,10 @@
         "historical-sociology",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed framework for examining groups that retain social ties while experiencing a loss of status.",
+      "scope_note": "The framework needs separate evidence for status change and group cohesion.",
+      "definition_status": "provisional"
     },
     {
       "id": "foreign-to-itself-effect",
@@ -1854,7 +1900,10 @@
           "type": "intensified-by",
           "target": "haunted-reflexive-estrangement"
         }
-      ]
+      ],
+      "gloss": "A proposed effect in which a culture's familiar signs appear foreign when viewed through a transformed representation.",
+      "scope_note": "Different audiences may recognize different signs.",
+      "definition_status": "provisional"
     },
     {
       "id": "franchise-as-attraction",
@@ -2171,6 +2220,16 @@
           "type": "produces",
           "target": "haunted-reflexive-estrangement"
         }
+      ],
+      "gloss": "An effect in which the traces of an absent social function shape how a setting is experienced.",
+      "scope_note": "The term describes an interpretive effect.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "social-ruin",
+          "reason": "Fragments of former practices can shape an audience's sense of absence."
+        }
       ]
     },
     {
@@ -2270,7 +2329,17 @@
         "aesthetics",
         "games"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A constraint that keeps a work within a familiar genre pattern.",
+      "scope_note": "The constraint can come from production decisions or audience expectations.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-contribute-to",
+          "target": "aesthetic-lock",
+          "reason": "Genre expectations may restrict aesthetic choices."
+        }
+      ]
     },
     {
       "id": "geometric-caricature",
@@ -2422,7 +2491,10 @@
           "type": "expressed-by",
           "target": "japan-dreaming-america-having-a-nightmare"
         }
-      ]
+      ],
+      "gloss": "A proposed form of reflexive estrangement organized around traces of lost social functions.",
+      "scope_note": "The reading requires identifying both the familiar material and the absent function.",
+      "definition_status": "provisional"
     },
     {
       "id": "heritage-experience",
@@ -2484,6 +2556,16 @@
         {
           "type": "produces",
           "target": "functional-haunting"
+        }
+      ],
+      "gloss": "The use of disturbing or threatening presentation to make familiar things seem strange.",
+      "scope_note": "Horror can produce other effects as well.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-intensify",
+          "target": "reflexive-estrangement",
+          "reason": "Threatening presentation may prompt reconsideration of familiar conventions."
         }
       ]
     },
@@ -2584,7 +2666,10 @@
         "historical-sociology",
         "organization"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The mediation of ideas between groups with different interests or social positions.",
+      "scope_note": "Transmission does not establish agreement with every idea transmitted.",
+      "definition_status": "provisional"
     },
     {
       "id": "ideology-to-geometry-pipeline",
@@ -2648,7 +2733,10 @@
           "type": "enabled-by",
           "target": "cultural-confidence"
         }
-      ]
+      ],
+      "gloss": "A cultural perspective conveyed through choices of emphasis, convention and interpretation.",
+      "scope_note": "Explicit references can coexist with implicit perspective.",
+      "definition_status": "provisional"
     },
     {
       "id": "incumbent-audience-discount",
@@ -2853,7 +2941,10 @@
           "type": "associated-with",
           "target": "reflexive-estrangement"
         }
-      ]
+      ],
+      "gloss": "A compressed description of Japanese cultural works imagining aspects of American life.",
+      "scope_note": "The phrase covers diverse works and does not identify a single national viewpoint.",
+      "definition_status": "provisional"
     },
     {
       "id": "japan-dreaming-america-having-a-nightmare",
@@ -2885,7 +2976,10 @@
           "type": "associated-with",
           "target": "posthumous-americana"
         }
-      ]
+      ],
+      "gloss": "A horror-focused variation on the idea of imagining America through Japanese cultural works.",
+      "scope_note": "The metaphor requires analysis of particular representations.",
+      "definition_status": "provisional"
     },
     {
       "id": "knowledge-needs-a-return-address",
@@ -3353,7 +3447,17 @@
         "organization",
         "historical-sociology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A difference in groups' capacity to coordinate, recruit or sustain collective action.",
+      "scope_note": "Compare specific resources and structures rather than assuming uniform power.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-shape",
+          "target": "status-broker",
+          "reason": "Differences in access can determine which intermediaries are able to broker recognition."
+        }
+      ]
     },
     {
       "id": "paranoid-totalization",
@@ -3528,7 +3632,17 @@
         "historical-sociology",
         "organization"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The role of actors in shaping the language and program of a political movement.",
+      "scope_note": "Authorship can be distributed across organizers and participants.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "ideological-brokerage",
+          "reason": "Intermediaries can help formulate a movement's program while transmitting ideas."
+        }
+      ]
     },
     {
       "id": "post-scarcity-prestige-ecology",
@@ -3601,7 +3715,10 @@
           "type": "associated-with",
           "target": "premature-ruin"
         }
-      ]
+      ],
+      "gloss": "A reading of American cultural signs as remnants of a social world whose supporting practices have faded.",
+      "scope_note": "This is an interpretive category, not a claim that American culture has ended.",
+      "definition_status": "provisional"
     },
     {
       "id": "premature-ruin",
@@ -3633,7 +3750,10 @@
           "type": "enabled-by",
           "target": "social-function-stripping"
         }
-      ]
+      ],
+      "gloss": "The appearance of decay or abandonment before an expected social lifespan has elapsed.",
+      "scope_note": "State the expectation against which the ruin appears premature.",
+      "definition_status": "provisional"
     },
     {
       "id": "prestige-certification-mark",
@@ -3856,7 +3976,10 @@
         "animation",
         "media-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A description of images through operations that generate or transform them.",
+      "scope_note": "Specify which properties each operation changes.",
+      "definition_status": "provisional"
     },
     {
       "id": "prototype-capture",
@@ -4022,7 +4145,10 @@
           "type": "intensified-by",
           "target": "horror-estrangement"
         }
-      ]
+      ],
+      "gloss": "An encounter that makes a viewer reconsider familiar assumptions about their own culture.",
+      "scope_note": "The response cannot be inferred from the work alone.",
+      "definition_status": "provisional"
     },
     {
       "id": "representational-explicitness",
@@ -4053,6 +4179,16 @@
         {
           "type": "associated-with",
           "target": "cultural-confidence"
+        }
+      ],
+      "gloss": "The degree to which a work directly identifies the cultural features it depicts.",
+      "scope_note": "Explicit description can clarify a setting without establishing authorship.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "diegetic-cultural-setting",
+          "reason": "Explicit references can identify a setting without determining the work's interpretive perspective."
         }
       ]
     },
@@ -4136,7 +4272,10 @@
         "historical-sociology",
         "social-theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed category for actors whose aspirations or trajectories conflict with a loss of status.",
+      "scope_note": "Specify the reference group and period.",
+      "definition_status": "provisional"
     },
     {
       "id": "scarcity-discipline",
@@ -4196,6 +4335,16 @@
         {
           "type": "enables",
           "target": "cultural-estrangement"
+        }
+      ],
+      "gloss": "Images of American life encountered through prior representations and reused in another work.",
+      "scope_note": "Mediation can occur alongside direct knowledge of the setting.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "cultural-metabolism",
+          "reason": "Previously mediated images can provide material for further reinterpretation."
         }
       ]
     },
@@ -4345,7 +4494,10 @@
           "type": "associated-with",
           "target": "premature-ruin"
         }
-      ]
+      ],
+      "gloss": "A surviving form whose former social use is absent or obscured.",
+      "scope_note": "The form may acquire a new use or meaning.",
+      "definition_status": "provisional"
     },
     {
       "id": "shift-dependency",
@@ -4443,6 +4595,16 @@
           "type": "used-by",
           "target": "horror-estrangement"
         }
+      ],
+      "gloss": "The depiction of a social object after removing the practices that ordinarily give it a role.",
+      "scope_note": "Distinguish actual loss of function from a work's selective presentation.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-produce",
+          "target": "premature-ruin",
+          "reason": "Removing a depicted social use can make an intact form appear prematurely abandoned."
+        }
       ]
     },
     {
@@ -4475,7 +4637,10 @@
           "type": "part-of",
           "target": "posthumous-americana"
         }
-      ]
+      ],
+      "gloss": "A condition in which social arrangements persist in fragments after their supporting practices weaken.",
+      "scope_note": "The term can describe a fictional depiction or a historical hypothesis.",
+      "definition_status": "provisional"
     },
     {
       "id": "sovereign-system-builders",
@@ -4958,7 +5123,10 @@
         "historical-sociology",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Restrictions that prevent movement into a desired social position.",
+      "scope_note": "Distinguish barriers from changes in preferences or available opportunities.",
+      "definition_status": "provisional"
     },
     {
       "id": "carry-their-personality-in-their-bodies",
@@ -5119,7 +5287,10 @@
         "historical-sociology",
         "elite theory"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An organized group that challenges the position or authority of an incumbent elite.",
+      "scope_note": "Opposition alone does not establish the capacity to govern.",
+      "definition_status": "provisional"
     },
     {
       "id": "culture-parasitism",
@@ -5357,7 +5528,17 @@
         "elite theory",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed mismatch between the number of aspirants to elite positions and the positions available.",
+      "scope_note": "The result depends on how positions and aspirants are counted.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-contribute-to",
+          "target": "blocked-mobility",
+          "reason": "A shortage of available positions can limit advancement when aspirants compete for them."
+        }
+      ]
     },
     {
       "id": "emotional-systems",
@@ -5726,7 +5907,17 @@
         "political-theory",
         "historical-sociology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The narrowing of routes into a higher-status position.",
+      "scope_note": "Formal access and practical access may diverge.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-increase",
+          "target": "counter-elite",
+          "reason": "Restricted access can encourage organized opposition when aspirants can coordinate."
+        }
+      ]
     },
     {
       "id": "ladder-density",
@@ -6031,7 +6222,17 @@
         "political-theory",
         "historical-sociology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Institutional routes that may relieve tensions by offering mobility or other outlets.",
+      "scope_note": "Whether a route reduces conflict is an empirical question.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-reduce",
+          "target": "elite-overproduction",
+          "reason": "New routes may reduce competition for existing positions if they offer comparable status."
+        }
+      ]
     },
     {
       "id": "psychologically-expensive-fallen-class",
@@ -6399,7 +6600,17 @@
         "aesthetics",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A constraint on the range of emotional tones a work permits.",
+      "scope_note": "A stable tone can be deliberate and need not prevent variation.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-contribute-to",
+          "target": "aesthetic-lock",
+          "reason": "Restrictions on emotional tone can narrow the available aesthetic range."
+        }
+      ]
     },
     {
       "id": "aesthetic-lock",
@@ -6442,7 +6653,10 @@
         "aesthetics",
         "psychology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A constraint on the range of aesthetic choices a work or system accepts.",
+      "scope_note": "Identify which choices are excluded and by whom.",
+      "definition_status": "provisional"
     },
     {
       "id": "mood-congruent-selection",
@@ -6563,7 +6777,10 @@
         "attention",
         "representation"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed grouping of features that tend to occur together without being directly named.",
+      "scope_note": "A grouping requires evidence of co-occurrence in the chosen material.",
+      "definition_status": "provisional"
     },
     {
       "id": "media-appetite",
@@ -6610,7 +6827,10 @@
         "psychology",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A pattern of preference for particular kinds of media experience.",
+      "scope_note": "Preferences can vary with context and need not form a stable trait.",
+      "definition_status": "provisional"
     },
     {
       "id": "open-object",
@@ -7075,7 +7295,10 @@
         "organization",
         "historical-sociology"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An intermediary who connects actors with access to status or recognition.",
+      "scope_note": "Specify what the intermediary can actually confer.",
+      "definition_status": "provisional"
     },
     {
       "id": "embedded-community",
@@ -7161,7 +7384,10 @@
         "historical-sociology",
         "revolution"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A distinction between local resistance and movements seeking wider institutional transformation.",
+      "scope_note": "Local and systemic aims can coexist or change during a movement.",
+      "definition_status": "provisional"
     },
     {
       "id": "revolutionary-conservative-lifecycle",
@@ -7204,7 +7430,10 @@
         "historical-sociology",
         "institutions"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A proposed trajectory in which challengers become invested in preserving an established order.",
+      "scope_note": "The transition is contingent and need not occur in every movement.",
+      "definition_status": "provisional"
     },
     {
       "id": "moral-universalization-under-exclusion",
@@ -9427,7 +9656,10 @@
         "media-theory",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A set of recurring visual units or configurations available within a work.",
+      "scope_note": "The units need not correspond to individual film frames.",
+      "definition_status": "provisional"
     },
     {
       "id": "transition-vocabulary",
@@ -9456,7 +9688,17 @@
         "media-theory",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A set of ways to move between visual states.",
+      "scope_note": "A transition may preserve some features while changing others.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "representational-regime-switching",
+          "reason": "A set of transitions can connect distinct conventions of depiction."
+        }
+      ]
     },
     {
       "id": "primitive-visual-vocabulary",
@@ -9485,7 +9727,17 @@
         "media-theory",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A small set of basic visual elements or operations used to construct more complex images.",
+      "scope_note": "What counts as primitive depends on the system.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-build",
+          "target": "frame-vocabulary",
+          "reason": "Basic elements can be combined into recurring visual configurations."
+        }
+      ]
     },
     {
       "id": "procedural-caricature",
@@ -10026,7 +10278,10 @@
         "media-theory",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A relatively stable convention for depicting objects or events.",
+      "scope_note": "Different regimes can coexist within one work.",
+      "definition_status": "provisional"
     },
     {
       "id": "representational-regime-switching",
@@ -10059,7 +10314,17 @@
         "media-theory",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A change between conventions of depiction within a work.",
+      "scope_note": "A switch can preserve the identity of the depicted subject.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-preserve",
+          "target": "identity-invariance-under-representation-change",
+          "reason": "A switch can leave enough cues for a subject to remain recognizable."
+        }
+      ]
     },
     {
       "id": "identity-invariance-under-representation-change",
@@ -10092,7 +10357,10 @@
         "media-theory",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The persistence of a recognizable identity across different forms of depiction.",
+      "scope_note": "Specify the cues that remain available to the viewer.",
+      "definition_status": "provisional"
     },
     {
       "id": "formal-sophistication",
@@ -10121,7 +10389,10 @@
         "media-theory",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The complexity or skill of a work's organization and relationships.",
+      "scope_note": "Complexity alone does not establish artistic quality.",
+      "definition_status": "provisional"
     },
     {
       "id": "surface-refinement",
@@ -10146,7 +10417,17 @@
         "media-theory",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The polish of a work's visible finish or presentation.",
+      "scope_note": "A polished surface can accompany simple or complex underlying form.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-coexist-with",
+          "target": "formal-sophistication",
+          "reason": "Visible polish and structural complexity can vary independently."
+        }
+      ]
     },
     {
       "id": "surface-refinement-not-formal-sophistication",
@@ -10175,7 +10456,10 @@
         "media-theory",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The principle that polished presentation does not by itself establish sophisticated form.",
+      "scope_note": "Assess the organization of the work separately from its finish.",
+      "definition_status": "provisional"
     },
     {
       "id": "micro-semantics",
@@ -10798,7 +11082,17 @@
         "remix",
         "editing"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The selection of portions of existing visual material for reuse.",
+      "scope_note": "A sample can be a frame, gesture, texture or longer sequence.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-enable",
+          "target": "source-identity-suppression",
+          "reason": "Selecting a fragment can remove identifying context."
+        }
+      ]
     },
     {
       "id": "social-re-indexing",
@@ -10926,7 +11220,17 @@
         "remix",
         "editing"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The reduction of perceptible boundaries between assembled elements.",
+      "scope_note": "An edit can be seamless in timing while remaining visible in style.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "semantic-reassignment",
+          "reason": "Less visible boundaries can help reused material acquire a new role."
+        }
+      ]
     },
     {
       "id": "montage-naturalization",
@@ -10959,7 +11263,17 @@
         "remix",
         "editing"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The arrangement of cuts and sounds so separate materials appear to belong to one scene.",
+      "scope_note": "Continuity depends partly on the viewer's expectations.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "musical-montage-logic",
+          "reason": "Rhythmic alignment can make separate shots feel continuous."
+        }
+      ]
     },
     {
       "id": "constructive-puppetry",
@@ -11144,7 +11458,17 @@
         "remix",
         "editing"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Editing treated as an expressive act whose timing and choices shape a performance.",
+      "scope_note": "The editor can alter apparent timing without changing the recorded gesture.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "visual-sampling",
+          "reason": "The choice and timing of sampled gestures can shape the apparent performance."
+        }
+      ]
     },
     {
       "id": "musical-montage-logic",
@@ -11173,7 +11497,10 @@
         "remix",
         "editing"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An organization of shots through rhythmic or musical relationships.",
+      "scope_note": "A cut can follow, anticipate or resist a musical beat.",
+      "definition_status": "provisional"
     },
     {
       "id": "motion-punctuation",
@@ -11255,7 +11582,17 @@
         "editing",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The juxtaposition of elements from different contexts to produce an unexpected association.",
+      "scope_note": "An unexpected association need not erase the elements' prior meanings.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "semantic-reassignment",
+          "reason": "Juxtaposition can shift an element's meaning in its new context."
+        }
+      ]
     },
     {
       "id": "hybrid-editing-grammar",
@@ -11294,7 +11631,10 @@
         "editing",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A set of editing conventions combining several ways of organizing audiovisual material.",
+      "scope_note": "Identify the conventions and how they interact in a particular work.",
+      "definition_status": "provisional"
     },
     {
       "id": "procedural-media-language",
@@ -11333,7 +11673,17 @@
         "editing",
         "aesthetics"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "A vocabulary of operations for selecting, transforming and arranging media.",
+      "scope_note": "The vocabulary can be used manually or in software.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-describe",
+          "target": "montage-naturalization",
+          "reason": "A sequence of editing operations can describe how continuity is constructed."
+        }
+      ]
     },
     {
       "id": "source-identity-suppression",
@@ -11366,7 +11716,10 @@
         "remix",
         "editing"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The reduction of cues that identify an element's original source.",
+      "scope_note": "Suppression can be partial and varies with audience familiarity.",
+      "definition_status": "provisional"
     },
     {
       "id": "semantic-reassignment",
@@ -11399,7 +11752,10 @@
         "remix",
         "editing"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The assignment of a new role or meaning to material reused in another context.",
+      "scope_note": "The original meaning may remain available to viewers.",
+      "definition_status": "provisional"
     },
     {
       "id": "remix-actorhood",
@@ -12644,7 +13000,10 @@
           "type": "supports",
           "target": "taxpayer-sovereignty"
         }
-      ]
+      ],
+      "gloss": "A record of the origin and subsequent allocation of public funds.",
+      "scope_note": "A provenance record need not imply that particular currency units remain separate.",
+      "definition_status": "provisional"
     },
     {
       "id": "fiscal-non-extinguishment",
@@ -12683,7 +13042,10 @@
         "anti-domination",
         "institutional design"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The proposed principle that collection of a compulsory payment need not end every claim associated with it.",
+      "scope_note": "The content of any surviving claim requires a legal or normative argument.",
+      "definition_status": "provisional"
     },
     {
       "id": "claim-extinction",
@@ -12720,7 +13082,17 @@
         "institutional design",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The ending of a claim under a specified rule or event.",
+      "scope_note": "Distinguish discharge of a tax debt from termination of all possible rights.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-affect",
+          "target": "continuing-fiscal-claim",
+          "reason": "Whether a continuing claim survives depends on the rule that ends the original claim."
+        }
+      ]
     },
     {
       "id": "residual-fiscal-rights",
@@ -12759,7 +13131,10 @@
         "institutional design",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "Rights or claims proposed to remain after a compulsory fiscal payment has been made.",
+      "scope_note": "Specify the holder, duty bearer and remedy. Existing law may recognize narrower rights.",
+      "definition_status": "provisional"
     },
     {
       "id": "taxpayer-sovereignty",
@@ -12790,6 +13165,16 @@
           "type": "contrasts-with",
           "target": "fiscal-rights-extinction"
         }
+      ],
+      "gloss": "A proposed limit on fiscal authority that preserves a taxpayer's ability to contest the use or administration of collected funds.",
+      "scope_note": "The term does not by itself establish individual control over public spending.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-use",
+          "target": "fiscal-allocation-graph",
+          "reason": "A traceable allocation can support a proposed right of challenge without granting control of spending."
+        }
       ]
     },
     {
@@ -12816,6 +13201,16 @@
         {
           "type": "contrasts-with",
           "target": "claim-extinction"
+        }
+      ],
+      "gloss": "The distinction between mixing funds in a treasury and maintaining separate legal claims or accounting records.",
+      "scope_note": "Accounting distinctions do not require tracing individual units of money.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-coexist-with",
+          "target": "continuing-fiscal-claim",
+          "reason": "Pooling funds does not settle whether a legally distinct claim survives."
         }
       ]
     },
@@ -12844,7 +13239,10 @@
           "type": "contrasts-with",
           "target": "claim-extinction"
         }
-      ]
+      ],
+      "gloss": "The proposed compatibility of pooled treasury funds with continuing forms of taxpayer standing.",
+      "scope_note": "Standing would require an independent rule defining who can challenge which decisions.",
+      "definition_status": "provisional"
     },
     {
       "id": "fiscal-allocation-graph",
@@ -12871,6 +13269,16 @@
         {
           "type": "supports",
           "target": "fiscal-standing"
+        }
+      ],
+      "gloss": "A representation of public funds and the transfers or decisions that allocate them.",
+      "scope_note": "Distinguish recorded transactions from authorized or hypothetical allocations.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-support",
+          "target": "fiscal-standing",
+          "reason": "A record of allocations can supply information needed to contest a decision."
         }
       ]
     },
@@ -12899,7 +13307,10 @@
           "type": "enabled-by",
           "target": "fiscal-provenance"
         }
-      ]
+      ],
+      "gloss": "A claim concerning public funds that persists beyond the initial collection event.",
+      "scope_note": "Identify what can be demanded and when the claim ends.",
+      "definition_status": "provisional"
     },
     {
       "id": "debtor-creditor-asymmetry",
@@ -12932,7 +13343,10 @@
         "institutional design",
         "anti-domination"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "An imbalance between the enforceable positions of debtors and creditors.",
+      "scope_note": "In fiscal settings the analogy depends on which obligations and remedies actually exist.",
+      "definition_status": "provisional"
     },
     {
       "id": "compulsion-generated-rights",
@@ -12971,7 +13385,10 @@
         "institutional design",
         "public finance"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The normative proposal that compulsory obligations can generate corresponding rights of review or protection.",
+      "scope_note": "The kind and extent of the rights require further justification.",
+      "definition_status": "provisional"
     },
     {
       "id": "fiscal-standing",
@@ -13003,7 +13420,10 @@
           "type": "motivated-by",
           "target": "compulsion-generated-rights"
         }
-      ]
+      ],
+      "gloss": "The ability or entitlement to challenge a fiscal decision.",
+      "scope_note": "Legal standing and a proposed moral entitlement can differ.",
+      "definition_status": "provisional"
     },
     {
       "id": "fiscal-commitment-problem",
@@ -13029,6 +13449,16 @@
         {
           "type": "threatens",
           "target": "taxpayer-sovereignty"
+        }
+      ],
+      "gloss": "A difficulty in making a fiscal promise credible across later decisions or administrations.",
+      "scope_note": "Identify the commitment, the actors who can revise it and the available checks.",
+      "definition_status": "provisional",
+      "local_relations": [
+        {
+          "type": "can-motivate",
+          "target": "fiscal-standing",
+          "reason": "A review mechanism may strengthen a promise when future decision makers can revise it."
         }
       ]
     },
@@ -13069,7 +13499,10 @@
         "anti-domination",
         "institutional design"
       ],
-      "domain_basis": "normalized-source"
+      "domain_basis": "normalized-source",
+      "gloss": "The termination of fiscal rights or claims under a given institutional arrangement.",
+      "scope_note": "Specify which rights cease and whether other forms of review remain.",
+      "definition_status": "provisional"
     },
     {
       "id": "currency-genealogy",

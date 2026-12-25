@@ -1589,6 +1589,139 @@
       "kind": "related",
       "reason": "Noncirculation and changes to redemption terms can affect value through different mechanisms.",
       "status": "provisional"
+    },
+    {
+      "a": "fiscal-provenance",
+      "b": "fiscal-allocation-graph",
+      "kind": "distinction",
+      "reason": "Provenance is the history of funds. A graph is one way to represent allocations in that history.",
+      "status": "provisional"
+    },
+    {
+      "a": "fiscal-non-extinguishment",
+      "b": "residual-fiscal-rights",
+      "kind": "related",
+      "reason": "The principle proposes that some claims survive collection. The rights framework must specify which ones.",
+      "status": "provisional"
+    },
+    {
+      "a": "fiscal-standing",
+      "b": "taxpayer-sovereignty",
+      "kind": "distinction",
+      "reason": "Standing concerns access to challenge. Sovereignty proposes broader limits on fiscal authority.",
+      "status": "provisional"
+    },
+    {
+      "a": "claim-extinction",
+      "b": "fiscal-rights-extinction",
+      "kind": "specialization",
+      "reason": "The latter concerns termination of fiscal claims within the broader category of claim extinction.",
+      "status": "provisional"
+    },
+    {
+      "a": "elite-circulation",
+      "b": "elite-overproduction",
+      "kind": "distinction",
+      "reason": "Circulation concerns movement through positions. Overproduction concerns aspirants relative to available positions.",
+      "status": "provisional"
+    },
+    {
+      "a": "blocked-mobility",
+      "b": "ladder-closure",
+      "kind": "related",
+      "reason": "Closure can block mobility. Mobility can also be blocked by other constraints.",
+      "status": "provisional"
+    },
+    {
+      "a": "ideological-brokerage",
+      "b": "political-authorship",
+      "kind": "distinction",
+      "reason": "Brokerage mediates ideas across groups. Authorship concerns shaping a political program.",
+      "status": "provisional"
+    },
+    {
+      "a": "cultural-metabolism",
+      "b": "cultural-refraction",
+      "kind": "process-and-result",
+      "reason": "Selective transformation can yield a representation refracted through a different perspective.",
+      "status": "provisional"
+    },
+    {
+      "a": "cultural-estrangement",
+      "b": "reflexive-estrangement",
+      "kind": "distinction",
+      "reason": "Unfamiliar presentation can concern another culture. Reflexive estrangement concerns reconsidering one's own assumptions.",
+      "status": "provisional"
+    },
+    {
+      "a": "double-estrangement",
+      "b": "horror-estrangement",
+      "kind": "specialization",
+      "reason": "The combined effect can include horror as one source of disorientation.",
+      "status": "provisional"
+    },
+    {
+      "a": "social-ruin",
+      "b": "shell-of-social-meaning",
+      "kind": "related",
+      "reason": "Social ruin concerns a wider arrangement. A shell describes a surviving form whose use has faded.",
+      "status": "provisional"
+    },
+    {
+      "a": "implicit-cultural-authorship",
+      "b": "representational-explicitness",
+      "kind": "distinction",
+      "reason": "Implicit perspective and explicit identification of a setting are separate dimensions.",
+      "status": "provisional"
+    },
+    {
+      "a": "visual-sampling",
+      "b": "semantic-reassignment",
+      "kind": "distinction",
+      "reason": "Sampling selects material. Reassignment gives it a role in a new context.",
+      "status": "provisional"
+    },
+    {
+      "a": "seam-collapse",
+      "b": "montage-naturalization",
+      "kind": "process-and-result",
+      "reason": "Naturalization is an arrangement of material. Seam collapse concerns the resulting visibility of boundaries.",
+      "status": "provisional"
+    },
+    {
+      "a": "source-identity-suppression",
+      "b": "seam-collapse",
+      "kind": "distinction",
+      "reason": "An edit can conceal a boundary while leaving the original source recognizable.",
+      "status": "provisional"
+    },
+    {
+      "a": "editing-as-performance",
+      "b": "musical-montage-logic",
+      "kind": "related",
+      "reason": "Editing can shape an expressive performance through rhythmic organization.",
+      "status": "provisional"
+    },
+    {
+      "a": "frame-vocabulary",
+      "b": "primitive-visual-vocabulary",
+      "kind": "distinction",
+      "reason": "Recurring configurations can be assembled from smaller visual elements.",
+      "status": "provisional"
+    },
+    {
+      "a": "transition-vocabulary",
+      "b": "representational-regime-switching",
+      "kind": "related",
+      "reason": "A transition vocabulary may include switches between conventions of depiction.",
+      "status": "provisional"
+    },
+    {
+      "a": "formal-sophistication",
+      "b": "surface-refinement",
+      "kind": "distinction",
+      "reason": "Organization and finish describe different aspects of a work.",
+      "status": "provisional"
     }
   ]
 }
