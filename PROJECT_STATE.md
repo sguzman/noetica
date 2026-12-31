@@ -4,7 +4,7 @@
 
 Added a regression check for the BIP 143 signed example and included it in the Nix build. ART-0062 v0.4.1 links the check. The test verifies parsed values and hashes using the pinned public specification. It does not validate signatures or chain state.
 
-The [transaction trace workflow](https://github.com/sguzman/noetica/actions/runs/52952712053) completed successfully. The current batch awaits its own workflow.
+The [transaction trace workflow](https://github.com/sguzman/noetica/actions/runs/52952712053) completed successfully. The regression-check commit [1bb5b3e](https://github.com/sguzman/noetica/commit/1bb5b3e607adb5bb3617636185cac41dc4b11ec4) passed all four new tests and its [site workflow](https://github.com/sguzman/noetica/actions/runs/52952970214) completed both build and deploy successfully.
 
 ## Bitcoin transaction trace — 2026-12-31
 
