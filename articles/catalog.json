@@ -1741,7 +1741,7 @@
       "source_title": "Current-Year Structure of Taxes in the United States",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "provisional; bounded tax parameter review",
+      "epistemic_status": "provisional; bounded source review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -1758,14 +1758,14 @@
           }
         ]
       },
-      "source_date_note": "Main report data cut: 2026-12-12. Additional IRS, Treasury, SSA, CBO and tax-gap checks plus the updated Q3 2026 state/local receipt table checked through 2026-12-23.",
+      "source_date_note": "Main report data cut: 2026-12-12. Follow-up checks through 2026-12-31 include Treasury tax expenditures and California's adopted budget revenue table.",
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.7.0",
+      "revision": "0.8.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Main figures and dated follow-up claim checks appear in the revision history. IRS sources verify 2026 individual marginal thresholds, basic standard deductions, estate exclusion and overtime deduction cap. Treasury verifies FY2026 federal receipts. SSA verifies the OASDI base. IRS verifies the CAMT overview and TY2022 tax-gap projections. CBO verifies selected 2023 distribution measures. Updated Q3 2026 BEA-derived state/local receipt figures corrected. California budget and remaining tax-expenditure figures remain unaudited; no independent tax review.",
-      "next_action": "Audit Treasury tax-expenditure estimates and California's FY2026–27 budget source tables, then recheck BEA figures after revisions."
+      "review": "Bounded source checks are recorded in the article. Treasury verifies the selected FY2026 tax-expenditure estimates. The California Senate budget committee verifies the adopted 2026–27 revenue mix and denominator. Earlier IRS, Treasury, SSA, CBO and BEA checks remain scoped to their recorded claims. No independent tax review.",
+      "next_action": "Review remaining unassessed claims and recheck BEA figures after revisions. Obtain independent tax review before treating the article as validated."
     },
     {
       "id": "ART-0052",

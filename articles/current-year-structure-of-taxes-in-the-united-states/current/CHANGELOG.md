@@ -38,3 +38,9 @@
 ## 0.7.0 — 2026-12-23
 
 - Clarified the opening scope date so it distinguishes the original December 12 data cut from later checks and the revised BEA table checked through December 23.
+
+## 0.8.0 — 2026-12-31
+
+- Checked three FY2026 tax-expenditure estimates against Treasury's FY2027 Table 1 and recorded the baseline and interaction limits.
+- Checked California's adopted 2026–27 revenue mix against the Senate budget committee's final action report. Replaced the earlier governor's proposal link and clarified the total's exclusions and the combined other-source row.
+- Added bounded AI-assisted claim records. Independent tax review remains pending.

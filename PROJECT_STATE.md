@@ -1,5 +1,11 @@
 # Continuation state
 
+## Tax source review — 2026-12-31
+
+ART-0051 v0.8.0 checks three Treasury tax-expenditure estimates and the California adopted-budget revenue mix. The California citation now points to the Senate committee's final action report. The table excludes transfers and loan repayments. Two bounded assessments were added. Independent tax review remains pending.
+
+The preceding catalog batch was committed at [f66195e](https://github.com/sguzman/noetica/commit/f66195ece3f3b12dacb105950edee1ec0c42bbcf). Its [site workflow](https://github.com/sguzman/noetica/actions/runs/52951368960) completed successfully. The current batch awaits its own workflow.
+
 ## Epistemic relationship review — 2026-12-31
 
 Reviewed twelve inherited public links concerning verification, provenance, model choice and epistemic change. Added twelve provisional review decisions and one conditional argument about counting observations from a shared source. The argument assumes the reports add no independent observations. No concept identities, source links, definitions or articles changed.

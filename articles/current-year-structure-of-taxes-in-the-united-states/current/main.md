@@ -123,16 +123,16 @@ Census quarterly collections data and BEA's national-income-accounting estimates
 
 ## California: revenue concentration and property-tax rules
 
-California's 2026–27 budget estimates General Fund revenue of approximately $230.3 billion from the major tax sources shown below:
+The adopted 2026–27 California budget estimates $230.328 billion in General Fund revenue before transfers and loan repayments. The Senate budget committee's final action report gives the following amounts. Shares use the unrounded total.
 
 | Revenue source | FY2026–27 estimate | Approx. share of General Fund |
 | --- | ---: | ---: |
 | Personal income tax | $145.6B | 63.2% |
 | Sales and use tax | $35.6B | 15.5% |
 | Corporation tax | $45.2B | 19.6% |
-| Other sources | $4.0B | 1.7% |
+| Other sources, including insurance tax | $4.0B | 1.7% |
 
-These are budget estimates, not final receipts. The concentration in personal income and corporation taxes makes California's General Fund sensitive to high-income earnings, business profits and capital-gains realizations. The Department of Finance's forecast discusses these sources as important drivers of revisions to the revenue outlook. [California Department of Finance, 2026–27 Revenue Estimates](https://ebudget.ca.gov/2026-27/pdf/BudgetSummary/RevenueEstimates.pdf).
+These are budget estimates, not final receipts. The concentration in personal income and corporation taxes makes California's General Fund sensitive to high-income earnings, business profits and capital-gains realizations. The final action report discusses stronger capital gains and personal income tax returns as drivers of revisions. Other sources in the table combine $4.728 billion of insurance tax and negative $0.774 billion of other sources. [California Senate Committee on Budget and Fiscal Review, Final Action Report, General Fund Revenue Sources](https://sbud.senate.ca.gov/system/files/2026-11/final-action-report-a-summary-of-the-2026-budget-act.pdf).
 
 California's detailed individual income-tax schedules are state-specific. The latest detailed Franchise Tax Board schedules located in this review are for tax year 2025; they should not be presented as a verified 2026 schedule. The state also has a distinct property-tax framework under Proposition 13, including a general 1 percent rate limit plus voter-approved debt rates and limits on annual assessed-value growth between reassessment events. [California FTB, 2025 Tax Rate Schedules](https://www.ftb.ca.gov/forms/2025/2025-540-tax-rate-schedules.pdf) · [California State Board of Equalization, Property Tax Overview](https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf).
 
@@ -164,7 +164,7 @@ The figures are most useful when their periods and definitions are kept visible.
 - Internal Revenue Service. [Individual Income Tax Returns, Complete Report](https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-returns-complete-report-publication-1304).
 - Internal Revenue Service. [The Tax Gap](https://www.irs.gov/newsroom/the-tax-gap).
 - Bureau of Economic Analysis. [State and Local Government Current Receipts, Q3 2026](https://fred.stlouisfed.org/release/tables?eid=5337&rid=53).
-- California Department of Finance. [2026–27 Revenue Estimates](https://ebudget.ca.gov/2026-27/pdf/BudgetSummary/RevenueEstimates.pdf).
+- California Senate Committee on Budget and Fiscal Review. [Final Action Report: A Summary of the 2026 Budget Act, p. 3](https://sbud.senate.ca.gov/system/files/2026-11/final-action-report-a-summary-of-the-2026-budget-act.pdf).
 - California Franchise Tax Board. [2025 Tax Rate Schedules](https://www.ftb.ca.gov/forms/2025/2025-540-tax-rate-schedules.pdf).
 - California State Board of Equalization. [California Property Tax: An Overview](https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf).
 
@@ -208,7 +208,7 @@ The [SSA contribution and benefit base table](https://www.ssa.gov/OACT/COLA/cbb.
 
 The [IRS corporate alternative minimum tax overview](https://www.irs.gov/inflation-reduction-act-of-2022/corporate-alternative-minimum-tax) describes a 15% minimum tax on adjusted financial statement income for generally affected corporations averaging more than $1 billion in annual financial statement income. This supports the draft's description of the CAMT as applying to certain large corporations rather than as a universal corporate income-tax rate.
 
-These checks do not validate the article's tax expenditure estimates, CBO or IRS distributional statistics, tax-gap values, state and local receipts, or California budget estimates.
+Those checks alone do not validate the article's tax expenditure estimates, CBO or IRS distributional statistics, tax-gap values, state and local receipts, or California budget estimates. Later checks are recorded below.
 
 ### Assessment records
 
@@ -229,3 +229,14 @@ The [BEA-derived Q3 2026 release table](https://fred.stlouisfed.org/release/tabl
 - Claim: ART-0051-C06, selected CBO 2023 distribution measures. Assessment: supported within the report's definitions. Rationale: CBO reports the stated inflation-adjusted changes and post-transfer/tax distribution comparison. Assumption: the article is summarizing CBO's household income framework. Limitation: this does not establish causal effects of particular 2026 tax provisions. Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
 - Claim: ART-0051-C07, TY 2022 gross/net tax gap and voluntary compliance rate. Assessment: supported as IRS projections. Rationale: IRS publishes $696B gross, $606B net and 85.0% VCR. Assumption: projected values are presented as projections, not final observed liability. Limitation: estimates use lagged compliance information and are not current-year results. Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
 - Claim: ART-0051-C08, Q3 2026 state and local receipt amounts. Assessment: supported by the latest reviewed table values. Rationale: the cited table reports the updated annualized figures. Assumption: amounts are seasonally adjusted annual rates, not totals collected during the quarter. Limitation: BEA data can be revised, and these estimates do not equal state and local fiscal-year receipts. Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+
+## Additional C05 source checks — 2026-12-31
+
+Treasury's FY2027 tax-expenditure report, Table 1, reports FY2026 receipt effects of $295,660 million for employer medical insurance and care, $156,480 million for defined-contribution employer plans and $135,340 million for most capital gains. The article rounds these values to one decimal billion. Treasury's baseline and interaction warnings apply. These figures cannot be summed to estimate repeal revenue. [Treasury, Tax Expenditures Fiscal Year 2027, Table 1](https://home.treasury.gov/system/files/131/Tax-Expenditures-FY2027.pdf).
+
+The California Senate committee's final action report lists $145,609 million in personal income tax, $35,598 million in sales and use tax and $45,167 million in corporation tax for the adopted 2026–27 budget. The $230,328 million total excludes transfers and loan repayments. The other-source row combines insurance tax with the remaining sources. The earlier link described a governor's proposal, so the source now points to the adopted-budget table. [Final Action Report, General Fund Revenue Sources](https://sbud.senate.ca.gov/system/files/2026-11/final-action-report-a-summary-of-the-2026-budget-act.pdf).
+
+### Assessment records
+
+- Claim: ART-0051-C09, the three FY2026 tax-expenditure estimates. Assessment: supported as rounded Treasury estimates. Rationale: Table 1 of the FY2027 report gives the amounts in millions. Assumption: the estimates use Treasury's baseline and retain other provisions. Limitation: interactions and behavioral responses prevent interpreting the sum as revenue from repeal. Review: Noetica AI-assisted source review, 2026-12-31. Independent review pending.
+- Claim: ART-0051-C10, California's adopted 2026–27 General Fund revenue mix. Assessment: supported within the final action report's definitions. Rationale: its revenue sources table gives the three main taxes and the total. Assumption: shares use revenue excluding transfers and loan repayments. Limitation: these are budget estimates, and the combined other row is net of negative other sources. Review: Noetica AI-assisted source review, 2026-12-31. Independent review pending.
