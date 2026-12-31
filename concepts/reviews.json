@@ -2373,6 +2373,90 @@
       "kind": "specialization",
       "reason": "Hybrid control describes one possible distribution of currency authority.",
       "status": "provisional"
+    },
+    {
+      "a": "adversarial-verification",
+      "b": "epistemic-chain-of-custody",
+      "kind": "related",
+      "reason": "A challenge to a claim can use its transmission record to locate the original evidence. Some challenges instead test the claim directly, so custody is not required for every adversarial check.",
+      "status": "provisional"
+    },
+    {
+      "a": "adversarial-verification",
+      "b": "trustworthiness-under-adversarial-reality-testing",
+      "kind": "distinct-uses",
+      "reason": "Adversarial verification supplies challenges to a claim. The reliability standard concerns a reasoner's response to such challenges. A failed claim alone does not settle the reasoner's reliability.",
+      "status": "provisional"
+    },
+    {
+      "a": "bring-your-own-model",
+      "b": "great-subjectification",
+      "kind": "related",
+      "reason": "Supplying different models could be one setting for the proposed shift toward individual perspectives. The part-of claim depends on that historical interpretation and does not establish that the shift occurred.",
+      "status": "provisional"
+    },
+    {
+      "a": "bring-your-own-model",
+      "b": "epistemic-chain-of-custody",
+      "kind": "related",
+      "reason": "When participants supply different models, tracing the origin of each assumption can help compare them. Model comparison can also proceed from explicitly stipulated assumptions.",
+      "status": "provisional"
+    },
+    {
+      "a": "bring-your-own-model",
+      "b": "adversarial-verification",
+      "kind": "related",
+      "reason": "Differences between supplied models can suggest tests that distinguish their predictions. The interaction does not itself require adversarial testing.",
+      "status": "provisional"
+    },
+    {
+      "a": "great-subjectification",
+      "b": "epistemic-chain-of-custody",
+      "kind": "related",
+      "reason": "If perspectives increasingly supply the premises of inquiry, tracing those premises may become more useful. The proposed historical shift and its effects require separate evidence.",
+      "status": "provisional"
+    },
+    {
+      "a": "great-subjectification",
+      "b": "epistemic-debt",
+      "kind": "related",
+      "reason": "A proposed increase in perspective-dependent claims could increase the need to justify their premises. The amount of justification owed depends on the claim and its support.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-chain-of-custody",
+      "b": "epistemic-debt",
+      "kind": "distinction",
+      "reason": "A transmission record can identify where justification should be checked. Traceability alone does not pay the epistemic debt when the original evidence is weak or absent.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-maturation",
+      "b": "adversarial-verification",
+      "kind": "process-and-result",
+      "reason": "Moving toward tests that could overturn a preferred model is one possible aspect of maturation. A single attempted refutation does not establish sustained change in inquiry.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-maturation",
+      "b": "trustworthiness-under-adversarial-reality-testing",
+      "kind": "related",
+      "reason": "Responses to serious challenges can provide evidence about changes in inquiry. The proposed standard evaluates those responses, while maturation also requires comparison over time.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-maturation",
+      "b": "paranoid-totalization",
+      "kind": "contrast",
+      "reason": "The proposed maturation involves revising favored explanations when evidence warrants it. Totalizing interpretations can absorb contrary evidence. Neither term diagnoses a person.",
+      "status": "provisional"
+    },
+    {
+      "a": "narrative-coherence-pressure",
+      "b": "trustworthiness-under-adversarial-reality-testing",
+      "kind": "related",
+      "reason": "A serious challenge can reveal whether a coherent story is being favored despite evidential gaps. The reliability standard concerns the response to the challenge, while narrative pressure names a tendency in reasoning.",
+      "status": "provisional"
     }
   ]
 }

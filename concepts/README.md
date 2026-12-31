@@ -39,3 +39,5 @@ Run `python3 tooling/test_concept_corollaries.py` for schema and rendering tests
 The catalog's coverage page separates records with provisional definitions, records with public context but no definition, and label-only records. The classification uses existing public metadata and source links. Label-only records are not assigned meanings from their names alone. Further development requires adequate authorized context.
 
 The graph export includes the same partition. Run `python3 tooling/test_catalog_coverage.py` for regression tests.
+
+The [epistemic relationship review](EPISTEMIC-RELATIONSHIP-REVIEW.md) records a bounded examination of inherited links and the limits of a shared-source argument.

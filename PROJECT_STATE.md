@@ -1,5 +1,16 @@
 # Continuation state
 
+## Epistemic relationship review — 2026-12-31
+
+Reviewed twelve inherited public links concerning verification, provenance, model choice and epistemic change. Added twelve provisional review decisions and one conditional argument about counting observations from a shared source. The argument assumes the reports add no independent observations. No concept identities, source links, definitions or articles changed.
+
+Catalog totals are 912 concepts, 561 provisional definitions, 235 local relationships and 351 review decisions. The 351 label-only records still require authorized context. See `concepts/EPISTEMIC-RELATIONSHIP-REVIEW.md` for the scope and limitations.
+
+The preceding commit's [site workflow](https://github.com/sguzman/noetica/actions/runs/51830132169) completed build and deploy successfully. The [live home page](https://sguzman.github.io/noetica/) rendered 103 works, 912 concepts and 165 proposals. This verifies the home page, not every article or the new changes in this batch. Verification of this batch is recorded in its workflow.
+
+Continue public relationship review only where the available definitions support a useful distinction. C04/C05 remain separate, RQ-0001 awaits lawful full-novel access, and C08 awaits an owner decision.
+
+
 ## Approved provisional definitions
 
 The owner approved the exact public wording of 47 provisional definitions and scope notes for existing catalog identities. This change adds those fields only. No identities, relationships, reviews or articles were changed.

@@ -118,6 +118,21 @@
       "conclusion": "The observed change is additive under this comparison.",
       "derivation": "The set grows without removing an existing member. Substitution would require replacement within the specified set.",
       "status": "conditional-local"
+    },
+    {
+      "id": "shared-source-independent-observations",
+      "concepts": [
+        "epistemic-chain-of-custody",
+        "knowledge-needs-a-return-address",
+        "adversarial-verification"
+      ],
+      "assumptions": [
+        "Two reports derive the relevant factual claim entirely from the same single observation.",
+        "Neither report adds an independent observation of the fact in question."
+      ],
+      "conclusion": "The two reports provide only one underlying observation of that fact.",
+      "derivation": "Tracing both reports reaches the same observation. Counting the reports twice would count that observation twice. Comparing the reports may still reveal transmission errors.",
+      "status": "conditional-local"
     }
   ]
 }
