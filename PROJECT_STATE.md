@@ -1,5 +1,11 @@
 # Continuation state
 
+## Academic register review — 2026-12-31
+
+ART-0001 and ART-0002 received bounded edits to their opening arguments. ART-0001's initial explanation of the proposed program was also clarified. Both are now editable Noetica versions at 0.2.0 with separate changelogs. Remaining sections and source claims remain unreviewed. Original text and metadata remain pinned.
+
+The preceding [tax review workflow](https://github.com/sguzman/noetica/actions/runs/52951948841) completed successfully. The current batch awaits its own workflow.
+
 ## Tax source review — 2026-12-31
 
 ART-0051 v0.8.0 checks three Treasury tax-expenditure estimates and the California adopted-budget revenue mix. The California citation now points to the Senate committee's final action report. The table excludes transfers and loan repayments. Two bounded assessments were added. Independent tax review remains pending.

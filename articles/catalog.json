@@ -29,10 +29,11 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
       "imported": "2026-12-12",
-      "revision": "0.1.0",
-      "body": "legacy/main.md",
-      "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
-      "next_action": "Check source fidelity and bibliography; establish Noetica working version and claim ledger."
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "review": "The opening sections received a bounded academic-register edit. The inherited text and source changelog remain preserved. Claim and bibliography verification remain pending.",
+      "next_action": "Continue the register review of the remaining sections and check the bibliography and substantive claims against sources.",
+      "revision_history": "current/CHANGELOG.md"
     },
     {
       "id": "ART-0002",
@@ -62,10 +63,11 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
       "imported": "2026-12-12",
-      "revision": "0.1.0",
-      "body": "legacy/main.md",
-      "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
-      "next_action": "Check source fidelity and bibliography; establish Noetica working version and claim ledger."
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "review": "The opening sections received a bounded academic-register edit. The inherited text and source changelog remain preserved. Claim and bibliography verification remain pending.",
+      "next_action": "Continue the register review of the remaining sections and check the bibliography and substantive claims against sources.",
+      "revision_history": "current/CHANGELOG.md"
     },
     {
       "id": "ART-0003",
