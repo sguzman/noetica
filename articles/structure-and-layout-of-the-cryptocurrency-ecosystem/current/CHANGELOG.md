@@ -17,3 +17,7 @@
 - Added a worked Bitcoin transaction trace using the BIP 143 signed example and BIP 141 serialization rules.
 - Calculated output totals, the implied fee, sizes, weight and identifiers from the example. Compared the result fields with Bitcoin Core 29.0 documentation.
 - No node validation, chain inclusion check, custody verification or protocol security audit was performed.
+
+## 0.4.1 — 2026-12-31
+
+- Linked the regression check for the signed BIP 143 example. It verifies the parsed amounts, fee arithmetic, sizes and identifiers. It does not validate signatures or chain state.

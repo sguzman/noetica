@@ -2172,7 +2172,7 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.4.0",
+      "revision": "0.4.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
       "review": "SEC bulletins support bounded custody and ETP distinctions. A BIP 143 example was parsed locally and compared with BIP 141 and Bitcoin Core 29.0 documentation. No live node validation or protocol security assessment was performed.",

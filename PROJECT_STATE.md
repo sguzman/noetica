@@ -1,5 +1,11 @@
 # Continuation state
 
+## Bitcoin example regression check — 2026-12-31
+
+Added a regression check for the BIP 143 signed example and included it in the Nix build. ART-0062 v0.4.1 links the check. The test verifies parsed values and hashes using the pinned public specification. It does not validate signatures or chain state.
+
+The [transaction trace workflow](https://github.com/sguzman/noetica/actions/runs/52952712053) completed successfully. The current batch awaits its own workflow.
+
 ## Bitcoin transaction trace — 2026-12-31
 
 ART-0062 v0.4.0 adds a bounded cross-layer trace of the BIP 143 native P2WPKH example. Locally parsed the signed bytes and calculated outputs, implied fee, sizes, weight and transaction identifiers. Compared the result fields with Bitcoin Core 29.0 documentation. No node acceptance, chain inclusion, custody or security validation was performed.
