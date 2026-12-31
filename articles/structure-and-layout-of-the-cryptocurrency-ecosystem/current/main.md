@@ -112,3 +112,20 @@ The [SEC custody bulletin](https://www.investor.gov/introduction-investing/gener
 - Assumption: The product description is dated September 2024.
 - Limitation or objection: The bulletins do not establish current availability or protocol security.
 - Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+
+## Worked transaction across layers — Bitcoin
+
+The native P2WPKH example in [BIP 143](https://github.com/bitcoin/bips/blob/24e96e870fffaa257b465ce1f0370c14aac588e8/bip-0143.mediawiki) specifies a signed transaction with two inputs. Its first input spends a legacy P2PK output worth 6.25 BTC and its second spends a P2WPKH output worth 6 BTC. The example is a specification test case. No chain inclusion or current spendability has been established here.
+
+| Layer | Observation and limit |
+| --- | --- |
+| Custody | Signing requires the relevant keys. The serialized transaction does not identify whether a person or a custodian controlled them. |
+| Execution | The example has two outputs of 1.1234 BTC and 2.2345 BTC. Using the input values supplied by BIP 143 gives a fee of 8.8921 BTC. This unusually large fee belongs to the example. |
+| Serialization | The signed bytes contain an empty witness for the legacy input and two witness items for the P2WPKH input. The transaction has 343 total bytes and 233 bytes without witness serialization. |
+| Consensus | Validation requires the referenced outputs and applicable script and chain rules. Parsing the bytes alone does not establish validity or inclusion in a block. |
+| Node policy | Bitcoin Core 29.0 documents a local mempool acceptance test. Its result depends on the node's state and policy. No node acceptance test was run for this example. |
+| Settlement and access | Confirmation would require observing inclusion in a valid chain. The bytes alone establish no exchange account balance, legal entitlement or custodial arrangement. |
+
+Under [BIP 141](https://github.com/bitcoin/bips/blob/24e96e870fffaa257b465ce1f0370c14aac588e8/bip-0141.mediawiki), the example's weight is 3 × 233 + 343 = 1,042 weight units. Its virtual size is the weight divided by four, rounded up, giving 261 virtual bytes. Double SHA-256 of the serialization without witness data gives transaction ID `e8151a2af31c368a35053ddd4bdb285a8595c769a3ad83e0fa02314a602d4609` in display byte order. The corresponding witness transaction ID from the full serialization is `c36c38370907df2324d9ce9d149d191192f338b37665a82e78e76a12c909b762`.
+
+These sizes and hashes were calculated from the BIP's signed example with a local byte parser. [Bitcoin Core 29.0 decoderawtransaction](https://bitcoincore.org/en/doc/29.0.0/rpc/rawtransactions/decoderawtransaction/) documents the corresponding fields. [gettxout](https://bitcoincore.org/en/doc/29.0.0/rpc/blockchain/gettxout/) describes lookup of an unspent output, and [testmempoolaccept](https://bitcoincore.org/en/doc/29.0.0/rpc/rawtransactions/testmempoolaccept/) describes the local acceptance test. Neither RPC was run against a node in this review. The example does not establish security or suitability for any deployment.

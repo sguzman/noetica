@@ -1,5 +1,11 @@
 # Continuation state
 
+## Bitcoin transaction trace — 2026-12-31
+
+ART-0062 v0.4.0 adds a bounded cross-layer trace of the BIP 143 native P2WPKH example. Locally parsed the signed bytes and calculated outputs, implied fee, sizes, weight and transaction identifiers. Compared the result fields with Bitcoin Core 29.0 documentation. No node acceptance, chain inclusion, custody or security validation was performed.
+
+The preceding [register workflow](https://github.com/sguzman/noetica/actions/runs/52952224912) completed successfully. The current batch awaits its own workflow.
+
 ## Academic register review — 2026-12-31
 
 ART-0001 and ART-0002 received bounded edits to their opening arguments. ART-0001's initial explanation of the proposed program was also clarified. Both are now editable Noetica versions at 0.2.0 with separate changelogs. Remaining sections and source claims remain unreviewed. Original text and metadata remain pinned.

@@ -11,3 +11,9 @@
 ## 0.3.0 — 2026-12-23
 
 - Added a bounded source check and recorded its limitations. SEC investor bulletins checked for custody and ETP distinctions. No protocol security assessment or current product census performed.
+
+## 0.4.0 — 2026-12-31
+
+- Added a worked Bitcoin transaction trace using the BIP 143 signed example and BIP 141 serialization rules.
+- Calculated output totals, the implied fee, sizes, weight and identifiers from the example. Compared the result fields with Bitcoin Core 29.0 documentation.
+- No node validation, chain inclusion check, custody verification or protocol security audit was performed.
