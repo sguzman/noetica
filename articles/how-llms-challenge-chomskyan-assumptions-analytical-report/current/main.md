@@ -8,7 +8,7 @@ A central question in the debate over language acquisition concerns the relation
 
 Neural models can be trained on controlled amounts of linguistic input under explicit architectures and objectives. Tests of generalization can then distinguish performance on new structures from memorization of training strings. Success or failure can inform an assessment of the data, the learner and the interaction between them.
 
-The resulting picture is neither **Chomsky vindicated** nor **Chomsky demolished**. It is much more useful:
+The results bear differently on individual claims in the debate:
 
 1. some specific poverty-of-the-stimulus arguments have been weakened by successful computational learners;
 2. other candidate poverty-of-the-stimulus cases remain alive and may even be strengthened by model failures under realistic input constraints;
@@ -16,7 +16,7 @@ The resulting picture is neither **Chomsky vindicated** nor **Chomsky demolished
 4. success at formal linguistic patterning does not establish that the same mechanism explains human cognition, meaning, reasoning, or grounded language use;
 5. broad claims about what neural networks can or cannot learn increasingly need to survive direct computational tests.
 
-That is the real break introduced by LLM-era linguistics. The dispute is moving from **what seems learnable in principle** toward **which learners acquire which structures from which inputs under which constraints**.
+The dispute increasingly concerns **which learners acquire which structures from which inputs under which constraints**.
 
 ## Five claims that should not be collapsed into one
 
@@ -42,17 +42,17 @@ Behavioral success on a construction does not establish identity of mechanism. A
 
 This is a different question again. Work in cognitive science increasingly distinguishes **formal linguistic competence**—mastery of linguistic form and structural regularities—from the broader capacities required to use language in reasoning, social interaction, world modeling, and action. An LLM can be scientifically informative about the first without thereby becoming a complete model of the second.
 
-A serious assessment of “LLMs versus Chomsky” has to keep these questions separate.
+An assessment of the debate requires separate answers to these questions.
 
 ## What the poverty-of-the-stimulus argument actually asks
 
 The argument from the poverty of the stimulus is strongest when a human learner reliably acquires some linguistic generalization that does not appear to be warranted by the learner's experience unless the learner arrives with relevant prior structure.
 
-The crucial phrase is **does not appear to be warranted**. Establishing that negative claim is difficult. Human corpora are large and structured; indirect statistical cues can be subtle; proposed general-purpose learning procedures can extract regularities that are not obvious to introspection. Merely observing that children are rarely explicitly taught a rule does not establish that their input contains insufficient evidence for acquiring it.
+Establishing that the learner's experience does not warrant the generalization is difficult. Human corpora are large and structured; indirect statistical cues can be subtle; proposed general-purpose learning procedures can extract regularities that are not obvious to introspection. Merely observing that children are rarely explicitly taught a rule does not establish that their input contains insufficient evidence for acquiring it.
 
 This is where computational models become valuable even when they are not accepted as cognitive replicas. A learner can be trained on a controlled corpus and asked whether it develops the relevant generalization. A successful learner is a constructive counterexample to at least one claim of impossibility: it shows that **some specified learning system can extract enough information from the specified data**. A failed learner is weaker evidence because failure may reflect limitations of the architecture or optimization rather than poverty of the stimulus. But if many capable learners fail, and performance improves when the relevant evidence is artificially enriched, the failure becomes increasingly interesting.
 
-The debate therefore becomes an experimental triangle:
+The experiment therefore specifies three components.
 
 | Component | Question |
 | --- | --- |
@@ -60,19 +60,19 @@ The debate therefore becomes an experimental triangle:
 | **Learner** | What architecture, objective, memory, and inductive biases process that evidence? |
 | **Target** | What human generalization must be reproduced, including successes and characteristic errors? |
 
-An argument about innateness is only as good as its control over all three.
+An argument about innateness requires adequate specification of all three.
 
 ## A real success: filler-gap dependencies and islands
 
-One of the clearest examples of LLMs changing a traditional learnability argument is Ethan Gotlieb Wilcox, Richard Futrell, and Roger Levy's study, [“Using Computational Models to Test Syntactic Learnability”](https://direct.mit.edu/ling/article/55/4/805/113304/Using-Computational-Models-to-Test-Syntactic), published in *Linguistic Inquiry*.
+One example of how neural models inform a traditional learnability argument is Ethan Gotlieb Wilcox, Richard Futrell, and Roger Levy's study, [“Using Computational Models to Test Syntactic Learnability”](https://direct.mit.edu/ling/article/55/4/805/113304/Using-Computational-Models-to-Test-Syntactic), published in *Linguistic Inquiry*.
 
 English wh-dependencies involve relationships between a displaced element and a gap, as in questions where a fronted phrase is interpreted at a later position. Human speakers are also sensitive to **island constraints**: some syntactic environments sharply restrict where such dependencies may occur. These phenomena have often figured in poverty-of-the-stimulus reasoning because the relevant constraints are abstract, hierarchical, and not taught explicitly.
 
 Wilcox and colleagues trained autoregressive neural language models and tested them with factorial psycholinguistic diagnostics rather than asking whether they merely produced plausible sentences. The models acquired the basic filler-gap contingency, showed evidence of unbounded and hierarchical generalization, and attenuated their expectation for a gap inside island environments. The authors therefore concluded that their results provide evidence **against a poverty-of-the-stimulus argument for this particular structure**.
 
-That qualification is essential. The result does not establish that Universal Grammar is false, that children learn syntax exactly like the tested networks, or that every island phenomenon follows from distributional learning. It does something more precise and scientifically valuable: it weakens the claim that the relevant filler-gap and island behavior is simply unavailable to a sufficiently capable learner from exposure.
+The scope of the result is important. The result does not establish that Universal Grammar is false, that children learn syntax exactly like the tested networks, or that every island phenomenon follows from distributional learning. It weakens the claim that the relevant filler-gap and island behavior is unavailable to a sufficiently capable learner from exposure.
 
-This is what a computational challenge to an innateness argument should look like. It identifies a phenomenon, a corpus, a learner, a diagnostic, and a result.
+The computational challenge specifies a phenomenon, a corpus, a learner, a diagnostic, and a result.
 
 ## The counter-result: harder wh-movement phenomena
 
@@ -82,26 +82,26 @@ Nur Lan, Emmanuel Chemla, and Roni Katzir extended the wh-movement test in [“L
 
 Their networks did not adequately approximate the human pattern when trained on natural corpora roughly intended to approach developmentally relevant scales. More importantly, one model improved substantially when its training corpus was artificially enriched with examples of the rare constructions. Lan and colleagues interpret this result cautiously but argue that it is consistent with the stimulus being too poor, rather than the learner merely lacking enough capacity.
 
-The comparison with Wilcox et al. is more important than either result in isolation:
+Comparison with Wilcox et al. clarifies the scope of both results.
 
 - a family of neural learners can acquire some nontrivial wh-dependency generalizations from ordinary distributional input;
 - success on those easier diagnostics does not automatically extend to the entire system;
 - model failure on the harder phenomena becomes informative when enriched evidence improves learning;
 - neither paper settles how much innate structure humans possess.
 
-The LLM era therefore does not replace poverty-of-the-stimulus reasoning with a blanket statistical-learning victory. It gives the argument a **finer grain**. Instead of asking whether “syntax” is learnable, researchers can ask which pieces of a syntactic system are recoverable by which learners under which data regimes.
+These findings allow a more specific assessment of poverty-of-the-stimulus arguments. Researchers can ask which parts of a syntactic system are recoverable by particular learners under specified data regimes.
 
 ## Data scale is not a technical footnote
 
-A common overreach treats an LLM trained on web-scale text as if it were a direct counterexample to child language acquisition. That inference is too strong.
+A common overreach treats an LLM trained on web-scale text as if it were a direct counterexample to child language acquisition. That inference requires additional evidence.
 
 Large production models are ordinarily trained on vastly more text than a child hears or reads during language development. A model that succeeds only after consuming an enormous corpus may demonstrate that a pattern is present in the statistical structure of language while saying little about whether a human learner could infer it from developmentally realistic exposure.
 
-This is why the [BabyLM Challenge](https://aclanthology.org/events/babylm-2024/) matters for linguistic theory. The challenge deliberately constrains pretraining data—most prominently to 10-million- and 100-million-word tracks—to study sample-efficient language learning rather than treating scale as free. Its existence reflects a genuine methodological problem: computational systems and children often occupy radically different input regimes.
+The [BabyLM Challenge](https://aclanthology.org/events/babylm-2024/) addresses this issue for linguistic theory. The challenge deliberately constrains pretraining data—most prominently to 10-million- and 100-million-word tracks—to study sample-efficient language learning rather than treating scale as free. Its existence reflects a genuine methodological problem: computational systems and children often occupy radically different input regimes.
 
 Developmentally constrained modeling does not make a neural network into a child. The child receives speech, gesture, shared attention, perception, social feedback, action, and a temporally ordered developmental environment rather than a shuffled text corpus. But matching the data budget more closely removes one of the most obvious confounds. A claim that a generic learner can explain human acquisition becomes much stronger if it survives **child-scale data, child-like ordering, and child-relevant evaluation**.
 
-Conversely, a model that fails under such conditions should not immediately be declared proof of innate grammar. The architecture may simply be poor. The correct response is competitive modeling: change the learner while holding the input and target behavior fixed.
+Conversely, a model that fails under such conditions should not immediately be declared proof of innate grammar. The architecture may simply be poor. Competitive modeling can test this possibility by changing the learner while holding the input and target behavior fixed.
 
 ## No neural learner is “without priors”
 
@@ -109,19 +109,19 @@ Another common overclaim is that LLMs learn language through “statistics alone
 
 Transformers impose strong assumptions about computation. They process token sequences through particular attention and feed-forward operations; they use positional information, finite context, specific training objectives, and optimization procedures; and their tokenization determines which regularities are visible at the input level. Even apparently generic architectural choices can favor some patterns over others.
 
-The scientifically useful comparison is therefore not:
+One uninformative comparison is
 
 > Universal Grammar **versus** a learner with no prior structure.
 
-There is no second object.
+Every proposed learner already has some prior structure.
 
-The useful comparison is:
+The informative question is
 
 > **Which prior structures are needed to produce human-like generalization from realistic input?**
 
 Those priors might be language-specific, domain-general, architectural, memory-based, attentional, social, perceptual, or combinations of these. LLMs make the hypothesis space larger because they demonstrate the surprising power of relatively general predictive learners. They do not make priors disappear.
 
-Roni Katzir's [reply to Piantadosi](https://doi.org/10.5964/bioling.13153) is valuable precisely because it presses on this distinction between a successful engineering system and a theory of human linguistic cognition. Even if one disagrees with Katzir's broader assessment, the burden is correct: a cognitive theory needs to explain not merely that a pattern can be generated, but why humans learn the patterns they do, with the representations, limitations, and data they actually have.
+Roni Katzir's [reply to Piantadosi](https://doi.org/10.5964/bioling.13153) is valuable precisely because it presses on this distinction between a successful engineering system and a theory of human linguistic cognition. Katzir's distinction sets a requirement for a cognitive theory. It must explain why humans learn particular patterns with the representations, limitations, and data available to them.
 
 ## “Impossible languages” become experimentally testable
 
@@ -131,9 +131,9 @@ Noam Chomsky and coauthors have argued that data-driven language models are not 
 
 Julie Kallini and colleagues did exactly that in [“Mission: Impossible Language Models”](https://aclanthology.org/2024.acl-long.787/). They constructed synthetic transformations of English designed to span a range from relatively natural-looking alterations to strongly unnatural rules, including transformations based on word position. They trained GPT-2-small models on the resulting languages and found that the models generally had greater difficulty learning the impossible languages than ordinary English. Their result challenges the categorical claim that the model class is indifferent between possible and impossible languages.
 
-But this result should not be upgraded into “Transformers have discovered Universal Grammar.” Tim Hunter's 2025 response, [“Kallini et al. (2024) Do Not Compare Impossible Languages with Constituency-based Ones”](https://aclanthology.org/2025.cl-2.7/), argues that the most important comparison in the original experiment contains a confound and therefore cannot support the strongest typological conclusion.
+The result does not establish that the models have acquired Universal Grammar. Tim Hunter's 2025 response, [“Kallini et al. (2024) Do Not Compare Impossible Languages with Constituency-based Ones”](https://aclanthology.org/2025.cl-2.7/), argues that the most important comparison in the original experiment contains a confound and therefore cannot support the strongest typological conclusion.
 
-The dispute is scientifically productive either way. A vague argument about what neural networks “would learn” has become a design problem:
+The dispute identifies requirements for further experimental design.
 
 1. define an independently motivated space of possible and impossible languages;
 2. control complexity and surface statistics;
@@ -141,7 +141,7 @@ The dispute is scientifically productive either way. A vague argument about what
 4. compare learning curves and generalization;
 5. ask whether the ranking matches human acquisition and typology.
 
-The key advance is not a final verdict. It is that **possible-language bias can now be measured rather than merely asserted**.
+The advance is that **possible-language bias can now be measured**.
 
 ## Competence and performance are not erased by prediction
 
@@ -158,11 +158,11 @@ Computational modeling can therefore refine this distinction rather than elimina
 - what errors arise from the learned representation;
 - what errors arise from memory, context, decoding, or task demands.
 
-If anything, neural models make the old distinction more experimentally concrete because internal representation and online behavior can be manipulated separately.
+Neural models make the distinction more experimentally concrete because researchers can manipulate internal representation and online behavior separately.
 
 ## Language is not identical to thought
 
-A system's linguistic fluency also should not be used as a shortcut to claims about full human cognition.
+A system's linguistic fluency alone provides limited evidence about its capacity for broader human cognition.
 
 Kyle Mahowald, Anna Ivanova, Idan Blank, Nancy Kanwisher, Joshua Tenenbaum, and Evelina Fedorenko argue in [“Dissociating language and thought in large language models”](https://pmc.ncbi.nlm.nih.gov/articles/PMC11416727/) for a distinction between **formal linguistic competence** and **functional linguistic competence**. Contemporary LLMs are often remarkably strong at the former: they capture many structural, lexical, and combinatorial regularities of language. Their ability to connect language reliably to world knowledge, reasoning, situation models, and social goals is more uneven and can depend on additional training or systems.
 
@@ -176,15 +176,15 @@ The second is the anti-LLM mistake:
 
 > failures of reasoning or grounding therefore prove that the model has learned nothing scientifically interesting about language.
 
-Both inferences are too broad. A language model can be a strong experimental model of some formal linguistic phenomena without being a complete model of a person.
+Both inferences are too broad. A language model can be an informative experimental model of some formal linguistic phenomena while leaving broader cognition unexplained.
 
 ## What has actually been weakened
 
-The strongest LLM-era challenges to Chomskyan linguistics are narrower than “Universal Grammar is dead,” but they are still substantial.
+The strongest challenges concern specific claims about Universal Grammar and linguistic learnability.
 
 ### 1. Armchair claims of unlearnability are less defensible
 
-If a proposed poverty-of-the-stimulus argument says a generalization cannot plausibly emerge from distributional evidence, a successful learner can now put pressure on that claim. The burden shifts toward demonstrating why the model's data, architecture, or evaluation invalidates the counterexample.
+A learner that acquires a generalization from distributional evidence challenges claims that such learning is implausible. The force of the counterexample depends on the model's data, architecture, and evaluation.
 
 ### 2. Some specific poverty-of-the-stimulus arguments have lost force
 
@@ -202,7 +202,7 @@ Kallini et al. show why this is now an experimental question. Hunter's critique 
 
 Lan, Chemla, and Katzir demonstrate the reverse direction: computational learners can be used to strengthen an argument for insufficient input when failure persists under controlled conditions and improves after targeted enrichment.
 
-A method that can produce evidence for either side is scientifically more valuable than a benchmark designed only to celebrate model capability.
+A method that can produce evidence for either position permits a more informative comparison of the competing accounts.
 
 ## What LLMs have not established
 
@@ -253,15 +253,15 @@ Keeping the two artifacts separate prevents a constructive program from predeter
 
 ## Conclusion
 
-Large language models have not settled the innateness debate. They have made it better.
+Large language models have made the innateness debate more amenable to experimental investigation.
 
 They show that powerful predictive learners can acquire linguistic structure that was once easy to dismiss as beyond “statistics.” They have weakened particular poverty-of-the-stimulus arguments and forced claims about impossible languages to become experimental. At the same time, developmentally constrained failures, data-efficiency gaps, architectural differences, and the distinction between formal language and broader cognition block the stronger conclusion that human language acquisition has been explained by scale alone.
 
 The durable lesson is methodological:
 
-> **Do not ask whether language is innate or statistical in the abstract. Ask what a specified learner can acquire from a specified input, which biases make the difference, and whether the resulting generalization actually matches humans.**
+> **What can a specified learner acquire from a specified input, which biases make the difference, and how closely does the resulting generalization match human behavior?**
 
-That question is harder than declaring either Chomsky or the LLMs victorious. It is also finally testable.
+This question permits direct comparison of competing explanations.
 
 ## Sources and further reading
 

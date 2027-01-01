@@ -29,10 +29,10 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
-      "review": "The opening sections received a bounded academic-register edit. The inherited text and source changelog remain preserved. Claim and bibliography verification remain pending.",
-      "next_action": "Continue the register review of the remaining sections and check the bibliography and substantive claims against sources.",
+      "review": "The prose received a controlled academic-register review. The inherited text and source changelog remain preserved. Claim and bibliography verification remain pending.",
+      "next_action": "Audit substantive claims and bibliography against primary sources, recording the scope and limits of each check.",
       "revision_history": "current/CHANGELOG.md"
     },
     {
@@ -63,10 +63,10 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
-      "review": "The opening sections received a bounded academic-register edit. The inherited text and source changelog remain preserved. Claim and bibliography verification remain pending.",
-      "next_action": "Continue the register review of the remaining sections and check the bibliography and substantive claims against sources.",
+      "review": "The prose received a controlled academic-register review. The inherited text and source changelog remain preserved. Claim and bibliography verification remain pending.",
+      "next_action": "Audit substantive claims and bibliography against primary sources, recording the scope and limits of each check.",
       "revision_history": "current/CHANGELOG.md"
     },
     {

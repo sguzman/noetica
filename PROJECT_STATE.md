@@ -1,5 +1,11 @@
 # Continuation state
 
+## Academic register review — 2027-01-01
+
+Completed the remaining prose register pass for ART-0001 and ART-0002, now at 0.3.0. Rephrased rhetorical passages while preserving headings, source links, bibliography, and pinned legacy material. This is a C04 editorial review. Substantive claims and bibliography remain unverified under C05.
+
+The preceding [regression workflow](https://github.com/sguzman/noetica/actions/runs/52953381266) completed successfully. This batch requires its own build and deployment verification. Next, audit the Chomskyan articles' core empirical claims against the cited primary studies, recording the limits of each result.
+
 ## Bitcoin example regression check — 2026-12-31
 
 Added a regression check for the BIP 143 signed example and included it in the Nix build. ART-0062 v0.4.1 links the check. The test verifies parsed values and hashes using the pinned public specification. It does not validate signatures or chain state.

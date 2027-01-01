@@ -54,7 +54,7 @@ Questions at this level include:
 - Does a learner prefer humanly possible structures over carefully controlled impossible alternatives?
 - How much experience is required before the generalization appears?
 
-Learnability is where poverty-of-the-stimulus arguments should live or die.
+Poverty-of-the-stimulus arguments can be evaluated at this level.
 
 ### 2. Representation
 
@@ -64,7 +64,7 @@ Two learners can reach similar outputs through very different representations. A
 
 A linguistic theory should therefore ask not only whether behavior is correct, but whether the internal organization supports the same kinds of generalization under intervention. Useful tests include representation probing, causal interventions, ablations, novel lexical substitutions, structural recombination, and out-of-distribution evaluation.
 
-This level prevents performance from being mistaken for mechanism.
+This distinction limits inferences from observed performance to underlying mechanisms.
 
 ### 3. Use and performance
 
@@ -80,7 +80,7 @@ The competence-performance distinction therefore should be treated as an empiric
 
 Kyle Mahowald and colleagues' distinction between formal and functional linguistic competence is useful here. A model can become highly competent at linguistic form without thereby possessing the full machinery required for human language use in the world.
 
-Grounding should not be invoked as a mystical veto on text-based models. It should be decomposed experimentally: reference, perceptual categories, action consequences, speaker intentions, common ground, social prediction, causal world models, and interaction can each be tested.
+Claims about grounding require explicit tests in evaluations of text-based models. It should be decomposed experimentally: reference, perceptual categories, action consequences, speaker intentions, common ground, social prediction, causal world models, and interaction can each be tested.
 
 These four levels interact, but collapsing them produces bad arguments. A model's failure at grounded reasoning does not erase evidence about syntactic learnability. Its syntactic success does not establish a theory of human thought.
 
@@ -100,7 +100,7 @@ where:
 
 The central empirical question is whether training \(L\) on \(D\) yields behavior matching \(T\).
 
-This sounds simple, but it changes the grammar of the debate. Statements such as “children could not learn this from experience” or “Transformers learn syntax from data” are incomplete until the relevant \(L\), \(D\), and \(T\) are specified.
+This formulation makes the assumptions of competing claims explicit. Statements such as “children could not learn this from experience” or “Transformers learn syntax from data” are incomplete until the relevant \(L\), \(D\), and \(T\) are specified.
 
 The same target can then be tested across a family of learners:
 
@@ -114,17 +114,17 @@ and a family of input regimes:
 D_1, D_2, \ldots, D_m.
 \]
 
-The result is not a single benchmark score but a **learnability surface**: a map of which combinations produce the human generalization, how much data they require, which errors they make, and which counterfactual patterns they also learn.
+The resulting **learnability surface** maps the combinations that produce the human generalization, the data they require, the errors they make, and the counterfactual patterns they also learn.
 
 A structural prior becomes scientifically interesting when it changes that surface in a way that aligns with humans.
 
 ## Architecture is bias
 
-The phrase “learned from data alone” should largely disappear from serious discussion.
+Claims that a learner acquired a pattern from “data alone” require a specification of the learner's prior assumptions.
 
 No learner encounters data alone. A Transformer imposes a computational form. A recurrent network imposes another. A child arrives with a body, sensory systems, memory capacities, attention, motivation, social orientation, and a developmental trajectory. Even a simple Bayesian learner has a hypothesis space and prior.
 
-The meaningful dispute is therefore not whether language requires bias. It is **how much of the relevant bias must be specifically linguistic**.
+The dispute concerns **how much of the relevant bias must be specifically linguistic**.
 
 Several possibilities should be placed in competition:
 
@@ -136,13 +136,13 @@ Several possibilities should be placed in competition:
 - architectural biases emerging from efficient prediction or compression;
 - combinations of these.
 
-This reframing improves both sides of the old debate. Generative linguists no longer need to defend an all-or-nothing “innate grammar” object. Statistical learners no longer get to hide architecture inside the word *general*.
+This formulation allows competing accounts to specify their assumptions. Generative accounts can specify which constraints are innate, while statistical accounts can state the architectural assumptions behind their claims of generality.
 
 ## Developmental realism is part of the theory
 
-A model trained on a trillion tokens and a child exposed to years of multimodal social interaction are not comparable simply because both eventually produce grammatical English.
+Grammatical English production alone provides a limited basis for comparing a model trained on a trillion tokens with a child exposed to years of multimodal social interaction.
 
-The BabyLM research program is important because it treats **sample efficiency** as a first-class scientific variable. Constraining models to much smaller corpora forces architecture, objectives, data composition, and learning strategy to do more explanatory work.
+The BabyLM research program is important because it treats **sample efficiency** as a first-class scientific variable. Constraining models to much smaller corpora increases the importance of architecture, objectives, data composition, and learning strategy in explaining performance.
 
 A post-Chomskyan program should push this further. Developmental realism has several dimensions:
 
@@ -166,7 +166,7 @@ Children hear prosody, see gestures and objects, track gaze, act on the world, a
 
 Human learners can alter their future input by attending, responding, asking, imitating, and acting. Their data distribution is partly endogenous.
 
-A useful computational theory should gradually add these dimensions instead of assuming that “more realistic” always means “more data.” Sometimes additional modalities reduce ambiguity and make learning easier; sometimes they impose new integration problems. That too is empirical.
+A computational theory can incorporate these dimensions incrementally. Greater realism can change the kinds of evidence available without increasing their quantity. Sometimes additional modalities reduce ambiguity and make learning easier; sometimes they impose new integration problems. The effects of additional modalities therefore require empirical study.
 
 ## The evidence can support richer innateness
 
@@ -174,13 +174,13 @@ A post-Chomskyan program should be designed so that a strong innateness result i
 
 Suppose researchers identify a human generalization that emerges reliably and early. They construct developmentally realistic corpora containing the evidence plausibly available to learners. A broad family of high-capacity, domain-general learners repeatedly fails. Adding more generic capacity does not help. Enlarging the corpus within realistic bounds does not help. But introducing a specific structural prior causes rapid, human-like acquisition while also improving the learner's rejection of impossible alternatives.
 
-That would be evidence **for** the prior.
+Such a result would support the proposed prior.
 
 The conclusion would be stronger than an argument from intuition because competing learners had been allowed to try.
 
-Nur Lan, Emmanuel Chemla, and Roni Katzir's 2026 work on parasitic gaps and across-the-board movement illustrates the shape of such an argument. Their current networks fail on important parts of wh-movement under natural training conditions, while enrichment of the relevant evidence improves performance. They appropriately treat the result as tentative rather than final because failure may still belong to the learner rather than the input. The post-Chomskyan response is not to dismiss the failure. It is to build better competing learners and see whether the result survives.
+Nur Lan, Emmanuel Chemla, and Roni Katzir's 2026 work on parasitic gaps and across-the-board movement illustrates the shape of such an argument. Their current networks fail on important parts of wh-movement under natural training conditions, while enrichment of the relevant evidence improves performance. They treat the result as tentative because the failure may reflect limitations of the learner rather than the input. The post-Chomskyan response is to test whether the result persists with stronger competing learners.
 
-A theory becomes more credible when it can win an adversarial experiment rather than an argument over plausibility.
+A theory gains support when its predictions survive experiments designed to distinguish it from competing accounts.
 
 ## The evidence can also dissolve proposed innate structure
 
@@ -190,7 +190,7 @@ Wilcox, Futrell, and Levy's work on filler-gap dependencies and island constrain
 
 This does not imply a blank slate. The successful learner has biases. But the location of explanation moves. What once appeared to require a language-specific prohibition may instead emerge from more general properties of prediction, memory, representation, or distribution.
 
-The correct theoretical reaction is not embarrassment. It is compression: remove machinery that no longer earns its keep.
+The theory should then be simplified by removing constraints that no longer contribute to the explanation.
 
 A good post-Chomskyan theory should be willing to become **less innate** or **more innate** phenomenon by phenomenon.
 
@@ -216,7 +216,7 @@ The target is not to rediscover a traditional Universal Grammar by neural networ
 
 ## Representation should be tested causally
 
-Behavioral benchmarks alone are too permissive. A model can arrive at the right answer for the wrong reason.
+Behavioral benchmarks alone are too permissive. A model can produce the expected answer through a mechanism that differs from the one proposed.
 
 A stronger linguistic model should survive **causal representation tests**. Researchers can intervene on internal states, remove heads or pathways, alter memory, substitute lexical items, scramble irrelevant cues, and construct minimal pairs designed to destroy surface heuristics while preserving structure.
 
@@ -224,7 +224,7 @@ Theoretical concepts such as dependency, constituent, feature, agreement, refere
 
 This creates a productive exchange between symbolic linguistic theory and neural modeling. Linguistic categories propose candidate causal abstractions; models provide systems in which those abstractions can be searched for and manipulated.
 
-The goal is neither “the network secretly contains X-bar theory” nor “the network is uninterpretable but scores well.” It is to discover representations with **causal explanatory leverage**.
+The goal is to identify representations with **causal explanatory leverage** and test whether they support the proposed linguistic abstractions.
 
 ## Human-model convergence is stronger evidence than model success
 
@@ -243,7 +243,7 @@ A useful hierarchy of evidence is:
 | Causally similar internal representations | mechanism may overlap more deeply |
 | Cross-linguistic and developmental replication | explanation is less likely to be English- or benchmark-specific |
 
-No single row is a magic threshold. But the evidentiary claim should scale with the degree of convergence.
+No single form of evidence establishes cognitive similarity. The strength of the claim should reflect the degree of convergence.
 
 This prevents the word *human-like* from doing unlimited work.
 
@@ -253,7 +253,7 @@ A recurring mistake in arguments about LLMs is to treat language as invalid unle
 
 Mahowald and colleagues' distinction between formal and functional linguistic competence gives a cleaner architecture for theory. A system may model syntax, morphology, lexical relationships, and combinatorial semantics impressively while remaining weak at persistent world models, social reasoning, perception, or action.
 
-For linguistic science, that is not a disqualification. It is a decomposition.
+For linguistic science, the distinction permits separate investigation of these capacities.
 
 The post-Chomskyan program should therefore resist two temptations:
 
@@ -308,7 +308,7 @@ If generic learners succeed robustly, reduce the weight assigned to rich domain-
 
 A theory of human language should not depend on one English benchmark or one model family.
 
-This cycle is deliberately boring compared with declarations of a new paradigm. That is a virtue. It makes theoretical change cumulative.
+Repeating this cycle allows results to accumulate across studies. It makes theoretical change cumulative.
 
 ## What happens to explanatory adequacy?
 
@@ -328,11 +328,11 @@ Explanatory adequacy can therefore be decomposed into questions:
 
 A neural system that answers those questions may be explanatorily useful even if it does not look like a traditional grammar. A formal grammar that cannot survive realistic learnability tests may be descriptively elegant without explaining acquisition.
 
-The standard should be reciprocal.
+The same evidentiary standard should apply to neural and formal accounts.
 
 ## What happens to Universal Grammar?
 
-Universal Grammar becomes a hypothesis space rather than a sacred object or a defeated relic.
+Universal Grammar can be treated as a hypothesis space of proposed constraints.
 
 At the richest end, human language acquisition may require highly specific structural priors. At the leanest end, much apparent linguistic specificity may emerge from general learning architecture, memory, perception, communication, and the statistical structure of human languages. The empirical program should locate different phenomena along that continuum.
 
@@ -346,11 +346,11 @@ This may produce a **mosaic theory of innateness**:
 
 There is no scientific requirement that one answer govern every level.
 
-That possibility is more interesting than the old binary because it turns the contents of human linguistic preparedness into a research output rather than a premise.
+This approach makes the contents of human linguistic preparedness an empirical question.
 
 ## Falsifiers for the post-Chomskyan program
 
-A theory that celebrates every result cannot fail. This program needs explicit conditions that would weaken it.
+The program requires explicit conditions under which its claims would be weakened.
 
 ### It would weaken if generic learner comparison stops discriminating theories
 
@@ -362,7 +362,7 @@ A learnability experiment is only as meaningful as the phenomenon it attempts to
 
 ### It would weaken if internal model explanations remain causally opaque
 
-Behavioral similarity without mechanistic understanding limits cognitive inference. Better interpretability is therefore not optional when claims move from learnability to representation.
+Behavioral similarity without mechanistic understanding limits cognitive inference. Claims about representation therefore require evidence about the underlying mechanisms.
 
 ### A lean-bias theory would be weakened by repeated child-scale failures
 
@@ -372,7 +372,7 @@ If diverse, high-capacity, domain-general learners repeatedly fail on human gene
 
 If diverse learners repeatedly acquire supposedly unlearnable structures from realistic input, reproduce human developmental order, reject impossible alternatives, and do so without the proposed language-specific machinery, those constraints should lose explanatory status.
 
-These are not rhetorical concessions. They are the mechanism by which the theory changes.
+These conditions specify when the theory should be revised.
 
 ## Relationship to the evidence-audit companion
 
@@ -391,17 +391,17 @@ The two remain separate because a constructive program should not be allowed to 
 
 The LLM era does not require linguistics to choose between Chomsky and the machine.
 
-It creates the possibility of a more demanding science.
+It creates opportunities for more demanding tests of linguistic explanations.
 
-The lasting Chomskyan question remains: how does a finite learner exposed to finite experience acquire a system capable of structured, open-ended language? What changes is the evidentiary standard. Proposed necessities can increasingly be tested against actual learners. Statistical success can be forced to survive child-scale data, impossible-language controls, developmental trajectories, and causal representation tests. Model failures can become evidence for stronger priors rather than embarrassing exceptions.
+The lasting Chomskyan question concerns how a finite learner exposed to finite experience acquires a system capable of structured, open-ended language. What changes is the evidentiary standard. Proposed necessities can increasingly be tested against actual learners. Statistical success can be forced to survive child-scale data, impossible-language controls, developmental trajectories, and causal representation tests. Model failures can become evidence for stronger priors rather than embarrassing exceptions.
 
-A post-Chomskyan theory should therefore be neither anti-innate nor anti-statistical. It should be **constraint-seeking**.
+A post-Chomskyan theory should therefore identify and test the constraints that account for acquisition.
 
 Its central question is:
 
-> **What is the smallest, best-supported set of learner and environmental constraints that reproduces the human language trajectory—and what experiment would prove that set insufficient?**
+> **What is the smallest, best-supported set of learner and environmental constraints that reproduces the human language trajectory? What experiment would show that set to be insufficient?**
 
-That is a theory of language capable of learning from the machines without mistaking the machines for the answer.
+The resulting theory can use computational learners to test its explanations of human acquisition.
 
 ## Sources and further reading
 
