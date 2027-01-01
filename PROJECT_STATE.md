@@ -1,5 +1,13 @@
 # Continuation state
 
+## Maxwell register and source review — 2027-01-01
+
+ART-0004 v0.2.0 establishes a working version and records five bounded checks on induction, Maxwell's waves, modern equations, charge conservation and Einstein's opening example. The original remains pinned. Independent review and checks on later reformulation remain pending.
+
+The [type-theory correspondence revision](https://github.com/sguzman/noetica/commit/45e49063a13e1e7224770d202bf321d283f8efdc) has [workflow 53212451779](https://github.com/sguzman/noetica/actions/runs/53212451779). Verify deployment separately. Verify this revision's workflow after publication.
+
+Continue C05 on the remaining type-theory and Maxwell claims and bibliography, then C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Type-theory correspondence review — 2027-01-01
 
 ART-0003 v0.5.0 adds six bounded assessments of Curry–Howard, univalence, the circle, cubical type theory, categorical interpretation and selected chronology. The article now includes a scoped beta-reduction example and more specific references. These assessments do not constitute independent mathematical or historical review.
