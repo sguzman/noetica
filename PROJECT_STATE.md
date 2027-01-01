@@ -1,5 +1,13 @@
 # Continuation state
 
+## Claim assessment records — 2027-01-01
+
+ART-0011 through ART-0014 v0.2.1 record scoped assessment labels, assumptions, objections, limitations and AI reviewer provenance for their 20 bounded checks. Independent review remains pending. The work-level epistemic status remains unassessed.
+
+The [postwar revision](https://github.com/sguzman/noetica/commit/901437c71d58903c2b0dd6939101212073cc9658) has workflow 53215803088, in progress at the last check. Verify build and deployment for both revisions. The [Puritan workflow](https://github.com/sguzman/noetica/actions/runs/53215544665) completed build and deploy successfully.
+
+Continue C04 on eligible drafts and C05 on prioritized claims. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Postwar boom review — 2027-01-01
 
 ART-0014 v0.2.0 establishes a working copy with five bounded checks of GDP, productivity, housing, education and monetary chronology. Causal attribution and other references remain under review.

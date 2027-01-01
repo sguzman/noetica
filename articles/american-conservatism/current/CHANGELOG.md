@@ -1,5 +1,9 @@
 # Revision history
 
+## 0.2.1 — 2027-01-01
+
+- Recorded claim-level assessment scope, assumptions, objections, limitations and reviewer provenance for the bounded checks.
+
 ## 0.2.0 — 2027-01-01
 
 - Established a Noetica working copy with academic-register edits and five bounded checks.
