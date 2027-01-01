@@ -1,5 +1,12 @@
 # Continuation state
 
+## Type-theory register pass — 2027-01-01
+
+ART-0003 v0.2.0 establishes a Noetica working version of the type-theory history. The register pass revised rhetorical passages while preserving headings, mathematical notation, links and the pinned legacy source. C05 verification of the formal and historical claims remains pending.
+
+The [developmental-input workflow](https://github.com/sguzman/noetica/actions/runs/53195698686) completed build and deploy successfully. Verify the new revision's workflow separately. Next, check the type-theory article's universe-consistency and inference claims against primary sources.
+
+
 ## Developmental input checks — 2027-01-01
 
 ART-0001 and ART-0002 v0.7.0 add bounded assessments of Rowe's caregiver-speech study, Yu and Smith's word-learning study, and Kuhl and colleagues' phonetic-exposure experiments. The new passages distinguish task-specific evidence from claims about syntax. Rowe's indexed abstract and methods and Yu and Smith's indexed abstract were consulted. Kuhl's paper was available in full. Independent review remains pending.
