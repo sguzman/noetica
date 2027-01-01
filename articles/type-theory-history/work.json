@@ -26,9 +26,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
   "imported": "2026-12-12",
-  "revision": "0.5.0",
+  "revision": "0.6.0",
   "body": "current/main.md",
-  "review": "Academic-register copyedit and fourteen bounded source checks completed. The source review does not establish a full formal or historical audit.",
-  "next_action": "Review remaining historical attributions, parametricity and bibliography against primary sources. Independent mathematical review remains pending.",
+  "review": "Academic-register copyedit and seventeen bounded source checks completed. Remaining historical claims and the full bibliography require review.",
+  "next_action": "Review the remaining historical attributions and bibliography where primary sources are available. Independent mathematical review remains pending.",
   "revision_history": "current/CHANGELOG.md"
 }

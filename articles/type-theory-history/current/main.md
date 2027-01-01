@@ -34,7 +34,7 @@ Checking and inference pose distinct problems. A system may have decidable check
 
 A closed identity function illustrates the distinction. In the simply typed lambda calculus, the variable rule gives `x:α ⊢ x:α`. Function introduction then gives `⊢ λx.x : α → α`. In a let-polymorphic system, generalization over the fresh type variable yields the scheme `∀α. α → α`. This example derives one scheme under the stated rules. It does not prove completeness of an inference algorithm.
 
-Sources: [Milner, A Theory of Type Polymorphism in Programming (1978)](https://www.pure.ed.ac.uk/ws/files/15143545/1_s2.0_0022000078900144_main.pdf), [Damas and Milner, Principal Type-Schemes for Functional Programs (1982)](https://doi.org/10.1145/582153.582176), and [Wadler, Parametricity publications](https://homepages.inf.ed.ac.uk/wadler/topics/parametricity.html).
+Sources: [Milner, A Theory of Type Polymorphism in Programming (1978)](https://www.pure.ed.ac.uk/ws/files/15143545/1_s2.0_0022000078900144_main.pdf), [Damas and Milner, Principal Type-Schemes for Functional Programs (1982)](https://doi.org/10.1145/582153.582176), and [Reynolds, Types, Abstraction and Parametric Polymorphism (1983)](https://people.mpi-sws.org/~dreyer/ats/papers/reynolds.pdf), [Wadler, Theorems for Free! (1989)](https://web.eecs.umich.edu/~weimerw/2021-590/reading/wadler.pdf), and [Girard's 1972 thesis](https://girard.perso.math.cnrs.fr/These.pdf).
 
 ## Dependent types and universes
 
@@ -130,5 +130,13 @@ AI-assisted review for Noetica on 2027-01-01. Independent mathematical and secur
 - ART-0003-C12, cubical computation. Supported for the particular system in [Cohen and colleagues](https://doi.org/10.4230/LIPIcs.TYPES.2015.5). The authors give a cubical interpretation in which univalence is provable and describe an extension with the circle and truncation. This does not imply that every implementation of HoTT has the same computational rules.
 - ART-0003-C13, categorical interpretation. Supported for the typed lambda calculi and equations discussed in [Hofstra and Scott](https://www.site.uottawa.ca/~phil/papers/LambekAV.pdf), §3.3. Cartesian closure provides function objects and finite products. A dependent interpretation needs further structure. This review does not establish a single equivalence covering all type theories.
 - ART-0003-C14, selected chronology. [Church's 1940 paper](https://www.classes.cs.uchicago.edu/archive/2007/spring/32001-1/papers/church-1940.pdf) explicitly incorporates features of lambda conversion and credits earlier work on simple types. [Reynolds's 1974 preprint](https://prl.khoury.northeastern.edu/img/r-cp-1974.pdf) supports the later end of the polymorphism date range. [Coquand and Huet's 1988 paper](https://courses.grainger.illinois.edu/cs522/sp2016/TheCalculusOfConstructions.pdf) describes the calculus of constructions. Priority and dates for all precursors have not been independently established here.
+
+AI-assisted review for Noetica on 2027-01-01. Independent mathematical and historical review remains pending.
+
+## Bounded parametricity and chronology review — 2027-01-01
+
+- ART-0003-C15, relational parametricity. [Reynolds's 1983 paper](https://people.mpi-sws.org/~dreyer/ats/papers/reynolds.pdf) states an abstraction theorem relating interpretations under related environments. The permitted relations depend on the model. The result does not automatically apply to languages with type inspection or arbitrary effects.
+- ART-0003-C16, free theorems. [Wadler's 1989 paper](https://web.eecs.umich.edu/~weimerw/2021-590/reading/wadler.pdf) derives equations from polymorphic types using relational reasoning. In a pure, total, relationally parametric setting, a closed term of type ∀X. X → X acts as identity. The conclusion depends on parametricity and the available observations.
+- ART-0003-C17, System F chronology. [Girard's thesis](https://girard.perso.math.cnrs.fr/These.pdf) records its 1972 defense and develops the second-order system. [Reynolds's 1974 paper](https://prl.khoury.northeastern.edu/img/r-cp-1974.pdf) presents polymorphic type structure. The sources support the date range. The history of independent discovery would require a broader comparison of drafts and correspondence.
 
 AI-assisted review for Noetica on 2027-01-01. Independent mathematical and historical review remains pending.

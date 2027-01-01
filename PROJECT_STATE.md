@@ -1,5 +1,13 @@
 # Continuation state
 
+## Parametricity and officeholding reviews — 2027-01-01
+
+ART-0003 v0.6.0 adds three checks on parametricity and System F chronology. ART-0005 v0.3.0 adds three checks on Bologna and French officeholding. The assessments retain the limits of the sources. Independent review remains pending.
+
+The [knowledge-and-status working revision](https://github.com/sguzman/noetica/commit/e6ebda0fa1f29ae0d430f1bc5b9a7e54fc94c462) has [workflow 53213149494](https://github.com/sguzman/noetica/actions/runs/53213149494), which was queued at the last check. The Maxwell [workflow](https://github.com/sguzman/noetica/actions/runs/53212825477) completed build and deploy successfully. Verify this revision's workflow separately.
+
+Continue C05 on the remaining claims and bibliography, then C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Knowledge and status article — 2027-01-01
 
 ART-0005 v0.2.0 establishes a working version and records five bounded source checks on Padua, London, the French Academy, École Polytechnique and Galileo. The model remains qualitative and independent historical review is pending.

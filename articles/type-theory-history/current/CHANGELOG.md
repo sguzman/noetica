@@ -21,3 +21,8 @@
 
 - Checked the formulae-as-types attribution, univalence, the circle calculation, cubical univalence and the categorical interpretation against the cited texts.
 - Added a scoped beta-reduction example and clarified the equality rules and chronological range. The remaining historical priority and mathematical claims require independent review.
+
+## 0.6.0 — 2027-01-01
+
+- Checked relational parametricity, the free-theorem interpretation and the System F date range against Reynolds, Wadler and Girard.
+- Added specific source links and retained the assumptions needed for the identity example.
