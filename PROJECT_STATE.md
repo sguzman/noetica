@@ -1,5 +1,13 @@
 # Continuation state
 
+## Elite displacement review — 2027-01-01
+
+ART-0016 v0.2.0 establishes a working copy and five scoped assessments. The status-threat inference is contested, and the conditional historical model remains hypothetical.
+
+The [Deleuze revision](https://github.com/sguzman/noetica/commit/9842bef69b80fe981c08e63dd01db21f2f5ec55b) has no indexed workflow at the last check. Verify build and deployment for both revisions. The [claim-assessment workflow](https://github.com/sguzman/noetica/actions/runs/53216138245) completed successfully.
+
+Continue C04 on eligible drafts and C05 on prioritized claims. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Deleuze review — 2027-01-01
 
 ART-0015 v0.2.0 establishes a working copy with five scoped assessments. Patton’s democratic-becoming interpretation qualifies the institutional critique. Independent philosophical review remains pending.
