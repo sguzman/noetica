@@ -166,6 +166,8 @@ Children hear prosody, see gestures and objects, track gaze, act on the world, a
 
 Human learners can alter their future input by attending, responding, asking, imitating, and acting. Their data distribution is partly endogenous.
 
+Developmental studies illustrate why the composition of input matters. Rowe's longitudinal study associated features of caregiver speech with later vocabulary after accounting for several covariates. Yu and Smith observed word learning during visually selective moments in parent-child play. Kuhl and colleagues found phonetic learning after live Mandarin exposure in their infant experiments, with no corresponding effect for their recorded conditions. These findings concern particular tasks and ages. They do not establish the input needed for syntactic acquisition. [Rowe](https://doi.org/10.1111/j.1467-8624.2012.01805.x), [Yu and Smith](https://doi.org/10.1016/j.cognition.2012.06.016), [Kuhl and colleagues](https://doi.org/10.1073/pnas.1532872100).
+
 A computational theory can incorporate these dimensions incrementally. Greater realism can change the kinds of evidence available without increasing their quantity. Sometimes additional modalities reduce ambiguity and make learning easier; sometimes they impose new integration problems. The effects of additional modalities therefore require empirical study.
 
 ## The evidence can support richer innateness
@@ -413,6 +415,10 @@ The resulting theory can use computational learners to test its explanations of 
 - Tim Hunter, [“Kallini et al. (2024) Do Not Compare Impossible Languages with Constituency-based Ones”](https://aclanthology.org/2025.cl-2.7/), *Computational Linguistics* 51 (2025): 641–650.
 - Michael Y. Hu et al., [“Findings of the Second BabyLM Challenge: Sample-Efficient Pretraining on Developmentally Plausible Corpora”](https://aclanthology.org/2024.conll-babylm.1/), in *The 2nd BabyLM Challenge at the 28th Conference on Computational Natural Language Learning*, 1–21, Association for Computational Linguistics, 2024.
 
+- Meredith L. Rowe, [“A Longitudinal Investigation of the Role of Quantity and Quality of Child-Directed Speech in Vocabulary Development”](https://doi.org/10.1111/j.1467-8624.2012.01805.x), *Child Development* 83 (2012): 1762–1774.
+- Chen Yu and Linda B. Smith, [“Embodied Attention and Word Learning by Toddlers”](https://doi.org/10.1016/j.cognition.2012.06.016), *Cognition* 125 (2012): 244–262.
+- Patricia K. Kuhl, Feng-Ming Tsao, and Huei-Mei Liu, [“Foreign-Language Experience in Infancy: Effects of Short-Term Exposure and Social Interaction on Phonetic Learning”](https://doi.org/10.1073/pnas.1532872100), *PNAS* 100 (2003): 9096–9101.
+
 ### Cognitive and theoretical boundaries
 
 - Roni Katzir, [“Why Large Language Models Are Poor Theories of Human Linguistic Cognition: A Reply to Piantadosi”](https://doi.org/10.5964/bioling.13153), *Biolinguistics* 17 (2023), e13153.
@@ -442,3 +448,11 @@ This review checks four specific descriptions of the cited studies. It does not 
 - ART-0001-C07, development of generative grammar. Assessment supported at the level of the published book descriptions. [MIT Press on Aspects](https://mitpress.mit.edu/9780262030113/aspects-of-the-theory-of-syntax/) describes a reformulation of transformational grammar. [Its description of The Minimalist Program](https://mitpress.mit.edu/9780262531283/the-minimalist-program/) identifies principles and parameters and economy as foundations. The books were not reviewed in full. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
 - ART-0001-C08, Piantadosi's position. Assessment supported as an attribution. [The 2024 chapter](https://doi.org/10.5281/zenodo.12665933) argues that model success challenges specific claims about the necessity of generative methods and strong innateness. Piantadosi also identifies human-sized training data as an open test. His argument does not establish that all proposed innate constraints are unnecessary. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
 - ART-0001-C09, Katzir's cognitive comparison. Assessment supported as an attribution. [Katzir](https://bioling.psychopen.eu/index.php/bioling/article/download/13153/13153.pdf) argues that superficially similar agreement errors can arise from different sources. His example contrasts human correction on rereading with errors attributed to model knowledge. The argument concerns the models and comparison discussed in the 2023 reply. It does not establish the behavior of every later model. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
+
+## Developmental input assessment — 2027-01-01
+
+- ART-0001-C12, caregiver speech and vocabulary. Assessment supported within Rowe's longitudinal sample. [Rowe](https://doi.org/10.1111/j.1467-8624.2012.01805.x) reports that selected quality measures explained additional variation in later vocabulary after covariate adjustment. The observational association does not establish causation or generalize to all populations. The indexed abstract and methods were consulted.
+- ART-0001-C13, visual context and word learning. Assessment supported within the play study. [Yu and Smith](https://doi.org/10.1016/j.cognition.2012.06.016) relate visually selective naming moments to subsequent forced-choice performance in 18-month-olds. The indexed study abstract was consulted. The finding does not establish a general account of syntax.
+- ART-0001-C14, live and recorded phonetic exposure. Assessment supported within the experiments. [Kuhl and colleagues](https://doi.org/10.1073/pnas.1532872100) report Mandarin phonetic learning after live exposure in 9-month-old infants and no corresponding effect for recorded exposure. The experiments do not establish that all language learning requires live interaction.
+
+AI-assisted review for Noetica on 2027-01-01. Independent review remains pending.

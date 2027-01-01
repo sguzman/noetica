@@ -24,3 +24,8 @@
 
 - Checked selected historical descriptions and the published positions of Piantadosi and Katzir. Added bounded assessments and source links.
 - Linked the publisher's book descriptions and the published Piantadosi chapter record.
+
+## 0.7.0 — 2027-01-01
+
+- Added three bounded developmental-input assessments and their references. Distinguished vocabulary and phonetic findings from claims about syntax.
+- Preserved the pinned legacy text and the separate status of independent review.

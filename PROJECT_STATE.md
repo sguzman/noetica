@@ -1,10 +1,17 @@
 # Continuation state
 
+## Developmental input checks — 2027-01-01
+
+ART-0001 and ART-0002 v0.7.0 add bounded assessments of Rowe's caregiver-speech study, Yu and Smith's word-learning study, and Kuhl and colleagues' phonetic-exposure experiments. The new passages distinguish task-specific evidence from claims about syntax. Rowe's indexed abstract and methods and Yu and Smith's indexed abstract were consulted. Kuhl's paper was available in full. Independent review remains pending.
+
+Verify this revision's workflow separately. Continue reviewing remaining substantive claims and references under C05, then other eligible C04 drafts.
+
+
 ## Debate-source review and deployment records — 2027-01-01
 
 ART-0001 and ART-0002 v0.6.0 add bounded assessments of selected historical descriptions and the positions of Piantadosi and Katzir. ART-0002 also records the Chomsky, Roberts and Watumull essay attribution and interview provenance. Bibliography links now identify the published chapter and book descriptions. The books were not read in full. The newspaper page was inaccessible, so the essay was checked using a copy. Independent review remains pending.
 
-The [register workflow](https://github.com/sguzman/noetica/actions/runs/53185624335) completed build and deploy successfully. The [two](https://github.com/sguzman/noetica/actions/runs/53185922767) [subsequent](https://github.com/sguzman/noetica/actions/runs/53186168861) workflows built successfully and had cancelled deploy jobs. The later [state commit workflow](https://github.com/sguzman/noetica/actions/runs/53186906210) completed build and deploy successfully. A direct live-page check was unavailable through the web reader. Verify the new revision's workflow separately.
+The [register workflow](https://github.com/sguzman/noetica/actions/runs/53185624335) completed build and deploy successfully. The [two](https://github.com/sguzman/noetica/actions/runs/53185922767) [subsequent](https://github.com/sguzman/noetica/actions/runs/53186168861) workflows built successfully and had cancelled deploy jobs. The later [state commit workflow](https://github.com/sguzman/noetica/actions/runs/53186906210) completed build and deploy successfully. A direct live-page check was unavailable through the web reader. The [preceding debate-source workflow](https://github.com/sguzman/noetica/actions/runs/53195485393) completed successfully. Verify the new revision's workflow separately.
 
 Continue C05 on remaining claims and references and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
 
