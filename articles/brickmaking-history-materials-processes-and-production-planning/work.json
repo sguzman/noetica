@@ -26,8 +26,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
   "imported": "2026-12-12",
-  "revision": "0.1.0",
-  "body": "legacy/main.md",
-  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
-  "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "review": "Academic-register edit and seven bounded source checks completed. Updated ASTM edition listings and dated EPA process values. Site-specific engineering remains unverified.",
+  "next_action": "Review the material-science references and remaining historical claims. Independent engineering review remains pending.",
+  "revision_history": "current/CHANGELOG.md"
 }

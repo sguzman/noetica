@@ -1,5 +1,13 @@
 # Continuation state
 
+## Brickmaking source and standards review — 2027-01-01
+
+ART-0007 v0.2.0 establishes a working version and seven bounded source checks. The review updates ASTM edition listings, dates the EPA process figures and distinguishes the announced hydrogen project from verified performance. Independent engineering review remains pending.
+
+The [fantasy comparison revision](https://github.com/sguzman/noetica/commit/9bde25a41a14e6220f648857bf28262045d60c8c) has [workflow 53213551646](https://github.com/sguzman/noetica/actions/runs/53213551646). Verify that deployment and this revision's workflow separately. The [parametricity and officeholding workflow](https://github.com/sguzman/noetica/actions/runs/53213335327) completed build and deploy successfully.
+
+Continue C05 on remaining claims and bibliography, and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Westeros and Middle-earth comparison — 2027-01-01
 
 ART-0006 v0.2.0 establishes a working version and three bounded assessments of the winter correspondence, interview attribution and interpretive scope. The review distinguishes author statements from claims about the novels. Independent literary and ecological review remains pending.
