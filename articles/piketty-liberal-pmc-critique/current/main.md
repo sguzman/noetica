@@ -37,7 +37,7 @@ The original's raw feedback diagram is reconstructed as a conditional sequence i
 | Board composition | Managerial influence may weaken independent bargaining | Examine governance arrangements, ownership, appointments and contract design |
 | Norms and entrenchment | Accepted compensation practices may change bargaining constraints | Compare changes in governance, norms and compensation across time and jurisdictions |
 
-The inherited [peer-group study](https://www.sciencedirect.com/science/article/abs/pii/S0304405X08001475) and [Bebchuk, Fried and Walker's managerial-power paper](https://www.nber.org/papers/w9068) are research leads for these mechanisms. Their findings and the original's author/date attributions require source-level verification.
+[Bizjak, Lemmon and Naveen (2008)](https://doi.org/10.1016/j.jfineco.2007.08.007) report evidence they interpret as generally consistent with competitive benchmarking and retention. [Bebchuk, Fried and Walker](https://www.nber.org/papers/w9068) develop a competing managerial-power account. These sources motivate a comparison of mechanisms. Neither establishes a universal upward ratchet.
 
 ## Seven corporate case leads
 
@@ -91,3 +91,13 @@ The [SEC compliance guide](https://www.sec.gov/resources-small-businesses/small-
 - Assumption: The rule applies to covered issuers with exceptions.
 - Limitation or objection: Disclosure does not establish whether pay exceeds marginal product.
 - Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+
+## C05 source update — 2027-01-01
+
+The checks below cover source abstracts and the SEC guide. They do not replicate the studies or establish political affiliation. Review used AI assistance and remains provisional.
+
+| ID | Status | Evidence | Scope | Limitation |
+|---|---|---|---|---|
+| ART-0079-C02 | supported | [Bizjak, Lemmon and Naveen](https://www.sciencedirect.com/science/article/abs/pii/S0304405X08001475) report widespread benchmarking and interpret their results as generally supporting retention. | 2008 study | The abstract does not establish that all peer selection is efficient. |
+| ART-0079-C03 | supported | [Bebchuk, Fried and Walker](https://www.nber.org/papers/w9068) contrast optimal contracting with a managerial-power account. | 2002 working paper | A proposed mechanism does not measure its prevalence. |
+| ART-0079-C04 | supported | [Gabaix and Landier](https://www.nber.org/papers/w12365) model competitive matching of CEOs and firms of different sizes. | Equilibrium model | The model’s fit does not rule out governance effects in individual firms. |

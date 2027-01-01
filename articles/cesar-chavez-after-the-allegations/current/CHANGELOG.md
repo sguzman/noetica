@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.3.0 — 2027-01-01
+
+- Updated selected San Diego and Phoenix actions from official records.
+- Checked the Delano strike chronology against the NPS account.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata byte-for-byte; the pinned package contains no inherited changelog or assets.

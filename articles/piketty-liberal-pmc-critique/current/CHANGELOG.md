@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.4.0 — 2027-01-01
+
+- Identified the peer-benchmarking study and distinguished its interpretation from managerial-power and competitive models.
+
 ## 0.2.0 — 2026-12-13
 
 - Preserved inherited Markdown and metadata.

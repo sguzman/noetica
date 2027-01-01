@@ -10,6 +10,8 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
+ART-0050 v0.3.0 updates selected commemoration actions and historical source checks. ART-0079 v0.4.0 distinguishes competing executive-pay studies. Neither is independently validated.
+
 The catalog contains 103 works, 165 proposals and 912 concepts. All 103 work body paths point to working copies. The remaining legacy-only bodies identified in this pass now have v0.2.0 revisions, including ART-0023–0025 and ART-0027–0030. The working-body count does not establish complete editorial or empirical review.
 
 ART-0051 v0.9.0 rechecks the displayed BEA table. ART-0056 v0.5.0 incorporates IRS transitional guidance and the December 29 DEA procedural order. Both remain provisional.

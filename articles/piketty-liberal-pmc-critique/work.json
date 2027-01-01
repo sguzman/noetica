@@ -33,13 +33,13 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; chart and third-party rights independently unverified.",
   "imported": "2026-12-13",
-  "revision": "0.3.0",
+  "revision": "0.4.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "SEC's 2022 pay-versus-performance guide checked for definitions, coverage and reporting periods. It does not test the rent-extraction hypothesis.",
+  "review": "The SEC disclosure guide and selected competing executive-pay research were checked within their source scope. No study was replicated.",
   "related_articles": [
     "ART-0036",
     "ART-0039"
   ],
-  "next_action": "Verify the cited empirical studies and reproduce a defined compensation comparison from filings."
+  "next_action": "Compare harmonized compensation measures and firm-level filings before evaluating rent extraction."
 }

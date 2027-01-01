@@ -2,7 +2,7 @@
 
 ## Scope and status
 
-This article revises the May 2026 draft “Cesar Chavez After the Allegations” to reflect developments reported through December 12, 2026. It examines the public record, institutional responses and the reassessment of civic honors. It does not attempt to adjudicate allegations, determine organizational liability or provide legal analysis.
+This article revises the May 2026 draft “Cesar Chavez After the Allegations” to reflect reporting through December 12, 2026 and selected official actions checked January 1, 2027. It examines the public record, institutional responses and the reassessment of civic honors. It does not attempt to adjudicate allegations, determine organizational liability or provide legal analysis.
 
 The central historical question is how institutions can acknowledge serious allegations against a prominent leader without reducing a broad social movement to one person or treating public commemoration as a substitute for historical inquiry.
 
@@ -39,8 +39,8 @@ Several public bodies changed or began changing their commemorations. The exampl
 | --- | --- | --- |
 | March 26, 2026 | State of California | Assembly Bill 2156 renamed the state observance from César Chávez Day to Farmworkers Day. The California Department of Education described the change as recognition of the farmworker movement as a collective civil-rights struggle. [Official CDE letter](https://www.cde.ca.gov/NR/el/le/yr26ltr0326b.asp). |
 | March–April 2026 | City of Los Angeles | Ordinance 188896 replaced the city employee holiday “Cesar E. Chavez’s Birthday” with “Farm Workers Day.” It was passed March 27 and published April 1. [Official ordinance](https://cityclerk.lacity.org/onlinedocs/2026/26-0405-S1_ord_188896_4-1-26.pdf). |
-| April 21, 2026 | City of San Diego | The City Council renamed the March 31 holiday Farmworkers Day and César E. Chávez Parkway Chicano Park Boulevard following a community process. [Official city release](https://www.sandiego.gov/sites/default/files/2026-04/2026-04-21-city-of-san-diego-renames-march-31-holiday-as-farmworkers-day.pdf). |
-| March 25, 2026 onward | City of Phoenix | The Mayor and Council directed removal of Chávez's name and likeness from city assets and began separate processes for facilities and park names. The city's announcement distinguishes immediate sign removal from changes requiring further governance procedures. [Official city announcement](https://www.phoenix.gov/newsroom/city-manager-news/city-of-phoenix-begins-implementation-of-council-direction-on-ce.html). |
+| April–May 2026 | City of San Diego | The council approved the holiday name Farmworkers Day on April 21. The street renaming to Chicano Park Boulevard subsequently received final passage on May 20. [City release](https://www.sandiego.gov/sites/default/files/2026-04/2026-04-21-city-of-san-diego-renames-march-31-holiday-as-farmworkers-day.pdf) · [Ordinance O-22091](https://docs.sandiego.gov/council_reso_ordinance/rao2026/O-22091.pdf). |
+| March 25, 2026 onward | City of Phoenix | The Mayor and Council directed removal of Chávez's name and likeness from city assets and began separate processes for facilities and park names. The city's announcement distinguishes immediate sign removal from changes requiring further governance procedures. [Official city announcement](https://www.phoenix.gov/newsroom/city-manager-news/city-of-phoenix-begins-implementation-of-council-direction-on-ce.html). On August 19 the Parks Board approved Águila Park and Águila Community Center. [Parks Board announcement](https://web-prod.phoenix.gov/newsroom/parks-news/phoenix-parks-board-approves-new-name-for-park-and-community-cen.html). |
 
 These actions should not be collapsed into a single national policy. Some were completed through legislation or ordinance; others began review or consultation processes. The status of each asset can differ even within one city.
 
@@ -62,7 +62,7 @@ Institutions can distinguish among several actions:
 
 - **Ending honorific commemoration:** removing a name or image from a place of public honor.
 - **Preserving historical evidence:** retaining photographs, records, artifacts and prior signage in archives with accurate provenance.
-- **Teaching contextual history:** presenting labor organizing, boycotts, legal achievements and the contributions of many organizers, alongside documented allegations and institutional failures.
+- **Teaching contextual history:** presenting labor organizing, boycotts, legal achievements and the contributions of many organizers, alongside documented allegations and any established institutional findings.
 - **Supporting people who report harm:** providing confidential processes, support and appropriate routes for complaints.
 - **Maintaining procedural fairness:** distinguishing a reported allegation, a filed complaint, an institutional finding and a judicial determination.
 
@@ -99,6 +99,8 @@ The most durable historical response is neither hagiography nor flattening. It i
 - California Department of Education. [“Upcoming Observance of Farmworkers Day on March 31”](https://www.cde.ca.gov/NR/el/le/yr26ltr0326b.asp), March 26, 2026.
 - City of Los Angeles. [Ordinance 188896](https://cityclerk.lacity.org/onlinedocs/2026/26-0405-S1_ord_188896_4-1-26.pdf), renaming the city employee holiday Farm Workers Day.
 - City of San Diego. [“City of San Diego Renames March 31 Holiday as Farmworkers Day”](https://www.sandiego.gov/sites/default/files/2026-04/2026-04-21-city-of-san-diego-renames-march-31-holiday-as-farmworkers-day.pdf), April 21, 2026.
+- City of Phoenix. [Parks Board approval of Águila names](https://web-prod.phoenix.gov/newsroom/parks-news/phoenix-parks-board-approves-new-name-for-park-and-community-cen.html), August 19, 2026.
+- City of San Diego. [Ordinance O-22091](https://docs.sandiego.gov/council_reso_ordinance/rao2026/O-22091.pdf), final passage May 20, 2026.
 - City of Phoenix. [“Begins Implementation of Council Direction on César Chávez Renaming Actions”](https://www.phoenix.gov/newsroom/city-manager-news/city-of-phoenix-begins-implementation-of-council-direction-on-ce.html), March 25, 2026.
 - Superior Court of California, County of Kern. [Court Records](https://www.kern.courts.ca.gov/self-help/court-records).
 
@@ -107,3 +109,14 @@ The most durable historical response is neither hagiography nor flattening. It i
 This is an AI-assisted revision of the inherited May 4, 2026 report. The original Markdown and metadata are preserved separately. The revised account updates the chronology through December 12, 2026, replaces the earlier claim of “highly credible, heavily corroborated” with attributed descriptions of reporting and explicit limitations, adds the September and December civil litigation and Huerta's death, and narrows the public-commemoration inventory to selected official actions.
 
 The underlying Kern County case files were not directly inspected because the court states that case files are not available online. The article does not independently verify the alleged conduct or organizational liability, and it does not present civil complaints as judicial findings. Further court and institutional developments may require revision.
+
+## C05 institutional-source update — 2027-01-01
+
+These checks concern selected official actions and historical documentation. They do not assess the truth of allegations or the liability of any party. No underlying court files were inspected. Review used AI assistance and remains subject to independent historical and legal review.
+
+| ID | Status | Evidence | Scope | Limitation |
+|---|---|---|---|---|
+| ART-0050-C02 | supported | [Los Angeles Ordinance 188896](https://cityclerk.lacity.org/onlinedocs/2026/26-0405-S1_ord_188896_4-1-26.pdf) renames the employee holiday. | City administrative code | The ordinance does not rename every place in Los Angeles. |
+| ART-0050-C03 | supported | [San Diego Ordinance O-22091](https://docs.sandiego.gov/council_reso_ordinance/rao2026/O-22091.pdf) records final passage of the street renaming on May 20. | One street segment | Final passage and physical sign replacement are distinct events. |
+| ART-0050-C04 | supported | [Phoenix Parks Board](https://web-prod.phoenix.gov/newsroom/parks-news/phoenix-parks-board-approves-new-name-for-park-and-community-cen.html) reports approval of the Águila names on August 19. | Park and community center | This does not establish the status of every city asset. |
+| ART-0050-C05 | supported | [NPS](https://www.nps.gov/places/000/filipino-hall.htm) describes Filipino workers’ September 7, 1965 strike vote and subsequent cooperation with the National Farm Workers Association. | Delano strike chronology | This source does not exhaust the movement’s earlier organizing history. |
