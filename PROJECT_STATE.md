@@ -1,5 +1,13 @@
 # Continuation state
 
+## Westeros and Middle-earth comparison — 2027-01-01
+
+ART-0006 v0.2.0 establishes a working version and three bounded assessments of the winter correspondence, interview attribution and interpretive scope. The review distinguishes author statements from claims about the novels. Independent literary and ecological review remains pending.
+
+The [parametricity and officeholding review](https://github.com/sguzman/noetica/commit/fe86bd07fc92eeec944b87b66e6ff2632b670685) has [workflow 53213335327](https://github.com/sguzman/noetica/actions/runs/53213335327). It was in progress at the last check. Verify deployment and this revision's workflow separately.
+
+Continue C05 on remaining claims and bibliography, and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Parametricity and officeholding reviews — 2027-01-01
 
 ART-0003 v0.6.0 adds three checks on parametricity and System F chronology. ART-0005 v0.3.0 adds three checks on Bologna and French officeholding. The assessments retain the limits of the sources. Independent review remains pending.
