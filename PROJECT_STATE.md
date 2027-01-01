@@ -10,11 +10,13 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
+C06 added nine provisional public relationship decisions on causal legibility and evidence versus punishment. The registry’s source links and identities remain unchanged.
+
 ART-0050 v0.3.0 updates selected commemoration actions and historical source checks. ART-0079 v0.4.0 distinguishes competing executive-pay studies. Neither is independently validated.
 
 The catalog contains 103 works, 165 proposals and 912 concepts. All 103 work body paths point to working copies. The remaining legacy-only bodies identified in this pass now have v0.2.0 revisions, including ART-0023–0025 and ART-0027–0030. The working-body count does not establish complete editorial or empirical review.
 
-ART-0051 v0.9.0 rechecks the displayed BEA table. ART-0056 v0.5.0 incorporates IRS transitional guidance and the December 29 DEA procedural order. Both remain provisional.
+ART-0050 v0.3.0 and ART-0079 v0.4.0 checked selected institutional actions and executive-pay research. ART-0051 v0.9.0 rechecks the displayed BEA table. ART-0056 v0.5.0 incorporates IRS transitional guidance and the December 29 DEA procedural order. Both remain provisional.
 
 The [ART-0023/0028 run](https://github.com/sguzman/noetica/actions/runs/53217931450) and [ART-0027/0029/0030 run](https://github.com/sguzman/noetica/actions/runs/53218191968) completed build and deploy successfully.
 
@@ -23,5 +25,5 @@ The [ART-0023/0028 run](https://github.com/sguzman/noetica/actions/runs/53217931
 1. Verify build and deployment for the latest commit and record the job conclusions.
 2. Continue C05 on consequential unreviewed claims. Prioritize historical attribution and legal or technical claims where primary evidence is available. Inspect current revisions before selecting checks.
 3. Recheck the DEA disposition when an official decision appears. Keep its procedural timetable distinct from an outcome.
-4. Continue C06 only where authorized public context supports a meaningful relationship review. Preserve label-only and excluded records.
+4. Continue C06 where public definitions support meaningful relationship judgments. Preserve label-only and excluded records.
 5. Record concise checkpoints here and detailed changes in the work changelogs. Verify deployed content where accessible.

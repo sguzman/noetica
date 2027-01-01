@@ -41,3 +41,5 @@ The catalog's coverage page separates records with provisional definitions, reco
 The graph export includes the same partition. Run `python3 tooling/test_catalog_coverage.py` for regression tests.
 
 The [epistemic relationship review](EPISTEMIC-RELATIONSHIP-REVIEW.md) records a bounded examination of inherited links and the limits of a shared-source argument.
+
+The [causal and evidential relationship review](CAUSAL-EVIDENCE-RELATIONSHIP-REVIEW.md) records additional provisional pair judgments.

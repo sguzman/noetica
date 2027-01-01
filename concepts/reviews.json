@@ -2457,6 +2457,69 @@
       "kind": "related",
       "reason": "A serious challenge can reveal whether a coherent story is being favored despite evidential gaps. The reliability standard concerns the response to the challenge, while narrative pressure names a tendency in reasoning.",
       "status": "provisional"
+    },
+    {
+      "a": "causal-legibility",
+      "b": "adversarial-verification",
+      "kind": "related",
+      "reason": "Inspectable mechanisms can suggest tests that could expose a failed causal link. A claim can also be challenged without a complete mechanism.",
+      "status": "provisional"
+    },
+    {
+      "a": "causal-legibility",
+      "b": "epistemic-chain-of-custody",
+      "kind": "related",
+      "reason": "Tracing observations and transmissions can support inspection of a causal account. A well-traced source does not establish the mechanism, and direct inspection may bypass a transmission chain.",
+      "status": "provisional"
+    },
+    {
+      "a": "causal-legibility",
+      "b": "narrative-coherence-pressure",
+      "kind": "contrast",
+      "reason": "A coherent narrative can hide gaps in a proposed mechanism. The pressure toward coherence threatens inspection when it displaces testing, though coherence can also help expose gaps.",
+      "status": "provisional"
+    },
+    {
+      "a": "causal-legibility",
+      "b": "false-precision",
+      "kind": "contrast",
+      "reason": "A mechanism can be inspectable without numerical precision. Excessive exactness can obscure uncertainty, while justified measurements may improve causal inspection.",
+      "status": "provisional"
+    },
+    {
+      "a": "causal-legibility",
+      "b": "diegetic-truth",
+      "kind": "related",
+      "reason": "Within fiction, the work’s rules and events constrain explanations of what happens. A fictional truth need not provide a causal mechanism, and causal legibility also applies outside fiction.",
+      "status": "provisional"
+    },
+    {
+      "a": "evidence-versus-punishment",
+      "b": "internal-prosecution",
+      "kind": "contrast",
+      "reason": "Examining a thought for evidence can interrupt a pattern of treating it as proof of personal fault. The distinction does not rule out accountability for conduct.",
+      "status": "provisional"
+    },
+    {
+      "a": "evidence-versus-punishment",
+      "b": "analytical-cruelty",
+      "kind": "contrast",
+      "reason": "Separating information from punishment can guide criticism without degradation. Rigorous criticism and consequences for conduct can still be appropriate.",
+      "status": "provisional"
+    },
+    {
+      "a": "evidence-versus-punishment",
+      "b": "containment-without-cruelty",
+      "kind": "related",
+      "reason": "Distinguishing an experience from an action can support limits on behavior without punishing the experience. It does not alone specify which limits are justified.",
+      "status": "provisional"
+    },
+    {
+      "a": "evidence-versus-punishment",
+      "b": "nothing-in-me-is-automatically-condemned-by-examination",
+      "kind": "related",
+      "reason": "Both distinguish discovering a motive from assigning blame. The latter states a narrower principle, while the former contrasts two ways to examine it.",
+      "status": "provisional"
     }
   ]
 }
