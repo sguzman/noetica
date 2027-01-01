@@ -26,9 +26,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
   "imported": "2026-12-12",
-  "revision": "0.5.0",
+  "revision": "0.6.0",
   "body": "current/main.md",
-  "review": "Academic-register review complete. Six bounded source checks cover learnability, impossible-language experiments, BabyLM budgets and the formal/functional distinction. Broader claims and bibliography remain under review.",
-  "next_action": "Check remaining substantive claims and bibliography against primary sources, including claims about human developmental input and cognitive comparisons.",
+  "review": "Academic-register review complete. Bounded source checks cover selected learnability studies and debate positions. Remaining claims and bibliography require review.",
+  "next_action": "Review remaining claims and references, including historical and developmental assumptions, and record the limits of each assessment.",
   "revision_history": "current/CHANGELOG.md"
 }

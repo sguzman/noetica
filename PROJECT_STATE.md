@@ -1,5 +1,14 @@
 # Continuation state
 
+## Debate-source review and deployment records — 2027-01-01
+
+ART-0001 and ART-0002 v0.6.0 add bounded assessments of selected historical descriptions and the positions of Piantadosi and Katzir. ART-0002 also records the Chomsky, Roberts and Watumull essay attribution and interview provenance. Bibliography links now identify the published chapter and book descriptions. The books were not read in full. The newspaper page was inaccessible, so the essay was checked using a copy. Independent review remains pending.
+
+The [register workflow](https://github.com/sguzman/noetica/actions/runs/53185624335) completed build and deploy successfully. The [two](https://github.com/sguzman/noetica/actions/runs/53185922767) [subsequent](https://github.com/sguzman/noetica/actions/runs/53186168861) workflows built successfully and had cancelled deploy jobs. The later [state commit workflow](https://github.com/sguzman/noetica/actions/runs/53186906210) completed build and deploy successfully. A direct live-page check was unavailable through the web reader. Verify the new revision's workflow separately.
+
+Continue C05 on remaining claims and references and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
+
 ## Local site verification — 2027-01-01
 
 Verified all 568 repository blobs against the Git tree at [6c792a8](https://github.com/sguzman/noetica/commit/6c792a831d197a405a466ca4d446cc44b2f56c4b). On that exact snapshot, all 48 Python regression tests and the relationship audit passed. The Python site build produced 103 article pages, 165 research items and 912 concepts. The site checker passed source integrity, catalog and queue consistency, page coverage, local links and Markdown safety.

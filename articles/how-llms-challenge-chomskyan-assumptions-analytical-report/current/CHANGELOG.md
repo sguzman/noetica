@@ -19,3 +19,8 @@
 
 - Added bounded checks of the 2024 BabyLM budgets and the formal/functional distinction in Mahowald and colleagues' review.
 - Linked the BabyLM overview directly and clarified the data tracks. Independent review remains pending.
+
+## 0.6.0 — 2027-01-01
+
+- Checked selected historical descriptions and the published positions of Piantadosi and Katzir. Added bounded assessments and source links.
+- Clarified the agreement-error example and attributed the interview to its interviewer. Checked the essay through a copy because the publisher page was inaccessible.

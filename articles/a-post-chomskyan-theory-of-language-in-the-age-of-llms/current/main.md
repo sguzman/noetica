@@ -417,9 +417,9 @@ The resulting theory can use computational learners to test its explanations of 
 
 - Roni Katzir, [“Why Large Language Models Are Poor Theories of Human Linguistic Cognition: A Reply to Piantadosi”](https://doi.org/10.5964/bioling.13153), *Biolinguistics* 17 (2023), e13153.
 - Kyle Mahowald, Anna A. Ivanova, Idan A. Blank, Nancy Kanwisher, Joshua B. Tenenbaum, and Evelina Fedorenko, [“Dissociating Language and Thought in Large Language Models”](https://pmc.ncbi.nlm.nih.gov/articles/PMC11416727/), *Trends in Cognitive Sciences* 28, no. 6 (2024): 517–540.
-- Steven T. Piantadosi, “Modern Language Models Refute Chomsky's Approach to Language,” in *From Fieldwork to Linguistic Theory: A Tribute to Dan Everett*, Language Science Press, 2024.
-- Noam Chomsky, *Aspects of the Theory of Syntax*, MIT Press, 1965.
-- Noam Chomsky, *The Minimalist Program*, MIT Press, 1995.
+- Steven T. Piantadosi, [“Modern Language Models Refute Chomsky's Approach to Language”](https://doi.org/10.5281/zenodo.12665933), in *From Fieldwork to Linguistic Theory: A Tribute to Dan Everett*, 353–414, Language Science Press, 2024.
+- Noam Chomsky, [*Aspects of the Theory of Syntax*](https://mitpress.mit.edu/9780262030113/aspects-of-the-theory-of-syntax/), MIT Press, 1965.
+- Noam Chomsky, [*The Minimalist Program*](https://mitpress.mit.edu/9780262531283/the-minimalist-program/), MIT Press, 1995.
 
 ## Bounded source review — 2027-01-01
 
@@ -436,3 +436,9 @@ This review checks four specific descriptions of the cited studies. It does not 
 
 - ART-0001-C05, BabyLM data budgets. Assessment supported for the 2024 challenge. [Hu and colleagues](https://aclanthology.org/2024.conll-babylm.1/) describe two text tracks and a multimodal track. The budgets constrain training data and do not establish equivalence to a child's experience. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
 - ART-0001-C06, formal and functional linguistic competence. Assessment supported as an attribution to a theoretical review. [Mahowald and colleagues](https://web.mit.edu/bcs/nklab/media/pdfs/Mahowald.TICs2024.pdf) distinguish linguistic rules and regularities from language use for goals in the world. Their interpretation of model performance is task-dependent and does not settle the architecture required for human cognition. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
+
+## Additional assessment of debate sources — 2027-01-01
+
+- ART-0001-C07, development of generative grammar. Assessment supported at the level of the published book descriptions. [MIT Press on Aspects](https://mitpress.mit.edu/9780262030113/aspects-of-the-theory-of-syntax/) describes a reformulation of transformational grammar. [Its description of The Minimalist Program](https://mitpress.mit.edu/9780262531283/the-minimalist-program/) identifies principles and parameters and economy as foundations. The books were not reviewed in full. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
+- ART-0001-C08, Piantadosi's position. Assessment supported as an attribution. [The 2024 chapter](https://doi.org/10.5281/zenodo.12665933) argues that model success challenges specific claims about the necessity of generative methods and strong innateness. Piantadosi also identifies human-sized training data as an open test. His argument does not establish that all proposed innate constraints are unnecessary. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
+- ART-0001-C09, Katzir's cognitive comparison. Assessment supported as an attribution. [Katzir](https://bioling.psychopen.eu/index.php/bioling/article/download/13153/13153.pdf) argues that superficially similar agreement errors can arise from different sources. His example contrasts human correction on rereading with errors attributed to model knowledge. The argument concerns the models and comparison discussed in the 2023 reply. It does not establish the behavior of every later model. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.

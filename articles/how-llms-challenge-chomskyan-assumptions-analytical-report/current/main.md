@@ -149,7 +149,7 @@ LLM success does not refute the distinction between linguistic competence and pe
 
 Chomsky's distinction was intended to separate a speaker's linguistic knowledge from the contingent limitations and disturbances involved in actual language use. Whether that exact formulation is the best theory is contestable, but the general scientific need to distinguish **knowledge from the process that expresses knowledge under finite resources** remains.
 
-A model's next-token behavior is also produced by a particular computational process under particular constraints. Its errors need not have the same source as human errors. Katzir emphasizes this point: superficially similar agreement mistakes, for example, do not automatically imply the same competence-performance decomposition in humans and models.
+A model's next-token behavior is also produced by a particular computational process under particular constraints. Its errors need not have the same source as human errors. Katzir illustrates this distinction with agreement errors. His argument contrasts a human speaker's ability to correct an error on rereading with errors attributed to a model's learned knowledge.
 
 Computational modeling can therefore refine this distinction rather than eliminate it. A useful model should ask separately:
 
@@ -280,10 +280,10 @@ This question permits direct comparison of competing explanations.
 
 ### Positions in the debate
 
-- Steven T. Piantadosi, “Modern Language Models Refute Chomsky's Approach to Language,” in *From Fieldwork to Linguistic Theory: A Tribute to Dan Everett*, Language Science Press, 2024.
-- Noam Chomsky, Ian Roberts, and Jeffrey Watumull, “The False Promise of ChatGPT,” *The New York Times*, March 8, 2023.
-- Noam Chomsky, [“ChatGPT and Human Intelligence: Noam Chomsky Responds to Critics”](https://chomsky.info/20230424-2/), interview, April 24, 2023.
-- Noam Chomsky, *Aspects of the Theory of Syntax*, MIT Press, 1965; and *The Minimalist Program*, MIT Press, 1995, for the historical development of the generative research program rather than a frozen caricature of Universal Grammar.
+- Steven T. Piantadosi, [“Modern Language Models Refute Chomsky's Approach to Language”](https://doi.org/10.5281/zenodo.12665933), in *From Fieldwork to Linguistic Theory: A Tribute to Dan Everett*, 353–414, Language Science Press, 2024.
+- Noam Chomsky, Ian Roberts, and Jeffrey Watumull, [“The False Promise of ChatGPT”](https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html), *The New York Times*, March 8, 2023.
+- Ramin Mirfakhraie, [“ChatGPT and Human Intelligence: Noam Chomsky Responds to Critics”](https://chomsky.info/20230424-2/), interview with Noam Chomsky, *Monthly Review Online*, April 24, 2023.
+- Noam Chomsky, [*Aspects of the Theory of Syntax*](https://mitpress.mit.edu/9780262030113/aspects-of-the-theory-of-syntax/), MIT Press, 1965, and [*The Minimalist Program*](https://mitpress.mit.edu/9780262531283/the-minimalist-program/), MIT Press, 1995, for the historical development of the generative research program.
 
 ## Bounded source review — 2027-01-01
 
@@ -300,3 +300,11 @@ This review checks four descriptions of the cited studies. It does not determine
 
 - ART-0002-C05, BabyLM data budgets. Assessment supported for the 2024 challenge. [Hu and colleagues](https://aclanthology.org/2024.conll-babylm.1/) describe two text tracks and a multimodal track. The budgets constrain training data and do not establish equivalence to a child's experience. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
 - ART-0002-C06, formal and functional linguistic competence. Assessment supported as an attribution to a theoretical review. [Mahowald and colleagues](https://web.mit.edu/bcs/nklab/media/pdfs/Mahowald.TICs2024.pdf) distinguish linguistic rules and regularities from language use for goals in the world. Their interpretation of model performance is task-dependent and does not settle the architecture required for human cognition. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
+
+## Additional assessment of debate sources — 2027-01-01
+
+- ART-0002-C07, development of generative grammar. Assessment supported at the level of the published book descriptions. [MIT Press on Aspects](https://mitpress.mit.edu/9780262030113/aspects-of-the-theory-of-syntax/) describes a reformulation of transformational grammar. [Its description of The Minimalist Program](https://mitpress.mit.edu/9780262531283/the-minimalist-program/) identifies principles and parameters and economy as foundations. The books were not reviewed in full. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
+- ART-0002-C08, Piantadosi's position. Assessment supported as an attribution. [The 2024 chapter](https://doi.org/10.5281/zenodo.12665933) argues that model success challenges specific claims about the necessity of generative methods and strong innateness. Piantadosi also identifies human-sized training data as an open test. His argument does not establish that all proposed innate constraints are unnecessary. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
+- ART-0002-C09, Katzir's cognitive comparison. Assessment supported as an attribution. [Katzir](https://bioling.psychopen.eu/index.php/bioling/article/download/13153/13153.pdf) argues that superficially similar agreement errors can arise from different sources. His example contrasts human correction on rereading with errors attributed to model knowledge. The argument concerns the models and comparison discussed in the 2023 reply. It does not establish the behavior of every later model. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
+- ART-0002-C10, the Chomsky, Roberts and Watumull position. Assessment supported as an attribution. [The 2023 essay](https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html) claims comparable facility with possible and impossible languages. The text was checked using a [copy of the published essay](https://media.muckrack.com/portfolio/items/2548498/Noam.Chomsky.Chat.pdf) because the publisher page was inaccessible. The claim itself remains subject to the experimental limitations discussed above. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
+- ART-0002-C11, interview provenance. Assessment supported for bibliographic attribution. The [reprinted interview](https://chomsky.info/20230424-2/) identifies Ramin Mirfakhraie as interviewer, Noam Chomsky as interviewee and April 24, 2023 as the publication date. It provides a position in the debate and does not independently validate the empirical claims. Reviewed with AI assistance for Noetica on 2027-01-01. Independent review remains pending.
