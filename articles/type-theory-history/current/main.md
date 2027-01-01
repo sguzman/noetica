@@ -14,13 +14,13 @@ The restriction blocks particular paradoxical constructions. Consistency require
 
 ## Proofs and programs
 
-The Curry–Howard correspondence relates deductions in appropriate logical systems to terms in corresponding typed calculi. Curry observed connections between combinatory logic and implicational reasoning; Howard's manuscript, circulated in 1969 and published in 1980, developed the formulae-as-types interpretation.
+The Curry–Howard correspondence relates deductions in appropriate logical systems to terms in corresponding typed calculi. Curry observed connections between combinatory logic and implicational reasoning. Howard's notes circulated in 1969 and appeared in revised form in 1980. They developed the formulae-as-types interpretation.
 
-For intuitionistic implication, a proof of A → B transforms evidence for A into evidence for B. In the corresponding calculus, this is a function of type A → B. A proof of a conjunction can be represented by a pair; a proof of a constructive existential proposition can include a witness together with evidence of its property. Proof normalization corresponds to computation in the associated calculus.
+For intuitionistic implication, a proof of A → B transforms evidence for A into evidence for B. In the corresponding calculus, this is a function of type A → B. A proof of a conjunction can be represented by a pair; a proof of a constructive existential proposition can include a witness together with evidence of its property. In the simply typed implication fragment, substituting a proof of A into a derivation of B corresponds to a beta-reduction. For example, `(λx. x) u` reduces to `u` when `u : A`. This example illustrates one reduction rule. General normalization results depend on the specified calculus.
 
 The correspondence alone provides no general guarantee about ordinary software. A language admitting arbitrary nontermination or exceptions cannot interpret every well-typed term as a constructive proof without qualification. Classical axioms, proof erasure, and the distinction between computational data and logical propositions also affect what can be extracted from a formal proof.
 
-[Stanford Encyclopedia of Philosophy: Intuitionistic Type Theory](https://plato.stanford.edu/entries/type-theory-intuitionistic/).
+[Howard, The Formulae-as-Types Notion of Construction (1969 notes, published 1980)](https://homepages.inf.ed.ac.uk/wadler/papers/churchs-coincidences/churchs-coincidences.pdf#page=49); [Stanford Encyclopedia of Philosophy: Intuitionistic Type Theory](https://plato.stanford.edu/entries/type-theory-intuitionistic/).
 
 ## Polymorphism and inference
 
@@ -80,9 +80,9 @@ Homotopy type theory interprets types as spaces, terms as points and identity pr
 
 Higher inductive types allow constructions whose generators include paths as well as points. The circle, for instance, can be presented with a base point and a generating loop, and its fundamental group can be calculated internally. Cubical type theories develop computational interpretations of path and univalence principles; this is a stronger computational development than merely adding univalence as an axiom.
 
-Categorical semantics provides another way to understand the structure of type systems. Cartesian closed categories model the simply typed lambda calculus with products; suitable dependent categorical structures model dependent types. The correspondences apply to specified languages and models. They do not make type theory, category theory and set theory interchangeable.
+Categorical semantics provides another way to understand the structure of type systems. Cartesian closed categories interpret the simply typed lambda calculus with products and the corresponding beta and eta equations. Types are interpreted as objects and terms in context as morphisms from the context object. Dependent types require additional structure, such as an appropriate categorical model of dependency. The correspondence depends on the language and equality rules.
 
-Sources: [Homotopy Type Theory: Univalent Foundations of Mathematics](https://homotopytypetheory.org/book/); [Stanford Encyclopedia of Philosophy: Type Theory](https://plato.stanford.edu/entries/type-theory/).
+Sources: [Homotopy Type Theory: Univalent Foundations of Mathematics](https://homotopytypetheory.org/book/), §§2.10 and 8.1; [Cohen, Coquand, Huber and Mörtberg, Cubical Type Theory](https://doi.org/10.4230/LIPIcs.TYPES.2015.5); [Hofstra and Scott, Aspects of Categorical Recursion Theory](https://www.site.uottawa.ca/~phil/papers/LambekAV.pdf), §3.3.
 
 ## A chronology of distinct advances
 
@@ -92,7 +92,7 @@ Sources: [Homotopy Type Theory: Univalent Foundations of Mathematics](https://ho
 | 1940 | Church | Simple type theory using lambda abstraction |
 | 1960s–1980 | Curry–Howard and Automath | Proof representations and machine checking |
 | 1969–1982 | Hindley, Milner, Damas | Principal typing and restricted polymorphic inference |
-| Early 1970s | Girard and Reynolds | Explicit universal type polymorphism |
+| 1972–1974 | Girard and Reynolds | Independent development of explicit universal type polymorphism |
 | 1970s–1980s | Martin-Löf | Dependent constructive foundations and universe discipline |
 | 1980s onward | Calculus of Constructions and successors | Expressive proof-assistant foundations |
 | 2000s onward | Large formalization and verification projects | Scalable checked mathematics and software specifications |
@@ -121,3 +121,14 @@ AI-assisted review for Noetica on 2027-01-01. Independent mathematical review re
 - ART-0003-C08, EverCrypt. Assessment supported for the implementations and specifications described in [Protzenko and colleagues](https://eprint.iacr.org/2019/757.pdf). The paper reports verified C and assembly composition and describes memory safety, functional correctness and secret independence for specific implementations. These results do not establish security of every protocol or deployment.
 
 AI-assisted review for Noetica on 2027-01-01. Independent mathematical and security review remains pending.
+
+## Bounded correspondence and history review — 2027-01-01
+
+- ART-0003-C09, formulae as types. Supported for the correspondence described in [Howard's published notes](https://homepages.inf.ed.ac.uk/wadler/papers/churchs-coincidences/churchs-coincidences.pdf#page=49). The preface dates circulation to 1969 and describes later rearrangement and correction. The implication example above uses the simply typed lambda calculus. Pair and existential interpretations require the corresponding product and dependent-sum rules. This check does not establish a normalization theorem for every extension.
+- ART-0003-C10, univalence. Supported in [the HoTT Book](https://homotopytypetheory.org/book/), §2.10. For small types A and B in a univalent universe, the canonical map from their identity type to their equivalence type is an equivalence. This is a statement about propositional identity in the universe. It supplies no general rule of definitional equality.
+- ART-0003-C11, the circle. Supported in [the HoTT Book](https://homotopytypetheory.org/book/), §8.1. The calculation identifies the loop space of the circle with the integers and obtains its fundamental group by taking set truncation. The result uses the book's univalent setting and higher inductive circle.
+- ART-0003-C12, cubical computation. Supported for the particular system in [Cohen and colleagues](https://doi.org/10.4230/LIPIcs.TYPES.2015.5). The authors give a cubical interpretation in which univalence is provable and describe an extension with the circle and truncation. This does not imply that every implementation of HoTT has the same computational rules.
+- ART-0003-C13, categorical interpretation. Supported for the typed lambda calculi and equations discussed in [Hofstra and Scott](https://www.site.uottawa.ca/~phil/papers/LambekAV.pdf), §3.3. Cartesian closure provides function objects and finite products. A dependent interpretation needs further structure. This review does not establish a single equivalence covering all type theories.
+- ART-0003-C14, selected chronology. [Church's 1940 paper](https://www.classes.cs.uchicago.edu/archive/2007/spring/32001-1/papers/church-1940.pdf) explicitly incorporates features of lambda conversion and credits earlier work on simple types. [Reynolds's 1974 preprint](https://prl.khoury.northeastern.edu/img/r-cp-1974.pdf) supports the later end of the polymorphism date range. [Coquand and Huet's 1988 paper](https://courses.grainger.illinois.edu/cs522/sp2016/TheCalculusOfConstructions.pdf) describes the calculus of constructions. Priority and dates for all precursors have not been independently established here.
+
+AI-assisted review for Noetica on 2027-01-01. Independent mathematical and historical review remains pending.

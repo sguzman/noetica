@@ -16,3 +16,8 @@
 - Checked documented recursion mechanisms and the stated boundaries of CompCert, seL4 and EverCrypt results.
 - Clarified the CompCert assembly boundary, seL4 configuration assumptions and the scope of EverCrypt guarantees.
 - Independent review and the remaining historical and formal claims are pending.
+
+## 0.5.0 — 2027-01-01
+
+- Checked the formulae-as-types attribution, univalence, the circle calculation, cubical univalence and the categorical interpretation against the cited texts.
+- Added a scoped beta-reduction example and clarified the equality rules and chronological range. The remaining historical priority and mathematical claims require independent review.

@@ -1,5 +1,13 @@
 # Continuation state
 
+## Type-theory correspondence review — 2027-01-01
+
+ART-0003 v0.5.0 adds six bounded assessments of Curry–Howard, univalence, the circle, cubical type theory, categorical interpretation and selected chronology. The article now includes a scoped beta-reduction example and more specific references. These assessments do not constitute independent mathematical or historical review.
+
+The [v0.4.0 workflow](https://github.com/sguzman/noetica/actions/runs/53196275414) and [preceding state workflow](https://github.com/sguzman/noetica/actions/runs/53196415726) completed successfully. Verify this revision's workflow separately. Direct live-page inspection remains unavailable.
+
+Continue C05 on the remaining historical attributions, parametricity and bibliography, then C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Type-theory verification boundaries — 2027-01-01
 
 ART-0003 v0.4.0 adds four bounded source checks on Lean and Rocq recursion, CompCert, seL4 and EverCrypt. The article clarifies the scope of the cited guarantees. These are source assessments, not independent mathematical or security verification.

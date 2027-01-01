@@ -97,10 +97,10 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
       "imported": "2026-12-12",
-      "revision": "0.4.0",
+      "revision": "0.5.0",
       "body": "current/main.md",
-      "review": "Academic-register copyedit and eight bounded source checks completed. Formal and historical claims outside those checks remain unassessed.",
-      "next_action": "Check the remaining Curry–Howard, homotopy type theory and chronology claims against primary sources. Independent mathematical review remains pending.",
+      "review": "Academic-register copyedit and fourteen bounded source checks completed. The source review does not establish a full formal or historical audit.",
+      "next_action": "Review remaining historical attributions, parametricity and bibliography against primary sources. Independent mathematical review remains pending.",
       "revision_history": "current/CHANGELOG.md"
     },
     {
