@@ -1,5 +1,13 @@
 # Continuation state
 
+## Puritan reform genealogy review — 2027-01-01
+
+ART-0013 v0.2.0 establishes a working copy and five bounded checks of reception, evangelical reform, the Social Gospel and transatlantic influences. Independent historical review remains pending.
+
+The [judicial process revision](https://github.com/sguzman/noetica/commit/01a9135df581128cca3b6fc8e5cd0333c157a2b7) has workflow 53215268051, in progress at the last check. Verify its build and deployment and this revision’s workflow separately. The [conservatism workflow](https://github.com/sguzman/noetica/actions/runs/53214993292) completed build and deploy successfully.
+
+Continue C05 on remaining claims and bibliography, and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Judicial process review — 2027-01-01
 
 ART-0012 v0.2.0 establishes a working copy with five bounded checks of federal judicial roles, compensation, Arizona legislation, senior status and ethics. State-specific and comprehensive legal review remain pending.
