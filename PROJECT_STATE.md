@@ -1,32 +1,25 @@
 # Continuation state
 
-Updated 2027-01-01. The [earlier continuation log](campaigns/history/continuation-2027-01-01.md) preserves the full historical record through ART-0020. Its pending checks reflect the time they were written.
+Updated 2027-01-01. The [earlier continuation log](campaigns/history/continuation-2027-01-01.md) preserves the historical record through ART-0020. Its pending checks reflect the time they were written.
 
-## Scope
+## Scope and safeguards
 
-Follow [the roadmap](campaigns/ROADMAP.md), [register](editorial/REGISTER.md), [epistemic rubric](EPISTEMIC.md) and repository instructions. C00–C03 established the foundation, intake, catalog and publication pipeline. Continue C04 on eligible working drafts and C05 on prioritized claims. Preserve imported text in `legacy/`, update the working body, metadata, changelog and catalog together, and record claim scope, evidence, objections, limitations, date and AI provenance. A bounded check does not confer independent review or settle an entire thesis.
+Follow the [roadmap](campaigns/ROADMAP.md), [register](editorial/REGISTER.md), [epistemic rubric](editorial/EPISTEMIC.md) and repository instructions. C00–C03 established the foundation, intake, catalog and publication pipeline. C04 applies the controlled register to eligible drafts. C05 reviews claims with evidence, objections, limitations, date and AI provenance. Keep working bodies, metadata, changelogs and catalog in sync. Preserve imported text in `legacy/`.
 
-C06 label-only entries need authorized context. Do not release private Conceptarium material without approval of the exact public payload. RQ-0001 awaits lawful full-novel access. C08 awaits the owner's decision on legacy site disposition. Preserve existing exclusions and rights. Do not change licenses or mark work published merely because a working copy exists.
+C06 label-only entries need authorized context. Do not release private Conceptarium material without approval of the exact public payload. RQ-0001 awaits lawful full-novel access. C08 awaits the owner's site-disposition decision. Preserve existing exclusions and rights. Independent specialist review remains open where noted.
 
 ## Current checkpoint
 
-ART-0027, ART-0029 and ART-0030 have v0.2.0 working copies with scoped assessments. This completes the previously identified legacy-only eligible C04 bodies. Independent review remains open.
+The catalog contains 103 works, 165 proposals and 912 concepts. All 103 work body paths point to working copies. The remaining legacy-only bodies identified in this pass now have v0.2.0 revisions, including ART-0023–0025 and ART-0027–0030. The working-body count does not establish complete editorial or empirical review.
 
-ART-0023/0028 have v0.2.0 working copies and scoped discourse checks. ART-0024/0025 have v0.2.0 working copies with selected inquiry and transmission-line assessments.
+ART-0051 v0.9.0 rechecks the displayed BEA table. ART-0056 v0.5.0 incorporates IRS transitional guidance and the December 29 DEA procedural order. Both remain provisional.
 
-ART-0023 and ART-0028 have v0.2.0 working copies with scoped discourse assessments. No comparative corpus has been collected.
-
-ART-0021 and ART-0022 now have v0.2.0 working copies and scoped assessments. The former distinguishes enacted policy from proposals. The latter separates compensation evidence from the proposed system-level feedback loop. Both remain provisional. The ART-0019/0020 [build and deploy](https://github.com/sguzman/noetica/actions/runs/53216987792) completed successfully.
-
-Catalog counts remain 103 works, 165 proposals and 912 concepts. The earlier log records the concept coverage and prior source checks. Counts do not establish substantive review.
+The [ART-0023/0028 run](https://github.com/sguzman/noetica/actions/runs/53217931450) and [ART-0027/0029/0030 run](https://github.com/sguzman/noetica/actions/runs/53218191968) completed build and deploy successfully.
 
 ## Next work
 
-1. Verify build and deployment for the latest revisions. The [crisis inquiry and Heaviside run](https://github.com/sguzman/noetica/commit/84a23fb831e9cc1bb89659a92b059f5d806e6210/checks) needs a job-conclusion check. The [policy and cultural-needs run](https://github.com/sguzman/noetica/actions/runs/53217371818) completed build and deploy successfully. Record the run and job conclusions when available.
-2. Audit catalog body paths for any remaining eligible C04 work. Preserve excluded assets and inherited status.
-3. Continue C05 with prioritized unresolved claims. ART-0051 still lists California budget and Treasury tax-expenditure checks. ART-0056 requires careful distinction between a recommended and final agency decision. Recheck the current working text and source dates before acting.
-4. Record verified changes and outstanding work here as concise checkpoints. Preserve detailed history in the archive or revision logs.
-
-## Verification
-
-Use the repository's validation suite and Nix-managed site build. Verify actual workflow job conclusions and deployed content where accessible. Do not infer a successful deployment from a commit alone. Independent specialist review remains open where noted in the articles.
+1. Verify build and deployment for the latest commit and record the job conclusions.
+2. Continue C05 on consequential unreviewed claims. Prioritize historical attribution and legal or technical claims where primary evidence is available. Inspect current revisions before selecting checks.
+3. Recheck the DEA disposition when an official decision appears. Keep its procedural timetable distinct from an outcome.
+4. Continue C06 only where authorized public context supports a meaningful relationship review. Preserve label-only and excluded records.
+5. Record concise checkpoints here and detailed changes in the work changelogs. Verify deployed content where accessible.

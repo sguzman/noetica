@@ -2,7 +2,7 @@
 
 ## Scope and date
 
-This article describes the federal, California and local legal framework for commercial cannabis activity as reviewed on December 23, 2026. It is an educational overview, not legal or tax advice. It does not determine whether a particular person, product, parcel, business or transaction is lawful.
+This article describes the federal, California and local legal framework for commercial cannabis activity as reviewed on January 1, 2027. It is an educational overview, not legal or tax advice. It does not determine whether a particular person, product, parcel, business or transaction is lawful.
 
 The legal position changed materially during 2026. An earlier version stated that all marijuana remained in Schedule I and that the 2014 FinCEN guidance required suspicious activity reports solely because a customer was a marijuana business. Both statements are now outdated. A narrow federal rule moved qualifying medical products to Schedule III, the broader rescheduling of marijuana remains a separate proceeding, and FinCEN issued replacement guidance on December 10, 2026.
 
@@ -16,7 +16,7 @@ The change is limited. It does not amount to federal legalization of all cannabi
 
 ### Broader marijuana rescheduling remains pending
 
-The separate 2024 proposal to transfer marijuana more generally from Schedule I to Schedule III did not become a final rule in 2026. DEA's regulatory page and December 18 recommended decision document the broader rescheduling proceeding. The hearing concerned the remainder of marijuana outside the qualifying medical-product rule. On December 18, 2026, the DEA administrative law judge issued a recommended decision opposing the broader transfer to Schedule III. The recommendation now enters the agency decision process. It is not a final DEA Administrator decision and does not itself change the current scheduling status. The qualifying medical-product final rule remains in force.
+The separate 2024 proposal to transfer marijuana more generally from Schedule I to Schedule III did not become a final rule in 2026. DEA's regulatory page and December 18 recommended decision document the broader rescheduling proceeding. The hearing concerned the remainder of marijuana outside the qualifying medical-product rule. On December 18, 2026, the DEA administrative law judge issued a recommended decision opposing the broader transfer to Schedule III. The recommendation enters the agency decision process. A December 29 order extended the government’s exceptions deadline to January 27, 2027, and permitted specified parties to respond by February 17. The order says the record will be transmitted to the Administrator after timely exceptions and responses are processed. Neither document is a final Administrator decision. [December 29 procedural order](https://www.dea.gov/sites/default/files/2026-12/Proposed%20Marijuana%20Rescheduling_Order%20Granting%20Extensions%20to%20File%20Exceptions%20and%20Responses.pdf). The qualifying medical-product final rule remains in force.
 
 Accordingly, adult-use marijuana and marijuana not covered by the limited medical rule remain subject to the existing federal Schedule I classification. State authorization does not by itself remove federal Controlled Substances Act restrictions. [DEA, Marijuana Rescheduling Regulatory Actions](https://www.dea.gov/marijuana-rescheduling-regulatory-actions) · [21 U.S.C. § 812](https://uscode.house.gov/us/usc/119-120/t21/s812/).
 
@@ -26,7 +26,7 @@ Section 280E of the Internal Revenue Code disallows deductions or credits for a 
 
 The April 2026 rule creates a material distinction between qualifying medical products placed in Schedule III and cannabis activity that remains in Schedule I. It is no longer accurate to state without qualification that Section 280E applies uniformly to every state-licensed cannabis business.
 
-The practical tax treatment of mixed businesses, different product categories, inventory and expenses requires careful analysis. This review did not locate IRS guidance resolving every question created by the new rule. No conclusion about a particular taxpayer's deductions, entity structure or liability follows from this overview. Current IRS guidance and qualified tax counsel are necessary for specific cases.
+[IRS Notice 2027-06](https://www.irs.gov/pub/irs-drop/n-27-06.pdf), effective December 18, 2026, provides optional transitional guidance. For the taxable year including April 28, 2026, an affected taxpayer may treat the qualifying rescheduling as effective at the start of that year. A single trade or business that still includes Schedule I or II trafficking remains subject to § 280E under the notice. The notice describes conditional relief for a separately established Schedule III trade or business, including timing, maintenance, allocation and recordkeeping requirements. The deadline to establish it is the later of the transition year’s last day or January 31, 2027. The guidance also covers subsequent taxable years beginning before February 1, 2027. Earlier years remain outside its scope. No conclusion about a particular taxpayer’s deductions or liability follows from this overview. Specific cases require current guidance and qualified tax advice.
 
 ## Banking and Bank Secrecy Act obligations
 
@@ -95,6 +95,8 @@ The result is not a simple transition from prohibition to legalization. It is a 
 - Drug Enforcement Administration. [Marijuana Rescheduling Regulatory Actions](https://www.dea.gov/marijuana-rescheduling-regulatory-actions).
 - Department of Justice. [Final rule for FDA-approved and qualifying state-licensed medical marijuana products](https://www.justice.gov/opa/media/1437751/dl), April 2026.
 - United States Code. [21 U.S.C. § 812 — Schedules of Controlled Substances](https://uscode.house.gov/us/usc/119-120/t21/s812/).
+- IRS. [Notice 2027-06, transitional guidance](https://www.irs.gov/pub/irs-drop/n-27-06.pdf), effective December 18, 2026.
+- DEA. [December 29 procedural order](https://www.dea.gov/sites/default/files/2026-12/Proposed%20Marijuana%20Rescheduling_Order%20Granting%20Extensions%20to%20File%20Exceptions%20and%20Responses.pdf).
 - United States Code. [26 U.S.C. § 280E — Expenditures in Connection with Illegal Sale of Drugs](https://uscode.house.gov/us/usc/119-134/t26/s280E/).
 - FinCEN. [FIN-2026-G001 — BSA Obligations With Respect to Marijuana-Related Businesses](https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf), December 10, 2026.
 - California Department of Cannabis Control. [License Types](https://www.cannabis.ca.gov/applicants/license-types/).
@@ -136,3 +138,13 @@ The [DEA administrative law judge's recommended decision, dated December 18, 202
 - Assumption: the reviewed DEA posting is the latest available official disposition as of this check.
 - Limitation or objection: a later agency action could change the legal status. The recommendation's merits and underlying scientific record are not independently assessed here.
 - Review: Noetica AI-assisted source review, 2026-12-23. Independent legal review pending.
+
+## C05 update — 2027-01-01
+
+The [December 29 order](https://www.dea.gov/sites/default/files/2026-12/Proposed%20Marijuana%20Rescheduling_Order%20Granting%20Extensions%20to%20File%20Exceptions%20and%20Responses.pdf) changes procedural deadlines. The [IRS notice](https://www.irs.gov/pub/irs-drop/n-27-06.pdf) provides limited transitional tax guidance. Both are dated source checks with AI assistance. Independent legal and tax review remains pending.
+
+| ID | Status | Evidence | Scope | Limitation |
+|---|---|---|---|---|
+| ART-0056-C03 | supported | The December 29 order sets January 27 for government exceptions and February 17 for permitted responses. | Pending DEA procedure | Deadlines do not determine the final outcome. |
+| ART-0056-C04 | supported | IRS Notice 2027-06 § 3 permits a start-of-year treatment for qualifying rescheduling in the transition year. | Optional transitional treatment | The notice excludes prior years and defines eligible subsequent years. |
+| ART-0056-C05 | supported | Notice § 3.04 sets conditions for separate Schedule III business relief, including timing and substantiation. | Mixed activities | A single business still trafficking in Schedule I or II substances remains subject to § 280E under the notice. |

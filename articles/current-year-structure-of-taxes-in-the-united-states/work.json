@@ -25,9 +25,9 @@
   "source_date_note": "Main report data cut: 2026-12-12. Follow-up checks through 2026-12-31 include Treasury tax expenditures and California's adopted budget revenue table.",
   "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.8.0",
+  "revision": "0.9.0",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Bounded source checks are recorded in the article. Treasury verifies the selected FY2026 tax-expenditure estimates. The California Senate budget committee verifies the adopted 2026–27 revenue mix and denominator. Earlier IRS, Treasury, SSA, CBO and BEA checks remain scoped to their recorded claims. No independent tax review.",
-  "next_action": "Review remaining unassessed claims and recheck BEA figures after revisions. Obtain independent tax review before treating the article as validated."
+  "review": "Bounded source checks cover selected statutory parameters, receipts, tax expenditures, distribution, tax gap and California budget estimates. The BEA table was rechecked January 1 with no change. Independent tax review remains pending.",
+  "next_action": "Recheck BEA data after releases and assess remaining unreviewed tax claims before any validation."
 }

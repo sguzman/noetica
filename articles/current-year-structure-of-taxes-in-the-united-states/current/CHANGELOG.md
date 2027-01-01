@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.9.0 — 2027-01-01
+
+- Rechecked the displayed BEA Q3 2026 values and recorded the unchanged figures.
+- Updated the scope note to reflect the later source checks.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata byte-for-byte; no inherited changelog or assets were present in the pinned package.

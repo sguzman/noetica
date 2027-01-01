@@ -1790,11 +1790,11 @@
       "source_date_note": "Main report data cut: 2026-12-12. Follow-up checks through 2026-12-31 include Treasury tax expenditures and California's adopted budget revenue table.",
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.8.0",
+      "revision": "0.9.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Bounded source checks are recorded in the article. Treasury verifies the selected FY2026 tax-expenditure estimates. The California Senate budget committee verifies the adopted 2026–27 revenue mix and denominator. Earlier IRS, Treasury, SSA, CBO and BEA checks remain scoped to their recorded claims. No independent tax review.",
-      "next_action": "Review remaining unassessed claims and recheck BEA figures after revisions. Obtain independent tax review before treating the article as validated."
+      "review": "Bounded source checks cover selected statutory parameters, receipts, tax expenditures, distribution, tax gap and California budget estimates. The BEA table was rechecked January 1 with no change. Independent tax review remains pending.",
+      "next_action": "Recheck BEA data after releases and assess remaining unreviewed tax claims before any validation."
     },
     {
       "id": "ART-0052",
@@ -1982,11 +1982,11 @@
       "source_date_note": "Inherited report dated 2026-01-31 and converted 2026-04-20; this edition updates the legal status through 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.4.0",
+      "revision": "0.5.0",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Dated legal source check against the official text of 26 U.S.C. §280E, the DEA qualifying medical-product rule, FinCEN's replacement guidance, and the December 18, 2026 DEA administrative law judge recommended decision. The recommendation is distinguished from a final agency action. California tax and licensing statements retain their stated scope. This is not an independent legal review.",
-      "next_action": "Monitor the DEA Administrator's final decision and verify California licensing, local and tax claims against current official records."
+      "review": "Dated checks cover the limited DEA rule, FinCEN guidance, the December 29 procedural order and IRS transitional guidance. No individual legal or tax determination.",
+      "next_action": "Check for a final DEA disposition and changes to IRS or California guidance before any later legal update."
     },
     {
       "id": "ART-0057",

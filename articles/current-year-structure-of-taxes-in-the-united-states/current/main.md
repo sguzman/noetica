@@ -2,7 +2,7 @@
 
 ## Scope and data vintages
 
-This is a dated overview of the federal, state and local tax systems in the United States. The main revision uses sources through December 12, 2026; subsequent claim checks and the BEA state and local data update are recorded through December 23, 2026. It is not tax or legal advice, and it does not calculate anyone's tax liability.
+This is a dated overview of the federal, state and local tax systems in the United States. The main revision uses sources through December 12, 2026; subsequent claim checks are recorded through January 1, 2027, including the December 31 Treasury and California checks and the January 1 BEA table recheck. It is not tax or legal advice, and it does not calculate anyone's tax liability.
 
 The latest data do not all describe the same year. Statutory parameters apply to tax year 2026; federal receipts are actual fiscal year 2026 amounts; the latest CBO distributional analysis covers calendar year 2023; the latest IRS tax-gap estimate reviewed here concerns tax year 2022; state and local receipts use BEA's third-quarter 2026 annualized data; and California's revenue mix comes from its 2026–27 budget estimates.
 
@@ -240,3 +240,9 @@ The California Senate committee's final action report lists $145,609 million in 
 
 - Claim: ART-0051-C09, the three FY2026 tax-expenditure estimates. Assessment: supported as rounded Treasury estimates. Rationale: Table 1 of the FY2027 report gives the amounts in millions. Assumption: the estimates use Treasury's baseline and retain other provisions. Limitation: interactions and behavioral responses prevent interpreting the sum as revenue from repeal. Review: Noetica AI-assisted source review, 2026-12-31. Independent review pending.
 - Claim: ART-0051-C10, California's adopted 2026–27 General Fund revenue mix. Assessment: supported within the final action report's definitions. Rationale: its revenue sources table gives the three main taxes and the total. Assumption: shares use revenue excluding transfers and loan repayments. Limitation: these are budget estimates, and the combined other row is net of negative other sources. Review: Noetica AI-assisted source review, 2026-12-31. Independent review pending.
+
+## BEA table recheck — 2027-01-01
+
+The [quarterly table](https://fred.stlouisfed.org/release/tables?eid=5337&rid=53) still displays Q3 2026 current tax receipts of $2,817.643 billion, personal current taxes of $667.231 billion, sales taxes of $668.805 billion, property taxes of $826.151 billion and corporate income taxes of $194.482 billion. These are seasonally adjusted annual rates. The recheck found no change to the values recorded above.
+
+- Claim: ART-0051-C11. Assessment: supported for the displayed table vintage. Rationale: the five values match lines 2, 3, 7, 9 and 11. Assumption: the figures are annualized rates. Limitation: subsequent BEA revisions may change them. Review: Noetica AI-assisted source check, 2027-01-01. Independent review pending.

@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.5.0 — 2027-01-01
+
+- Added the December 29 DEA procedural order and IRS Notice 2027-06 transitional guidance.
+- Distinguished mixed-business limitations and conditional relief from taxpayer-specific advice.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata byte-for-byte; no inherited changelog or assets were present in the pinned package.
