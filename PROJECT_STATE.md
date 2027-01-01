@@ -1,5 +1,13 @@
 # Continuation state
 
+## Proudhon citation correction — 2027-01-01
+
+ART-0010 v0.2.0 establishes a working version and five bounded checks. The inherited credit-history citation misidentified Olivier Chaïbi’s article. The corrected reference and the limited provenance of the bank membership figures are recorded in the article. Independent review remains pending.
+
+The [Marx and Engels revision](https://github.com/sguzman/noetica/commit/0c0a79d91419fd1afc46e3f85cb61b3f6f1f4f8c) has [workflow 53214249298](https://github.com/sguzman/noetica/actions/runs/53214249298), in progress at the last check. Verify that deployment and this revision’s workflow separately. The [Moby-Dick workflow](https://github.com/sguzman/noetica/actions/runs/53214069779) completed build and deploy successfully.
+
+Continue C05 on remaining claims and bibliography, and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Marx and Engels chronology — 2027-01-01
 
 ART-0009 v0.2.0 establishes a working version and five bounded checks of the 1847 draft, 1848 Manifesto, later prefaces and the scientific-socialist presentation. Original-language comparison and independent historical review remain pending.
