@@ -1,5 +1,10 @@
 # Revision history
 
+## 0.2.1 — 2027-01-01
+
+- Recorded assumptions and objections separately for the existing scoped claim assessments. No new source verification is claimed.
+
+
 ## 0.2.0 — 2027-01-01
 
 - Corrected source titles and clarified the distinction between commentary, source leads and measured evidence.

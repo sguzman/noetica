@@ -10,6 +10,8 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
+The scoped assessments in ART-0023–0025 and ART-0027–0030 now record assumptions and objections separately from limitations. This is a documentation correction to the existing checks.
+
 The working-body scan found control characters in ART-0052 and ART-0061 and unrendered mathematical notation in several articles. Formatting revisions normalize selected formulas in ART-0001, 0004, 0017, 0026, 0031, 0052, 0061 and 0086. ART-0031 retains inline TeX as code. A build check now rejects unexpected control bytes in editable bodies. No independent mathematical review is implied.
 
 C06 added fourteen provisional public pair judgments on prestige, abundance and sorting. Source relationships remain unchanged.
