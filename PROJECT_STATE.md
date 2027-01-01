@@ -1,5 +1,13 @@
 # Continuation state
 
+## Moby-Dick article review — 2027-01-01
+
+ART-0008 v0.2.0 establishes a working version and six bounded textual and historical checks. Interpretive judgments remain provisional, and the secondary bibliography requires further review.
+
+The [brickmaking revision](https://github.com/sguzman/noetica/commit/07952d4ba1ac38d21f11e4c13a6015cb71e82a58) has [workflow 53213872240](https://github.com/sguzman/noetica/actions/runs/53213872240). Verify its deployment and this revision’s workflow separately.
+
+Continue C05 on remaining claims and bibliography, and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Brickmaking source and standards review — 2027-01-01
 
 ART-0007 v0.2.0 establishes a working version and seven bounded source checks. The review updates ASTM edition listings, dates the EPA process figures and distinguishes the announced hydrogen project from verified performance. Independent engineering review remains pending.
