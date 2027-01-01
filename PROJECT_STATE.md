@@ -1,5 +1,13 @@
 # Continuation state
 
+## Judicial process review — 2027-01-01
+
+ART-0012 v0.2.0 establishes a working copy with five bounded checks of federal judicial roles, compensation, Arizona legislation, senior status and ethics. State-specific and comprehensive legal review remain pending.
+
+The [American conservatism revision](https://github.com/sguzman/noetica/commit/83f5ebe4e00d87e5ae6d2c6818ad3b7ab409e8be) has workflow 53214993292, in progress at the last check. Verify its build and deployment and this revision’s workflow separately.
+
+Continue C05 on remaining claims and bibliography, and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## American conservatism review — 2027-01-01
 
 ART-0011 v0.2.0 establishes a working copy with five bounded checks. Corrected two DOIs and removed an unsupported Cambridge attribution. Independent historical review and the remaining secondary bibliography are pending.
