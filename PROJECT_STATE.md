@@ -4,7 +4,7 @@
 
 ART-0003 v0.4.0 adds four bounded source checks on Lean and Rocq recursion, CompCert, seL4 and EverCrypt. The article clarifies the scope of the cited guarantees. These are source assessments, not independent mathematical or security verification.
 
-The [type-theory source workflow](https://github.com/sguzman/noetica/actions/runs/53196082850) completed build and deploy successfully. Verify the new revision's workflow separately. Continue with the remaining Curry–Howard and homotopy type theory claims where primary sources are available.
+The [type-theory source workflow](https://github.com/sguzman/noetica/actions/runs/53196082850) completed build and deploy successfully. The [v0.4.0 workflow](https://github.com/sguzman/noetica/actions/runs/53196275414) completed build and deploy successfully for [09acb44](https://github.com/sguzman/noetica/commit/09acb44260cd480b5c0a81d401c7719c41a2fb56). Direct live-page inspection remains unavailable. Continue with the remaining Curry–Howard and homotopy type theory claims where primary sources are available.
 
 
 ## Type-theory source checks — 2027-01-01
