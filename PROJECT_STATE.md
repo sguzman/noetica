@@ -1,5 +1,13 @@
 # Continuation state
 
+## Deleuze review — 2027-01-01
+
+ART-0015 v0.2.0 establishes a working copy with five scoped assessments. Patton’s democratic-becoming interpretation qualifies the institutional critique. Independent philosophical review remains pending.
+
+The [claim-assessment revision](https://github.com/sguzman/noetica/commit/a87728c055f132fbd50bae57bca60032fdb22cd6) has no indexed workflow at the last check. Verify build and deployment for both revisions. The [postwar workflow](https://github.com/sguzman/noetica/actions/runs/53215803088) completed build and deploy successfully.
+
+Continue C04 on eligible drafts and C05 on prioritized claims. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Claim assessment records — 2027-01-01
 
 ART-0011 through ART-0014 v0.2.1 record scoped assessment labels, assumptions, objections, limitations and AI reviewer provenance for their 20 bounded checks. Independent review remains pending. The work-level epistemic status remains unassessed.
