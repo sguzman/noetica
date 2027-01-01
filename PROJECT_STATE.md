@@ -1,5 +1,13 @@
 # Continuation state
 
+## Maxwell historical and relativity checks — 2027-01-01
+
+ART-0004 v0.3.0 adds three bounded assessments of Heaviside's field equations, Hertz's experiments and Einstein's field transformations. Independent historical and physics review remains pending.
+
+The [type-theory workflow](https://github.com/sguzman/noetica/actions/runs/53212451779) completed build and deploy successfully. The [Maxwell working-version workflow](https://github.com/sguzman/noetica/actions/runs/53212684418) was in progress at the last check. Verify both this revision's workflow and that deployment separately.
+
+Continue C05 on remaining claims and bibliography in ART-0003 and ART-0004, then C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Maxwell register and source review — 2027-01-01
 
 ART-0004 v0.2.0 establishes a working version and records five bounded checks on induction, Maxwell's waves, modern equations, charge conservation and Einstein's opening example. The original remains pinned. Independent review and checks on later reformulation remain pending.
