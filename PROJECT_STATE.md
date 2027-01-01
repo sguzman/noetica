@@ -1,5 +1,12 @@
 # Continuation state
 
+## Type-theory source checks — 2027-01-01
+
+ART-0003 v0.3.0 adds four bounded assessments of type inference, principal schemes and universe consistency. The article includes a scoped identity-typing derivation. The review does not establish consistency of all typed theories. Independent mathematical review remains pending.
+
+Verify this revision's workflow separately. Next, check the proof-assistant and software-verification claims against primary specifications and publications.
+
+
 ## Type-theory register pass — 2027-01-01
 
 ART-0003 v0.2.0 establishes a Noetica working version of the type-theory history. The register pass revised rhetorical passages while preserving headings, mathematical notation, links and the pinned legacy source. C05 verification of the formal and historical claims remains pending.

@@ -97,10 +97,10 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.3.0",
       "body": "current/main.md",
-      "review": "Academic-register copyedit completed. The pinned legacy source remains unchanged. Technical claims, historical chronology and references remain unassessed.",
-      "next_action": "Check the formal claims and historical chronology against primary sources, starting with universe consistency and type inference. Record scope and limitations.",
+      "review": "Academic-register copyedit and four bounded formal source checks completed. The pinned legacy source remains unchanged. Other historical and technical claims remain unassessed.",
+      "next_action": "Review the remaining claims about proof assistants and verification guarantees against their formal specifications and primary sources.",
       "revision_history": "current/CHANGELOG.md"
     },
     {

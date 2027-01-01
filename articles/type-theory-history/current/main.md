@@ -32,19 +32,21 @@ Reynolds's relational parametricity explains uniformity across type instantiatio
 
 Checking and inference pose distinct problems. A system may have decidable checking of suitably annotated terms even when fully automatic inference is unavailable.
 
-Sources: [Milner, A Theory of Type Polymorphism in Programming (1978)](https://www.research.ed.ac.uk/en/publications/a-theory-of-type-polymorphism-in-programming/); [Wadler, Parametricity publications](https://homepages.inf.ed.ac.uk/wadler/topics/parametricity.html).
+A closed identity function illustrates the distinction. In the simply typed lambda calculus, the variable rule gives `x:α ⊢ x:α`. Function introduction then gives `⊢ λx.x : α → α`. In a let-polymorphic system, generalization over the fresh type variable yields the scheme `∀α. α → α`. This example derives one scheme under the stated rules. It does not prove completeness of an inference algorithm.
+
+Sources: [Milner, A Theory of Type Polymorphism in Programming (1978)](https://www.pure.ed.ac.uk/ws/files/15143545/1_s2.0_0022000078900144_main.pdf), [Damas and Milner, Principal Type-Schemes for Functional Programs (1982)](https://doi.org/10.1145/582153.582176), and [Wadler, Parametricity publications](https://homepages.inf.ed.ac.uk/wadler/topics/parametricity.html).
 
 ## Dependent types and universes
 
 Dependent types permit a type to vary with a term. A family Vec(A,n), for example, can describe vectors of elements of A indexed by their length n. A dependent function type expresses that the result type varies with the argument; a dependent pair expresses that the type of its second component varies with its first.
 
-Martin-Löf's intuitionistic type theory developed these ideas into a constructive foundation. Its familiar ingredients include dependent products and sums, identity types, natural numbers and universes. The early formulation allowing a universe to contain itself was inconsistent through Girard's paradox. Revised systems distinguish universe levels; a predicative hierarchy may place a universe at one level inside a universe at the next.
+Martin-Löf's intuitionistic type theory developed these ideas into a constructive foundation. Its familiar ingredients include dependent products and sums, identity types, natural numbers and universes. Martin-Löf reports that his first formulation treated the type of all types as an object of itself and that Girard derived a contradiction. His subsequent presentation distinguishes small types from the universe containing them. Revised systems distinguish universe levels; a predicative hierarchy may place a universe at one level inside a universe at the next.
 
 Impredicativity alone does not imply inconsistency. System F supports impredicative quantification, and modern theories can support carefully restricted impredicative propositions. Particular combinations of universe rules and expressive operations require a consistency argument.
 
 An intensional identity type also distinguishes evidence of equality from definitional equality used by a type checker. This distinction became central to later research on the mathematical and computational meaning of equality.
 
-Sources: [Type Theory](https://plato.stanford.edu/entries/type-theory/); [Intuitionistic Type Theory](https://plato.stanford.edu/entries/type-theory-intuitionistic/).
+Sources: [Martin-Löf, An Intuitionistic Theory of Types](https://doi.org/10.1016/S0049-237X(08)71945-1), [author's text](https://www.cse.chalmers.se/~peterd/papers/MartinL%C3%B6f1972.pdf), [Palmgren, On Universes in Type Theory](https://doi.org/10.1093/oso/9780198501275.003.0012), [Type Theory](https://plato.stanford.edu/entries/type-theory/) and [Intuitionistic Type Theory](https://plato.stanford.edu/entries/type-theory-intuitionistic/).
 
 ## From Automath to proof assistants
 
@@ -101,3 +103,12 @@ Sources: [Homotopy Type Theory: Univalent Foundations of Mathematics](https://ho
 Type theory makes structural restrictions and logical obligations explicit and permits study of their computational consequences. Guarantees depend on the particular system and its assumptions. From Russell's restrictions on paradoxical expressions to modern proof assistants, progress has depended on identifying the limits of particular systems as carefully as their capabilities.
 
 The central research questions remain connected: which expressions may be formed, what counts as evidence, which computations preserve typing, and under what assumptions do the resulting judgments justify mathematical or engineering conclusions?
+
+## Bounded formal source review — 2027-01-01
+
+- ART-0003-C01, Milner's algorithm W. Assessment supported for the language formalized in [Milner 1978](https://www.pure.ed.ac.uk/ws/files/15143545/1_s2.0_0022000078900144_main.pdf). The paper separates syntactic soundness of W from semantic soundness of the type discipline. Neither result alone establishes principal types for arbitrary languages.
+- ART-0003-C02, principal type schemes. Assessment supported within the calculus and assumptions of [Damas and Milner 1982](https://www.cs.tufts.edu/comp/150FP/archive/robin-milner/damas-milner-original.pdf). Their completeness statement for a closed assumption environment gives a principal scheme when a typing exists. Other derivable schemes are generic instances. The result does not establish unrestricted System F inference or inference for arbitrary dependent types.
+- ART-0003-C03, the early universe paradox. Assessment supported as a historical attribution. [Martin-Löf](https://www.cse.chalmers.se/~peterd/papers/MartinL%C3%B6f1972.pdf) describes the contradiction in his earlier type-of-all-types formulation and presents a universe of small types that excludes itself. The contradiction depends on the surrounding rules. This review does not supply a full consistency proof for the replacement theory.
+- ART-0003-C04, impredicative universes. Assessment supported as a limited distinction. [Palmgren](https://www2.math.uu.se/~palmgren/universe.pdf) discusses both predicative and impredicative universe constructions and the importance of their rules. This supports treating consistency as a property of a specified system. It does not validate every combination of impredicativity and elimination rules.
+
+AI-assisted review for Noetica on 2027-01-01. Independent mathematical review remains pending.
