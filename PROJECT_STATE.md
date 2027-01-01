@@ -1,5 +1,13 @@
 # Continuation state
 
+## Local site verification — 2027-01-01
+
+Verified all 568 repository blobs against the Git tree at [6c792a8](https://github.com/sguzman/noetica/commit/6c792a831d197a405a466ca4d446cc44b2f56c4b). On that exact snapshot, all 48 Python regression tests and the relationship audit passed. The Python site build produced 103 article pages, 165 research items and 912 concepts. The site checker passed source integrity, catalog and queue consistency, page coverage, local links and Markdown safety.
+
+Nix was unavailable locally. The [site workflow](https://github.com/sguzman/noetica/actions/runs/53186168861) was still queued at the time of this check. Deployment and the live site remain unverified for this revision. Earlier [register](https://github.com/sguzman/noetica/actions/runs/53185624335) and [source-check](https://github.com/sguzman/noetica/actions/runs/53185922767) workflows were also queued.
+
+Continue C05 on remaining substantive claims and bibliography, and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Cognitive and developmental source checks — 2027-01-01
 
 ART-0001 and ART-0002 v0.5.0 add bounded checks of the BabyLM 2024 data budgets and Mahowald et al.'s formal/functional distinction. The BabyLM bibliography now links the specific overview paper. These checks do not validate human acquisition mechanisms. Independent review remains pending. Verify this batch's workflow separately.
