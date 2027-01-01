@@ -1,0 +1,11 @@
+# Revision history
+
+## 0.2.0 — 2027-01-01
+
+- Established a working copy and recorded five bounded statistical and historical checks.
+- Clarified the BLS productivity decomposition and the distinction between accounting and causal explanation.
+- Preserved the imported version in `legacy/main.md`. Remaining references and causal claims await review.
+
+## 0.1.0 — Imported
+
+Inherited draft and metadata retained in `legacy/`.

@@ -1,5 +1,13 @@
 # Continuation state
 
+## Postwar boom review — 2027-01-01
+
+ART-0014 v0.2.0 establishes a working copy with five bounded checks of GDP, productivity, housing, education and monetary chronology. Causal attribution and other references remain under review.
+
+The [Puritan genealogy revision](https://github.com/sguzman/noetica/commit/cca0f193c60e685d8f09a263036c48a7a7a77ebb) has workflow 53215544665, in progress at the last check. Verify build and deployment separately for both revisions. The [judicial process workflow](https://github.com/sguzman/noetica/actions/runs/53215268051) completed build and deploy successfully.
+
+Continue C05 on remaining claims and bibliography, and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Puritan reform genealogy review — 2027-01-01
 
 ART-0013 v0.2.0 establishes a working copy and five bounded checks of reception, evangelical reform, the Social Gospel and transatlantic influences. Independent historical review remains pending.
