@@ -4,7 +4,7 @@
   "title": "The United States of Empire",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "unassessed-by-noetica",
+  "epistemic_status": "provisional; bounded claim review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -42,8 +42,9 @@
   },
   "rights": "CC0-1.0 per inherited text metadata; third-party quotation rights not independently reassessed. Two unverified illustrations excluded from republication.",
   "imported": "2026-12-12",
-  "revision": "0.1.0",
-  "body": "legacy/main.md",
-  "review": "Interpretive federalism hypothesis, explicitly distinguishes analogy from constitutional classification, recognizes rights constraints and disclaims comprehensive current legal advice. Previous review removed two illustrations because provenance remained unresolved. Inherited distinct disposition retained. Bounded intake screening only; no independent comprehensive source or claim audit.",
-  "next_action": "Verify constitutional and historical claims and source destinations; distinguish historical cases from current law and test the centralization hypothesis without assuming causation."
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "review": "Academic-register edit and six scoped constitutional and historical checks. The imperial analogy remains interpretive.",
+  "next_action": "Compare specific federal interventions and test competing explanations of regional change.",
+  "revision_history": "current/CHANGELOG.md"
 }

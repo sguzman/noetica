@@ -4,7 +4,7 @@
   "title": "Liberal Gothic: A Diagnostic Taxonomy",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "unassessed-by-noetica",
+  "epistemic_status": "provisional; bounded claim review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -26,8 +26,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
   "imported": "2026-12-12",
-  "revision": "0.1.0",
-  "body": "legacy/main.md",
-  "review": "Inherited published and duplicate-reviewed. Bounded intake screening: Conceptual literary and media taxonomy, not current market or policy guidance. Proposed criteria and selected illustrative cases, not validated classification or inference of individual political affiliation. Inherited fork disposition retained; no new full-text duplicate comparison. No independent comprehensive source or claim audit.",
-  "next_action": "Test criteria against a broader independently coded corpus; verify critical citations and compare related culture-gothic essay."
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "review": "Academic-register edit and six scoped assessments. The taxonomy remains a proposed interpretation.",
+  "next_action": "Compare the taxonomy with a wider corpus and record disagreements over boundary cases.",
+  "revision_history": "current/CHANGELOG.md"
 }
