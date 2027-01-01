@@ -301,10 +301,11 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
       "imported": "2026-12-12",
-      "revision": "0.1.0",
-      "body": "legacy/main.md",
-      "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
-      "next_action": "Check bibliography; establish Noetica working version and claim ledger."
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "review": "Academic-register edit and five bounded primary-text checks completed. Historical interpretation and original-language editions require further review.",
+      "next_action": "Check publication details against original-language editions and correspondence, then review the scholarly interpretation.",
+      "revision_history": "current/CHANGELOG.md"
     },
     {
       "id": "ART-0010",

@@ -1,5 +1,13 @@
 # Continuation state
 
+## Marx and Engels chronology — 2027-01-01
+
+ART-0009 v0.2.0 establishes a working version and five bounded checks of the 1847 draft, 1848 Manifesto, later prefaces and the scientific-socialist presentation. Original-language comparison and independent historical review remain pending.
+
+The [Moby-Dick revision](https://github.com/sguzman/noetica/commit/2ed84d7d8c1e2c64891b6220f684c3d64ea9c98c) has [workflow 53214069779](https://github.com/sguzman/noetica/actions/runs/53214069779). Verify its deployment and this revision's workflow separately. The [brickmaking workflow](https://github.com/sguzman/noetica/actions/runs/53213872240) completed build and deploy successfully.
+
+Continue C05 on remaining claims and bibliography, and C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Moby-Dick article review — 2027-01-01
 
 ART-0008 v0.2.0 establishes a working version and six bounded textual and historical checks. Interpretive judgments remain provisional, and the secondary bibliography requires further review.
