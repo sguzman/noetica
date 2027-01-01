@@ -10,3 +10,9 @@
 
 - Checked Milner's soundness result, Damas and Milner's principal-scheme result, and the universe distinction in Martin-Löf and Palmgren.
 - Added a scoped identity-typing derivation and source links. The full consistency proof and remaining historical claims are outside this review.
+
+## 0.4.0 — 2027-01-01
+
+- Checked documented recursion mechanisms and the stated boundaries of CompCert, seL4 and EverCrypt results.
+- Clarified the CompCert assembly boundary, seL4 configuration assumptions and the scope of EverCrypt guarantees.
+- Independent review and the remaining historical and formal claims are pending.

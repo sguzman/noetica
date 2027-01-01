@@ -1,5 +1,12 @@
 # Continuation state
 
+## Type-theory verification boundaries — 2027-01-01
+
+ART-0003 v0.4.0 adds four bounded source checks on Lean and Rocq recursion, CompCert, seL4 and EverCrypt. The article clarifies the scope of the cited guarantees. These are source assessments, not independent mathematical or security verification.
+
+The [type-theory source workflow](https://github.com/sguzman/noetica/actions/runs/53196082850) completed build and deploy successfully. Verify the new revision's workflow separately. Continue with the remaining Curry–Howard and homotopy type theory claims where primary sources are available.
+
+
 ## Type-theory source checks — 2027-01-01
 
 ART-0003 v0.3.0 adds four bounded assessments of type inference, principal schemes and universe consistency. The article includes a scoped identity-typing derivation. The review does not establish consistency of all typed theories. Independent mathematical review remains pending.
