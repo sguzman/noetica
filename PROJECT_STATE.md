@@ -10,6 +10,8 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
+C06 added fourteen provisional public pair judgments on prestige, abundance and sorting. Source relationships remain unchanged.
+
 C06 added nine provisional public relationship decisions on causal legibility and evidence versus punishment. The registry’s source links and identities remain unchanged.
 
 ART-0050 v0.3.0 updates selected commemoration actions and historical source checks. ART-0079 v0.4.0 distinguishes competing executive-pay studies. Neither is independently validated.

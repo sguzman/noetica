@@ -2520,6 +2520,104 @@
       "kind": "related",
       "reason": "Both distinguish discovering a motive from assigning blame. The latter states a narrower principle, while the former contrasts two ways to examine it.",
       "status": "provisional"
+    },
+    {
+      "a": "abundance-inversion",
+      "b": "pleasure-saturation",
+      "kind": "related",
+      "reason": "Repeated availability could reduce a pleasure’s marginal appeal and change its status value. The change in status also depends on observers and alternatives.",
+      "status": "provisional"
+    },
+    {
+      "a": "abundance-inversion",
+      "b": "conspicuous-abstention",
+      "kind": "related",
+      "reason": "Visible restraint can signal status where access is widespread and restraint is valued. Restraint can also occur without a status reversal.",
+      "status": "provisional"
+    },
+    {
+      "a": "abundance-inversion",
+      "b": "luxury-friction",
+      "kind": "related",
+      "reason": "Premium effort can become valuable when convenience is common. Some demanding experiences have value for reasons unrelated to scarcity.",
+      "status": "provisional"
+    },
+    {
+      "a": "abundance-politics",
+      "b": "post-scarcity-prestige-ecology",
+      "kind": "related",
+      "reason": "Governance under abundant options can draw on an account of changing status signals. The governance question extends beyond prestige.",
+      "status": "provisional"
+    },
+    {
+      "a": "abundance-sorting",
+      "b": "pleasure-ecology",
+      "kind": "related",
+      "reason": "Opportunities and incentives may shape how people manage abundant options. Sorting requires an outcome and comparison group.",
+      "status": "provisional"
+    },
+    {
+      "a": "longevity-sorting",
+      "b": "abundance-sorting",
+      "kind": "specialization",
+      "reason": "Longevity-related differences could be one form of sorting under abundant options if the comparison actually measures management of those options. Longevity alone cannot establish that mechanism.",
+      "status": "provisional"
+    },
+    {
+      "a": "pleasure-ecology",
+      "b": "post-scarcity-prestige-ecology",
+      "kind": "related",
+      "reason": "The social setting of pleasure can supply one part of a proposed account of status change. It also covers settings without abundance or prestige migration.",
+      "status": "provisional"
+    },
+    {
+      "a": "prestige-migration",
+      "b": "pleasure-saturation",
+      "kind": "related",
+      "reason": "Saturation may shift recognition toward other features when the saturated feature loses distinction. It need not cause a shift if the relevant audience keeps valuing it.",
+      "status": "provisional"
+    },
+    {
+      "a": "prestige-migration",
+      "b": "friction-premium",
+      "kind": "related",
+      "reason": "A shift in status may favor difficult access or effort. A premium for effort can also persist without a shift from another feature.",
+      "status": "provisional"
+    },
+    {
+      "a": "prestige-migration",
+      "b": "conspicuous-abstention",
+      "kind": "related",
+      "reason": "Status can move toward visible restraint when observers recognize it. Abstention may have practical motives without signaling status.",
+      "status": "provisional"
+    },
+    {
+      "a": "prestige-migration",
+      "b": "post-scarcity-prestige-ecology",
+      "kind": "related",
+      "reason": "A shift in recognized features is one process the proposed account seeks to explain. Migration can also occur for reasons other than abundance.",
+      "status": "provisional"
+    },
+    {
+      "a": "friction-premium",
+      "b": "post-scarcity-prestige-ecology",
+      "kind": "related",
+      "reason": "A premium for effort can be included in an account of changing status signals. Its existence requires separate evidence about the audience and alternatives.",
+      "status": "provisional"
+    },
+    {
+      "a": "friction-premium",
+      "b": "pleasure-saturation",
+      "kind": "related",
+      "reason": "Reduced appeal of repeated pleasure could make effortful experiences more valuable by comparison. Other changes in taste or access could explain the premium.",
+      "status": "provisional"
+    },
+    {
+      "a": "prestige-certification-mark",
+      "b": "prestige-without-specificity",
+      "kind": "related",
+      "reason": "A recognized label may convey status while distinguishing few features. A certification mark can also communicate specific, verified qualities.",
+      "status": "provisional"
     }
   ]
 }
