@@ -88,31 +88,31 @@ These four levels interact, but collapsing them produces bad arguments. A model'
 
 The basic object of the theory is not “language” in the abstract. It is a **learner-input-target triple**:
 
-\[
+```text
 (L, D, T)
-\]
+```
 
 where:
 
-- \(L\) is a learner with specified architecture, memory, objective, and inductive biases;
-- \(D\) is the learner's experience, including amount, distribution, modality, ordering, and social context;
-- \(T\) is a target human generalization or developmental pattern.
+- `L` is a learner with specified architecture, memory, objective, and inductive biases;
+- `D` is the learner's experience, including amount, distribution, modality, ordering, and social context;
+- `T` is a target human generalization or developmental pattern.
 
-The central empirical question is whether training \(L\) on \(D\) yields behavior matching \(T\).
+The central empirical question is whether training `L` on `D` yields behavior matching `T`.
 
-This formulation makes the assumptions of competing claims explicit. Statements such as “children could not learn this from experience” or “Transformers learn syntax from data” are incomplete until the relevant \(L\), \(D\), and \(T\) are specified.
+This formulation makes the assumptions of competing claims explicit. Statements such as “children could not learn this from experience” or “Transformers learn syntax from data” are incomplete until the relevant `L`, `D`, and `T` are specified.
 
 The same target can then be tested across a family of learners:
 
-\[
-L_1, L_2, \ldots, L_n
-\]
+```text
+L₁, L₂, …, Lₙ
+```
 
 and a family of input regimes:
 
-\[
-D_1, D_2, \ldots, D_m.
-\]
+```text
+D₁, D₂, …, Dₘ
+```
 
 The resulting **learnability surface** maps the combinations that produce the human generalization, the data they require, the errors they make, and the counterfactual patterns they also learn.
 

@@ -51,11 +51,11 @@ This report does not assign an exact historical peak year to annual absolute pop
 
 At a national level, a population stock changes through births, deaths and net international migration:
 
-\[
-P_{t+1} = P_t + B_t - D_t + M_t,
-\]
+```text
+Pₜ₊₁ = Pₜ + Bₜ − Dₜ + Mₜ,
+```
 
-where \(P\) is population, \(B\) births, \(D\) deaths and \(M\) net migration. At the global level, international migration redistributes people among countries but sums to zero for the world as a whole.
+where `P` is population, `B` births, `D` deaths and `M` net migration. At the global level, international migration redistributes people among countries but sums to zero for the world as a whole.
 
 A declining growth rate means the proportional difference between additions and losses is becoming smaller. It does **not** imply that the difference has already become negative. For example, a world growing at 0.9 per cent is growing more slowly than one growing at 2.3 per cent, but both are still increasing.
 

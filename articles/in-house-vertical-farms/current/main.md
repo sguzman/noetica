@@ -47,15 +47,10 @@ A vertical farm carries substantial fixed costs. Building finance, specialized e
 
 A simplified model helps distinguish capacity from realized performance:
 
-[
-	ext{Utilization} =
-rac{	ext{Actual saleable output}}{	ext{Rated saleable capacity}}
-]
-
-[
-	ext{Revenue} =
-	ext{Saleable output}	imes	ext{Realized selling price}
-]
+```text
+Utilization = actual saleable output / rated saleable capacity
+Revenue = saleable output × realized selling price
+```
 
 The relevant output is saleable produce, not theoretical plant capacity or gross harvest before quality rejection, shrink and unsold inventory. Contribution margin must cover fixed operating costs, financing and reinvestment. A high theoretical yield per square foot cannot compensate automatically for low utilization, weak pricing, high energy costs or distribution losses.
 

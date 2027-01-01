@@ -10,6 +10,8 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
+The working-body scan found control characters in ART-0052 and ART-0061 and unrendered mathematical notation in several articles. Formatting revisions normalize selected formulas in ART-0001, 0004, 0017, 0026, 0031, 0052, 0061 and 0086. ART-0031 retains inline TeX as code. A build check now rejects unexpected control bytes in editable bodies. No independent mathematical review is implied.
+
 C06 added fourteen provisional public pair judgments on prestige, abundance and sorting. Source relationships remain unchanged.
 
 C06 added nine provisional public relationship decisions on causal legibility and evidence versus punishment. The registry’s source links and identities remain unchanged.

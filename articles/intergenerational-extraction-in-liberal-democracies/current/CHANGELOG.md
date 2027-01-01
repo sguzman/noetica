@@ -1,5 +1,10 @@
 # Revision history
 
+## 0.2.1 — 2027-01-01
+
+- Normalized mathematical notation for the site’s Markdown renderer. The change preserves the intended formulas and makes no new claim assessment.
+
+
 ## 0.2.0 — 2027-01-01
 
 - Established a working copy with six scoped assessments.

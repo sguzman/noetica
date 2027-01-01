@@ -25,14 +25,16 @@ Among the four cases considered here, the United States and Japan show the stron
 
 Every society redistributes across age. Children consume resources before they produce much market income. Working-age adults pay taxes and often support both children and older relatives. Retirees draw down private savings and receive pensions or health benefits. A snapshot that shows money flowing from workers to retirees therefore says little about whether one birth cohort is being exploited by another.
 
-The stronger question concerns lifetime incidence. Let cohort \(c\)'s net public position be approximated by:
+The stronger question concerns lifetime incidence. Let cohort `c`'s net public position be approximated by:
 
-\[
-L_c = PV(\text{cash transfers} + \text{public services} + \text{public investment benefits} + \text{policy-created asset gains})
-      - PV(\text{taxes} + \text{social contributions} + \text{policy-created asset-entry costs} + \text{debt-service burden})
-\]
+```text
+L_c = PV(cash transfers + public services + public investment benefits
+         + policy-created asset gains)
+      − PV(taxes + social contributions + policy-created asset-entry costs
+         + debt-service burden)
+```
 
-where \(PV\) denotes a present value measured over the cohort's life. Intergenerational extraction is a useful label only when policy persistently raises \(L_c\) for politically advantaged present cohorts by lowering the corresponding lifetime position of younger or future cohorts without an offsetting insurance, service, investment, or inheritance benefit.
+where `PV` denotes a present value measured over the cohort's life. Intergenerational extraction is a useful label only when policy persistently raises `L_c` for politically advantaged present cohorts by lowering the corresponding lifetime position of younger or future cohorts without an offsetting insurance, service, investment, or inheritance benefit.
 
 The expression is a conceptual accounting guide. An empirical implementation must state the comparison policy, discount rate, survival assumptions and allocation of public services. Debt service must be counted once, for example through the future taxes or spending reductions that finance it. Asset-price gains and entry costs also require a consistent counterfactual to avoid double counting.
 
@@ -52,9 +54,9 @@ The OECD's cross-national evidence is unusually useful because it measures the e
 
 A simple political-weight expression is therefore:
 
-\[
-w_{a,t} = population_{a,t} \times participation_{a,t} \times responsiveness_{a,t}
-\]
+```text
+w_{a,t} = population_{a,t} × participation_{a,t} × responsiveness_{a,t}
+```
 
 Age structure changes the first term; turnout changes the second; party competition, lobbying, and institutional access affect the third. The expression is not an empirical estimator by itself. It identifies the mechanism that must be demonstrated before describing an aging electorate as politically dominant.
 

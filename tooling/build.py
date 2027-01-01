@@ -34,6 +34,13 @@ def blob_sha(path):
     data = path.read_bytes()
     return hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
 
+def check_editorial_text(path):
+    # Normalize CRLF before checking for conversion artifacts.
+    data = path.read_bytes().replace(b"\r\n", b"\n")
+    bad = re.search(rb"[\x00-\x08\x0b-\x1f]", data)
+    if bad:
+        raise ValueError(f"Unexpected control byte {bad.group()[0]} at offset {bad.start()}: {path}")
+
 def records(root):
     catalog = load(root / "articles/catalog.json")
     queue = load(root / "research/queue.json")
@@ -54,6 +61,7 @@ def records(root):
         require(work["body"] in {"legacy/main.md", "current/main.md"}, "Invalid body path")
         require(inside(pkg, work["body"]).is_file(), f"Missing body: {slug}")
         if work["body"] == "current/main.md":
+            check_editorial_text(inside(pkg, work["body"]))
             require(work.get("revision_history") == "current/CHANGELOG.md", "Missing editable revision history")
             history = inside(pkg, work["revision_history"])
             require(history.is_file() and bool(history.read_text(encoding="utf-8").strip()),

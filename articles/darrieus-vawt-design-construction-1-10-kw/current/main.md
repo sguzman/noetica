@@ -24,11 +24,11 @@ Published power coefficients and tip-speed ratios are specific to tested geometr
 
 A common theoretical relation is:
 
-[
-P_{mathrm{rotor}} = rac{1}{2}ho A V^3 C_p
-]
+```text
+P_rotor = ½ ρ A V³ C_p
+```
 
-where (ho) is air density, (A) is swept area, (V) is wind speed and (C_p) is the power coefficient. This is a simplified aerodynamic relation. It does not determine a certified power curve or net electrical output. Real systems also involve drivetrain and generator losses, control behavior, cut-in and cut-out conditions, turbulence, availability and electrical conversion.
+where `ρ` is air density, `A` is swept area, `V` is wind speed and `C_p` is the power coefficient. This is a simplified aerodynamic relation. It does not determine a certified power curve or net electrical output. Real systems also involve drivetrain and generator losses, control behavior, cut-in and cut-out conditions, turbulence, availability and electrical conversion.
 
 ## Rotor families and trade-offs
 

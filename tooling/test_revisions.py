@@ -331,5 +331,20 @@ class RevisionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Native article not ready"):
             records(self.root)
 
+    def test_editable_control_characters(self):
+        self.editable()
+        self.save()
+        body = self.pkg / "current/main.md"
+        for bad in (b"\x0c", b"\x0d", b"\x00"):
+            body.write_bytes(b"# Example\n\nFormula " + bad + b" text.\n")
+            with self.assertRaisesRegex(ValueError, "Unexpected control byte"):
+                records(self.root)
+
+    def test_editable_crlf_and_tab(self):
+        self.editable()
+        self.save()
+        (self.pkg / "current/main.md").write_bytes(b"# Example\r\n\r\nText\tvalue.\r\n")
+        records(self.root)
+
 if __name__ == "__main__":
     unittest.main()

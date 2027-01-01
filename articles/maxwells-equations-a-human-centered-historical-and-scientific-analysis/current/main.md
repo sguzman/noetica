@@ -38,17 +38,15 @@ Maxwell's 1865 opening is historically important because it states the object of
 
 A decisive ingredient was what later came to be called **displacement current**. Ordinary conduction current is motion of charge through matter. Maxwell's theory also assigned magnetic consequences to changing electric displacement. In modern vacuum notation the corresponding term appears in the Ampère–Maxwell equation as
 
-\[
-\nabla \times \mathbf{B}
-= \mu_0 \mathbf{J}
-+ \mu_0\epsilon_0\frac{\partial \mathbf{E}}{\partial t}.
-\]
+```text
+∇ × B = μ₀J + μ₀ε₀ ∂E/∂t.
+```
 
 A purely formal appeal to symmetry would leave the historical role of the term unexplained. The term was embedded in Maxwell's attempt to construct a continuous dynamical account of electrical action, including what happens in dielectrics and in systems such as a charging capacitor. In the later field formulation it is also essential to local charge conservation. Taking the divergence of the modern Ampère–Maxwell law and combining it with Gauss's law yields the continuity equation
 
-\[
-\nabla \cdot \mathbf{J} + \frac{\partial \rho}{\partial t}=0.
-\]
+```text
+∇ · J + ∂ρ/∂t = 0.
+```
 
 The term therefore belongs to the consistency and dynamics of the theory, not just to its visual elegance.
 
@@ -62,16 +60,15 @@ A modern historical commentary on the 1865 paper reproduces Maxwell's central in
 
 In modern vacuum notation, the four field equations imply wave equations such as
 
-\[
-\nabla^2 \mathbf{E}
-- \mu_0\epsilon_0\frac{\partial^2\mathbf{E}}{\partial t^2}=0,
-\]
+```text
+∇²E − μ₀ε₀ ∂²E/∂t² = 0,
+```
 
 with propagation speed
 
-\[
-c=\frac{1}{\sqrt{\mu_0\epsilon_0}}.
-\]
+```text
+c = 1 / √(μ₀ε₀).
+```
 
 This derivation uses modern SI notation and the source-free vacuum equations. Taking the curl of Faraday's law, substituting the Ampère–Maxwell law and using the divergence of the electric field gives the displayed wave equation. Maxwell's historical derivation used different quantities and assumptions. Light was no longer an optical phenomenon merely neighboring electricity and magnetism. It became a propagating electromagnetic disturbance.
 
@@ -81,23 +78,23 @@ The identification placed optics within the same dynamical structure as electric
 
 The name “Maxwell's equations” can obscure the history of their formulation. The modern set is normally written as
 
-\[
-\nabla\cdot\mathbf{E}=\frac{\rho}{\epsilon_0},
-\]
+```text
+∇ · E = ρ/ε₀,
+```
 
-\[
-\nabla\cdot\mathbf{B}=0,
-\]
+```text
+∇ · B = 0,
+```
 
-\[
-\nabla\times\mathbf{E}=-\frac{\partial\mathbf{B}}{\partial t},
-\]
+```text
+∇ × E = −∂B/∂t,
+```
 
-\[
-\nabla\times\mathbf{B}=\mu_0\mathbf{J}+\mu_0\epsilon_0\frac{\partial\mathbf{E}}{\partial t}.
-\]
+```text
+∇ × B = μ₀J + μ₀ε₀ ∂E/∂t.
+```
 
-These are the classical equations in microscopic SI form, with \(\rho\) and \(\mathbf J\) denoting total charge and current densities. Macroscopic material formulations introduce additional field quantities and constitutive relations. Richard Feynman's [lecture on the Maxwell equations](https://www.feynmanlectures.caltech.edu/II_18.html) gives a compact modern presentation and derives electromagnetic waves from them.
+These are the classical equations in microscopic SI form, with `ρ` and `J` denoting total charge and current densities. Macroscopic material formulations introduce additional field quantities and constitutive relations. Richard Feynman's [lecture on the Maxwell equations](https://www.feynmanlectures.caltech.edu/II_18.html) gives a compact modern presentation and derives electromagnetic waves from them.
 
 Maxwell's 1865 paper used a different notation and organization. His formulation was larger and conceptually different in emphasis. It involved components, potentials, material quantities, and mechanical interpretation. The modern four-equation package emerged through later selection and reformulation.
 
@@ -120,33 +117,33 @@ Once the historical distinction is made, the modern four equations can be explai
 
 Electric charge is a source or sink of electric flux. In differential form,
 
-\[
-\nabla\cdot\mathbf{E}=\frac{\rho}{\epsilon_0}.
-\]
+```text
+∇ · E = ρ/ε₀.
+```
 
 The equation connects the local divergence of the electric field to charge density. Its integral form connects electric flux through a closed surface to the charge enclosed.
 
 ### Gauss's law for magnetism
 
-\[
-\nabla\cdot\mathbf{B}=0.
-\]
+```text
+∇ · B = 0.
+```
 
 In classical electromagnetism, magnetic field lines do not begin or end on isolated magnetic charge. The equation is consistent with the empirical absence, so far, of detected magnetic monopoles. It should not be turned into a metaphysical proof that monopoles are impossible; theories beyond classical Maxwell electrodynamics can accommodate them.
 
 ### Faraday's law
 
-\[
-\nabla\times\mathbf{E}=-\frac{\partial\mathbf{B}}{\partial t}.
-\]
+```text
+∇ × E = −∂B/∂t.
+```
 
 A changing magnetic field is associated with a circulating electric field. This is the field-theoretic form of the induction phenomenon Faraday discovered experimentally.
 
 ### Ampère–Maxwell law
 
-\[
-\nabla\times\mathbf{B}=\mu_0\mathbf{J}+\mu_0\epsilon_0\frac{\partial\mathbf{E}}{\partial t}.
-\]
+```text
+∇ × B = μ₀J + μ₀ε₀ ∂E/∂t.
+```
 
 Magnetic circulation is associated both with ordinary electric current and with a changing electric field. Maxwell's completion is what allows the electric and magnetic fields to sustain propagating waves in empty space.
 

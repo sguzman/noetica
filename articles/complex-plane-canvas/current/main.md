@@ -50,9 +50,9 @@ Begin with complex differentiation and integration, then study power series, res
 
 For a function holomorphic on a neighborhood of a positively oriented simple closed contour and its interior, Cauchy's formula gives
 
-$$
-f(a)=\frac{1}{2\pi i}\int_C\frac{f(z)}{z-a}\,dz
-$$
+```text
+f(a) = (1 / (2πi)) ∫_C [f(z) / (z − a)] dz
+```
 
 for $a$ inside $C$. The derivative of a holomorphic map is nonzero at a point where it is locally conformal.
 

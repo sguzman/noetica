@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Normalized mathematical notation for the site’s Markdown renderer. The change preserves the intended formulas and makes no new claim assessment.
+
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata byte-for-byte; the source's absolute-path image/diagram references had no corresponding media files and were not imported.
