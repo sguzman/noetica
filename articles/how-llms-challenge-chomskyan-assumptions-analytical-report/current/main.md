@@ -80,7 +80,7 @@ The same methodology can also produce evidence in the opposite direction.
 
 Nur Lan, Emmanuel Chemla, and Roni Katzir extended the wh-movement test in [“Large Language Models and the Argument from the Poverty of the Stimulus”](https://doi.org/10.1162/ling_a_00533), published in *Linguistic Inquiry* in 2026. They focus especially on **parasitic gaps** and **across-the-board movement**, constructions in which an additional gap can alter the acceptability pattern that a simple island account would predict.
 
-Their networks did not adequately approximate the human pattern when trained on natural corpora roughly intended to approach developmentally relevant scales. More importantly, one model improved substantially when its training corpus was artificially enriched with examples of the rare constructions. Lan and colleagues interpret this result cautiously but argue that it is consistent with the stimulus being too poor, rather than the learner merely lacking enough capacity.
+They report that the tested networks did not adequately approximate the human pattern on these diagnostics. The training corpora varied substantially in size, from CHILDES speech to much larger text collections. More importantly, one model improved substantially when its training corpus was artificially enriched with examples of the rare constructions. Lan and colleagues interpret this result cautiously but argue that it is consistent with the stimulus being too poor, rather than the learner merely lacking enough capacity.
 
 Comparison with Wilcox et al. clarifies the scope of both results.
 
@@ -131,7 +131,7 @@ Noam Chomsky and coauthors have argued that data-driven language models are not 
 
 Julie Kallini and colleagues did exactly that in [“Mission: Impossible Language Models”](https://aclanthology.org/2024.acl-long.787/). They constructed synthetic transformations of English designed to span a range from relatively natural-looking alterations to strongly unnatural rules, including transformations based on word position. They trained GPT-2-small models on the resulting languages and found that the models generally had greater difficulty learning the impossible languages than ordinary English. Their result challenges the categorical claim that the model class is indifferent between possible and impossible languages.
 
-The result does not establish that the models have acquired Universal Grammar. Tim Hunter's 2025 response, [“Kallini et al. (2024) Do Not Compare Impossible Languages with Constituency-based Ones”](https://aclanthology.org/2025.cl-2.7/), argues that the most important comparison in the original experiment contains a confound and therefore cannot support the strongest typological conclusion.
+The result does not establish that the models have acquired Universal Grammar. Tim Hunter's 2025 response, [“Kallini et al. (2024) Do Not Compare Impossible Languages with Constituency-based Ones”](https://aclanthology.org/2025.cl-2.7/), argues that WORDHOP and NOHOP differ in both counting and dependency distance. NOHOP places the marker adjacent to the verb, whereas WORDHOP separates them by four words. The comparison therefore cannot isolate a preference for constituency over counting.
 
 The dispute identifies requirements for further experimental design.
 
@@ -284,3 +284,14 @@ This question permits direct comparison of competing explanations.
 - Noam Chomsky, Ian Roberts, and Jeffrey Watumull, “The False Promise of ChatGPT,” *The New York Times*, March 8, 2023.
 - Noam Chomsky, [“ChatGPT and Human Intelligence: Noam Chomsky Responds to Critics”](https://chomsky.info/20230424-2/), interview, April 24, 2023.
 - Noam Chomsky, *Aspects of the Theory of Syntax*, MIT Press, 1965; and *The Minimalist Program*, MIT Press, 1995, for the historical development of the generative research program rather than a frozen caricature of Universal Grammar.
+
+## Bounded source review — 2027-01-01
+
+This review checks four descriptions of the cited studies. It does not determine whether the models reproduce human acquisition. The Wilcox text consulted was an early corrected proof and the Lan text was a 2024 manuscript. Published bibliographic details for Lan were checked against the university record.
+
+### Assessment records
+
+- ART-0002-C01, filler-gap and island results. Assessment supported within the tested models and diagnostics. [Wilcox, Futrell and Levy](https://www.colinphillips.net/wp-content/uploads/2024/05/wilcox2023.pdf) report hierarchical and unbounded filler-gap generalization and attenuation in island conditions. Effects vary by model and island type. These tests do not establish human acquisition mechanisms. Review Noetica AI-assisted source review, 2027-01-01. Independent review pending.
+- ART-0002-C02, harder wh-movement diagnostics. Assessment supported as a report of Lan and colleagues' results. [The manuscript](https://sites.socsci.uci.edu/~lpearl/colareadinggroup/readings/LanEtAl2024_LLMSPoSWhDep.pdf) reports improvement in a Wikipedia-trained Transformer after targeted enrichment for parasitic gaps and across-the-board movement. The authors treat the inference about input poverty as tentative. Other learners and realistic input regimes remain open. Review Noetica AI-assisted source review, 2027-01-01. Independent review pending.
+- ART-0002-C03, impossible-language experiments. Assessment supported for the tested GPT-2 settings. [Kallini and colleagues](https://aclanthology.org/2024.acl-long.787.pdf) report greater difficulty for synthetic languages than for English. This finding does not establish a general human-like language bias. Review Noetica AI-assisted source review, 2027-01-01. Independent review pending.
+- ART-0002-C04, the WORDHOP comparison. Assessment contested as evidence of constituency preference. [Hunter](https://aclanthology.org/2025.cl-2.7.pdf) identifies a difference in adjacency as well as in counting. His critique limits the typological inference and does not erase the observed model difference. Review Noetica AI-assisted source review, 2027-01-01. Independent review pending.

@@ -200,7 +200,7 @@ Generative linguistics has long asked why human languages occupy only a restrict
 
 Instead of demanding that a learner assign a binary label—possible or impossible—the theory can study a **learnability ranking**. Given synthetic languages controlled for superficial complexity, how rapidly does the learner acquire each one? How much data does it require? How robustly does it generalize? Does the ranking correlate with human typological plausibility?
 
-Kallini and colleagues' 2024 impossible-language experiments are an early example of this approach: GPT-2-small models found several manipulated languages harder to learn than English. Tim Hunter's subsequent criticism of a confounded comparison is equally important. The lesson is not that the experiment failed; it is that the possible-language problem now has experimental design criteria.
+Kallini and colleagues' 2024 impossible-language experiments are an early example of this approach: GPT-2-small models found several manipulated languages harder to learn than English. Tim Hunter's subsequent criticism is equally important. The WORDHOP and NOHOP comparison changes both the counting rule and the distance between the verb and its marker. The lesson is not that the experiment failed; it is that the possible-language problem now has experimental design criteria.
 
 A stronger program would require:
 
@@ -420,3 +420,14 @@ The resulting theory can use computational learners to test its explanations of 
 - Steven T. Piantadosi, “Modern Language Models Refute Chomsky's Approach to Language,” in *From Fieldwork to Linguistic Theory: A Tribute to Dan Everett*, Language Science Press, 2024.
 - Noam Chomsky, *Aspects of the Theory of Syntax*, MIT Press, 1965.
 - Noam Chomsky, *The Minimalist Program*, MIT Press, 1995.
+
+## Bounded source review — 2027-01-01
+
+This review checks four specific descriptions of the cited studies. It does not establish that the proposed research program explains human acquisition. The Wilcox text consulted was an early corrected proof and the Lan text was a 2024 manuscript. Published bibliographic details for Lan were checked against the university record.
+
+### Assessment records
+
+- ART-0001-C01, filler-gap and island results. Assessment supported within the tested models and diagnostics. [Wilcox, Futrell and Levy](https://www.colinphillips.net/wp-content/uploads/2024/05/wilcox2023.pdf) report hierarchical and unbounded filler-gap generalization and attenuation in island conditions. Effects vary by model and island type. These tests do not establish human acquisition mechanisms. Review Noetica AI-assisted source review, 2027-01-01. Independent review pending.
+- ART-0001-C02, harder wh-movement diagnostics. Assessment supported as a report of Lan and colleagues' results. [The manuscript](https://sites.socsci.uci.edu/~lpearl/colareadinggroup/readings/LanEtAl2024_LLMSPoSWhDep.pdf) reports improvement in a Wikipedia-trained Transformer after targeted enrichment for parasitic gaps and across-the-board movement. The authors treat the inference about input poverty as tentative. Other learners and realistic input regimes remain open. Review Noetica AI-assisted source review, 2027-01-01. Independent review pending.
+- ART-0001-C03, impossible-language experiments. Assessment supported for the tested GPT-2 settings. [Kallini and colleagues](https://aclanthology.org/2024.acl-long.787.pdf) report greater difficulty for synthetic languages than for English. This finding does not establish a general human-like language bias. Review Noetica AI-assisted source review, 2027-01-01. Independent review pending.
+- ART-0001-C04, the WORDHOP comparison. Assessment contested as evidence of constituency preference. [Hunter](https://aclanthology.org/2025.cl-2.7.pdf) identifies a difference in adjacency as well as in counting. His critique limits the typological inference and does not erase the observed model difference. Review Noetica AI-assisted source review, 2027-01-01. Independent review pending.

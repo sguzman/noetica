@@ -1,5 +1,11 @@
 # Continuation state
 
+## Chomskyan source checks — 2027-01-01
+
+ART-0001 and ART-0002 v0.4.0 record four bounded checks on Wilcox et al., Lan et al., Kallini et al. and Hunter. The consulted Wilcox proof and Lan manuscript are distinguished from published versions. Clarified the WORDHOP/NOHOP confound and the range of training corpus sizes. No independent review or full article validation has occurred.
+
+Next, assess the remaining cognitive and developmental claims and bibliography against primary sources. Verify the workflow for this batch separately.
+
 ## Academic register review — 2027-01-01
 
 Completed the remaining prose register pass for ART-0001 and ART-0002, now at 0.3.0. Rephrased rhetorical passages while preserving headings, source links, bibliography, and pinned legacy material. This is a C04 editorial review. Substantive claims and bibliography remain unverified under C05.

@@ -9,3 +9,8 @@
 
 - Completed the academic-register pass across the remaining prose. Rephrased rhetorical and conversational passages while retaining the article's argument, structure and references.
 - Preserved the pinned legacy material. Substantive claims and bibliography remain unverified by this copyedit.
+
+## 0.4.0 — 2027-01-01
+
+- Added four bounded AI-assisted source assessments for the filler-gap, wh-movement, and impossible-language studies. Recorded version and interpretation limits.
+- Clarified the WORDHOP and NOHOP comparison and its confound. Other claims remain unassessed.
