@@ -755,7 +755,7 @@
       "title": "Selective Freudian Explanations in Political and Media Discourse",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "unassessed-by-noetica",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -777,10 +777,11 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
       "imported": "2026-12-12",
-      "revision": "0.1.0",
-      "body": "legacy/main.md",
-      "review": "Legacy ready/in-progress, not published; preview and duplicate review recorded, production and exhaustive source verification pending. Proposed discourse hypothesis, not empirical finding.",
-      "next_action": "Verify primary sources and comparative coding protocol; assess competing explanations and avoid unsupported psychological attribution."
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "review": "Academic-register edit and six scoped assessments. Public commentary illustrates the vocabulary without establishing selective use.",
+      "next_action": "Collect a matched discourse corpus and assess coding reliability before estimating asymmetry.",
+      "revision_history": "current/CHANGELOG.md"
     },
     {
       "id": "ART-0024",
@@ -921,7 +922,7 @@
       "title": "Elite Discourse and Structural Critique",
       "type": "living-article",
       "stage": "working-draft",
-      "epistemic_status": "unassessed-by-noetica",
+      "epistemic_status": "provisional; bounded claim review",
       "source": {
         "repository": "sguzman/ai-research-reports",
         "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -943,10 +944,11 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
       "imported": "2026-12-12",
-      "revision": "0.1.0",
-      "body": "legacy/main.md",
-      "review": "Inherited published and duplicate-reviewed. Bounded intake screening: Inherited changelog identifies legitimate HTTPS /home/ paths as mechanical false positive. Verify path matches in canonical body; proposed comparative design explicitly disclaims completed corpus and empirical results. No new claim of directional asymmetry or statistical evidence. Canonical body path scan found 1 matching lines, all matches within HTTP(S) URLs. No independent comprehensive source or claim audit.",
-      "next_action": "Verify candidate references, define sampling and annotation protocol, and compare against companion selective-attribution study; do not report results without collected data."
+      "revision": "0.2.0",
+      "body": "current/main.md",
+      "review": "Academic-register edit and six scoped assessments of source leads and the proposed comparison. No corpus or quantitative result has been established.",
+      "next_action": "Design a representative sample and independently code target direction before testing the hypothesis.",
+      "revision_history": "current/CHANGELOG.md"
     },
     {
       "id": "ART-0029",

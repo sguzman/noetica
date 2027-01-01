@@ -4,7 +4,7 @@
   "title": "Selective Freudian Explanations in Political and Media Discourse",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "unassessed-by-noetica",
+  "epistemic_status": "provisional; bounded claim review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -26,8 +26,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
   "imported": "2026-12-12",
-  "revision": "0.1.0",
-  "body": "legacy/main.md",
-  "review": "Legacy ready/in-progress, not published; preview and duplicate review recorded, production and exhaustive source verification pending. Proposed discourse hypothesis, not empirical finding.",
-  "next_action": "Verify primary sources and comparative coding protocol; assess competing explanations and avoid unsupported psychological attribution."
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "review": "Academic-register edit and six scoped assessments. Public commentary illustrates the vocabulary without establishing selective use.",
+  "next_action": "Collect a matched discourse corpus and assess coding reliability before estimating asymmetry.",
+  "revision_history": "current/CHANGELOG.md"
 }
