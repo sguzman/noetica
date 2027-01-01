@@ -10,6 +10,8 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
+ART-0023/0028 have v0.2.0 working copies and scoped discourse checks. ART-0024/0025 have v0.2.0 working copies with selected inquiry and transmission-line assessments.
+
 ART-0023 and ART-0028 have v0.2.0 working copies with scoped discourse assessments. No comparative corpus has been collected.
 
 ART-0021 and ART-0022 now have v0.2.0 working copies and scoped assessments. The former distinguishes enacted policy from proposals. The latter separates compensation evidence from the proposed system-level feedback loop. Both remain provisional. The ART-0019/0020 [build and deploy](https://github.com/sguzman/noetica/actions/runs/53216987792) completed successfully.
@@ -18,8 +20,8 @@ Catalog counts remain 103 works, 165 proposals and 912 concepts. The earlier log
 
 ## Next work
 
-1. Verify the build and deployment for the commit containing this checkpoint. Record the run and job conclusions when available.
-2. Continue eligible C04 drafts, beginning with ART-0024. Inspect each work's existing metadata and source restrictions before editing. Remaining legacy-only bodies previously identified include 0024–0025, 0027, 0029–0030.
+1. Verify build and deployment for the latest revisions. The [policy and cultural-needs run](https://github.com/sguzman/noetica/actions/runs/53217371818) completed build and deploy successfully. Record the run and job conclusions when available.
+2. Continue eligible C04 drafts, beginning with ART-0027. Inspect each work's existing metadata and source restrictions before editing. Remaining legacy-only bodies previously identified include 0027, 0029–0030.
 3. Continue C05 with prioritized unresolved claims. ART-0051 still lists California budget and Treasury tax-expenditure checks. ART-0056 requires careful distinction between a recommended and final agency decision. Recheck the current working text and source dates before acting.
 4. Record verified changes and outstanding work here as concise checkpoints. Preserve detailed history in the archive or revision logs.
 
