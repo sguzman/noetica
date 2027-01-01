@@ -1,5 +1,13 @@
 # Continuation state
 
+## Social disembedding review — 2027-01-01
+
+ART-0018 v0.2.0 establishes a working copy with six scoped assessments. It distinguishes measured changes in contact and workplace management from the unverified cross-regime causal thesis.
+
+The [intergenerational incidence revision](https://github.com/sguzman/noetica/commit/dae9bfa3ea309301644b4ff5a7ba3de8f039bef0) has no indexed workflow at the last check. Verify build and deployment for both revisions. The [elite displacement workflow](https://github.com/sguzman/noetica/actions/runs/53216332653) completed build and deploy successfully.
+
+Continue C04 on eligible drafts and C05 on prioritized claims. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Intergenerational incidence review — 2027-01-01
 
 ART-0017 v0.2.0 establishes a working copy with six scoped assessments. The pension table is identified as male-specific, and the incidence expression now notes counterfactual and double-counting requirements. Full cohort estimates and dated international indicators remain unverified.
