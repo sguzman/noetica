@@ -1,0 +1,11 @@
+# Revision history
+
+## 0.2.0 — 2027-01-01
+
+- Established a working copy with six scoped assessments.
+- Clarified the OECD pension model’s sex-specific figures and the accounting assumptions needed for lifetime incidence.
+- Preserved the imported text in `legacy/main.md`.
+
+## 0.1.0 — Imported
+
+Inherited draft and metadata retained in `legacy/`.

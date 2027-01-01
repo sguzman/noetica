@@ -1,5 +1,13 @@
 # Continuation state
 
+## Intergenerational incidence review — 2027-01-01
+
+ART-0017 v0.2.0 establishes a working copy with six scoped assessments. The pension table is identified as male-specific, and the incidence expression now notes counterfactual and double-counting requirements. Full cohort estimates and dated international indicators remain unverified.
+
+The [elite displacement revision](https://github.com/sguzman/noetica/commit/64bc1f203ff09b15f81730646bb6eff891fe4b9e) has workflow 53216332653, in progress at the last check. Verify build and deployment for both revisions. The [Deleuze workflow](https://github.com/sguzman/noetica/actions/runs/53215973234) completed successfully.
+
+Continue C04 on eligible drafts and C05 on prioritized claims. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Elite displacement review — 2027-01-01
 
 ART-0016 v0.2.0 establishes a working copy and five scoped assessments. The status-threat inference is contested, and the conditional historical model remains hypothetical.
