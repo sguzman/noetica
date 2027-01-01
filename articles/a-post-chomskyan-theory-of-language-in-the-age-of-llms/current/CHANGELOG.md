@@ -14,3 +14,8 @@
 
 - Added four bounded AI-assisted source assessments for the filler-gap, wh-movement, and impossible-language studies. Recorded version and interpretation limits.
 - Clarified the WORDHOP and NOHOP comparison and its confound. Other claims remain unassessed.
+
+## 0.5.0 — 2027-01-01
+
+- Added bounded checks of the 2024 BabyLM budgets and the formal/functional distinction in Mahowald and colleagues' review.
+- Linked the BabyLM overview directly and clarified the data tracks. Independent review remains pending.

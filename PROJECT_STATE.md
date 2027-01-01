@@ -1,5 +1,9 @@
 # Continuation state
 
+## Cognitive and developmental source checks — 2027-01-01
+
+ART-0001 and ART-0002 v0.5.0 add bounded checks of the BabyLM 2024 data budgets and Mahowald et al.'s formal/functional distinction. The BabyLM bibliography now links the specific overview paper. These checks do not validate human acquisition mechanisms. Independent review remains pending. Verify this batch's workflow separately.
+
 ## Chomskyan source checks — 2027-01-01
 
 ART-0001 and ART-0002 v0.4.0 record four bounded checks on Wilcox et al., Lan et al., Kallini et al. and Hunter. The consulted Wilcox proof and Lan manuscript are distinguished from published versions. Clarified the WORDHOP/NOHOP confound and the range of training corpus sizes. No independent review or full article validation has occurred.
