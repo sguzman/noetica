@@ -26,8 +26,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
   "imported": "2026-12-12",
-  "revision": "0.1.0",
-  "body": "legacy/main.md",
-  "review": "Inherited published and duplicate-reviewed; no new claim-level review or rendered-site verification.",
-  "next_action": "Check bibliography; establish Noetica working version and claim ledger; distinguish stylistic hypotheses from ideological classification and compare companion study."
+  "revision": "0.2.0",
+  "body": "current/main.md",
+  "review": "Academic-register edit and bounded source assessments completed. The proposed style construct and ideological association remain untested.",
+  "next_action": "Review remaining sources and validate the proposed design before collecting a corpus.",
+  "revision_history": "current/CHANGELOG.md"
 }

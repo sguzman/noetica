@@ -1,5 +1,13 @@
 # Continuation state
 
+## Meme research pair — 2027-01-01
+
+ART-0019 and ART-0020 v0.2.0 establish separate working copies of the literature report and proposed study. The review corrects a panel-study author list, limits the reach finding to its observed association, and clarifies the identification problem when ideology is constant within communities. No new corpus or empirical results were produced.
+
+The [social disembedding revision](https://github.com/sguzman/noetica/commit/2ef58c9d67c64273a8bc42baff3c0bc9cef2005f) has workflow 53216722090, in progress at the last check. Verify build and deployment for both revisions. The [intergenerational incidence workflow](https://github.com/sguzman/noetica/actions/runs/53216556222) completed successfully.
+
+Continue C04 on eligible drafts and C05 on prioritized claims. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Social disembedding review — 2027-01-01
 
 ART-0018 v0.2.0 establishes a working copy with six scoped assessments. It distinguishes measured changes in contact and workplace management from the unverified cross-regime causal thesis.
