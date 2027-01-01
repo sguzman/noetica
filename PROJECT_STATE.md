@@ -1,5 +1,13 @@
 # Continuation state
 
+## Knowledge and status article — 2027-01-01
+
+ART-0005 v0.2.0 establishes a working version and records five bounded source checks on Padua, London, the French Academy, École Polytechnique and Galileo. The model remains qualitative and independent historical review is pending.
+
+The [Maxwell historical checks](https://github.com/sguzman/noetica/commit/31d54e68bedef492e15b01fe7978092fc8c9919a) have [workflow 53212825477](https://github.com/sguzman/noetica/actions/runs/53212825477). Its build succeeded and deployment was in progress at the last check. Verify deployment and this revision's workflow separately.
+
+Continue C05 on remaining claims in ART-0003, ART-0004 and ART-0005, then C04 on other eligible drafts. C06 label-only records require authorized context. RQ-0001 awaits lawful full-novel access and C08 awaits the owner's site-disposition decision.
+
 ## Maxwell historical and relativity checks — 2027-01-01
 
 ART-0004 v0.3.0 adds three bounded assessments of Heaviside's field equations, Hertz's experiments and Einstein's field transformations. Independent historical and physics review remains pending.
