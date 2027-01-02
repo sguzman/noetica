@@ -18,6 +18,8 @@ An integrity scan found ART-0103's editable body had been overwritten with a pla
 
 ART-0031 now distinguishes linear and polynomial prime progressions from bounded gaps and attributes the `abc` objection to its authors. Four additional bounded checks do not establish a full proof review.
 
+ART-0063 now checks *Murphy*, *Medellín* and the Rules Enabling Act against their texts. These checks do not establish the current law for a specific dispute.
+
 The work-level assessment ledger records seven separate axes for 38 works. The most recent additions cover ART-0039, 0044, 0066, 0073, 0096, 0065, 0069, 0042, 0087, 0081, 0047, 0078, 0093, 0094 and 0095. Each assessment applies only to its stated scope. Other works remain unassessed at this level. The site displays dated, AI-assisted judgments and their claim references.
 
 C06 has 419 provisional public pair judgments, including reviews of institutional access, cultural interpretation, self-regulation, adversarial verification, calibration and record integrity. Source relationships and identities remain unchanged. Earlier formatting work corrected selected mathematical notation and control characters. ART-0050 and ART-0079 retain bounded historical and executive-pay checks. ART-0051 rechecks a BEA table. ART-0056 records IRS guidance and the December 29 DEA procedural order.

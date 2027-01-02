@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Checked the anti-commandeering distinction, treaty enforceability example and Rules Enabling Act limitation against the cited opinions and statute. Added three bounded checks.
+- No comprehensive current-law or citator review was performed.
+
 ## 0.2.1 — 2027-01-01
 
 - Checked Loper Bright and Kisor against the Supreme Court’s opinions.
