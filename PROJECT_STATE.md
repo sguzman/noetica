@@ -34,6 +34,8 @@ C06 has 439 provisional public pair judgments, including reviews of institutiona
 
 ## Verification
 
+The workflows for [804bc98](https://github.com/sguzman/noetica/actions/runs/53289023838), [1e7aa95](https://github.com/sguzman/noetica/actions/runs/53289154703), [3857032](https://github.com/sguzman/noetica/actions/runs/53289242307), [a8f24c9](https://github.com/sguzman/noetica/actions/runs/53289308380) and [8bb01a1](https://github.com/sguzman/noetica/actions/runs/53289449194) completed build and deploy successfully.
+
 The work-assessment validator checked all 50 records against current claim IDs. Workflow verification for the latest commits is recorded after their jobs complete.
 
 The [workflow for commit 29b4ab7](https://github.com/sguzman/noetica/actions/runs/53287758969) completed build and deploy successfully. The concept loader validated 912 concepts and 429 distinct review pairs.
