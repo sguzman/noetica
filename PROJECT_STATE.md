@@ -26,11 +26,13 @@ ART-0024 checks inquiry-process figures and a parliamentary recommendation. ART-
 
 ART-0025 now derives attenuation and delay for a reflection-free uniform line under the Heaviside condition.
 
-The work-level assessment ledger records seven separate axes for 46 works. The latest assessment covers the bounded legal and chronological checks in ART-0032. The latest additions cover ART-0049, 0053 and 0056. The latest additions cover ART-0031, 0034, 0052 and 0054, with bounded historical, comparative and engineering-standard scopes. The most recent additions cover ART-0039, 0044, 0066, 0073, 0096, 0065, 0069, 0042, 0087, 0081, 0047, 0078, 0093, 0094 and 0095. Each assessment applies only to its stated scope. Other works remain unassessed at this level. The site displays dated, AI-assisted judgments and their claim references.
+The work-level assessment ledger records seven separate axes for 50 works. The latest additions cover ART-0014, 0024, 0025 and 0026. The latest assessment covers the bounded legal and chronological checks in ART-0032. The latest additions cover ART-0049, 0053 and 0056. The latest additions cover ART-0031, 0034, 0052 and 0054, with bounded historical, comparative and engineering-standard scopes. The most recent additions cover ART-0039, 0044, 0066, 0073, 0096, 0065, 0069, 0042, 0087, 0081, 0047, 0078, 0093, 0094 and 0095. Each assessment applies only to its stated scope. Other works remain unassessed at this level. The site displays dated, AI-assisted judgments and their claim references.
 
 C06 has 429 provisional public pair judgments, including reviews of institutional access, cultural interpretation, self-regulation, adversarial verification, calibration, record integrity and inquiry stopping rules. Source relationships and identities remain unchanged. Earlier formatting work corrected selected mathematical notation and control characters. ART-0050 and ART-0079 retain bounded historical and executive-pay checks. ART-0051 rechecks a BEA table. ART-0056 records IRS guidance and the December 29 DEA procedural order.
 
 ## Verification
+
+The work-assessment validator checked all 50 records against current claim IDs. Workflow verification for the latest commits is recorded after their jobs complete.
 
 The [workflow for commit 29b4ab7](https://github.com/sguzman/noetica/actions/runs/53287758969) completed build and deploy successfully. The concept loader validated 912 concepts and 429 distinct review pairs.
 

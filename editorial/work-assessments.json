@@ -2759,6 +2759,257 @@
         }
       },
       "generative_potential": "Inspection of dated issues could resolve the periodical chronology."
+    },
+    "ART-0024": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected inquiry procedures, regulatory records and causal limits in the financial-crisis review.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Majority conclusions, dissents and recommendations are distinguished.",
+          "claims": [
+            "ART-0024-C01",
+            "ART-0024-C08"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The inquiry findings are separated from hypothetical causal mechanisms.",
+          "claims": [
+            "ART-0024-C01",
+            "ART-0024-C06"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Official documents support the bounded descriptions. The backstop effect remains hypothetical.",
+          "claims": [
+            "ART-0024-C02",
+            "ART-0024-C05",
+            "ART-0024-C06"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected U.S. and U.K. records are identified. The inquiry literature is not exhaustive.",
+          "claims": [
+            "ART-0024-C01",
+            "ART-0024-C02",
+            "ART-0024-C08"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The dissent and the possibility of immediate benefits from rescues complicate the account.",
+          "claims": [
+            "ART-0024-C01",
+            "ART-0024-C06"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Interview totals and recommendations are not proof of causal adequacy or implementation.",
+          "claims": [
+            "ART-0024-C07",
+            "ART-0024-C08"
+          ]
+        }
+      },
+      "generative_potential": "A comparison of implemented reforms with recommendations could extend the inquiry."
+    },
+    "ART-0025": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected historical records and the idealized Heaviside transmission-line condition.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The derivation defines the line parameters and propagation condition.",
+          "claims": [
+            "ART-0025-C04",
+            "ART-0025-C07"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The distributed equations yield the stated forward-wave factor under the assumptions.",
+          "claims": [
+            "ART-0025-C07"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The algebra is checkable. Real cable parameters and reflections were not measured.",
+          "claims": [
+            "ART-0025-C04",
+            "ART-0025-C07"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected institutional records and historical scholarship are identified.",
+          "claims": [
+            "ART-0025-C01",
+            "ART-0025-C02",
+            "ART-0025-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic originality comparison was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The account distinguishes Heaviside’s theory from later engineering and notes model limitations.",
+          "claims": [
+            "ART-0025-C03",
+            "ART-0025-C04",
+            "ART-0025-C07"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The derivation assumes a uniform line, zero initial conditions and a reflection-free wave.",
+          "claims": [
+            "ART-0025-C07"
+          ]
+        }
+      },
+      "generative_potential": "A measured frequency-dependent model could test the limits of the idealization."
+    },
+    "ART-0026": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "WPP 2024 global projections, country-group classifications and a discrete growth identity.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article separates population level, proportional growth and absolute change.",
+          "claims": [
+            "ART-0026-C02",
+            "ART-0026-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The discrete identity explains how a lower rate can accompany a larger absolute increase.",
+          "claims": [
+            "ART-0026-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The UN summary supports the rounded figures. Historical growth-rate peaks were not recomputed.",
+          "claims": [
+            "ART-0026-C01",
+            "ART-0026-C02",
+            "ART-0026-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The summary and interim update are identified. Full series-level coverage remains open.",
+          "claims": [
+            "ART-0026-C01",
+            "ART-0026-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with other demographic surveys was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The projected central maximum and the probability of any peak are distinguished.",
+          "claims": [
+            "ART-0026-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The hypothetical example is separate from UN estimates and projections.",
+          "claims": [
+            "ART-0026-C03",
+            "ART-0026-C04"
+          ]
+        }
+      },
+      "generative_potential": "Recomputing historical rates from a specified WPP series could verify the historical peak."
+    },
+    "ART-0014": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected U.S. postwar GDP, productivity, education and housing comparisons.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The account separates aggregate GDP, productivity and cohort-specific effects.",
+          "claims": [
+            "ART-0014-C01",
+            "ART-0014-C02",
+            "ART-0014-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The periods are consistent with the cited series. The causal synthesis remains provisional.",
+          "claims": [
+            "ART-0014-C01",
+            "ART-0014-C02",
+            "ART-0014-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The cited series support selected figures. Attribution to individual policies is limited.",
+          "claims": [
+            "ART-0014-C01",
+            "ART-0014-C02",
+            "ART-0014-C03",
+            "ART-0014-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected agency series and cohort studies are identified. The historical literature is broader.",
+          "claims": [
+            "ART-0014-C03",
+            "ART-0014-C04",
+            "ART-0014-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of historical originality was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The account distinguishes affected cohorts and chronology from causal attribution.",
+          "claims": [
+            "ART-0014-C03",
+            "ART-0014-C04",
+            "ART-0014-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Aggregate figures and study-specific estimates are distinguished.",
+          "claims": [
+            "ART-0014-C01",
+            "ART-0014-C03"
+          ]
+        }
+      },
+      "generative_potential": "A distributional comparison could clarify which households benefited from the expansion."
     }
   }
 }
