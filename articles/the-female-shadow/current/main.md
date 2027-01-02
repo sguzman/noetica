@@ -6,7 +6,7 @@ The inherited report uses the Jungian shadow as a lens for investigating the asp
 
 The shadow is an interpretive concept, not a clinical diagnosis or a validated composite measure. Observable conduct, self-reported experience, unconscious motivation and social expectations are distinct levels of explanation. Evidence for one does not establish another.
 
-The inherited report itself emphasizes that indirect aggression is not uniquely female. Card and colleagues' meta-analysis of childhood and adolescent aggression is an important source lead: the manuscript reports larger sex differences in direct aggression than indirect aggression. That finding, even if replicated, cannot establish unconscious motives or a universal adult behavioral pattern. The present edition does not independently reverify the study.
+The inherited report itself emphasizes that indirect aggression is not uniquely female. Card and colleagues' meta-analysis of childhood and adolescent aggression is an important source lead: the manuscript reports larger sex differences in direct aggression than indirect aggression. That finding, even if replicated, cannot establish unconscious motives or a universal adult behavioral pattern. The published abstract was checked for the direction and scope of the reported findings. The full analysis was not replicated.
 
 ## Formation pathways
 
@@ -57,4 +57,13 @@ Selected inherited references for a subsequent primary-source audit:
 - [Brescoll and Uhlmann, anger and status at work](https://www.hks.harvard.edu/sites/default/files/wappp_files/pdfs/brescoll_emotion_workpalce.pdf)
 - [Derks et al., queen bee phenomenon review](https://ppw.kuleuven.be/cscp/documents/artikels-colette/the-queen-bee-phenomenon.pdf)
 
-This is a bounded editorial reconstruction from the inherited manuscript, not an independently validated psychological review. External references and public-case records were not independently inspected in this iteration. Three inherited diagrams remain at the pinned source pending provenance review.
+This is a bounded editorial reconstruction from the inherited manuscript, not an independently validated psychological review. The bounded abstract check below does not verify public cases or establish unconscious motives. Three inherited diagrams remain at the pinned source pending provenance review.
+
+## Meta-analysis scope check — 2027-01-02
+
+The [Card and colleagues abstract](https://doi.org/10.1111/j.1467-8624.2008.01184.x) reports 148 studies of direct and indirect aggression in children and adolescents. It reports larger gender differences in direct aggression and small differences in indirect aggression. It also reports a substantial correlation between the two forms. These results concern the populations and measures in the included studies. They cannot establish an adult personality type or a Jungian mechanism.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0069-C01 | supported | [Card et al.](https://doi.org/10.1111/j.1467-8624.2008.01184.x) report greater differences in direct than indirect aggression. | Child and adolescent meta-analysis | The abstract summarizes the included studies. | Measures and ages may differ. | No adult or unconscious-motive inference follows. |
+| ART-0069-C02 | supported | The abstract reports a substantial correlation between direct and indirect forms. | Reported aggregate association | The two measures remain distinguishable. | Correlation does not establish a common motive. | The underlying estimates were not replicated. |

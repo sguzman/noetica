@@ -46,10 +46,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed; three diagrams excluded.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Inherited analytical sections and metadata inspected. Seven behavioral clusters and four formation pathways retained; separates observable behavior from motive, diagnosis and population inference. Ten case leads remain in legacy only pending source-level audit. No independent external source checks performed. Companion ART-0065 source shingle Jaccard 0.00000.",
+  "review": "AI-assisted review of the inherited sections and the published Card et al. abstract. Behavioral interpretation remains provisional and non-diagnostic. Public-case records and diagrams remain unverified.",
   "related_articles": [
     "ART-0065",
     "ART-0066"

@@ -63,3 +63,12 @@ Economic security, access to meaningful work, social belonging and diverse ways 
 - Autor, Dorn and Hanson (2019), [When Work Disappears](https://www.aeaweb.org/articles?id=10.1257%2Faeri.20180010). Bibliographic record checked; detailed estimates not audited.
 
 This working draft is a conceptual reconstruction, not a validated causal model or comprehensive literature survey. The original text and metadata remain unchanged. One illustration remains at the pinned source pending rights review. The inherited appendix references and malformed citation markers have not been reproduced.
+
+## Experimental source check — 2027-01-02
+
+The [Vandello and colleagues abstract](https://pubmed.ncbi.nlm.nih.gov/19025286/) separates studies of beliefs about gender status from experimental responses to feedback. The [Bosson and colleagues abstract](https://digitalcommons.usf.edu/psy_facpub/2267/) describes three experiments involving displays or readiness for physical aggression after a status challenge. These studies concern particular tasks and settings. They do not establish that employment changes caused a population-wide shift in identity expression, or that any individual display has a single motive.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0065-C01 | supported | [Vandello et al.](https://pubmed.ncbi.nlm.nih.gov/19025286/) report five studies of perceived precariousness and threat. | Abstract-level findings | The abstract summarizes the study results. | Reported responses vary by task. | Full methods and replication were not audited. |
+| ART-0065-C02 | supported | [Bosson et al.](https://digitalcommons.usf.edu/psy_facpub/2267/) describe three experiments on gender-status threat and aggressive displays. | Experimental tasks | The repository abstract represents the article. | A display in a task differs from everyday conduct. | The experiments do not establish a historical trend. |
