@@ -39,13 +39,13 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; diagram and third-party rights independently unverified.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Inherited narrative and reference list inspected; five evidence markers, five mechanisms, seven case leads and eight policy families retained. Inherited three-marker threshold treated as unvalidated heuristic; quantitative claims withheld. Two diagrams source-only, narrative-derived tables substituted. No new external audit or visual inspection. Related source comparisons distinct.",
+  "review": "AI-assisted bounded source review. Broader historical and causal claims remain provisional.",
   "related_articles": [
     "ART-0076",
     "ART-0035"
   ],
-  "next_action": "Audit dated party programs, organizational histories and primary texts; reconstruct harmonized labor and welfare indicators; compare alternative genealogies and negative cases; independently verify both diagram assets before reuse."
+  "next_action": "Review remaining primary records and compare alternatives before making broader historical or causal claims."
 }

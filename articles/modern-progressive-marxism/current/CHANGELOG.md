@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Checked the distinct DSA, congressional caucus and House resolution records.
+
 ## 0.2.0 — 2026-12-13
 
 - Preserved inherited Markdown and metadata.

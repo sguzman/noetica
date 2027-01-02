@@ -1721,14 +1721,14 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and metadata inspected. Foundational academic papers and official reports checked, including Bachelier, Markowitz, Sharpe, Black–Scholes, Fama, Ross, Engle, Bollerslev, Fama–French, Brady Report, President's Working Group LTCM report, SEC/CFTC Flash Crash report, SEC Knight Capital order, Volcker Rule and Regulation SCI. Unsupported private performance, HFT market-share, generic infrastructure and broad regulatory claims removed or qualified. Historical-only scope; no investment advice.",
+      "review": "AI-assisted bounded source review. Broader historical and causal claims remain provisional.",
       "related_articles": [
         "ART-0024"
       ],
-      "next_action": "Complete a claim-by-claim citation audit and browser/rights QA before any mature/publication status. Keep the survey historical; do not add current performance, investment recommendations or unverified firm claims."
+      "next_action": "Review remaining primary records and compare alternatives before making broader historical or causal claims."
     },
     {
       "id": "ART-0050",
@@ -2768,15 +2768,15 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; both diagram rights and provenance independently unverified.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited narrative and bibliography screened; three propositions, three liberal variants, five pathways, eight historical comparison leads and six stabilizers retained. Two diagrams replaced by narrative-derived portable tables; no visual inspection or independent source audit. Two related manuscripts have zero six-token shingle overlap.",
+      "review": "AI-assisted bounded source review. Broader historical and causal claims remain provisional.",
       "related_articles": [
         "ART-0018",
         "ART-0027"
       ],
-      "next_action": "Audit primary texts and historical cases; operationalize competing transition hypotheses and comparative sampling; independently verify the two original diagrams before any visual reuse."
+      "next_action": "Review remaining primary records and compare alternatives before making broader historical or causal claims."
     },
     {
       "id": "ART-0077",
@@ -2819,15 +2819,15 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; diagram and third-party rights independently unverified.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited narrative and reference list inspected; five evidence markers, five mechanisms, seven case leads and eight policy families retained. Inherited three-marker threshold treated as unvalidated heuristic; quantitative claims withheld. Two diagrams source-only, narrative-derived tables substituted. No new external audit or visual inspection. Related source comparisons distinct.",
+      "review": "AI-assisted bounded source review. Broader historical and causal claims remain provisional.",
       "related_articles": [
         "ART-0076",
         "ART-0035"
       ],
-      "next_action": "Audit dated party programs, organizational histories and primary texts; reconstruct harmonized labor and welfare indicators; compare alternative genealogies and negative cases; independently verify both diagram assets before reuse."
+      "next_action": "Review remaining primary records and compare alternatives before making broader historical or causal claims."
     },
     {
       "id": "ART-0078",

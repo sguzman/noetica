@@ -39,13 +39,13 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; both diagram rights and provenance independently unverified.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Inherited narrative and bibliography screened; three propositions, three liberal variants, five pathways, eight historical comparison leads and six stabilizers retained. Two diagrams replaced by narrative-derived portable tables; no visual inspection or independent source audit. Two related manuscripts have zero six-token shingle overlap.",
+  "review": "AI-assisted bounded source review. Broader historical and causal claims remain provisional.",
   "related_articles": [
     "ART-0018",
     "ART-0027"
   ],
-  "next_action": "Audit primary texts and historical cases; operationalize competing transition hypotheses and comparative sampling; independently verify the two original diagrams before any visual reuse."
+  "next_action": "Review remaining primary records and compare alternatives before making broader historical or causal claims."
 }

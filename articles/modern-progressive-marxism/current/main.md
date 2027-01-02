@@ -58,7 +58,7 @@ The inherited report identifies union density, bargaining coverage, public socia
 
 Use dated, harmonized country observations, distinguish bargaining coverage from union membership and control for different institutional baselines. The original comparative statistics and recent legislative sponsorship figures are withheld pending source-level verification. Distinguish proposals from enacted law and assess alternative explanations for policy outcomes.
 
-Research locators include the [OECD social expenditure database](https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html), the inherited Korpi power-resources and employer-centered literature, Esping-Andersen's decommodification framework, Przeworski's work on socialist parties and electoral strategy, and [H.Res.109 of the 116th Congress](https://www.congress.gov/bill/116th-congress/house-resolution/109/text). Their contents have not been newly audited for this edition.
+Research locators include the [OECD social expenditure database](https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html), the inherited Korpi power-resources and employer-centered literature, Esping-Andersen's decommodification framework, Przeworski's work on socialist parties and electoral strategy, and [H.Res.109 of the 116th Congress](https://www.congress.gov/bill/116th-congress/house-resolution/109/text). The selected records are checked below. Their existence does not establish an ideological transmission pathway.
 
 ## Continuities and divergences
 
@@ -77,3 +77,13 @@ Select both positive and negative cases, distinguish causal influence from organ
 ## Editorial limits
 
 The original narrative, metadata and reference list were inspected. No new external-source audit, primary-document verification or statistical replication was performed. All linked sources are inherited research locators. The two diagram files remain source-only pending independent rights and visual verification; replacement tables preserve the surrounding argument without claiming graphical fidelity. Tracking parameters and nonportable paths are omitted from the current edition. The original text and metadata remain immutable.
+
+## Bounded institutional-source review — 2027-01-01
+
+AI-assisted review of public organizational and legislative records. No causal genealogy or membership overlap was inferred.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0077-C01 | supported | The [DSA constitution](https://www.dsausa.org/about-us/constitution/) identifies DSA’s own organization and stated commitments. | Organizational text | The published text describes the organization. | It cannot establish the beliefs of every member or elected official. | Historical versions were not compared. |
+| ART-0077-C02 | supported | The [Congressional Progressive Caucus](https://progressives.house.gov/about-the-cpc) describes a congressional caucus. | Legislative organization | A caucus and a membership organization have distinct institutional roles. | Overlapping policy positions do not establish shared membership or doctrine. | No individual affiliations were audited. |
+| ART-0077-C03 | supported | [H.Res.109](https://www.congress.gov/bill/116th-congress/house-resolution/109/text) is a House resolution concerning a Green New Deal. | 116th Congress | The text is a resolution, not a statute establishing a program. | A proposal’s language does not establish its intellectual origin. | No implementation or influence claim was tested. |

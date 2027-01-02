@@ -23,12 +23,12 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Full inherited Markdown and metadata inspected. Foundational academic papers and official reports checked, including Bachelier, Markowitz, Sharpe, Black–Scholes, Fama, Ross, Engle, Bollerslev, Fama–French, Brady Report, President's Working Group LTCM report, SEC/CFTC Flash Crash report, SEC Knight Capital order, Volcker Rule and Regulation SCI. Unsupported private performance, HFT market-share, generic infrastructure and broad regulatory claims removed or qualified. Historical-only scope; no investment advice.",
+  "review": "AI-assisted bounded source review. Broader historical and causal claims remain provisional.",
   "related_articles": [
     "ART-0024"
   ],
-  "next_action": "Complete a claim-by-claim citation audit and browser/rights QA before any mature/publication status. Keep the survey historical; do not add current performance, investment recommendations or unverified firm claims."
+  "next_action": "Review remaining primary records and compare alternatives before making broader historical or causal claims."
 }

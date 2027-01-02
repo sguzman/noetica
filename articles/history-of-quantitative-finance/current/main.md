@@ -175,3 +175,13 @@ The history is not a story of mathematics progressively eliminating uncertainty.
 This is an AI-assisted historical reconstruction of the inherited draft, whose metadata dates it May 4, 2026. The original Markdown and metadata are preserved separately with their pinned source hashes. The source's raw text diagram was replaced with a milestone table.
 
 Unsupported or weakly sourced claims about private fund returns, HFT market share, universal firm infrastructure and generalized regulatory effects were removed. Regulatory examples were narrowed to their actual scope. The revision relies on foundational academic papers and official historical or regulatory reports, but it is not an exhaustive history or a full claim-by-claim audit of every secondary reference in the source. No current market data, investment recommendations or performance forecasts are included.
+
+## Bounded regulatory history review — 2027-01-01
+
+AI-assisted check of official records. No current trading or investment performance was assessed.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0049-C01 | supported | The [SEC’s 2013 Knight Capital release](https://www.sec.gov/newsroom/press-releases/2013-222) identifies deployment and testing control failures in an equity order router. | One enforcement matter | The description concerns the SEC’s findings. | One incident does not estimate the prevalence of failures across trading firms. | The full order and later treatment were not audited. |
+| ART-0049-C02 | supported | The [Federal Reserve’s Volcker record](https://www.federalreserve.gov/supervisionreg/volcker-rule.htm) lists the December 2013 final regulations. | Regulatory chronology | This is the original finalization milestone. | Later amendments can change the operative requirements. | No current compliance determination was made. |
+| ART-0049-C03 | supported | The [SEC Regulation SCI record](https://www.sec.gov/rules-regulations/2015/12/regulation-systems-compliance-integrity) records adoption in 2014. | Market-system controls | The rule applies to defined covered entities and systems. | It does not evaluate whether a trading signal is profitable. | The full current rule and amendments were not reviewed. |

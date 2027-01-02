@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Checked the scope of the Knight Capital enforcement record, Volcker Rule and Regulation SCI.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata byte-for-byte; the pinned package contains no inherited changelog or assets.

@@ -74,3 +74,12 @@ Inherited locators: [Berlin](https://plato.stanford.edu/entries/berlin/), [Mill]
 The weaker thesis is a plausible account of recurring egalitarian contestation. The stronger thesis requires evidence of necessary or systematically more likely transitions to socialism or Marxism. The original argues against that necessity. To assess its historical generalization, define regime eligibility, transitions and time windows; include cases of retrenchment, stable institutions and non-socialist authoritarian outcomes; separate crisis effects from prior constitutional commitments.
 
 This reconstruction preserves the original theoretical distinctions and historical case structure. The narrative and bibliography were inspected in two sections. No new external source audit, econometric analysis or primary-text verification was performed; all links above are inherited locators. The two embedded illustrations remain source-only pending rights and visual verification. Their adjacent textual explanations were used to reconstruct portable tables. No claim is made that the replacement tables reproduce every graphical detail.
+
+## Bounded historical review — 2027-01-01
+
+AI-assisted check of selected historical documents. The comparative thesis remains interpretive.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0076-C01 | supported | The [1789 Declaration](https://avalon.law.yale.edu/18th_century/rightsof.asp) states rights and equality in its historical constitutional setting. | French declaration | The text is read as a declaration of principles. | Its universal language did not itself guarantee equal political participation. | Subsequent implementation and exclusions require separate study. |
+| ART-0076-C02 | supported | [UK Parliament](https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/coll-9-health1/coll-9-health/) describes Beveridge’s 1942 report as a blueprint for postwar social policy. | British welfare history | A policy proposal is distinguished from enacted measures. | The report alone does not explain each subsequent reform. | No causal comparison across regimes was performed. |
