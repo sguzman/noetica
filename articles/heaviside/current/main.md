@@ -87,6 +87,34 @@ RC = LG
 
 For a uniform line with constant positive L and C and nonnegative R and G, the propagation constant is `γ = √((R + sL)(G + sC))`. When `R/L = G/C = k`, it becomes `γ = √(LC)(s + k)` on the forward-propagating branch. This gives frequency-independent attenuation and a delay proportional to distance under the idealized model. Termination and frequency-dependent parameters can still cause distortion.
 
+### Derivation for a reflection-free forward wave
+
+Let $z$ denote distance along a uniform line and $s$ the Laplace variable. With zero initial conditions, the distributed equations are
+
+$$
+\frac{dV}{dz}=-(R+sL)I, \qquad \frac{dI}{dz}=-(G+sC)V.
+$$
+
+Differentiating the first equation and substituting the second gives
+
+$$
+\frac{d^2V}{dz^2}=(R+sL)(G+sC)V=\gamma^2 V.
+$$
+
+For $R/L=G/C=k$ with $L,C>0$ and $k\geq 0$, the forward branch has
+
+$$
+\gamma=\sqrt{LC}(s+k).
+$$
+
+At distance $d$ the forward-wave transfer factor is
+
+$$
+e^{-\gamma d}=e^{-k d\sqrt{LC}}e^{-s d\sqrt{LC}}.
+$$
+
+The first factor gives constant attenuation. The second delays the input by $d\sqrt{LC}$ in time. A reflected wave or frequency-dependent parameters can change the observed waveform. The [University of Houston notes](https://courses.egr.uh.edu/ECE/ECE6340/Class%20Notes/Topic%202%20Transmission%20Lines/Notes%207%206340%20Telegrapher%27s%20Equations.pdf#page=41) give the corresponding frequency-domain condition.
+
 A modern technical review, [“Heaviside revisited: Distortionless signal transmission through lossy media”](https://www.sciencedirect.com/science/article/pii/S037596011501052X), explicitly identifies this relation as Heaviside's design condition for a lossy line whose signal shape is preserved.
 
 The result generated a counterintuitive engineering conclusion. Resistance is bad for a line, but simply minimizing every non-capacitive effect is not the same as minimizing distortion. In realistic telephone lines `G` is small and the relation above is badly unbalanced. Raising the line's effective inductance can move the system toward much better transmission behavior. Heaviside therefore argued for **inductive loading**.
@@ -291,5 +319,6 @@ Reviewed 2027-01-01 with AI assistance. The following checks cover selected clai
 | ART-0025-C04 | supported | The distributed equations give the propagation constant shown above and reduce to a linear function of s under the stated condition. | Uniform idealized line | R, L, G and C are constant per-unit-length parameters with positive L and C and nonnegative R and G. | Frequency dependence and reflections can break waveform preservation. | Real lines may have frequency-dependent parameters and reflections. |
 | ART-0025-C05 | supported | The [Royal Society referee record](https://makingscience.royalsociety.org/items/rr_11_52/referees-report-by-joseph-john-thomson-on-a-paper-on-the-forces-stresses-and-fluxes-of-energy-in-the-electromagnetic-field-by-oliver-heaviside) identifies the paper and its 1892 publication. | One paper’s history | The archival record identifies the paper and its publication history. | A single referee report cannot represent all contemporary responses. | One report cannot characterize all responses to his operational calculus. |
 | ART-0025-C06 | supported | The [IET awards index](https://www.theiet.org/membership/library-and-archives/the-iet-archives/iet-history/awards-and-prizes-index) lists Faraday Medallists. | Professional recognition | The award index records professional recognition. | An award does not establish the priority of each result. | Recognition does not establish every historical priority claim. |
+| ART-0025-C07 | derived | The distributed equations yield $d^2V/dz^2=(R+sL)(G+sC)V$. Under $R/L=G/C=k$, the forward factor over distance $d$ is $e^{-kd\sqrt{LC}}e^{-sd\sqrt{LC}}$. | Uniform reflection-free line | Constant parameters, zero initial conditions, $L,C>0$ and $k\geq 0$. | Reflections or frequency dependence can alter the waveform. | This is an idealized derivation, not a measured cable response. |
 
 The imported text remains in `legacy/main.md`.
