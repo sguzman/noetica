@@ -3332,6 +3332,62 @@
       "kind": "related",
       "reason": "Replacing offerings can change which works receive opportunities. Attention may also shift without any offering being removed.",
       "status": "provisional"
+    },
+    {
+      "a": "residual-fiscal-rights",
+      "b": "fiscal-standing",
+      "kind": "related",
+      "reason": "A surviving fiscal claim could include a route to challenge a decision. The claim and the availability of a remedy require separate legal or normative justification.",
+      "status": "provisional"
+    },
+    {
+      "a": "residual-fiscal-rights",
+      "b": "fiscal-provenance",
+      "kind": "related",
+      "reason": "A record of allocation may help identify a proposed surviving claim. A traceable payment alone does not create a right.",
+      "status": "provisional"
+    },
+    {
+      "a": "residual-fiscal-rights",
+      "b": "taxpayer-sovereignty",
+      "kind": "related",
+      "reason": "The sovereignty proposal emphasizes contesting fiscal administration. Other residual claims need not grant a taxpayer control over spending.",
+      "status": "provisional"
+    },
+    {
+      "a": "fiscal-non-extinguishment",
+      "b": "fiscal-rights-extinction",
+      "kind": "contrast",
+      "reason": "The first proposes that collection need not end every associated claim. The second concerns which rights actually cease under a specified arrangement.",
+      "status": "provisional"
+    },
+    {
+      "a": "anti-domination",
+      "b": "shift-dependency",
+      "kind": "related",
+      "reason": "Moving dependence between providers can change effective exit options. Whether it increases domination depends on the powers and alternatives on both sides.",
+      "status": "provisional"
+    },
+    {
+      "a": "anti-domination",
+      "b": "sovereign-system-builders",
+      "kind": "related",
+      "reason": "The ability to alter a system can constrain another actor's power. System builders can also exercise power over others, so their authority needs limits.",
+      "status": "provisional"
+    },
+    {
+      "a": "compulsion-generated-rights",
+      "b": "anti-domination",
+      "kind": "related",
+      "reason": "A proposed right of review after a compulsory obligation may constrain arbitrary power. The obligation alone does not settle the content of the right.",
+      "status": "provisional"
+    },
+    {
+      "a": "revocation-asymmetry",
+      "b": "fallen-corrigibility",
+      "kind": "distinction",
+      "reason": "Unequal ability to revoke a commitment concerns the parties' options. A decision maker's capacity to accept correction can exist even when revocation powers remain unequal.",
+      "status": "provisional"
     }
   ]
 }

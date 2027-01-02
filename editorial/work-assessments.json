@@ -247,14 +247,16 @@
     "ART-0067": {
       "date": "2027-01-01",
       "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
-      "scope": "Selected case holdings and a working-paper abstract in a hypothesis about institutional advantage.",
+      "scope": "Selected judicial reasons and the working paper’s case selection, coding checks and model interpretation.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
-          "reason": "The survey distinguishes legal correctness, distributional incidence, party resources and motive.",
+          "reason": "The text distinguishes modeled gaps, raw counts, legal holdings and broader outcomes.",
           "claims": [
-            "ART-0067-C01",
-            "ART-0067-C03"
+            "ART-0067-C04",
+            "ART-0067-C05",
+            "ART-0067-C06",
+            "ART-0067-C07"
           ]
         },
         "internal_coherence": {
@@ -268,11 +270,12 @@
         },
         "evidence_or_proof": {
           "level": "partial",
-          "reason": "Selected holdings and the abstract support bounded statements. The underlying coding and full study were not replicated.",
+          "reason": "The paper and court reasons support bounded statements. No replication or systematic case review was performed.",
           "claims": [
-            "ART-0067-C01",
-            "ART-0067-C02",
-            "ART-0067-C03"
+            "ART-0067-C04",
+            "ART-0067-C05",
+            "ART-0067-C06",
+            "ART-0067-C07"
           ]
         },
         "literature_coverage": {
@@ -290,19 +293,19 @@
           "claims": []
         },
         "counterarguments": {
-          "level": "adequate",
-          "reason": "Case selection, merits and procedural posture are identified as alternatives to favoritism.",
+          "level": "partial",
+          "reason": "Coding choices and distinct judicial rationales limit generalization.",
           "claims": [
-            "ART-0067-C01",
-            "ART-0067-C03"
+            "ART-0067-C05",
+            "ART-0067-C06"
           ]
         },
         "scope_limitations": {
           "level": "adequate",
-          "reason": "The argument separates jurisdiction, merits and motive and identifies limits of the sample.",
+          "reason": "The sample and decisions do not establish motives or all platform-work outcomes.",
           "claims": [
-            "ART-0067-C02",
-            "ART-0067-C03"
+            "ART-0067-C04",
+            "ART-0067-C07"
           ]
         }
       },

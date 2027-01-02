@@ -65,3 +65,5 @@ The [review of power and procedure](PROCEDURAL-POWER-REVIEW.md) records ten prov
 The [justification and review comparison](JUSTIFICATION-AND-REVIEW.md) records nine provisional judgments about evidential states, justification and review.
 
 The [corporate reasons and allocation review](CORPORATE-MORAL-ALLOCATION-REVIEW.md) records nine provisional comparisons.
+
+The [fiscal review and power comparison](FISCAL-REVIEW-AND-POWER.md) records eight provisional judgments.

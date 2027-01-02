@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Checked the study’s sample, model interpretation and overlap table. Compared the Canadian and UK Uber decisions against the court reasons. Linked related work on judicial selection and institutional dependence.
+
 ## 0.2.1 — 2027-01-01
 
 - Corrected the NBER study’s reported result to distinguish party polarization from an overall trend. Checked Brown and Ford holdings.

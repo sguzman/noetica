@@ -30,7 +30,7 @@ Selected passages in ART-0014 and 0025 were edited for the controlled register. 
 
 The work-level assessment ledger records seven separate axes for 102 works. ART-0038 retains its separate bounded passage audit; a work-level record has not been added. The latest additions cover ART-0050, 0060, 0079, 0101 and 0102. The latest additions cover ART-0057, 0061, 0070, 0088 and 0092. The latest additions cover ART-0001, 0002, 0051, 0055 and 0103. The latest additions cover ART-0013, 0023, 0027 and 0064. The latest additions cover ART-0014, 0024, 0025 and 0026. The latest assessment covers the bounded legal and chronological checks in ART-0032. The latest additions cover ART-0049, 0053 and 0056. The latest additions cover ART-0031, 0034, 0052 and 0054, with bounded historical, comparative and engineering-standard scopes. The most recent additions cover ART-0039, 0044, 0066, 0073, 0096, 0065, 0069, 0042, 0087, 0081, 0047, 0078, 0093, 0094 and 0095. Each assessment applies only to its stated scope. Other works remain unassessed at this level. The site displays dated, AI-assisted judgments and their claim references.
 
-C06 has 476 provisional public pair judgments, including reviews of institutional access, cultural interpretation, self-regulation, adversarial verification, calibration, record integrity, inquiry stopping rules and monetary ownership and narrative interpretation. Source relationships and identities remain unchanged. Earlier formatting work corrected selected mathematical notation and control characters. ART-0050 and ART-0079 retain bounded historical and executive-pay checks. ART-0051 rechecks a BEA table. ART-0056 records IRS guidance and the December 29 DEA procedural order.
+C06 has 484 provisional public pair judgments, including reviews of institutional access, cultural interpretation, self-regulation, adversarial verification, calibration, record integrity, inquiry stopping rules and monetary ownership and narrative interpretation. Source relationships and identities remain unchanged. Earlier formatting work corrected selected mathematical notation and control characters. ART-0050 and ART-0079 retain bounded historical and executive-pay checks. ART-0051 rechecks a BEA table. ART-0056 records IRS guidance and the December 29 DEA procedural order.
 
 ART-0013 distinguishes textual publication and reception from disputed delivery circumstances. ART-0064 adds hypothetical wage-bill and policy-comparison calculations with explicit assumptions.
 
@@ -65,6 +65,8 @@ ART-0054 adds a bounded IEC scope check and an illustrative drive-and-motor powe
 ART-0035 checks the Business Roundtable announcement and NAFSA’s estimation method. The article distinguishes modeled jobs from observed hires and leaves firm motives unverified. C06 adds nine comparisons of corporate reasons and allocation. The January 2 DEA listing recheck found no new final disposition on that listing.
 
 ART-0034 received a targeted C04 pass on its summary, introduction and synthesis. Unsupported bibliometric results were removed. Remaining historical claims and source locators are provisional. A register scan covered all 103 editable bodies and flagged 15 for inspection, including quotation and bibliography false positives.
+
+ART-0067 now checks selected study coding and model results and the Canadian and UK Uber reasons. C06 adds eight provisional comparisons and links the judicial-outcomes article to related institutional research.
 
 ## Verification
 
