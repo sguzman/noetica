@@ -1393,6 +1393,873 @@
         }
       },
       "generative_potential": "The scoped findings identify specific questions for further source or independent review."
+    },
+    "ART-0039": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "The corporate-study example only.",
+      "axes": {
+        "definitional_precision": {
+          "level": "partial",
+          "reason": "The proposal separates authority and motives, but the regional category remains unvalidated.",
+          "claims": [
+            "ART-0039-C01"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The study is not used to infer a regional coalition.",
+          "claims": [
+            "ART-0039-C01"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "A public summary is available. The data and full methods were not audited.",
+          "claims": [
+            "ART-0039-C01"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The working-paper record supplies one bounded source.",
+          "claims": [
+            "ART-0039-C01"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Other explanations and actual implementation remain open.",
+          "claims": [
+            "ART-0039-C01"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The study concerns selected firms and does not establish personal motives.",
+          "claims": [
+            "ART-0039-C01"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0044": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Normative framework for institutional commitments.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Commitment, capacity and implementation are distinguished.",
+          "claims": [
+            "ART-0044-C01",
+            "ART-0044-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The hypothetical example separates a statement from a functioning review.",
+          "claims": [
+            "ART-0044-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "not-applicable",
+          "reason": "The example is hypothetical and the criterion normative. No institution was empirically assessed.",
+          "claims": [
+            "ART-0044-C01",
+            "ART-0044-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "unassessed",
+          "reason": "No external empirical literature was reviewed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "An informal process or limited resources can alter the interpretation.",
+          "claims": [
+            "ART-0044-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The framework makes no legal finding about a school.",
+          "claims": [
+            "ART-0044-C01",
+            "ART-0044-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0066": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Reception study and the distinction between identification and endorsement.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Identification and moral judgment are treated separately.",
+          "claims": [
+            "ART-0066-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The proposed interpretation is compatible with different audience responses.",
+          "claims": [
+            "ART-0066-C01",
+            "ART-0066-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "One abstract describes a reception study. The six proposed cases were not measured.",
+          "claims": [
+            "ART-0066-C01",
+            "ART-0066-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "A study abstract was checked without a full reception-literature audit.",
+          "claims": [
+            "ART-0066-C01"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Fandom and enjoyment can differ from endorsement.",
+          "claims": [
+            "ART-0066-C01",
+            "ART-0066-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The sample does not establish a general gender effect.",
+          "claims": [
+            "ART-0066-C01"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0073": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "The Kennedy decision as one documentary case.",
+      "axes": {
+        "definitional_precision": {
+          "level": "partial",
+          "reason": "The case disposition is distinct from institutional trust and place attachment.",
+          "claims": [
+            "ART-0073-C01"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "A judicial outcome is not used to infer a population-wide cause.",
+          "claims": [
+            "ART-0073-C01"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The docket establishes disposition. The regional thesis remains untested.",
+          "claims": [
+            "ART-0073-C01"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The official docket and opinion were identified. A broader case audit remains open.",
+          "claims": [
+            "ART-0073-C01"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The dissent indicates disagreement over context.",
+          "claims": [
+            "ART-0073-C01"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The individual case cannot establish general religious or regional experience.",
+          "claims": [
+            "ART-0073-C01"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0096": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Illustrative consistency test for film criticism.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The example distinguishes a rule violation from missing information.",
+          "claims": [
+            "ART-0096-C01"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The possible concealed key explains why the inference is conditional.",
+          "claims": [
+            "ART-0096-C01"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "not-applicable",
+          "reason": "The scene is fictional and serves as a logical illustration.",
+          "claims": [
+            "ART-0096-C01"
+          ]
+        },
+        "literature_coverage": {
+          "level": "unassessed",
+          "reason": "No comprehensive source review of the critic was conducted.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "A later reveal can resolve an apparent contradiction.",
+          "claims": [
+            "ART-0096-C01"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The example is not attributed to the critic.",
+          "claims": [
+            "ART-0096-C01"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0065": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Published abstracts on gender-status threat.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Task responses are separated from social recognition over time.",
+          "claims": [
+            "ART-0065-C01",
+            "ART-0065-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The experiments do not establish a historical labor-market mechanism.",
+          "claims": [
+            "ART-0065-C01",
+            "ART-0065-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The abstracts report bounded studies. Full methods and replication remain unaudited.",
+          "claims": [
+            "ART-0065-C01",
+            "ART-0065-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two study abstracts were rechecked.",
+          "claims": [
+            "ART-0065-C01",
+            "ART-0065-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "A visible display can have several functions.",
+          "claims": [
+            "ART-0065-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The results are limited to studied settings and tasks.",
+          "claims": [
+            "ART-0065-C01",
+            "ART-0065-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0069": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Card and colleagues' child and adolescent meta-analysis.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Direct and indirect measures are distinguished from motive.",
+          "claims": [
+            "ART-0069-C01",
+            "ART-0069-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The reported association does not establish a Jungian mechanism.",
+          "claims": [
+            "ART-0069-C01",
+            "ART-0069-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The published abstract supports the stated findings. No estimates were replicated.",
+          "claims": [
+            "ART-0069-C01",
+            "ART-0069-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "One meta-analysis was checked at abstract level.",
+          "claims": [
+            "ART-0069-C01"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Correlated forms can have different associations and motives.",
+          "claims": [
+            "ART-0069-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The findings do not establish an adult personality type.",
+          "claims": [
+            "ART-0069-C01",
+            "ART-0069-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0042": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Award and grant records in the Neil Young case.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Recognition and material outcomes are distinguished.",
+          "claims": [
+            "ART-0042-C01",
+            "ART-0042-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "Institutional records do not establish personal motives.",
+          "claims": [
+            "ART-0042-C01",
+            "ART-0042-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The award and grant totals are documented. Impact is unmeasured.",
+          "claims": [
+            "ART-0042-C01",
+            "ART-0042-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two institutional records were rechecked.",
+          "claims": [
+            "ART-0042-C01",
+            "ART-0042-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Recognition can coexist with substantive advocacy.",
+          "claims": [
+            "ART-0042-C01",
+            "ART-0042-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The grant total is organizationally reported and not attributed to Young.",
+          "claims": [
+            "ART-0042-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0087": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Descriptive voting patterns and the conservation analogy.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Aggregate membership and individual transfers are separate quantities.",
+          "claims": [
+            "ART-0087-C01",
+            "ART-0087-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The counterexample shows why equal totals do not identify transfers.",
+          "claims": [
+            "ART-0087-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The logical example is checkable. No individual transitions were measured.",
+          "claims": [
+            "ART-0087-C01",
+            "ART-0087-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The WID overview was inspected without reproducing its underlying data.",
+          "claims": [
+            "ART-0087-C01"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Entry and exit can produce the same aggregate changes.",
+          "claims": [
+            "ART-0087-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Membership is not a measure of radicalism.",
+          "claims": [
+            "ART-0087-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0081": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "A specific quintic and the characteristic-zero solvability criterion.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "An individual radical solution is distinguished from a general formula.",
+          "claims": [
+            "ART-0081-C01",
+            "ART-0081-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The example is consistent with the theorem's quantification.",
+          "claims": [
+            "ART-0081-C01",
+            "ART-0081-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The example is checkable and the criterion is sourced. The general theorem is not proved.",
+          "claims": [
+            "ART-0081-C01",
+            "ART-0081-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Milne's theorem was checked for this criterion only.",
+          "claims": [
+            "ART-0081-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "A solvable quintic does not refute the impossibility of a general formula.",
+          "claims": [
+            "ART-0081-C01"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The criterion states the characteristic-zero condition.",
+          "claims": [
+            "ART-0081-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0047": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Coase's coordination argument and the OSI definition.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Organization costs and license conditions are separate concepts.",
+          "claims": [
+            "ART-0047-C01",
+            "ART-0047-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "Neither source is taken as proof of managerial capture.",
+          "claims": [
+            "ART-0047-C01",
+            "ART-0047-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The original theory and definition support bounded claims, not a firm-level causal test.",
+          "claims": [
+            "ART-0047-C01",
+            "ART-0047-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Coase and OSI were checked for the specific claims.",
+          "claims": [
+            "ART-0047-C01",
+            "ART-0047-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Open licensing can coexist with concentrated governance.",
+          "claims": [
+            "ART-0047-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The source checks do not measure accountability.",
+          "claims": [
+            "ART-0047-C01",
+            "ART-0047-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0078": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Orwell's terminology and the San Remo allocation.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The author's distinction is identified as a particular usage.",
+          "claims": [
+            "ART-0078-C01"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The 1920 allocation is distinguished from the earlier agreement.",
+          "claims": [
+            "ART-0078-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Two documentary checks support the bounded descriptions.",
+          "claims": [
+            "ART-0078-C01",
+            "ART-0078-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The essay and official historical note were checked. Maps and wider history remain open.",
+          "claims": [
+            "ART-0078-C01",
+            "ART-0078-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Other definitions and later boundary decisions qualify the argument.",
+          "claims": [
+            "ART-0078-C01",
+            "ART-0078-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The dates do not establish a causal account of conflict.",
+          "claims": [
+            "ART-0078-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0093": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Bibliographic distinction between composition and publication.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Composition, first publication and consulted edition are distinct.",
+          "claims": [
+            "ART-0093-C01",
+            "ART-0093-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The two archive records are used with their date qualifications.",
+          "claims": [
+            "ART-0093-C01",
+            "ART-0093-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Archive metadata supports the dates. Original printings were not inspected.",
+          "claims": [
+            "ART-0093-C01",
+            "ART-0093-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two landing pages were checked without a translation audit.",
+          "claims": [
+            "ART-0093-C01",
+            "ART-0093-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Later editions can differ from first publication.",
+          "claims": [
+            "ART-0093-C01",
+            "ART-0093-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The records do not validate all annotations or translations.",
+          "claims": [
+            "ART-0093-C01",
+            "ART-0093-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0094": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Publication chronology and the limits of reception inference.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Writing and public availability are separated.",
+          "claims": [
+            "ART-0094-C01",
+            "ART-0094-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "A date of composition is not treated as evidence of reception.",
+          "claims": [
+            "ART-0094-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The archive dates are documented. Historical reception remains untested.",
+          "claims": [
+            "ART-0094-C01",
+            "ART-0094-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two archive records were checked at landing-page level.",
+          "claims": [
+            "ART-0094-C01",
+            "ART-0094-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "A later edition may differ from the first publication.",
+          "claims": [
+            "ART-0094-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No inference about particular parties or schools follows.",
+          "claims": [
+            "ART-0094-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0095": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Noncommuting matrices and RFC 20 document identity.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "A matrix product and a character-encoding table are distinguished.",
+          "claims": [
+            "ART-0095-C01",
+            "ART-0095-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The two products demonstrate noncommutativity for the example.",
+          "claims": [
+            "ART-0095-C01"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The matrix calculation is checkable. The historical genealogy remains unverified.",
+          "claims": [
+            "ART-0095-C01",
+            "ART-0095-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The RFC record establishes its topic only.",
+          "claims": [
+            "ART-0095-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Some matrices commute, and tabular similarity does not imply transmission.",
+          "claims": [
+            "ART-0095-C01",
+            "ART-0095-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The example does not establish a cultural or historical genealogy.",
+          "claims": [
+            "ART-0095-C01",
+            "ART-0095-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
     }
   }
 }
