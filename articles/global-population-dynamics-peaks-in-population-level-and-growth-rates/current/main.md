@@ -179,3 +179,13 @@ The historical growth-rate peak and all country examples still require a series-
 - Assumption: Interpret the values as WPP 2024 model outputs.
 - Limitation or objection: Alternative fertility trajectories can change the timing and level.
 - Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+
+## Additional bounded checks — 2027-01-02
+
+AI-assisted review of the WPP summary and the discrete identity. Independent review remains pending.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0026-C02 | supported | The [WPP 2024 summary](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf) groups 63 countries and areas with peaks before 2024, 48 with projected peaks in 2025–2054 and 126 likely to grow through 2054. | WPP country groups | The groups use the report’s definitions. | A projected peak can shift with new assumptions. | No country series was recomputed. |
+| ART-0026-C03 | derived | Rearranging $g=(P_1-P_0)/P_0$ gives $P_1-P_0=gP_0$. | Discrete proportional change | $P_0>0$. | A smaller rate can still yield a larger absolute change when the base is larger. | This identity does not identify the UN’s rate convention. |
+| ART-0026-C04 | supported | The [WPP summary](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf) estimates an 80% probability of a global peak during the century. | Model-based peak probability | The probability concerns a peak within the century. | The central trajectory’s peak year is a different quantity. | The estimate does not establish the actual peak year or level. |

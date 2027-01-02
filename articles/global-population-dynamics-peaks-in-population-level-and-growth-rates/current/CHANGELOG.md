@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.3 — 2027-01-02
+
+- Assigned claim IDs and explicit assumptions and limitations to the country-group, growth-identity and peak-probability checks.
+
 ## 0.2.2 — 2027-01-02
 
 - Checked country-group counts and the scope of the UN peak probability against the WPP summary.
