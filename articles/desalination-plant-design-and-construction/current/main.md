@@ -58,7 +58,7 @@ The inherited report's numerical energy, recovery and plant-cost examples are no
 
 ## Drinking-water safety and post-treatment
 
-Desalinated water must be safe at the point of consumption, not merely low in salinity at the plant outlet. The WHO's 2026 edition of its *Guidelines for Drinking-water Quality* emphasizes health-based targets, risk-based management and independent surveillance from source to consumer. WHO's desalination-specific guidance also discusses chemical and microbial risks associated with source-water quality, treatment, blending and distribution.
+Desalinated water must be safe at the point of consumption, not merely low in salinity at the plant outlet. The WHO’s [fourth edition of *Guidelines for drinking-water quality*, incorporating the first, second and third addenda (2026)](https://www.who.int/publications/i/item/9789240121225) emphasizes health-based targets, risk-based management and independent surveillance from source to consumer. WHO's desalination-specific guidance also discusses chemical and microbial risks associated with source-water quality, treatment, blending and distribution.
 
 Relevant issues include:
 
@@ -164,3 +164,13 @@ No plant-specific process design, mass or energy balance, structural or pressure
 - Assumption: The description is general across treatment applications.
 - Limitation or objection: Site conditions determine treatment and discharge requirements.
 - Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+
+## Bounded water-quality and permitting review — 2027-01-01
+
+AI-assisted review of official guidance and public program descriptions. No plant-specific safety or permit determination was made.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0053-C02 | supported | [WHO’s 2026 publication record](https://www.who.int/publications/i/item/9789240121225) identifies the fourth edition incorporating three addenda and describes a framework for water safety. | Global guidance | WHO guidance informs national standards and local assessment. | Guidance does not by itself establish a jurisdiction’s legal limits. | No site water-quality data were reviewed. |
+| ART-0053-C03 | supported | [California’s Ocean Plan desalination program](https://www.waterboards.ca.gov/water_issues/programs/ocean/desalination/) describes provisions for seawater intakes and brine discharges. | California seawater facilities | The proposed facility falls under the applicable Ocean Plan provisions. | Other locations and brackish-water projects may have different requirements. | No individual permit or project-specific mitigation decision was reviewed. |
+| ART-0053-C04 | supported | [EPA’s NPDES overview](https://www.epa.gov/npdes/npdes-permit-basics) describes permit requirements for point-source pollutant discharges to waters of the United States. | U.S. discharge permitting | The discharge meets the relevant statutory and regulatory definitions. | A different disposal route may trigger different authorities or no NPDES permit. | Jurisdiction and permit conditions require case-specific review. |

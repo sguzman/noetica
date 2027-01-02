@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.3.2 — 2027-01-01
+
+- Checked the public IEC and UL scope statements, including limits of electrical control evaluation.
+
 ## 0.3.1 — 2027-01-01
 
 - Normalized mathematical notation for the site’s Markdown renderer. The change preserves the intended formulas and makes no new claim assessment.

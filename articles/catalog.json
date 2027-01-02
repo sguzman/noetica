@@ -1823,11 +1823,11 @@
       "source_date_note": "Inherited report dated 2026-04-04; the current edition is a safety-scoped conceptual review dated 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no external diagrams or assets imported; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.3.1",
+      "revision": "0.3.2",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "DOE testing and certification overview checked. No design or installation has been independently validated.",
-      "next_action": "Verify the scope of each cited standard and obtain qualified engineering review before any design use."
+      "review": "AI-assisted bounded review of selected public guidance and standards scopes. No engineering validation or independent review has been performed.",
+      "next_action": "Obtain qualified independent review of any proposed design, safety case and jurisdiction-specific requirements."
     },
     {
       "id": "ART-0053",
@@ -1856,11 +1856,11 @@
       "source_date_note": "Inherited report dated 2026-04-11; the current edition is a safety-scoped conceptual review dated 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no external diagrams or assets imported; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.3.0",
+      "revision": "0.3.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "EPA overview checked for membrane separation and residuals considerations. Site-specific design and compliance remain unverified.",
-      "next_action": "Check drinking-water and discharge requirements for a defined jurisdiction with qualified review."
+      "review": "AI-assisted bounded review of selected public guidance and standards scopes. No engineering validation or independent review has been performed.",
+      "next_action": "Obtain qualified independent review of any proposed design, safety case and jurisdiction-specific requirements."
     },
     {
       "id": "ART-0054",

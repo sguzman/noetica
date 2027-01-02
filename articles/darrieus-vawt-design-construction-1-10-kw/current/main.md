@@ -149,3 +149,13 @@ No independent engineering design, structural calculation, CFD/FEA validation, p
 - Assumption: The statement concerns testing scope, not a particular machine.
 - Limitation or objection: A certified model does not resolve all site-specific risks.
 - Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+
+## Bounded standards review — 2027-01-01
+
+AI-assisted review of the public scope statements. The full standards and any particular turbine design were not validated.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0052-C02 | supported | [IEC 61400-2:2013](https://webstore.iec.ch/en/publication/5433) describes safety and engineering-integrity requirements for small wind turbines under specified external conditions. | Standard scope | The turbine falls within the standard’s defined scope. | A different turbine class or site may require other standards and analyses. | The public description does not establish compliance of a design. |
+| ART-0052-C03 | supported | [UL 6142, edition 2, section 1.3](https://www.shopulstandards.com/ProductDetail.aspx?productId=UL6142_2_S_20251211) excludes mechanical and structural integrity and verification that controls maintain safe mechanical limits. | Electrical safety scope | The edition and product category match the proposed evaluation. | Electrical evaluation alone cannot establish structural safety. | No product certification or mechanical verification was performed. |
+| ART-0052-C04 | supported | [UL 6142, section 1.2](https://www.shopulstandards.com/ProductDetail.aspx?productId=UL6142_2_S_20251211) limits evaluation of control and protection functions to specified limits and response times for electrical shock and fire. | Control evaluation | The manufacturer’s stated limits are available. | Those limits may not demonstrate safe behavior under all mechanical loads. | Site-specific load cases and the full standard require separate review. |

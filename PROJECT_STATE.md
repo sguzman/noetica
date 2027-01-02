@@ -10,6 +10,8 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
+ART-0052 and ART-0053 now record bounded checks of wind-turbine standard scopes and water guidance and permitting scopes. No design or permit has been validated.
+
 ART-0031 and ART-0034 received bounded checks for mathematical scope, award history and cross-cultural interpretation. Independent review remains open.
 
 ART-0011–0022 scoped assessments now distinguish assumptions from their other fields. These changes document the existing checks.

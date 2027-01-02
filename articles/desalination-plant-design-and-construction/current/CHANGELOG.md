@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.3.1 — 2027-01-01
+
+- Clarified the WHO edition and checked the public WHO, California and EPA guidance scopes.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata byte-for-byte; no inherited changelog or assets were present in the pinned package.
