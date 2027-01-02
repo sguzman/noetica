@@ -4,7 +4,7 @@
 
 Population **level** and population **growth rate** are different quantities, and their peaks occur at very different times. The world population is still increasing, so its highest observed level is the present-era level. By contrast, the *rate* at which the world population grows peaked more than six decades ago.
 
-The United Nations global demographic revision used here is **World Population Prospects 2024 (WPP 2024)**. A January 2026 interim update corrected population estimates and medium projections for Togo only; it explicitly left all other locations and global and regional aggregates unchanged. The same release postponed the next full World Population Prospects revision until **11 July 2027**. The interim note leaves global and regional aggregates unchanged. [UN Population Division, *World Population Prospects 2024*](https://www.un.org/development/desa/pd/world-population-prospects-2024); [UN Population Division, *World Population Prospects 2024: Interim Update*](https://population.un.org/wpp/assets/Files/WPP2024_Release-Note-rev1.pdf)
+The United Nations global demographic revision used here is **World Population Prospects 2024 (WPP 2024)**. A January 2026 interim update corrected population estimates and medium projections for Togo only; it explicitly left all other locations and global and regional aggregates unchanged. The same release postponed the next full World Population Prospects revision until **11 July 2027**. [UN Population Division, *World Population Prospects 2024*](https://www.un.org/development/desa/pd/world-population-prospects-2024); [UN Population Division, *World Population Prospects 2024: Interim Update*](https://population.un.org/wpp/assets/Files/WPP2024_Release-Note-rev1.pdf)
 
 The main findings are:
 
@@ -44,6 +44,8 @@ Thus the world passed **peak percentage growth** in the 1960s while remaining de
 ### 1.3 Absolute annual increase is a third quantity
 
 A third quantity is the absolute number of people added in a year. It differs from both the level and the percentage growth rate because the same percentage applied to a larger population produces a larger absolute change.
+
+For a discrete interval with positive starting population $P_0$, define proportional change as $g=(P_1-P_0)/P_0$. The absolute change is then $gP_0$. In an illustrative example, growth of 2% from 100 million adds 2 million, while growth of 1.5% from 200 million adds 3 million. This identity uses a simple discrete rate and does not specify the UN’s estimation method.
 
 This report does not assign an exact historical peak year to annual absolute population increase. Doing so requires a consistent annual series and a clearly specified convention for measuring the interval. The central analytical point does not depend on that additional statistic: level, percentage growth and absolute annual change are separate measures and should not be interchanged.
 
@@ -163,6 +165,9 @@ This framework resolves the apparent contradiction between headlines about conti
 | 2024 estimate and central peak | The [UN summary](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf) reports about 8.2 billion in 2024 and a projected peak near 10.3 billion in the mid-2080s. These are rounded figures. |
 | Peak probability | The same summary gives an estimated 80% probability of a peak within the century. It is a model-based probability and does not establish the outcome. |
 | Interim update | The [19 January 2026 release note](https://population.un.org/wpp/assets/Files/WPP2024_Release-Note-rev1.pdf) limits corrections to Togo and leaves global and regional aggregates unchanged. It schedules the next full revision for 11 July 2027. |
+| Country groups | The [UN summary](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf) groups 63 countries and areas with peaks before 2024, 48 with projected peaks in 2025–2054 and 126 likely to grow through 2054. These are WPP 2024 classifications. |
+| Absolute change | For $P_0>0$ and the defined discrete rate $g$, rearranging the definition gives $P_1-P_0=gP_0$. The example above is hypothetical and does not reproduce a UN estimate. |
+| Probability of a peak | The [UN summary](https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf) assigns an estimated 80% probability to a peak during the century. It does not assign 80% probability to the central peak year or level. |
 
 The historical growth-rate peak and all country examples still require a series-level check. No underlying dataset was independently recomputed.
 

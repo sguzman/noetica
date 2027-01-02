@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Checked country-group counts and the scope of the UN peak probability against the WPP summary.
+- Added a discrete growth identity with a hypothetical example. Historical rates were not recomputed.
+
 ## 0.2.1 — 2027-01-01
 
 - Normalized mathematical notation for the site’s Markdown renderer. The change preserves the intended formulas and makes no new claim assessment.
