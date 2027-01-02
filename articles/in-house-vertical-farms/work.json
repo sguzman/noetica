@@ -25,7 +25,7 @@
   "source_date_note": "Inherited report dated 2026-04-04; current case-study update dated 2026-12-12.",
   "rights": "CC0-1.0 declared in inherited metadata; no external images or missing absolute-path assets imported; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.2",
+  "revision": "0.2.3",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
   "review": "AI-assisted bounded source review. No independent empirical or engineering validation was performed.",
