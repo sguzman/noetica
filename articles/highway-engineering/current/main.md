@@ -190,3 +190,12 @@ The [FHWA current edition](https://mutcd.fhwa.dot.gov/kno_11th_Editionr1.htm) id
 | ART-0059-C04 | supported | FHWA identifies Revision 1 of the 11th Edition as effective March 5, 2026. | Federal publication date | The current FHWA edition page identifies the version. | State supplements may differ. | No particular state adoption was verified. |
 | ART-0059-C05 | supported | Part 1, section 1B.01, includes qualifying private roads and excludes specified facilities. | Federal manual applicability | Public access conditions matter. | Private ownership alone cannot settle applicability. | No specific site was classified. |
 | ART-0059-C06 | supported | Section 1A.05 distinguishes the MUTCD from a roadway design manual. | Document function | Design guidance depends on the application. | A traffic-control decision can interact with geometric design. | No design was reviewed. |
+
+## Historical test scope — 2027-01-02
+
+The [AASHO Road Test report](https://onlinepubs.trb.org/onlinepubs/sr/sr61b.pdf) describes six loops, with different traffic and observation purposes. The [FHWA history](https://highways.fhwa.dot.gov/highway-history/interstate-system/50th-anniversary/aasho-road-test) dates test traffic to October 1958 through November 1960 at the Illinois site. The test provides evidence about the structures and conditions examined there. Applying its results elsewhere requires considering differences in traffic, climate, materials and local design requirements.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0059-C07 | supported | [Report 2, §1.1.2](https://onlinepubs.trb.org/onlinepubs/sr/sr61b.pdf) distinguishes the traffic loops and an auxiliary observation loop. | Test layout | The report describes the original experiment. | The loops served different loading and observation purposes. | The layout does not establish performance at another site. |
+| ART-0059-C08 | supported | [FHWA](https://highways.fhwa.dot.gov/highway-history/interstate-system/50th-anniversary/aasho-road-test) dates test traffic from October 1958 to November 1960. | Test chronology | The dates concern the test traffic period. | Construction began earlier. | No modern design threshold follows from these dates. |

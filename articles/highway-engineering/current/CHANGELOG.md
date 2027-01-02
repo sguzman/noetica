@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.2.3 — 2027-01-02
+
+- Checked the original AASHO test report and FHWA chronology.
+- Distinguished historical test conditions from site-specific design requirements.
+
 ## 0.2.2 — 2027-01-02
 
 - Checked the current FHWA edition and clarified applicability to private roads open to public travel, exclusions and the distinction from roadway design guidance.

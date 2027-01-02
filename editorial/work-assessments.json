@@ -1010,7 +1010,9 @@
           "claims": [
             "ART-0059-C04",
             "ART-0059-C05",
-            "ART-0059-C06"
+            "ART-0059-C06",
+            "ART-0059-C07",
+            "ART-0059-C08"
           ]
         },
         "literature_coverage": {
@@ -1018,7 +1020,9 @@
           "reason": "The federal manual was checked. State supplements and project documents were not.",
           "claims": [
             "ART-0059-C04",
-            "ART-0059-C05"
+            "ART-0059-C05",
+            "ART-0059-C07",
+            "ART-0059-C08"
           ]
         },
         "counterarguments": {
@@ -1035,7 +1039,9 @@
           "claims": [
             "ART-0059-C04",
             "ART-0059-C05",
-            "ART-0059-C06"
+            "ART-0059-C06",
+            "ART-0059-C07",
+            "ART-0059-C08"
           ]
         },
         "originality": {
