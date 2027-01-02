@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Linked the official Supreme Court opinion and checked the docket disposition.
+
 ## 0.2.0 — 2026-12-13
 
 - Preserved inherited Markdown and metadata.

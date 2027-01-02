@@ -23,9 +23,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party rights not independently reassessed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Narrowed hypothesis-led reconstruction; seven source records inspected with explicit access depth. Historical genealogy, coalition hypothesis and empirical generalization unvalidated.",
+  "review": "Narrowed hypothesis-led reconstruction; seven source records inspected with explicit access depth. Historical genealogy, coalition hypothesis and empirical generalization unvalidated. Rechecked the Stanford study summary and limited its use to the studied firms.",
   "next_action": "Verify original historical and speech attributions; construct primary-source genealogy and comparative corpus; inspect full corporate studies and methods; compare ART-0013, ART-0028, ART-0035 and ART-0036 without treating overlapping hypotheses as corroboration."
 }

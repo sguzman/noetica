@@ -30,3 +30,11 @@ No single review establishes a universal rule. Check the original videos and cou
 - [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/mauler/main.md)
 
 Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional.
+
+## Illustrative consistency test — 2027-01-02
+
+In a fictional example, a story establishes that a door cannot open without a key. A later scene shows it opening. A contradiction requires the same door, rule and circumstances, with no key or other permitted mechanism. A concealed key or an explicitly revised rule could resolve the apparent conflict. The example illustrates a method. It is not a quotation or an attribution to the named critic.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0096-C01 | hypothetical | A rule and an apparent violation require comparison of the same circumstances. | Fictional example | The rule is universal within the example. | A later reveal may supply a missing condition. | No scene or critic's position was independently audited. |

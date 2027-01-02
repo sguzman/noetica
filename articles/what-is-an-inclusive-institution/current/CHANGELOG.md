@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Added a hypothetical example distinguishing commitment, implementation and legal inference.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved the original Markdown and article metadata byte-for-byte under normalized local filenames; recorded exact source filenames and Git blob hashes. No inherited changelog exists in the pinned package.

@@ -23,10 +23,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Inherited analytical sections inspected; four indexed scholarly records checked. Six case leads, ten coding categories and five hypotheses retained; mismatched citations, raw diagrams, unverified metrics and prompt residue removed. No new primary script inspection or audience measurement. Distinct scope from ART-0065; prior companion comparison Jaccard 0.00008.",
+  "review": "Inherited analytical sections inspected; four indexed scholarly records checked. Six case leads, ten coding categories and five hypotheses retained; mismatched citations, raw diagrams, unverified metrics and prompt residue removed. No new primary script inspection or audience measurement. Distinct scope from ART-0065; prior companion comparison Jaccard 0.00008. Checked the Janicke–Raney study abstract and its sample limits.",
   "related_articles": [
     "ART-0065"
   ],

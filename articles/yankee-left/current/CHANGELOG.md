@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Rechecked the Stanford study summary and limited its use to the studied firms.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved original text and metadata exactly; no inherited changelog.

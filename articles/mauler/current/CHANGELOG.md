@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Added a fictional example separating contradiction from an unresolved reveal.
+
 ## 0.2.0 — 2026-12-23
 
 - Preserved source text and metadata.

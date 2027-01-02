@@ -1363,10 +1363,10 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party rights not independently reassessed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Narrowed hypothesis-led reconstruction; seven source records inspected with explicit access depth. Historical genealogy, coalition hypothesis and empirical generalization unvalidated.",
+      "review": "Narrowed hypothesis-led reconstruction; seven source records inspected with explicit access depth. Historical genealogy, coalition hypothesis and empirical generalization unvalidated. Rechecked the Stanford study summary and limited its use to the studied firms.",
       "next_action": "Verify original historical and speech attributions; construct primary-source genealogy and comparative corpus; inspect full corporate studies and methods; compare ART-0013, ART-0028, ART-0035 and ART-0036 without treating overlapping hypotheses as corroboration."
     },
     {
@@ -1520,10 +1520,10 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; no external quotations in reviewed body; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown inspected; AI-assisted normative reconstruction and preliminary claim classification, no empirical literature review or independent validation.",
+      "review": "Full inherited Markdown inspected; AI-assisted normative reconstruction and preliminary claim classification, no empirical literature review or independent validation. Added a hypothetical example distinguishing commitment, implementation and legal inference.",
       "next_action": "Define inclusion with affected communities, distinguish enforceable obligations from aspirational commitments, examine documented institutional cases and counterexamples, and compare related queue proposals."
     },
     {
@@ -2355,10 +2355,10 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited analytical sections inspected; four indexed scholarly records checked. Six case leads, ten coding categories and five hypotheses retained; mismatched citations, raw diagrams, unverified metrics and prompt residue removed. No new primary script inspection or audience measurement. Distinct scope from ART-0065; prior companion comparison Jaccard 0.00008.",
+      "review": "Inherited analytical sections inspected; four indexed scholarly records checked. Six case leads, ten coding categories and five hypotheses retained; mismatched citations, raw diagrams, unverified metrics and prompt residue removed. No new primary script inspection or audience measurement. Distinct scope from ART-0065; prior companion comparison Jaccard 0.00008. Checked the Janicke–Raney study abstract and its sample limits.",
       "related_articles": [
         "ART-0065"
       ],
@@ -2620,10 +2620,10 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed. Referenced cover absent.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Major section screening over two iterations; not full sentence-level review. Six constructs, eight frameworks, five case dispositions, six rivals and six falsification tests retained. Unidentified Ohio case excluded from evidence; confidence ratings removed. Four targeted external records checked; full audit pending. Four related source shingle comparisons distinct.",
+      "review": "Major section screening over two iterations; not full sentence-level review. Six constructs, eight frameworks, five case dispositions, six rivals and six falsification tests retained. Unidentified Ohio case excluded from evidence; confidence ratings removed. Four targeted external records checked; full audit pending. Four related source shingle comparisons distinct. Linked the official Supreme Court opinion and checked the docket disposition.",
       "related_articles": [
         "ART-0019",
         "ART-0016",
@@ -3572,10 +3572,10 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional.",
+      "review": "Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional. Added a fictional example separating contradiction from an unresolved reveal.",
       "related_articles": [],
       "next_action": "Audit original references and historical claims. Methodological reconstruction of a named critic's approach. No comprehensive transcript or quotation audit; attribution remains provisional."
     },

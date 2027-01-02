@@ -66,3 +66,11 @@ The inherited report combines several distinct claims about cultural influence, 
 The specific historical and regional claim remains untested. Other original examples concerning political speeches, historical commemorations, religious affiliations, and immigration-related labor practices remain research leads; their factual attributions and broader inferences are not adopted in this draft.
 
 Related Noetica work on Puritan moral psychology, elite discourse, corporate capital, and the Rebel-PMC framework may inform the comparative design. These overlapping hypotheses do not independently corroborate one another. The next stage is a documented historical genealogy and a reproducible comparative study, not a stronger assertion of the original conclusion.
+
+## Corporate study scope — 2027-01-02
+
+The [Stanford working-paper record](https://www.gsb.stanford.edu/faculty-research/working-papers/limited-corporate-response-dei-controversies) describes small hiring changes concentrated in junior, lower-paying positions following controversies. The [Stanford summary](https://www.gsb.stanford.edu/insights/after-dei-controversies-companies-talk-diversity-hiring-tells-another-story) identifies the sample as 315 U.S. public companies and nearly 1,300 controversies during 2008–2022. These records describe a selected set of firms. They do not identify a regional political coalition or establish any executive's motive. The full paper and data were not replicated.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0039-C01 | supported | The [working-paper record](https://www.gsb.stanford.edu/faculty-research/working-papers/limited-corporate-response-dei-controversies) reports small hiring changes. | Published summary | The summary describes the study's results. | Other forms of implementation may differ. | No full methods audit or regional causal inference. |

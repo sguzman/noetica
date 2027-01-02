@@ -63,3 +63,12 @@ Targeted indexed scholarly records checked in this revision:
 - [Exploring How We Enjoy Antihero Narratives](https://academic.oup.com/joc/article-abstract/62/6/1028/4085807) (2012).
 
 The inherited manuscript contains numerous mismatched citation destinations, raw diagrams and an unfinished scope question. These are excluded from the reconstructed text. Original Markdown and metadata are retained. No new script inspection, full bibliographic audit, audience survey, prevalence estimate or causal finding is claimed. The article is a provisional research framework.
+
+## Reception study scope — 2027-01-02
+
+[Janicke and Raney's 2015 study](https://digitalcommons.chapman.edu/comm_articles/36/) reports a sample of 101 self-identified fans and nonfans of *24* who viewed a condensed first season. The abstract describes differences in enjoyment and in predictors across groups. It does not establish that the selected works in this article cause a shared response among men. Fan status was self-identified and is not equivalent to moral endorsement.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0066-C01 | supported | [The study abstract](https://digitalcommons.chapman.edu/comm_articles/36/) describes 101 fans and nonfans of *24*. | One reception study | The abstract summarizes the sample and procedure. | Existing fandom may influence responses. | No general audience or causal gender inference follows. |
+| ART-0066-C02 | hypothetical | A viewer may identify with a character without endorsing the character's conduct. | Proposed distinction | Identification and moral judgment are measured separately. | Responses may coincide. | The six candidate works have not been tested here. |

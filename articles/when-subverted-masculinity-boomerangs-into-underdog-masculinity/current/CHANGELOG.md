@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Checked the Janicke–Raney study abstract and its sample limits.
+
 ## 0.2.0 — 2026-12-13
 
 - Preserved inherited Markdown and metadata.

@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed. Referenced cover absent.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Major section screening over two iterations; not full sentence-level review. Six constructs, eight frameworks, five case dispositions, six rivals and six falsification tests retained. Unidentified Ohio case excluded from evidence; confidence ratings removed. Four targeted external records checked; full audit pending. Four related source shingle comparisons distinct.",
+  "review": "Major section screening over two iterations; not full sentence-level review. Six constructs, eight frameworks, five case dispositions, six rivals and six falsification tests retained. Unidentified Ohio case excluded from evidence; confidence ratings removed. Four targeted external records checked; full audit pending. Four related source shingle comparisons distinct. Linked the official Supreme Court opinion and checked the docket disposition.",
   "related_articles": [
     "ART-0019",
     "ART-0016",

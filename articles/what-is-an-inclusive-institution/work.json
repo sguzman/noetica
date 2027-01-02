@@ -25,9 +25,9 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; no external quotations in reviewed body; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Full inherited Markdown inspected; AI-assisted normative reconstruction and preliminary claim classification, no empirical literature review or independent validation.",
+  "review": "Full inherited Markdown inspected; AI-assisted normative reconstruction and preliminary claim classification, no empirical literature review or independent validation. Added a hypothetical example distinguishing commitment, implementation and legal inference.",
   "next_action": "Define inclusion with affected communities, distinguish enforceable obligations from aspirational commitments, examine documented institutional cases and counterexamples, and compare related queue proposals."
 }

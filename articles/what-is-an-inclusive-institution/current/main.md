@@ -64,3 +64,14 @@ No external empirical evidence or legal analysis was collected for this revision
 ## Source
 
 - Salvador Guzman, [What Is an Inclusive Institution?](https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/data/done/what-is-an-inclusive-institution/what-is-an-inclusive-institution.md), inherited manuscript with metadata dated February 11, 2026. Full Markdown and accompanying metadata inspected.
+
+## Worked institutional example — 2027-01-02
+
+Consider a hypothetical school that promises an accessible process for raising concerns. It publishes a contact address but assigns no reviewer and gives no indication of how a response will be made. The example separates the existence of a statement from the implementation of a process. It does not establish a legal violation or deliberate deception.
+
+A contrasting school might assign a reviewer, provide a response and still fail to resolve a concern. Assessing its practice would require evidence from affected people and the decision record. The proposed framework permits criticism of the outcome while considering the effort and available resources.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0044-C01 | normative | Public commitments should be accompanied by a means of examining implementation. | Proposed ethical criterion | Accountability is treated as a relevant value. | An aspiration can precede full capacity. | No legal duty or empirical effect is established. |
+| ART-0044-C02 | hypothetical | A published contact without an assigned reviewer illustrates a possible implementation gap. | Fictional example | The school has made the stated commitment. | An informal process could exist. | No actual institution was assessed. |

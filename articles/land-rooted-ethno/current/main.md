@@ -37,7 +37,7 @@ The original discusses trust surveys, voting by education and geography, issue a
 | Virginia sanctuary resolutions | Historical lead; distinguish resolutions, actual legal effects and subsequent implementation |
 | Bremerton prayer litigation | Bounded documented counterexample to a claim of exclusion from institutional channels |
 
-For the fifth case, [Kennedy v. Bremerton School District (2022)](https://www.law.cornell.edu/supremecourt/text/21-418) provides a judicial record: the Court ruled for the coach on First Amendment grounds; the dissent disputed important contextual facts and the treatment of student coercion. Selected majority and dissent passages were checked. This establishes an institutional route for a particular dispute, not a generalized assessment of religious freedom or the political motives of an entire community.
+For the fifth case, [Kennedy v. Bremerton School District (2022)](https://www.supremecourt.gov/opinions/21pdf/21-418_i425.pdf) provides a judicial record: the Court ruled for the coach on First Amendment grounds; the dissent disputed important contextual facts and the treatment of student coercion. Selected majority and dissent passages were checked. This establishes an institutional route for a particular dispute, not a generalized assessment of religious freedom or the political motives of an entire community.
 
 ## Causal model
 
@@ -75,3 +75,11 @@ Pre-register variable definitions, temporal order, comparison cases and criteria
 The original 283,540-byte manuscript and metadata remain immutable. Major analytical sections, the evidence and case narratives, operational definitions, rival-explanation openings, causal model, falsification tests, bibliography and portions of the argument map, confidence table and research plan were screened over two iterations. Not every sentence or reference was audited. Four external records received targeted publisher, indexed-text or selected-opinion-passage checks: Cramer, Mutz, Morgan and Kennedy. No survey replication, systematic literature review, comprehensive archival audit, fieldwork or causal identification was performed. The referenced cover is absent from the pinned tree.
 
 The original high-confidence ratings are replaced with unassessed hypotheses and explicit evidence requirements. This is a provisional theoretical reconstruction, not a verified account of political causation.
+
+## Judicial record check — 2027-01-02
+
+The [Supreme Court docket](https://www.supremecourt.gov/docket/docketfiles/html/public/21-418.html) records the June 27, 2022 reversal and identifies the dissent. The [official opinion collection](https://www.supremecourt.gov/opinions/21pdf/21-418_i425.pdf) contains the majority and separate opinions. The disagreement over context matters to interpreting the case. A decision for one litigant does not establish how other communities experience institutions.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0073-C01 | supported | The [Court docket](https://www.supremecourt.gov/docket/docketfiles/html/public/21-418.html) records reversal on June 27, 2022 and a dissent. | Case disposition | The docket records the judgment. | The opinions disagree about relevant context. | No general population claim follows. |
