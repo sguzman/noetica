@@ -1553,11 +1553,11 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; no extended third-party quotations in reviewed body; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and metadata inspected; AI-assisted conceptual reconstruction with elementary counterexamples and conditional formal model; no literature or novelty audit.",
-      "next_action": "Compare bibliographic identity, formal semantics, information equivalence and ambiguity models with relevant scholarship; evaluate context-dependent equivalence and compare RQ-0015, RQ-0040 and RQ-0023 without activating them."
+      "review": "AI-assisted bounded formal review. Broader literature and independent validation remain open.",
+      "next_action": "Review remaining interpretive claims and compare the proposed models with relevant scholarship."
     },
     {
       "id": "ART-0046",
@@ -1592,11 +1592,11 @@
       "source_date_note": "The Markdown metadata dates the rendered manuscript 2026-02-11; the content-equivalent Org-mode source header dates 2021-11-22. Both text bodies are exactly equal after format-specific heading and whitespace normalization; chronology and conversion history are not independently established.",
       "rights": "CC0-1.0 declared in inherited metadata; no extended third-party quotations in reviewed body; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full Markdown and Org-mode sources and metadata inspected. Halting-problem and CAP claims checked against Neil Immerman's Stanford Encyclopedia entry and Gilbert–Lynch primary/clarifying papers. AI-assisted formal correction; no independent peer review or proof-assistant verification.",
-      "next_action": "No research execution is authorized under related ZET-0001. Any future formalization or experiment requires explicit owner authorization and coordination with Zetesis. Within Noetica, continue editorial review of remaining legacy manuscripts.",
+      "review": "AI-assisted bounded formal review. Broader literature and independent validation remain open.",
+      "next_action": "Review remaining interpretive claims and compare the proposed models with relevant scholarship.",
       "related_project": {
         "repository": "sguzman/zetesis",
         "problem_id": "ZET-0001",
@@ -1687,14 +1687,14 @@
       "source_date_note": "The TeX title page uses the title “Aggression as Behavioral Iteration” and date 2023-06-29; the Markdown metadata title is “Aggression as Iteration Rate” and dates the package 2026-02-11. Version and title chronology are unresolved.",
       "rights": "CC0-1.0 declared in inherited metadata; inherited public-domain epigraphs not reproduced in the current edition; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown, metadata and LaTeX source inspected. Aggression definitions, heritability, phenotype and gene-environment claims checked against peer-reviewed reviews and NHGRI/MedlinePlus sources. AI-assisted conceptual reconstruction; no empirical model validation or comprehensive literature review.",
+      "review": "AI-assisted bounded formal review. Broader literature and independent validation remain open.",
       "related_queue": [
         "RQ-0094"
       ],
-      "next_action": "Do not activate RQ-0094. A future model must operationalize latent motivational variables, distinguish relative weights from choice probabilities, specify action and strategy-switching rules, and test them against suitable data. Keep aggression separate from non-harmful strategic persistence."
+      "next_action": "Review remaining interpretive claims and compare the proposed models with relevant scholarship."
     },
     {
       "id": "ART-0049",

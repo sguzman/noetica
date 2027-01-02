@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Checked the normalization example and distinguished relative weights from observed behavior.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown, metadata and LaTeX source byte-for-byte with exact filenames and Git blob hashes; no inherited changelog exists in the pinned package.

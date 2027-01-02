@@ -143,3 +143,12 @@ A more defensible project begins with competing motivational variables and strat
 This is an AI-assisted reconstruction of the inherited essay, whose Markdown metadata title was “Aggression as Iteration Rate.” The original Markdown, metadata and LaTeX source are preserved separately. The LaTeX title page uses “Aggression as Behavioral Iteration” and dates the manuscript June 29, 2023; the Markdown metadata dates the package February 11, 2026. The version chronology is unresolved.
 
 The present title reflects the narrower constructs retained in the revision. The original epigraphs and polemical passages remain in the immutable source and are not reproduced here. No empirical data were analyzed, no behavioral model was fitted, and no independent peer review has been performed.
+
+## Bounded formal review — 2027-01-01
+
+AI-assisted check of the illustrative normalization. For finitely many nonnegative u_i with positive sum S, the weights w_i = u_i / S sum to one. If one weight increases between two states and the index set is fixed, at least one other weight must decrease. Absolute scores can still rise together. For example, scores (1, 1) becoming (3, 2) gives weights (1/2, 1/2) becoming (3/5, 2/5).
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0048-C01 | derived | Dividing each score by their positive sum makes the weights sum to one. | Normalized model | The factor set is finite and S is positive. | The all-zero case has no defined normalization. | The scores have no validated measurement scale. |
+| ART-0048-C02 | derived | In the numerical example both scores increase while the second relative weight falls. | Relative versus absolute change | The same factors are compared across states. | The calculation does not determine action probabilities. | No behavioral or biological data were fitted. |

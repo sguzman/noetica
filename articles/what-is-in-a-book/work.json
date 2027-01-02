@@ -25,9 +25,9 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; no extended third-party quotations in reviewed body; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Full inherited Markdown and metadata inspected; AI-assisted conceptual reconstruction with elementary counterexamples and conditional formal model; no literature or novelty audit.",
-  "next_action": "Compare bibliographic identity, formal semantics, information equivalence and ambiguity models with relevant scholarship; evaluate context-dependent equivalence and compare RQ-0015, RQ-0040 and RQ-0023 without activating them."
+  "review": "AI-assisted bounded formal review. Broader literature and independent validation remain open.",
+  "next_action": "Review remaining interpretive claims and compare the proposed models with relevant scholarship."
 }

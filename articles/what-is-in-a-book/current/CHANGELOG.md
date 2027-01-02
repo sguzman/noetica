@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Verified the fixed-universe intersection and purpose-relative equivalence constructions.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved the full inherited Markdown and metadata without alteration; exact source filenames and Git blob hashes recorded. No inherited changelog exists in the pinned package.

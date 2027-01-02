@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Added a diagonal argument for undecidability and clarified the finite monitor's scope.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved the inherited Markdown, metadata and content-equivalent Org-mode source byte-for-byte; recorded exact source filenames and Git blob hashes. No inherited changelog exists in the pinned package.

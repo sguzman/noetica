@@ -32,12 +32,12 @@
   "source_date_note": "The TeX title page uses the title “Aggression as Behavioral Iteration” and date 2023-06-29; the Markdown metadata title is “Aggression as Iteration Rate” and dates the package 2026-02-11. Version and title chronology are unresolved.",
   "rights": "CC0-1.0 declared in inherited metadata; inherited public-domain epigraphs not reproduced in the current edition; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Full inherited Markdown, metadata and LaTeX source inspected. Aggression definitions, heritability, phenotype and gene-environment claims checked against peer-reviewed reviews and NHGRI/MedlinePlus sources. AI-assisted conceptual reconstruction; no empirical model validation or comprehensive literature review.",
+  "review": "AI-assisted bounded formal review. Broader literature and independent validation remain open.",
   "related_queue": [
     "RQ-0094"
   ],
-  "next_action": "Do not activate RQ-0094. A future model must operationalize latent motivational variables, distinguish relative weights from choice probabilities, specify action and strategy-switching rules, and test them against suitable data. Keep aggression separate from non-harmful strategic persistence."
+  "next_action": "Review remaining interpretive claims and compare the proposed models with relevant scholarship."
 }

@@ -152,3 +152,14 @@ The historical mathematical question is separately registered as [ZET-0001 — T
 ## Editorial provenance
 
 This is an AI-assisted editorial reconstruction of the inherited essay. The original Markdown and its content-equivalent Org-mode source are preserved separately with their original Git blob hashes. The corrected halting-problem account and distinctions concerning CAP are supported by the references above. The broader process-sensitive epistemology remains a proposal, not an established theory. No proof-assistant verification, independent peer review or comprehensive literature review has been performed.
+
+## Bounded formal review — 2027-01-01
+
+AI-assisted check of the halting argument. Assume a standard effective encoding of programs and inputs and suppose a total correct decider H exists. Construct D on input e to run H on program e with input e. If H says the program halts, D loops. Otherwise D halts. Run D on its own code d. If H(d, d) says it halts, D loops. If H(d, d) says it does not halt, D halts. Both cases contradict correctness.
+
+For any fixed finite t, simulating at most t steps decides whether a halt occurred by t. Once observed, the halt remains observed at every larger bound. A negative bounded observation does not decide the unbounded question.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0046-C01 | derived | The constructed D contradicts either answer H gives on its own code. | General halting decision | Programs admit effective self-input and H is total and correct. | Restricted program classes can have decidable termination. | This argument does not determine a particular program's behavior. |
+| ART-0046-C02 | derived | Finite simulation decides H_t and preserves positive observations at later bounds. | Bounded observation | Each simulated step is effective. | A program may halt after the current bound. | A timeout supplies no general negative certificate. |

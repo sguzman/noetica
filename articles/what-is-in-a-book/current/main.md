@@ -73,3 +73,16 @@ This is an AI-assisted editorial reconstruction of the inherited essay. The fixe
 ## Source
 
 - Salvador Guzman, [What Is in a Book?](https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/data/done/what-is-in-a-book/output/what-is-in-a-book.md), inherited manuscript and metadata dated February 11, 2026; full Markdown inspected.
+
+## Bounded formal review — 2027-01-01
+
+AI-assisted check of the proposed models. These are consequences of their definitions.
+
+For a fixed universe U and fixed sets C(e), let A(E) be the intersection of C(e) over e in E. If E is contained in F, then any element of A(F) satisfies every constraint in E. Thus A(F) is contained in A(E). Changing C or U can invalidate this conclusion.
+
+For a fixed purpose p and a well-defined mapping M_p, equality of M_p values is reflexive, symmetric and transitive. A distance threshold can fail transitivity. On the real line, with threshold 1, 0 is close to 1 and 1 is close to 2, while 0 is not close to 2.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0045-C01 | derived | Every member of the larger intersection satisfies the constraints of the smaller one. | Fixed-universe model | The sets and context do not change. | New interpretations can be introduced in actual reading. | The model does not establish how readers interpret texts. |
+| ART-0045-C02 | derived | Equality of mapped representations is an equivalence relation. | Purpose-relative model | M_p is a function with a fixed codomain. | Approximate similarity need not be transitive, as the example shows. | No adequate semantic mapping for all texts was constructed. |

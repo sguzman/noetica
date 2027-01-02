@@ -486,6 +486,182 @@
         }
       },
       "generative_potential": "The separation of capacity measures could support a dated supply-chain comparison using independent data."
+    },
+    "ART-0045": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Fixed-universe interpretation sets and purpose-relative equivalence.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The draft distinguishes artifacts, texts, representations and purposes.",
+          "claims": [
+            "ART-0045-C01",
+            "ART-0045-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The fixed-set model and equality relation use consistent assumptions.",
+          "claims": [
+            "ART-0045-C01",
+            "ART-0045-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The intersection and equivalence arguments follow from the definitions. The general semantic model remains unconstructed.",
+          "claims": [
+            "ART-0045-C01",
+            "ART-0045-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "unassessed",
+          "reason": "The editorial reconstruction did not compare the full bibliographic literature.",
+          "claims": []
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic novelty search was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "adequate",
+          "reason": "The threshold counterexample and changing-context case limit the proposed equivalence.",
+          "claims": [
+            "ART-0045-C01",
+            "ART-0045-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The model states its fixed-universe and fixed-purpose conditions.",
+          "claims": [
+            "ART-0045-C01",
+            "ART-0045-C02"
+          ]
+        }
+      },
+      "generative_potential": "A concrete comparison of translations could test the usefulness of the chosen equivalence criterion."
+    },
+    "ART-0046": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "The halting diagonal argument and finite observation model.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The draft distinguishes eventual termination, bounded observation and reporting policy.",
+          "claims": [
+            "ART-0046-C01",
+            "ART-0046-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The monitor's provisional negative observation is consistent with the undecidability argument.",
+          "claims": [
+            "ART-0046-C01",
+            "ART-0046-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "adequate",
+          "reason": "The diagonal construction rules out a total general decider under effective encoding.",
+          "claims": [
+            "ART-0046-C01",
+            "ART-0046-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The draft cites computability and CAP sources. The broader epistemological literature remains open.",
+          "claims": [
+            "ART-0046-C01",
+            "ART-0046-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "The standard diagonal argument is not presented as an original result.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Restricted decidable cases and the scheduling explanation are distinguished.",
+          "claims": [
+            "ART-0046-C01",
+            "ART-0046-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The proof concerns arbitrary encoded programs and does not settle a particular instance.",
+          "claims": [
+            "ART-0046-C01",
+            "ART-0046-C02"
+          ]
+        }
+      },
+      "generative_potential": "The monitor can support further exposition of semidecision and evidence policies."
+    },
+    "ART-0048": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Normalization of illustrative motivational scores and the distinction from behavioral measurements.",
+      "axes": {
+        "definitional_precision": {
+          "level": "partial",
+          "reason": "Goal pursuit, persistence and aggression are distinguished. Latent scores still lack a measurement procedure.",
+          "claims": [
+            "ART-0048-C01",
+            "ART-0048-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The numerical example illustrates the distinction between relative and absolute changes.",
+          "claims": [
+            "ART-0048-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The normalization identity follows from the positive finite sum. No behavioral model has been fitted.",
+          "claims": [
+            "ART-0048-C01",
+            "ART-0048-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "unassessed",
+          "reason": "The formal normalization check does not assess the breadth of the behavioral literature.",
+          "claims": []
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with prior motivational models was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "adequate",
+          "reason": "The draft recognizes that multiple absolute drives can rise and that choice rules differ.",
+          "claims": [
+            "ART-0048-C01",
+            "ART-0048-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The construction does not claim to measure aggression or predict action probabilities.",
+          "claims": [
+            "ART-0048-C01",
+            "ART-0048-C02"
+          ]
+        }
+      },
+      "generative_potential": "A separately specified observation model could make the proposed persistence question testable."
     }
   }
 }
