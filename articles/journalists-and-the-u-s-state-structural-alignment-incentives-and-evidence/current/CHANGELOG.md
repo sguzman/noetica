@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Scoped the GAO finding to the appropriations question and recorded its exclusions.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata exactly; no inherited changelog.

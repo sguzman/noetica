@@ -49,7 +49,7 @@ This is direct evidence of reversal of a specific executive instrument. It does 
 
 ### House leadership, 2023
 
-On October 3, 2023, the House adopted H. Res. 757 by 216 votes to 210, declaring the office of Speaker vacant. The [official roll call](https://clerk.house.gov/Votes/2023519) records eight Republican and 208 Democratic votes in favor, with 210 Republican votes against.
+On October 3, 2023, the House adopted H. Res. 757 by 216 votes to 210, declaring the office of Speaker vacant. The [official roll call](https://clerk.house.gov/evs/2023/roll519) records eight Republican and 208 Democratic votes in favor, with 210 Republican votes against.
 
 This documents a successful procedural challenge to party leadership involving a cross-party voting coalition. It does not establish the motives of individual members, that all members of a particular caucus supported the resolution, or that the event displaced legislative activity that would otherwise have occurred. A leadership change can itself alter institutional power; its downstream effects must be assessed separately from its visibility.
 
@@ -70,3 +70,13 @@ The original case material on Tea Party organizational networks, appointment pip
 The checked records illustrate legislation, reversal of an executive order and a procedural change in leadership. These distinct channels motivate the original durability hypothesis. They do not establish that durable policy outputs are generally elite-aligned, that symbolic conflict is deliberately substituted for material outcomes, or that the proposed cycle is a recurring causal mechanism.
 
 The [Rebel-PMC framework](https://sguzman.github.io/noetica/articles/rebel-pmc-paradox-symbolic-rebellion-and-professional-managerial-embeddedness-in-left-liberal-insti/) raises a related question about forms of dissent and institutional incorporation. The two hypotheses can be tested with comparable diagnostics rather than treating one as confirmation of the other. No causal or representative analysis has yet been completed.
+
+## Bounded institutional review — 2027-01-01
+
+AI-assisted review of selected official records. The institutional events do not by themselves establish a recurrent political cycle.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0037-C01 | supported | [Public Law 112-25](https://www.govinfo.gov/content/pkg/PLAW-112publ25/html/PLAW-112publ25.htm) contains budget-enforcement provisions. | 2011 legislation | The enacted text identifies legal provisions. | Enactment does not establish how each provision operated over time. | Later amendments and effects remain unchecked. |
+| ART-0037-C02 | supported | [Executive Order 13992](https://www.govinfo.gov/content/pkg/DCPD-202100061/html/DCPD-202100061.htm) revokes Executive Order 13771. | Executive action | The revocation is read in the 2021 order. | A revoked order may have produced effects during its operation. | No full implementation history was reviewed. |
+| ART-0037-C03 | supported | The [House’s final roll call](https://clerk.house.gov/evs/2023/roll519) records passage of H. Res. 757 on 3 October 2023 by 216 to 210. | House procedure | The vote concerns the resolution declaring the Speaker’s office vacant. | A leadership vote does not measure policy durability. | The motives of individual members were not assessed. |

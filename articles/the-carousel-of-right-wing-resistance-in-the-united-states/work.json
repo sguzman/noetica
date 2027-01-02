@@ -23,9 +23,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party rights not independently reassessed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Narrowed reconstruction after source-label mismatches. Six official record/text search results checked; four bounded historical illustrations and four falsifiable hypotheses retained. No causal or representative analysis.",
-  "next_action": "Audit omitted case claims, document objectives and coalition preferences, establish balanced sampling and persistence horizons, and test substitution against plausible alternative actions; compare ART-0036 without presuming mutual confirmation."
+  "review": "AI-assisted bounded institutional review. Causal and historical generalizations remain unverified.",
+  "next_action": "Check remaining historical evidence and compare competing explanations before making causal claims."
 }

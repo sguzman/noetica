@@ -80,3 +80,12 @@ The four documentary illustrations identify possible comparison dimensions but d
 ## Related work
 
 The Noetica article [Corporate Capital and Progressive Cultural Politics](https://sguzman.github.io/noetica/articles/corporate-capital-and-progressive-cultural-politics/) examines organizational incentives at the firm level. The present framework concerns the forms and consequences of dissent within organizations. Their overlap motivates comparison, not mutual confirmation.
+
+## Bounded institutional review — 2027-01-01
+
+AI-assisted review of institutional records. The examples do not establish the frequency or cause of the proposed pattern.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0036-C01 | supported | [Yale’s 2017 decision](https://salovey.yale.edu/writings-and-speeches/statements/decision-name-calhoun-college) announces the renaming of Calhoun College for Grace Murray Hopper. | University decision | The statement describes Yale’s decision and process. | A renaming can have effects beyond symbolic recognition. | No causal effect on resource distribution was measured. |
+| ART-0036-C02 | supported | The [NLRB Elmwood case](https://www.nlrb.gov/case/03-RC-282115) records a representation proceeding involving Starbucks. | Labor proceeding | The case record concerns one bargaining unit. | A representation vote does not establish the effects of later bargaining. | Subsequent litigation and contract outcomes were not checked. |

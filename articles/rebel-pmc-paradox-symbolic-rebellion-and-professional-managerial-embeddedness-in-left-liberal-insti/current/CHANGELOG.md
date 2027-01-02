@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Recorded bounded Yale and NLRB institutional examples without inferring motives.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved the complete original Markdown and metadata; no inherited changelog exists.

@@ -72,3 +72,12 @@ Potential accountability interventions include disclosure of relevant conflicts,
 The reviewed records establish specific communication efforts, difficulties in wartime verification, and a documented editorial delay followed by adversarial disclosure. They support studying the relationship between source access, official communication and editorial independence. They do not establish a general press-state alliance, estimate the prevalence of alignment, or demonstrate any one causal model.
 
 The provisional hypothesis should be tested against both confirming and disconfirming cases. A persuasive account must explain when official claims receive privileged treatment and when the same professional institutions contest them. The original broader historical, quantitative and international comparisons remain open for further evidence review.
+
+## Bounded institutional review — 2027-01-01
+
+AI-assisted review of the GAO decision. This is a finding about the question presented to GAO.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0040-C01 | supported | [GAO B-316443](https://www.gao.gov/products/b-316443) concluded that the Defense Department’s outreach did not violate the cited publicity or propaganda prohibition. | Appropriations opinion | The opinion addresses the statutory prohibition before GAO. | GAO expressly excluded questions about commercial ties and procurement. | It does not resolve editorial independence or audience effects. |
+| ART-0040-C02 | supported | The [Pulitzer archive](https://www.pulitzer.org/winners/james-risen-and-eric-lichtblau) preserves the reporting on domestic surveillance. | Published reporting | The archive documents the published article and its award context. | A publication following a delay does not establish typical newsroom behavior. | The full editorial decision process was not independently reconstructed. |

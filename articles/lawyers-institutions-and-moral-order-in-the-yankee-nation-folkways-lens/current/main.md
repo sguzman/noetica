@@ -71,3 +71,12 @@ The narrower evidence establishes that legal mechanisms can formalize public goa
 The inherited discussions of corporate law, regulatory capture, strategic litigation, mass tort aggregation, arbitration, plea bargaining, compliance, and contemporary administrative decisions remain research leads. Their changing legal status, numerical claims and causal interpretations require individual verification.
 
 ART-0012, *Judges in the Judicial Process of the United States*, addresses court structure, selection, judicial authority and accountability. The present article instead asks how professional work mediates institutional priorities and whether a historical-cultural genealogy explains differences in that mediation. The pending legacy report on Yankee courts and legal bias should be assessed for overlap before any claim of distinct contribution. The related folkways and institutional reports remain hypotheses, not mutual confirmation.
+
+## Bounded documentary review — 2027-01-01
+
+AI-assisted review of two legal records. The documents illustrate institutional mechanisms. They do not establish a regional cultural genealogy.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0041-C01 | supported | The [1935 National Labor Relations Act](https://www.archives.gov/milestone-documents/national-labor-relations-act) established the National Labor Relations Board. | Enacted statute | The historical enactment is distinguished from later amendments. | The statute alone does not establish why particular lawyers supported it. | Current labor-law requirements were not evaluated. |
+| ART-0041-C02 | supported | [Brown v. Board of Education](https://www.archives.gov/milestone-documents/brown-v-board-of-education) held state-imposed racial segregation in public schools incompatible with equal protection. | Constitutional decision | The holding concerns public education. | Implementation required further legal and political action. | No general causal account of legal professions follows from the case. |

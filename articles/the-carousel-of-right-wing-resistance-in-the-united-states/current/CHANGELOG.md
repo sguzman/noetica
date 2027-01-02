@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Pinned legislative, executive and House records for distinct forms of political action.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved complete original body and metadata; no inherited changelog exists.

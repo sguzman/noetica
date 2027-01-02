@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Checked the statutory and constitutional examples against National Archives records.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved full original Markdown and metadata; no inherited changelog.
