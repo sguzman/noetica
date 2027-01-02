@@ -44,7 +44,7 @@ Research on social or demographic conditions and political behavior may provide 
 
 ## Proposed comparative research design
 
-A study could sample public commentary from multiple ideological orientations and matched publication genres, using a preregistered time window and inclusion criteria. The unit of analysis should be an attribution-bearing passage, with sufficient surrounding context to identify the speaker, target and proposed explanation.
+A study could sample public commentary from multiple ideological orientations and matched publication genres, using a preregistered time window and inclusion criteria. Define the eligible unit as a passage explaining a target’s conduct or beliefs. Sample eligible passages before coding whether they use psychoanalytic language. Retain context identifying the speaker, target and explanation.
 
 Independent annotators could record:
 
@@ -53,7 +53,11 @@ Independent annotators could record:
 - Whether the passage advances an explanation, reports another person's explanation, or merely uses a metaphor.
 - Whether supporting evidence is offered and whether alternative explanations are considered.
 
-The primary comparison would be the rate of explicit psychoanalytic attribution among matched passages about allies and opponents. A secondary comparison would examine structural explanations. Denominators, ambiguous cases, sampling decisions and inter-annotator agreement should be reported. Comparisons should account for clustering by speaker, venue and event, and for differences in the conduct being described.
+The primary comparison would estimate the proportion of eligible passages using an explicit psychoanalytic attribution for allies and opponents. Match passages within speaker and, where possible, event and genre. Report exclusions, ambiguous cases and agreement between independent coders. A secondary comparison would examine structural explanations. Repeated passages from the same speaker require attention to clustering.
+
+### Hypothetical paired comparison
+
+Suppose 20 matched pairs contain six opponent-only attributions, two ally-only attributions, three attributions in both passages and nine in neither. The opponent rate is $(6+3)/20=0.45$ and the ally rate is $(2+3)/20=0.25$. The difference is 0.20 in this example. It does not establish a population difference or a speaker’s motives. In an actual study, report how pairs were selected and account for dependence among pairs from the same speaker.
 
 A difference in rates would not by itself identify its cause. Alternative explanations include genre conventions, topic selection, differences in available evidence and prior beliefs. A null result or reversal of the predicted relationship would count against the hypothesis. No new corpus or measurements are reported here.
 
@@ -89,5 +93,6 @@ Reviewed 2027-01-01 with AI assistance. These checks concern the named claims an
 | ART-0023-C04 | supported | [Demszky et al.](https://aclanthology.org/N19-1304/) analyze topic, framing, affect and communicative intent in tweets about mass shootings. | NLP study of a different task | The dimensions are used as defined for the sampled tweets. | A different genre may require different annotation. | The framework does not measure Freudian attribution. |
 | ART-0023-C05 | supported | [Graham and Singh](https://doi.org/10.1017/S0003055423000047) study partisan attribution of responsibility during COVID-19. | U.S. pandemic attribution | Partisan responsibility attribution is treated as a neighboring construct. | Responsibility attribution can differ from psychological explanation. | Partisan blame is distinct from psychoanalytic vocabulary. |
 | ART-0023-C06 | hypothetical | The proposed ally–opponent difference requires matched passages and independent coding. | Proposed study | Speaker, target and context can be matched with adequate reliability. | Genre and topic could account for apparent asymmetry. | Genre, topic and evidence availability could explain a difference. |
+| ART-0023-C07 | derived | In the hypothetical 20-pair example, the difference in attribution rates is $(9-5)/20=0.20$. | Matched example | Each pair contains one ally and one opponent passage. | Selection and coding can generate an apparent difference. | No observed corpus or significance test is reported. |
 
 The imported text remains in `legacy/main.md`.

@@ -182,6 +182,12 @@ If *BoJack Horseman* counts automatically, the category has again become “pres
 
 The matrix is deliberately asymmetric. A work can possess almost every psychological feature and still fail if Gothic recurrence is absent. That is what prevents the category from swallowing contemporary drama whole.
 
+### Applying the proposed criteria
+
+Evaluate each required criterion separately as present, absent or unresolved. Under this proposal, an absent required criterion rules out membership. If none is absent, an unresolved criterion leaves classification open. Supporting features can inform interpretation but cannot replace a required criterion.
+
+For example, a hypothetical work might show recurring uncanny events and a protagonist whose past affects interpretation, while leaving the limits of the protagonist’s control unclear. The classification remains open until evidence addresses that third criterion. This procedure classifies a narrative under the proposed taxonomy and makes no clinical assessment of a character or author.
+
 ## The restrained form and the degraded form
 
 The taxonomy also needs a quality distinction. Membership does not imply excellence, and the mode can be executed in sharply different ways.
@@ -311,5 +317,6 @@ Reviewed 2027-01-01 with AI assistance. The checks cover selected claims and sou
 | ART-0027-C04 | supported | The [Night School account](https://about.netflix.com/news/oxenfree-ii-lost-signals-night-school-a-netflix-game-studio) and [GameSpot review](https://www.gamespot.com/reviews/oxenfree-2-lost-signals-review-unnerving-static/1900-6418088/) describe OXENFREE II’s narrative setting. | Developer and critical accounts | Developer and reviewer accounts are treated as distinct perspectives. | Neither account supplies an independent test of the classification. | These accounts do not validate the proposed taxonomy. |
 | ART-0027-C05 | supported | [Ditum’s Firewatch review](https://www.theguardian.com/technology/2016/feb/08/firewatch-review-first-person-simulation-adventure-game) discusses solitude and loss. | One critical reading | The review provides one interpretation of the game. | Other readings may emphasize mystery without Gothic recurrence. | The boundary classification remains interpretive. |
 | ART-0027-C06 | hypothetical | The three required criteria define a proposed critical mode. | Analytical taxonomy | The three criteria are proposed analytical requirements. | Existing trauma or Gothic categories may explain the cases equally well. | A wider comparison may show that the label adds little to existing concepts. |
+| ART-0027-C07 | derived | Under the proposed three-criterion rule, one absent required criterion excludes membership. If none is absent, an unresolved criterion leaves membership open. | Conditional classification | All three criteria are required by definition. | A different taxonomy could classify the same work differently. | The rule does not validate the category empirically. |
 
 The imported text remains in `legacy/main.md`.

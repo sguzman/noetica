@@ -34,6 +34,8 @@ C06 has 439 provisional public pair judgments, including reviews of institutiona
 
 ART-0013 distinguishes textual publication and reception from disputed delivery circumstances. ART-0064 adds hypothetical wage-bill and policy-comparison calculations with explicit assumptions.
 
+ART-0023 adds a hypothetical paired coding example and clarifies the sampling denominator. ART-0027 specifies how unresolved criteria affect the proposed literary classification.
+
 ## Verification
 
 The workflows for [804bc98](https://github.com/sguzman/noetica/actions/runs/53289023838), [1e7aa95](https://github.com/sguzman/noetica/actions/runs/53289154703), [3857032](https://github.com/sguzman/noetica/actions/runs/53289242307), [a8f24c9](https://github.com/sguzman/noetica/actions/runs/53289308380) and [8bb01a1](https://github.com/sguzman/noetica/actions/runs/53289449194) completed build and deploy successfully.
