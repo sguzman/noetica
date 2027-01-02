@@ -10,6 +10,8 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
+ART-0063 and ART-0067 now record bounded checks of administrative-law opinions, selected holdings and the NBER study’s reported result. Independent legal and empirical review remains open.
+
 An integrity scan found ART-0103’s editable body had been overwritten with a placeholder. The last intact version was recovered from Git history. The build now rejects empty and placeholder editable bodies.
 
 ART-0052 and ART-0053 now record bounded checks of wind-turbine standard scopes and water guidance and permitting scopes. No design or permit has been validated.

@@ -38,7 +38,7 @@ Congress enacts statutes, establishes administrative bodies and delegates author
 
 The Administrative Procedure Act distinguishes rulemaking, adjudication and judicial review. Sections 553–557 and 701–706 of title 5 provide important starting points, but exemptions, special statutory procedures, finality and reviewability must be considered. Not every agency document creates a binding obligation. A standard of review is not a source of substantive jurisdiction.
 
-*Loper Bright Enterprises v. Raimondo* (2024) overruled *Chevron* statutory-interpretation deference. Courts independently interpret statutes; agency expertise can inform interpretation, and lawful delegations of discretion remain possible. The decision does not automatically reopen earlier judgments that relied on Chevron. *Kisor v. Wilkie* (2019) concerns the distinct, constrained doctrine governing interpretations of an agency's own regulations. Neither decision resolves every question of administrative discretion or judicial remedy.
+[*Loper Bright Enterprises v. Raimondo* (2024)](https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf) overruled *Chevron* statutory-interpretation deference. Courts independently interpret statutes; agency expertise can inform interpretation, and lawful delegations of discretion remain possible. The decision does not automatically reopen earlier judgments that relied on Chevron. [*Kisor v. Wilkie* (2019)](https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=220) concerns the distinct, constrained doctrine governing interpretations of an agency's own regulations. Neither decision resolves every question of administrative discretion or judicial remedy.
 
 ## Representative state comparison
 
@@ -66,3 +66,13 @@ Targeted indexed records: [Constitution Annotated 2024 supplement, agency interp
 Primary-source leads requiring further inspection: [United States Code](https://uscode.house.gov/), [GovInfo](https://www.govinfo.gov/), [Federal Register](https://www.federalregister.gov/), [eCFR](https://www.ecfr.gov/), and the official state portals above. Consult the authoritative edition and subsequent amendments; the eCFR is an editorial compilation. Case names and statutory provisions retained from the original are research locators, not a completed citator audit.
 
 This working draft does not establish the current status of every doctrine through December 2026. Full case-law validation, treaty doctrine, tribal and territorial jurisdiction, state-specific comparisons, and subsequent administrative-law developments remain open editorial tasks.
+
+## Bounded administrative-law review — 2027-01-01
+
+AI-assisted review of two Supreme Court opinions. The distinction concerns the decisions’ stated rules and does not settle the outcome of a particular dispute.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0063-C01 | supported | [Loper Bright](https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf) overruled Chevron and requires independent judicial interpretation of statutes. | Federal statutory interpretation | The question is one of statutory interpretation. | Congress may still delegate discretionary authority within lawful bounds. | No individual agency action or later case history was checked. |
+| ART-0063-C02 | supported | [Loper Bright](https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf) preserves statutory stare decisis for holdings that specific agency actions were lawful. | Prior Chevron cases | The prior decision actually held the action lawful. | A change in interpretive method does not automatically reopen a final judgment. | Application to another precedent requires separate analysis. |
+| ART-0063-C03 | supported | [Kisor](https://www.supremecourt.gov/opinions/preliminaryprint/588US2PP_final.pdf#page=220) requires genuine regulatory ambiguity after use of traditional interpretive tools before considering deference. | Agency interpretation of its own regulation | The agency’s interpretation also meets the opinion’s further conditions. | Ambiguity alone does not require deference. | The full regulatory record and subsequent treatment remain unchecked. |

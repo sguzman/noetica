@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Corrected the NBER study’s reported result to distinguish party polarization from an overall trend. Checked Brown and Ford holdings.
+
 ## 0.2.0 — 2026-12-13
 
 - Preserved inherited Markdown and metadata.

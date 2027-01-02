@@ -2233,14 +2233,14 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited body and metadata inspected in sections; two directly inspected official explanatory records and four targeted indexed records. Corrected source/jurisdiction distinction, tribal sovereignty, precedent and post-Chevron scope; removed mismatched citations and raw diagrams. No comprehensive primary-case audit or individualized advice.",
+      "review": "AI-assisted bounded legal source review. No comprehensive citator, empirical replication or current-law audit has been performed.",
       "related_articles": [
         "ART-0041"
       ],
-      "next_action": "Complete primary-opinion and statutory checks, subsequent-treatment audit, four-state comparisons, tribal/territorial jurisdiction and rendering review."
+      "next_action": "Check remaining holdings and subsequent treatment, and independently assess study coding before making broader claims."
     },
     {
       "id": "ART-0064",
@@ -2390,16 +2390,16 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited body and metadata inspected. Targeted web records checked for NBER 34643, Harvard Law Review pro-business paradox and Canadian Heller summary. Retained 15 combined table/timeline case leads and additional research locators; removed unverified percentages and unsupported prevalence/motive claims. No full primary-opinion or study audit. Related ART-0041 source shingle Jaccard 0.00044.",
+      "review": "AI-assisted bounded legal source review. No comprehensive citator, empirical replication or current-law audit has been performed.",
       "related_articles": [
         "ART-0039",
         "ART-0041",
         "ART-0063"
       ],
-      "next_action": "Audit primary holdings and subsequent treatment, reproduce study coding and denominators, build balanced case universe and test resource, doctrine and selection mechanisms."
+      "next_action": "Check remaining holdings and subsequent treatment, and independently assess study coding before making broader claims."
     },
     {
       "id": "ART-0068",
