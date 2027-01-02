@@ -246,3 +246,13 @@ The California Senate committee's final action report lists $145,609 million in 
 The [quarterly table](https://fred.stlouisfed.org/release/tables?eid=5337&rid=53) still displays Q3 2026 current tax receipts of $2,817.643 billion, personal current taxes of $667.231 billion, sales taxes of $668.805 billion, property taxes of $826.151 billion and corporate income taxes of $194.482 billion. These are seasonally adjusted annual rates. The recheck found no change to the values recorded above.
 
 - Claim: ART-0051-C11. Assessment: supported for the displayed table vintage. Rationale: the five values match lines 2, 3, 7, 9 and 11. Assumption: the figures are annualized rates. Limitation: subsequent BEA revisions may change them. Review: Noetica AI-assisted source check, 2027-01-01. Independent review pending.
+
+## Marginal and average rates — 2027-01-02
+
+The [IRS 2026 rate tables](https://www.irs.gov/irb/2025-45_IRB), section 4.01, give a simple illustration. Assume a single filer has $100,000 of taxable income, all subject to the ordinary rate schedule. The first $12,400 gives $1,240 of tax. The next $38,000 at 12 percent gives $4,560. The remaining $49,600 at 22 percent gives $10,912. The sum is $16,712 before credits or other taxes.
+
+The marginal rate on the next dollar within this bracket is 22 percent. The average of this ordinary tax over the $100,000 of taxable income is 16.712 percent. A rate calculated against gross income would use a different denominator. This hypothetical excludes preferential rates, credits, alternative taxes and other adjustments.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0051-C12 | derived | The 2026 single-filer ordinary schedule gives $16,712 on $100,000 of taxable income. | Hypothetical rate calculation | All income uses the ordinary schedule. | Credits or preferential income can change the total. | This is not a taxpayer-specific liability calculation. |

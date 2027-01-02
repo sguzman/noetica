@@ -54,6 +54,8 @@ ART-0063 distinguishes the conditions discussed in Kisor from statutory interpre
 
 ART-0059 checks the AASHO test report and FHWA chronology, preserving the distinction between historical evidence and site-specific design.
 
+ART-0051 adds a hypothetical marginal-rate calculation using the IRS 2026 schedule. It distinguishes taxable-income averages from gross-income measures and excludes other taxes and credits.
+
 ## Verification
 
 The work-assessment validator checked all 102 records against the current repository claim IDs. The narrative interpretation review adds nine provisional pairs, bringing C06 to 448.

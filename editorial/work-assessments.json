@@ -3433,7 +3433,8 @@
           "claims": [
             "ART-0051-C02",
             "ART-0051-C03",
-            "ART-0051-C08"
+            "ART-0051-C08",
+            "ART-0051-C12"
           ]
         },
         "internal_coherence": {
@@ -3442,7 +3443,8 @@
           "claims": [
             "ART-0051-C06",
             "ART-0051-C08",
-            "ART-0051-C10"
+            "ART-0051-C10",
+            "ART-0051-C12"
           ]
         },
         "evidence_or_proof": {
@@ -3451,7 +3453,8 @@
           "claims": [
             "ART-0051-C03",
             "ART-0051-C07",
-            "ART-0051-C11"
+            "ART-0051-C11",
+            "ART-0051-C12"
           ]
         },
         "literature_coverage": {
@@ -3482,7 +3485,8 @@
           "claims": [
             "ART-0051-C02",
             "ART-0051-C07",
-            "ART-0051-C11"
+            "ART-0051-C11",
+            "ART-0051-C12"
           ]
         }
       },

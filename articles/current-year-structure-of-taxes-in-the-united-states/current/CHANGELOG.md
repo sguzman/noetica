@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.9.1 — 2027-01-02
+
+- Added a hypothetical 2026 ordinary-rate calculation distinguishing marginal and average rates.
+
 ## 0.9.0 — 2027-01-01
 
 - Rechecked the displayed BEA Q3 2026 values and recorded the unchanged figures.
