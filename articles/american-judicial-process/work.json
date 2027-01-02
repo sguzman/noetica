@@ -26,9 +26,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
   "imported": "2026-12-12",
-  "revision": "0.2.2",
+  "revision": "0.3.0",
   "body": "current/main.md",
-  "review": "Academic-register edit and five bounded checks of federal roles, compensation, Arizona legislation, senior status and judicial conduct completed. Comprehensive legal review remains pending.",
-  "next_action": "Check state selection rules and remaining legal citations against current official sources.",
+  "review": "Bounded checks cover federal roles, compensation, Arizona legislation, senior status, judicial conduct, and selected Texas and Arizona selection rules. Comprehensive legal review remains pending.",
+  "next_action": "Check California and Florida selection rules against current primary authority and review remaining legal citations.",
   "revision_history": "current/CHANGELOG.md"
 }

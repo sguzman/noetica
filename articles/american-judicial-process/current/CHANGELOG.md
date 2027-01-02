@@ -1,5 +1,10 @@
 # Revision history
 
+## 0.3.0 — 2027-01-02
+
+- Checked the Texas 2026 selection chart and Arizona commission and constitutional records.
+- Specified the Texas court types and Arizona county option; documented the conflicting Coconino listing in the general guide.
+
 ## 0.2.2 — 2027-01-01
 
 - Recorded assumptions separately in the existing claim assessments. No new source verification is claimed.
