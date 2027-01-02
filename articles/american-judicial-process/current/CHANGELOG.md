@@ -1,5 +1,10 @@
 # Revision history
 
+## 0.2.2 — 2027-01-01
+
+- Recorded assumptions separately in the existing claim assessments. No new source verification is claimed.
+
+
 ## 0.2.1 — 2027-01-01
 
 - Recorded claim-level assessment scope, assumptions, objections, limitations and reviewer provenance for the bounded checks.

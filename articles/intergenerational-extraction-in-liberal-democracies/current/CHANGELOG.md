@@ -1,5 +1,10 @@
 # Revision history
 
+## 0.2.2 — 2027-01-01
+
+- Recorded assumptions separately in the existing claim assessments. No new source verification is claimed.
+
+
 ## 0.2.1 — 2027-01-01
 
 - Normalized mathematical notation for the site’s Markdown renderer. The change preserves the intended formulas and makes no new claim assessment.

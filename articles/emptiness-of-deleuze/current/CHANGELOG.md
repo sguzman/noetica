@@ -1,5 +1,10 @@
 # Revision history
 
+## 0.2.1 — 2027-01-01
+
+- Recorded assumptions separately in the existing claim assessments. No new source verification is claimed.
+
+
 ## 0.2.0 — 2027-01-01
 
 - Established a working copy and five scoped source assessments.
