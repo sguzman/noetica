@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.3.1 — 2027-01-02
+
+- Checked the Business Roundtable announcement and NAFSA’s 2026 methodology. Distinguished stated commitments, modeled economic activity and causal claims.
+
 ## 0.2.0 — 2026-12-12
 
 - Retained the complete original body and metadata byte-for-byte. No inherited changelog at pinned source.

@@ -3269,6 +3269,69 @@
       "kind": "distinction",
       "reason": "Willingness to let evidence overturn a model does not discharge its justification debt. A reasoner can accept correction while support remains incomplete.",
       "status": "provisional"
+    },
+    {
+      "a": "corporate-moral-fog",
+      "b": "moralized-market-reallocation",
+      "kind": "related",
+      "reason": "Unclear corporate reasons may complicate interpretation of a resource shift. The shift can be observed without establishing ambiguity in its justification.",
+      "status": "provisional"
+    },
+    {
+      "a": "corporate-moral-fog",
+      "b": "audience-reallocation",
+      "kind": "related",
+      "reason": "A change in access or attention may be hard to interpret when its rationale is unclear. The distribution can still be measured independently.",
+      "status": "provisional"
+    },
+    {
+      "a": "corporate-moral-fog",
+      "b": "aesthetic-paternalism",
+      "kind": "related",
+      "reason": "Unclear reasons can obscure whether a choice was steered for another person's alleged welfare. Ambiguity alone does not show paternalism.",
+      "status": "provisional"
+    },
+    {
+      "a": "corporate-moral-merger",
+      "b": "moralized-market-reallocation",
+      "kind": "related",
+      "reason": "Organizational interests and moral reasons may jointly inform allocation. Neither a blended justification nor a change in allocation establishes the other.",
+      "status": "provisional"
+    },
+    {
+      "a": "corporate-moral-merger",
+      "b": "aesthetic-allocation",
+      "kind": "related",
+      "reason": "A decision about aesthetic opportunities may combine institutional interests and moral reasons. The distribution of attention can also arise without that combination.",
+      "status": "provisional"
+    },
+    {
+      "a": "moral-coefficient-of-preference",
+      "b": "moralized-market-reallocation",
+      "kind": "related",
+      "reason": "A proposed moral weight could explain a change in resource allocation. The weight requires an operational definition before it can be measured.",
+      "status": "provisional"
+    },
+    {
+      "a": "moral-coefficient-of-preference",
+      "b": "moralized-portfolio-substitution",
+      "kind": "related",
+      "reason": "A moral weight might influence the replacement of offerings. Other motives can produce the same portfolio change.",
+      "status": "provisional"
+    },
+    {
+      "a": "moral-coefficient-of-preference",
+      "b": "dominance-discount",
+      "kind": "related",
+      "reason": "A discount based on perceived group dominance could enter a moral weighting scheme. Neither the discount nor its cause follows from disagreement alone.",
+      "status": "provisional"
+    },
+    {
+      "a": "moralized-portfolio-substitution",
+      "b": "aesthetic-allocation",
+      "kind": "related",
+      "reason": "Replacing offerings can change which works receive opportunities. Attention may also shift without any offering being removed.",
+      "status": "provisional"
     }
   ]
 }

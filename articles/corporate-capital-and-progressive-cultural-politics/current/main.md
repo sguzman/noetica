@@ -92,3 +92,16 @@ The [SEC notice for SR-NASDAQ-2025-007](https://www.sec.gov/files/rules/sro/nasd
 - Assumption: The claim concerns the filing and stated rationale.
 - Limitation or objection: Institutional action does not reveal individual firms' motives.
 - Review: Noetica AI-assisted source review, 2026-12-23. Independent review pending.
+
+## Bounded source and method review — 2027-01-02
+
+The [Business Roundtable announcement](https://www.businessroundtable.org/business-roundtable-redefines-the-purpose-of-a-corporation-to-promote-an-economy-that-serves-all-americans) reports 181 CEO signatories and describes commitments to several stakeholder groups. It is evidence of the announced statement and its signatories at release. It supplies no independent measure of implementation or motivation.
+
+[NAFSA and JB International’s 2026 methodology](https://www.nafsa.org/sites/default/files/media/document/NAFSA_JBI_Methodology_Economic_Value_2026_FINAL.pdf) estimates direct imported dollars using education and living expenses, subtracting U.S.-based support and adding dependent living expenses. Its jobs estimate uses an export-dollars-per-job factor and industry multipliers. The reported 309,409 jobs for 2025–26 are modeled jobs supported, not a count of individually observed hires. The methodology treats students on optional practical training as having zero impact on this calculation. That convention does not establish that those people have no economic activity.
+
+The [November 2026 release](https://www.nafsa.org/about/about-nafsa/international-students-contributed-399-billion-us-economy-2025-2026-fall-2026) reports $39.9 billion for 2025–26. The estimate depends on enrollment, cost and funding assumptions. Differences between years may reflect changes in student mix and prices as well as enrollment. The estimates do not identify the causal effect of a particular policy or establish the reasons institutions advocated for it.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0035-C02 | supported | [Business Roundtable](https://www.businessroundtable.org/business-roundtable-redefines-the-purpose-of-a-corporation-to-promote-an-economy-that-serves-all-americans) reports 181 signatories to its 2019 statement. | Announcement | The figure refers to the release date. | Signatures need not imply subsequent action. | No firm-level motivation was established. |
+| ART-0035-C03 | supported | [NAFSA’s methodology](https://www.nafsa.org/sites/default/files/media/document/NAFSA_JBI_Methodology_Economic_Value_2026_FINAL.pdf) estimates direct economic value and applies factors to estimate jobs supported. | 2025–26 model | The estimates depend on the stated inputs and multipliers. | Alternative assumptions can yield different estimates. | No causal policy effect or observed hiring count was established. |

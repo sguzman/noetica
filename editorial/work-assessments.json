@@ -5687,13 +5687,15 @@
     "ART-0035": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
-      "scope": "The SEC notice of Nasdaq’s filing to repeal a listing requirement.",
+      "scope": "Public corporate statements, Nasdaq’s filing and the method behind international-student economic estimates.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
-          "reason": "The review distinguishes an institutional filing from firm motives.",
+          "reason": "The text distinguishes statements, modeled estimates, implementation and motivation.",
           "claims": [
-            "ART-0035-C01"
+            "ART-0035-C01",
+            "ART-0035-C02",
+            "ART-0035-C03"
           ]
         },
         "internal_coherence": {
@@ -5705,9 +5707,11 @@
         },
         "evidence_or_proof": {
           "level": "partial",
-          "reason": "The SEC notice supports the source-specific filing statement.",
+          "reason": "The announcement, filing and methodology support bounded source claims. No representative firm dataset was examined.",
           "claims": [
-            "ART-0035-C01"
+            "ART-0035-C01",
+            "ART-0035-C02",
+            "ART-0035-C03"
           ]
         },
         "literature_coverage": {
@@ -5724,16 +5728,19 @@
         },
         "counterarguments": {
           "level": "partial",
-          "reason": "Institutional and firm-level motivations may differ.",
+          "reason": "Signatures and aggregate estimates do not identify motives or causal policy effects.",
           "claims": [
-            "ART-0035-C01"
+            "ART-0035-C02",
+            "ART-0035-C03"
           ]
         },
         "scope_limitations": {
           "level": "adequate",
-          "reason": "The review concerns the filing and stated rationale only.",
+          "reason": "The review is restricted to published statements and model descriptions.",
           "claims": [
-            "ART-0035-C01"
+            "ART-0035-C01",
+            "ART-0035-C02",
+            "ART-0035-C03"
           ]
         }
       },

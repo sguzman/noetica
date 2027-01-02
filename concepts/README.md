@@ -63,3 +63,5 @@ The [narrative interpretation review](NARRATIVE-INTERPRETATION-REVIEW.md) record
 The [review of power and procedure](PROCEDURAL-POWER-REVIEW.md) records ten provisional comparisons of review, dependence and revocation.
 
 The [justification and review comparison](JUSTIFICATION-AND-REVIEW.md) records nine provisional judgments about evidential states, justification and review.
+
+The [corporate reasons and allocation review](CORPORATE-MORAL-ALLOCATION-REVIEW.md) records nine provisional comparisons.
