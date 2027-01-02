@@ -57,3 +57,12 @@ For each quarter, record the source date, product segment and measurement unit. 
 - [TSMC company profile](https://www.tsmc.com/english/aboutTSMC/company_profile), company description of its foundry model and services.
 - [ASML 2025 strategic report](https://ourbrand.asml.com/m/8ab959d4926657b/original/asml-2025-annual-report-strategic-report-section.pdf-1#page=16), lithography portfolio.
 - The legacy bibliography remains in [the original text](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/chip-industry/main.md). Its citations and numerical claims require further review.
+
+## Bounded industry-source review — 2027-01-01
+
+AI-assisted review of company disclosures. Company descriptions establish what the firms report about their businesses. They do not supply independent market shares or capacity forecasts.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0084-C01 | supported | [TSMC’s 2025 annual report](https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20Annual%20Report.E.pdf) describes foundry manufacturing and advanced packaging services, including CoWoS. | Company reporting | The report describes TSMC’s own offerings. | A packaging service is distinct from wafer fabrication capacity. | No independent capacity or utilization estimate was checked. |
+| ART-0084-C02 | supported | [ASML’s 2025 strategic report](https://ourbrand.asml.com/m/8ab959d4926657b/original/asml-2025-annual-report-strategic-report-section.pdf-1) describes its lithography portfolio. | Company reporting | The reporting period is 2025. | A technology portfolio does not establish the share of every process step. | No current sales or export eligibility was verified. |

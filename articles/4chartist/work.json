@@ -32,13 +32,13 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; cover rights independently unverified.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Section-wise bounded screening of timeline, profiles, annotations, analysis, press reception and selected bibliography; not full sentence-level audit. Retained six profiles and five source leads; flagged inconsistent convention dates, Jones chronology and disputed Bright attribution. Two related source texts distinct. Cover source-only.",
+  "review": "AI-assisted bounded source review. Broader historical and independent validation remain open.",
   "related_articles": [
     "ART-0032",
     "ART-0033"
   ],
-  "next_action": "Complete primary-source quotation, speaker, chronology and bibliography audit; verify convention dates and Bright attribution; evaluate comparative coalition thesis and cover provenance."
+  "next_action": "Review remaining source claims and distinguish dated records from interpretive inferences."
 }

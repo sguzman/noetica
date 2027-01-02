@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Added a naturality calculation and distinguished the 1945 publication record from reception claims.
+
 ## 0.2.0 — 2026-12-13
 
 - Consolidated two near-identical source conversions into one canonical article; preserved four original source files with exact blob hashes.

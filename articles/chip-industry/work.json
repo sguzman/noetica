@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Bounded review of sections A–M. Distinguishes device, design, manufacturing, packaging, markets and policy. Time-sensitive market shares, forecasts and legal claims require separate verification. Two official source routes checked; no comprehensive technical or bibliography audit.",
+  "review": "AI-assisted bounded source review. Broader historical and independent validation remain open.",
   "related_articles": [],
-  "next_action": "Verify quantitative market and policy claims against dated primary records; inspect original references and compare related hardware guides."
+  "next_action": "Review remaining source claims and distinguish dated records from interpretive inferences."
 }

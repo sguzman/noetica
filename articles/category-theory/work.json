@@ -45,13 +45,13 @@
   },
   "rights": "CC0-1.0 declared in both inherited metadata files; third-party quotation and illustration rights not independently audited.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Bounded section-level reconstruction of twelve-section historical survey and alternate comparison. Four indexed source records checked (Stacks bibliography, Stanford Encyclopedia, nLab Tôhoku, archived Stanford bibliography); no full primary paper or bibliographic audit. Unverified publication metrics, figure-dependent claims, anecdotal attributions and disciplinary adoption rankings withheld. Four original source blobs preserved; later, descriptive title chosen as canonical.",
+  "review": "AI-assisted bounded source review. Broader historical and independent validation remain open.",
   "related_articles": [
     "ART-0081",
     "ART-0082"
   ],
-  "next_action": "Audit dated primary-paper passages, founder biographies, attribution and reception claims; reconstruct charts only from reproducible data; verify mathematical examples and bibliography."
+  "next_action": "Review remaining source claims and distinguish dated records from interpretive inferences."
 }

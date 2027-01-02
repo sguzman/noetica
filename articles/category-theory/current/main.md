@@ -111,3 +111,12 @@ The central historical thesis is that category theory developed from a technical
 ### Source and revision notes
 
 Both complete legacy manuscripts and metadata records are preserved, with the later-dated, descriptively titled category-theory package selected as canonical. The alternate conversion has the same section sequence and ordered references; normalized differences occur only in the title and two mathematical-notation lines. Four indexed records were checked for the chronology above. The underlying full primary papers, quotations, complete bibliography, original illustrations and proposed bibliometric data have not been independently audited. No image or quantitative chart has been reconstructed from unverified data.
+
+## Bounded mathematical review — 2027-01-01
+
+AI-assisted checks of the publication record and the double-dual example. For a linear map g from V to W, let e_V(v) be the functional on V* defined by e_V(v)(f) = f(v). For h in W*, the value of g**(e_V(v)) at h is e_V(v)(h ∘ g) = h(g(v)). This equals e_W(g(v))(h), proving naturality. If v is nonzero, some linear functional f has f(v) ≠ 0, so e_V is injective. In finite dimensions V and V** have equal dimensions, making e_V an isomorphism.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0083-C01 | supported | The [Stacks bibliographic record](https://stacks.math.columbia.edu/bibliography/GenEqui) identifies Eilenberg and Mac Lane’s 1945 paper. | Publication metadata | The record identifies the paper. | Publication does not establish reception or priority for every related idea. | Full historical correspondence was not audited. |
+| ART-0083-C02 | derived | The displayed evaluation at h gives the naturality identity for the double dual. | Linear maps | V and W are vector spaces over the same field. | Finite dimensionality is needed for the general isomorphism conclusion. | The calculation does not establish the founders’ historical motivation. |

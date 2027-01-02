@@ -2967,15 +2967,15 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; cover rights independently unverified.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Section-wise bounded screening of timeline, profiles, annotations, analysis, press reception and selected bibliography; not full sentence-level audit. Retained six profiles and five source leads; flagged inconsistent convention dates, Jones chronology and disputed Bright attribution. Two related source texts distinct. Cover source-only.",
+      "review": "AI-assisted bounded source review. Broader historical and independent validation remain open.",
       "related_articles": [
         "ART-0032",
         "ART-0033"
       ],
-      "next_action": "Complete primary-source quotation, speaker, chronology and bibliography audit; verify convention dates and Bright attribution; evaluate comparative coalition thesis and cover provenance."
+      "next_action": "Review remaining source claims and distinguish dated records from interpretive inferences."
     },
     {
       "id": "ART-0081",
@@ -3095,15 +3095,15 @@
       },
       "rights": "CC0-1.0 declared in both inherited metadata files; third-party quotation and illustration rights not independently audited.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Bounded section-level reconstruction of twelve-section historical survey and alternate comparison. Four indexed source records checked (Stacks bibliography, Stanford Encyclopedia, nLab Tôhoku, archived Stanford bibliography); no full primary paper or bibliographic audit. Unverified publication metrics, figure-dependent claims, anecdotal attributions and disciplinary adoption rankings withheld. Four original source blobs preserved; later, descriptive title chosen as canonical.",
+      "review": "AI-assisted bounded source review. Broader historical and independent validation remain open.",
       "related_articles": [
         "ART-0081",
         "ART-0082"
       ],
-      "next_action": "Audit dated primary-paper passages, founder biographies, attribution and reception claims; reconstruct charts only from reproducible data; verify mathematical examples and bibliography."
+      "next_action": "Review remaining source claims and distinguish dated records from interpretive inferences."
     },
     {
       "id": "ART-0084",
@@ -3131,12 +3131,12 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Bounded review of sections A–M. Distinguishes device, design, manufacturing, packaging, markets and policy. Time-sensitive market shares, forecasts and legal claims require separate verification. Two official source routes checked; no comprehensive technical or bibliography audit.",
+      "review": "AI-assisted bounded source review. Broader historical and independent validation remain open.",
       "related_articles": [],
-      "next_action": "Verify quantitative market and policy claims against dated primary records; inspect original references and compare related hardware guides."
+      "next_action": "Review remaining source claims and distinguish dated records from interpretive inferences."
     },
     {
       "id": "ART-0085",
