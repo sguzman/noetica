@@ -3388,6 +3388,62 @@
       "kind": "distinction",
       "reason": "Unequal ability to revoke a commitment concerns the parties' options. A decision maker's capacity to accept correction can exist even when revocation powers remain unequal.",
       "status": "provisional"
+    },
+    {
+      "a": "imperium-without-jurisdiction",
+      "b": "grievance-to-jurisdiction-conversion",
+      "kind": "related",
+      "reason": "A grievance may be used to claim authority beyond a remedy. The conversion concerns the claim, while imperium concerns the exercise of unjustified authority.",
+      "status": "provisional"
+    },
+    {
+      "a": "imperium-without-jurisdiction",
+      "b": "credential-to-jurisdiction-conversion",
+      "kind": "related",
+      "reason": "A credential may be invoked to claim authority outside its field. Whether authority is actually exercised beyond its justified domain is a further question.",
+      "status": "provisional"
+    },
+    {
+      "a": "grievance-to-jurisdiction-conversion",
+      "b": "competence-without-unlimited-jurisdiction",
+      "kind": "contrast",
+      "reason": "A grievance can motivate a remedy without granting general authority. Competence raises a different question about which decisions a capable actor may make.",
+      "status": "provisional"
+    },
+    {
+      "a": "credential-to-jurisdiction-conversion",
+      "b": "competence-without-unlimited-jurisdiction",
+      "kind": "related",
+      "reason": "A credential may indicate competence in a field. Neither the credential nor competence alone settles authority over every decision in that field.",
+      "status": "provisional"
+    },
+    {
+      "a": "standing-is-not-sovereignty",
+      "b": "jurisdiction",
+      "kind": "distinction",
+      "reason": "Standing can warrant a hearing while jurisdiction concerns the decisions an actor may make. The applicable rules determine what either entails.",
+      "status": "provisional"
+    },
+    {
+      "a": "standing-is-not-sovereignty",
+      "b": "competence-without-unlimited-jurisdiction",
+      "kind": "related",
+      "reason": "A person can deserve a hearing without having final control. Expertise can inform a decision without granting the expert final authority.",
+      "status": "provisional"
+    },
+    {
+      "a": "sovereignty-problem",
+      "b": "jurisdiction",
+      "kind": "distinction",
+      "reason": "A sovereignty problem asks who has final authority. Jurisdiction specifies a range of decisions an actor is entitled to make, which may fall short of final control.",
+      "status": "provisional"
+    },
+    {
+      "a": "grievance-to-jurisdiction-conversion",
+      "b": "standing-is-not-sovereignty",
+      "kind": "contrast",
+      "reason": "A grievance may warrant a hearing or a remedy. Converting it into a claim to govern beyond the remedy is an additional step that requires justification.",
+      "status": "provisional"
     }
   ]
 }

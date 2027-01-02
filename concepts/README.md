@@ -67,3 +67,5 @@ The [justification and review comparison](JUSTIFICATION-AND-REVIEW.md) records n
 The [corporate reasons and allocation review](CORPORATE-MORAL-ALLOCATION-REVIEW.md) records nine provisional comparisons.
 
 The [fiscal review and power comparison](FISCAL-REVIEW-AND-POWER.md) records eight provisional judgments.
+
+The [jurisdiction and authority review](JURISDICTION-AND-AUTHORITY-REVIEW.md) records eight provisional comparisons of claims, competence and decision authority.
