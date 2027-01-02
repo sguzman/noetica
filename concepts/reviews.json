@@ -2933,6 +2933,76 @@
       "kind": "contrast",
       "reason": "A corrupted inquiry record can obstruct correction. Epistemic submission concerns willingness to revise a model; it cannot by itself restore missing records.",
       "status": "provisional"
+    },
+    {
+      "a": "provenance-of-belief",
+      "b": "epistemic-review",
+      "kind": "related",
+      "reason": "A record of how a belief formed can inform a review of its present justification. A review can also proceed when parts of that history are unavailable.",
+      "status": "provisional"
+    },
+    {
+      "a": "provenance-of-belief",
+      "b": "epistemic-chain-of-custody",
+      "kind": "distinction",
+      "reason": "Belief provenance includes the circumstances and purposes of formation. A chain of custody traces observations and transmissions supporting a claim, which may be narrower than the full history.",
+      "status": "provisional"
+    },
+    {
+      "a": "no-falsification-of-the-archive",
+      "b": "epistemic-review",
+      "kind": "related",
+      "reason": "A review can change a conclusion while preserving the earlier record. Preserving that record does not require retaining its interpretation.",
+      "status": "provisional"
+    },
+    {
+      "a": "the-phenomenon-is-admitted-into-evidence",
+      "b": "epistemic-state",
+      "kind": "distinction",
+      "reason": "Keeping a report in consideration is a rule for inquiry. An epistemic state records current commitments and accessible evidence without establishing the report’s explanation.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-sovereignty",
+      "b": "epistemic-submission",
+      "kind": "contrast",
+      "reason": "Authority to assess claims about one’s mind can coexist with revising a favored model. Neither personal authority nor openness alone establishes which account is correct.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-sovereignty",
+      "b": "epistemic-review",
+      "kind": "related",
+      "reason": "Retaining responsibility for evaluating a claim is compatible with reviewing its evidence. Review can also concern rules unrelated to a person’s own mind.",
+      "status": "provisional"
+    },
+    {
+      "a": "keeping-the-hurdle-crossed",
+      "b": "no-falsification-of-the-archive",
+      "kind": "related",
+      "reason": "Both proposals preserve a record across later decisions. A completed prerequisite may cease to apply if conditions change, while the historical record remains relevant.",
+      "status": "provisional"
+    },
+    {
+      "a": "procedural-self-analysis",
+      "b": "diminishing-returns-of-opening",
+      "kind": "related",
+      "reason": "A stopping rule can take diminishing additional insight into account. The hypothesis of diminishing returns does not establish a universal stopping point.",
+      "status": "provisional"
+    },
+    {
+      "a": "procedural-self-analysis",
+      "b": "the-phenomenon-is-admitted-into-evidence",
+      "kind": "related",
+      "reason": "A procedure for self-examination can keep an experience available for consideration while testing its interpretation. The evidence rule can also be used outside self-examination.",
+      "status": "provisional"
+    },
+    {
+      "a": "keeping-the-hurdle-crossed",
+      "b": "epistemic-review",
+      "kind": "contrast",
+      "reason": "Preserving a satisfied prerequisite avoids repeated checks under unchanged conditions. Review may be warranted when new evidence changes the basis for accepting it.",
+      "status": "provisional"
     }
   ]
 }

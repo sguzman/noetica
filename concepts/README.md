@@ -53,3 +53,5 @@ The [cultural interpretation and self-regulation review](CULTURE-AND-REFLECTION-
 The [adversarial verification review](ADVERSARIAL-VERIFICATION-REVIEW.md) records five further provisional pair judgments.
 
 The [calibration and records review](CALIBRATION-AND-RECORDS-REVIEW.md) records twelve further provisional pair judgments.
+
+The [review of inquiry records and stopping rules](INQUIRY-RECORDS-REVIEW.md) records ten further provisional pair judgments.
