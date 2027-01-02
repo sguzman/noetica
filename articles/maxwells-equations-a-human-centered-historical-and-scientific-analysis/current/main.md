@@ -257,3 +257,18 @@ AI-assisted review for Noetica on 2027-01-01. The wider history of vector reform
 - ART-0004-C06, Heaviside's reformulation. Supported as a limited historical claim by [Heaviside's Electrical Papers, Vol. II](https://dighera.com/WirelessArchive/archived_sources/deh-heaviside-1886/heaviside-electrical-papers-vol-2.pdf). His discussion replaces potential-based expressions with field curl equations and states assumptions about the medium. His notation and units differ from the modern SI display. The paper does not establish sole authorship of the modern four-equation grouping.
 - ART-0004-C07, Hertz's chronology. Supported by [Hertz's collected papers](https://commons.princeton.edu/josephhenry/wp-content/uploads/sites/71/2020/02/Electric_Waves.pdf), introduction and sections VII–VIII. Hertz dates the beginning of the experimental investigation to 1886 and identifies the 1888 paper on waves in air and reflection. His account distinguishes the earlier indirect inference from the later wave experiments. This check does not settle priority among all experimenters.
 - ART-0004-C08, relativistic field transformations. Supported by [Einstein's 1905 paper](https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_STR_1905_English_reset.pdf), §6. The electric and magnetic components change under a change of inertial frame. The article uses modern field terminology. A full treatment also specifies the transformation convention and the relative velocity.
+
+## Quantum and classical scope — 2027-01-02
+
+Glauber's [Nobel lecture, equations 27–28](https://www.nobelprize.org/uploads/2018/06/glauber-lecture.pdf) gives the coherent state of one field mode. It provides a limited example of the relation between quantum optics and a classical field description. The lecture also distinguishes coherent states from mixtures used to describe other light statistics.
+
+For a coherent state with mean occupation N = |α|², the probability of n quanta is P(n) = exp(−N) Nⁿ/n!. For N > 0, summing nP(n) gives N and summing n(n−1)P(n) gives N². Thus Var(n) = N² + N − N² = N. The standard deviation relative to the mean is 1/√N. At N = 100 this ratio is 0.1. The example concerns number fluctuations in one ideal coherent mode. It does not establish that arbitrary quantum states have small fluctuations or that every observable is described by a classical field.
+
+A classical field can describe suitable coherent electromagnetic amplitudes. Photon counting and correlations may require the quantum state and a model of detection. The correspondence does not establish a universal numerical threshold for the validity of Maxwell's equations.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0004-C09 | supported | [Glauber, Nobel lecture, § on coherent states](https://www.nobelprize.org/uploads/2018/06/glauber-lecture.pdf), describes coherent field amplitudes and Poisson occupation statistics. | One ideal coherent mode | The stated coherent-state model applies. | Other states can have different statistics. | No experiment or general QED correspondence theorem was verified. |
+| ART-0004-C10 | derived | The Poisson probabilities above give mean N and variance N. | Relative number fluctuations for N > 0 | The probability law is Poisson. | Small relative number variance alone does not establish every classical property. | The calculation does not model a detector or an interacting field. |
+
+AI-assisted source and derivation review. Independent physics and historical review remains pending.

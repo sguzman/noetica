@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.4.0 — 2027-01-02
+
+- Added a bounded quantum-optics comparison using Glauber’s coherent-state discussion.
+- Derived relative photon-number fluctuations for an ideal Poisson mode and recorded the limits of the example.
+
 ## 0.3.1 — 2027-01-01
 
 - Normalized mathematical notation for the site’s Markdown renderer. The change preserves the intended formulas and makes no new claim assessment.
