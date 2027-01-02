@@ -174,6 +174,318 @@
         }
       },
       "generative_potential": "A comparative account of evaluation protocols could be developed using the original experimental records."
+    },
+    "ART-0063": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected federal administrative-law propositions in an introductory institutional survey.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The survey separates jurisdiction, applicability, validity and precedent, and distinguishes statutory from regulatory interpretation.",
+          "claims": [
+            "ART-0063-C01",
+            "ART-0063-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The distinction between independent statutory interpretation and conditional regulatory deference is consistent with the cited opinions.",
+          "claims": [
+            "ART-0063-C01",
+            "ART-0063-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The opinions support the selected holdings. Their application to other disputes has not been audited.",
+          "claims": [
+            "ART-0063-C01",
+            "ART-0063-C02",
+            "ART-0063-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two Supreme Court opinions were checked for specific propositions. Later treatment and broader doctrine remain open.",
+          "claims": [
+            "ART-0063-C01",
+            "ART-0063-C02",
+            "ART-0063-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No comparison with existing legal surveys was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The draft acknowledges lawful delegation and additional conditions for deference. Other interpretive disputes remain open.",
+          "claims": [
+            "ART-0063-C01",
+            "ART-0063-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The draft identifies its introductory scope and avoids applying a holding to a particular dispute.",
+          "claims": [
+            "ART-0063-C02",
+            "ART-0063-C03"
+          ]
+        }
+      },
+      "generative_potential": "A jurisdiction-specific comparison could develop the authority framework after additional primary-law review."
+    },
+    "ART-0067": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected case holdings and a working-paper abstract in a hypothesis about institutional advantage.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The survey distinguishes legal correctness, distributional incidence, party resources and motive.",
+          "claims": [
+            "ART-0067-C01",
+            "ART-0067-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The research design treats the historical cases as leads and does not infer prevalence from them.",
+          "claims": [
+            "ART-0067-C01",
+            "ART-0067-C02",
+            "ART-0067-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Selected holdings and the abstract support bounded statements. The underlying coding and full study were not replicated.",
+          "claims": [
+            "ART-0067-C01",
+            "ART-0067-C02",
+            "ART-0067-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The draft includes a study and selected opinions. It lacks a systematic case-law and empirical literature review.",
+          "claims": [
+            "ART-0067-C01",
+            "ART-0067-C02",
+            "ART-0067-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with prior research designs was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "adequate",
+          "reason": "Case selection, merits and procedural posture are identified as alternatives to favoritism.",
+          "claims": [
+            "ART-0067-C01",
+            "ART-0067-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The argument separates jurisdiction, merits and motive and identifies limits of the sample.",
+          "claims": [
+            "ART-0067-C02",
+            "ART-0067-C03"
+          ]
+        }
+      },
+      "generative_potential": "The proposed coding design could support a separate empirical study if a defined sample and independent coders become available."
+    },
+    "ART-0075": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected UN legal and institutional records and a US historical account in a normative comparison.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The draft distinguishes moral protection, legal authority and territorial acquisition.",
+          "claims": [
+            "ART-0075-C01",
+            "ART-0075-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The argument separates chronology and motives from justification, and limits the inference from the cited records.",
+          "claims": [
+            "ART-0075-C01",
+            "ART-0075-C02",
+            "ART-0075-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The UN records support selected legal-framework descriptions. The historical cases and normative argument require further assessment.",
+          "claims": [
+            "ART-0075-C01",
+            "ART-0075-C02",
+            "ART-0075-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected institutional records were checked. Local perspectives and archival sources remain underrepresented.",
+          "claims": [
+            "ART-0075-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with the intervention and colonial-history literature was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The draft recognizes beneficial reforms and mixed motives. Competing legal interpretations need further review.",
+          "claims": [
+            "ART-0075-C01",
+            "ART-0075-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The draft distinguishes political commitments from case-specific legal determinations.",
+          "claims": [
+            "ART-0075-C01",
+            "ART-0075-C02"
+          ]
+        }
+      },
+      "generative_potential": "Comparing local historical sources could strengthen the distinction between stated justifications and outcomes."
+    },
+    "ART-0080": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected Chartist chronology, a Hansard attribution and US constitutional amendments in a comparative historical draft.",
+      "axes": {
+        "definitional_precision": {
+          "level": "partial",
+          "reason": "The draft separates Chartism, British radical liberalism and US Radical Republicanism. Internal differences still need fuller documentation.",
+          "claims": [
+            "ART-0080-C01",
+            "ART-0080-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The comparison separates constitutional outcomes from movement programs and treats the disputed speech cautiously.",
+          "claims": [
+            "ART-0080-C02",
+            "ART-0080-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The selected documents support chronology and attribution checks. The wider biographical comparison remains unverified.",
+          "claims": [
+            "ART-0080-C01",
+            "ART-0080-C02",
+            "ART-0080-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Parliamentary and constitutional records were checked. The inherited press and scholarship references remain incomplete.",
+          "claims": [
+            "ART-0080-C01",
+            "ART-0080-C02",
+            "ART-0080-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with existing comparative histories was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The draft distinguishes overlapping demands from shared doctrine. Examples of cooperation and disagreement need more source checks.",
+          "claims": [
+            "ART-0080-C01",
+            "ART-0080-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The attribution note identifies what the transcript establishes and leaves the inherited paraphrase unverified.",
+          "claims": [
+            "ART-0080-C02"
+          ]
+        }
+      },
+      "generative_potential": "A verified speaker and page ledger could support a fuller comparison of the movements' policy positions."
+    },
+    "ART-0084": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Company descriptions of foundry, packaging and lithography services in 2025 reporting.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The guide distinguishes wafer fabrication, packaging, lithography and market measures.",
+          "claims": [
+            "ART-0084-C01",
+            "ART-0084-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The guide treats reported services separately from capacity and market-share estimates.",
+          "claims": [
+            "ART-0084-C01",
+            "ART-0084-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Company reports support descriptions of their offerings. Capacity, utilization and export eligibility remain unverified.",
+          "claims": [
+            "ART-0084-C01",
+            "ART-0084-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two company disclosures were checked. Independent industry data and policy sources remain open.",
+          "claims": [
+            "ART-0084-C01",
+            "ART-0084-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No comparison with existing industry guides was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The guide identifies alternative bottlenecks and measurement differences. Competing quantitative estimates were not compared.",
+          "claims": [
+            "ART-0084-C01",
+            "ART-0084-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The disclosures are dated and the draft avoids extrapolating company offerings into market forecasts.",
+          "claims": [
+            "ART-0084-C01",
+            "ART-0084-C02"
+          ]
+        }
+      },
+      "generative_potential": "The separation of capacity measures could support a dated supply-chain comparison using independent data."
     }
   }
 }

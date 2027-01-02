@@ -16,7 +16,7 @@ Recent bounded reviews covered ART-0031–0034, 0043, 0049, 0052–0055, 0057, 0
 
 An integrity scan found ART-0103's editable body had been overwritten with a placeholder. Its last intact version was recovered from Git history. The build rejects empty and placeholder bodies and unexpected control bytes in editable text. The full site check also identified a broken legacy-report link, now replaced with a pinned source URL.
 
-The work-level assessment ledger now records seven separate axes for ART-0083, 0086 and 0097. Other works remain unassessed at this level. The site displays the dated, AI-assisted judgments and their claim references.
+The work-level assessment ledger now records seven separate axes for ART-0063, 0067, 0075, 0080, 0083, 0084, 0086 and 0097. Other works remain unassessed at this level. The site displays the dated, AI-assisted judgments and their claim references.
 
 C06 has 389 provisional public pair judgments, including fifteen new reviews of institutional access, dependence and continuity. Source relationships and identities remain unchanged. Earlier formatting work corrected selected mathematical notation and control characters. ART-0050 and ART-0079 retain bounded historical and executive-pay checks. ART-0051 rechecks a BEA table. ART-0056 records IRS guidance and the December 29 DEA procedural order.
 
