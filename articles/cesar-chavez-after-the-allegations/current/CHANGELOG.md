@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.3.1 — 2027-01-02
+
+- Recorded the scope of the existing source review in the work assessment ledger.
+
 ## 0.3.0 — 2027-01-01
 
 - Updated selected San Diego and Phoenix actions from official records.

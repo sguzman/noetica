@@ -3905,6 +3905,313 @@
         }
       },
       "generative_potential": "A runtime-by-runtime study could trace adoption and host-specific scheduling."
+    },
+    "ART-0050": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected municipal commemoration actions and the Delano strike chronology. Allegations and liability were not assessed.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article separates official actions from allegations and findings.",
+          "claims": [
+            "ART-0050-C02",
+            "ART-0050-C03",
+            "ART-0050-C05"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The cited actions have different administrative stages.",
+          "claims": [
+            "ART-0050-C02",
+            "ART-0050-C03",
+            "ART-0050-C04"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Ordinances and agency records support selected actions only.",
+          "claims": [
+            "ART-0050-C02",
+            "ART-0050-C03",
+            "ART-0050-C04",
+            "ART-0050-C05"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected institutional records cannot cover the full movement history.",
+          "claims": [
+            "ART-0050-C02",
+            "ART-0050-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic originality review was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The article distinguishes sign replacement and legal passage.",
+          "claims": [
+            "ART-0050-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No court-file review or liability finding is claimed.",
+          "claims": [
+            "ART-0050-C02",
+            "ART-0050-C03",
+            "ART-0050-C04",
+            "ART-0050-C05"
+          ]
+        }
+      },
+      "generative_potential": "A broader history could compare institutional changes with the full range of farmworker organizing records."
+    },
+    "ART-0060": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "The date and evidentiary scope of the first known written statement identified by USHMM.",
+      "axes": {
+        "definitional_precision": {
+          "level": "partial",
+          "reason": "The article distinguishes surviving writing from the origin of beliefs.",
+          "claims": [
+            "ART-0060-C01"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The documentary date does not resolve the earlier chronology.",
+          "claims": [
+            "ART-0060-C01"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "USHMM supports the dated source-specific statement.",
+          "claims": [
+            "ART-0060-C01"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "A museum timeline supports one point; specialist historiography remains open.",
+          "claims": [
+            "ART-0060-C01"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic originality review was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Retrospective self-presentation is treated cautiously.",
+          "claims": [
+            "ART-0060-C01"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The check does not date the formation of the ideas.",
+          "claims": [
+            "ART-0060-C01"
+          ]
+        }
+      },
+      "generative_potential": "A specialist review could compare contemporary records with competing accounts of the Vienna period."
+    },
+    "ART-0079": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "SEC compensation disclosure definitions and three contrasting accounts of executive pay.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes disclosed compensation measures from managerial rents.",
+          "claims": [
+            "ART-0079-C01"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The contrasting explanations are compatible with different firm contexts.",
+          "claims": [
+            "ART-0079-C02",
+            "ART-0079-C03",
+            "ART-0079-C04"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The SEC guide and study summaries support limited claims without replication.",
+          "claims": [
+            "ART-0079-C01",
+            "ART-0079-C02",
+            "ART-0079-C03",
+            "ART-0079-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected studies cover contrasting accounts and not the entire literature.",
+          "claims": [
+            "ART-0079-C02",
+            "ART-0079-C03",
+            "ART-0079-C04"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic novelty comparison was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Retention, managerial power and competitive matching are considered.",
+          "claims": [
+            "ART-0079-C02",
+            "ART-0079-C03",
+            "ART-0079-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Disclosure alone cannot establish political affiliation or excess pay.",
+          "claims": [
+            "ART-0079-C01"
+          ]
+        }
+      },
+      "generative_potential": "A firm-level study could compare governance changes with harmonized compensation measures."
+    },
+    "ART-0101": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected standard-setting milestones and a simplified balanced-entry example.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The example separates changes in asset composition from equity.",
+          "claims": [
+            "ART-0101-C02",
+            "ART-0101-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "Both example transactions preserve equal debits and credits.",
+          "claims": [
+            "ART-0101-C04"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The entries are checkable and the institutional claims are source-scoped.",
+          "claims": [
+            "ART-0101-C01",
+            "ART-0101-C02",
+            "ART-0101-C03",
+            "ART-0101-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected official records do not establish the full history.",
+          "claims": [
+            "ART-0101-C01",
+            "ART-0101-C02",
+            "ART-0101-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic novelty review was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The text identifies jurisdictional and classification differences.",
+          "claims": [
+            "ART-0101-C02",
+            "ART-0101-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The example omits taxes and makes no entity-specific reporting determination.",
+          "claims": [
+            "ART-0101-C03",
+            "ART-0101-C04"
+          ]
+        }
+      },
+      "generative_potential": "Jurisdiction-specific timelines could distinguish standard issuance from local adoption."
+    },
+    "ART-0102": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Cayley’s memoir and a modern derivation of the two-by-two characteristic identity.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes modern terminology from the historical source.",
+          "claims": [
+            "ART-0102-C01",
+            "ART-0102-C02",
+            "ART-0102-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The identity follows by direct entrywise multiplication.",
+          "claims": [
+            "ART-0102-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "adequate",
+          "reason": "The two-by-two derivation is checkable under the field assumption.",
+          "claims": [
+            "ART-0102-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "One memoir is checked without a comprehensive priority survey.",
+          "claims": [
+            "ART-0102-C01",
+            "ART-0102-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic novelty comparison was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The text distinguishes the special case from a general proof.",
+          "claims": [
+            "ART-0102-C02",
+            "ART-0102-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The calculation concerns two-by-two matrices over a commutative field.",
+          "claims": [
+            "ART-0102-C03"
+          ]
+        }
+      },
+      "generative_potential": "A historical comparison could trace the general theorem across later formulations."
     }
   }
 }

@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.3.2 — 2027-01-02
+
+- Added a bounded worked example and derived claim.
+
 ## 0.3.1 — 2027-01-01
 
 - Added standard-setter and jurisdiction records, including the effective date of IFRS 18.

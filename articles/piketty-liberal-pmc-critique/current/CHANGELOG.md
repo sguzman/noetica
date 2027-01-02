@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.4.1 — 2027-01-02
+
+- Recorded the scope of the existing source review in the work assessment ledger.
+
 ## 0.4.0 — 2027-01-01
 
 - Identified the peer-benchmarking study and distinguished its interpretation from managerial-power and competitive models.

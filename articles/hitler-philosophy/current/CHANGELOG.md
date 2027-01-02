@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.3.1 — 2027-01-02
+
+- Recorded the scope of the existing source review in the work assessment ledger.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata byte-for-byte; no cover asset was present in the pinned package.
