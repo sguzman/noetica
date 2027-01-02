@@ -1428,7 +1428,7 @@
       "revision": "0.2.2",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "AI-assisted bounded institutional review. Causal and historical generalizations remain unverified.",
+      "review": "AI-assisted bounded institutional review, including California professional conduct rules. Causal and historical generalizations remain unverified.",
       "next_action": "Check remaining historical evidence and compare competing explanations before making causal claims."
     },
     {
@@ -2723,7 +2723,7 @@
       "revision": "0.2.2",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "AI-assisted bounded source review. Broader historical, legal and causal claims remain provisional.",
+      "review": "AI-assisted bounded source review, including the 1986 ICJ judgment. Broader historical, legal and causal claims remain provisional.",
       "related_articles": [
         "ART-0068"
       ],
