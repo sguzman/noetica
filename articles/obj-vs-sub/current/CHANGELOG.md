@@ -1,5 +1,11 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Replaced report-oriented first-person prose in the summary, introduction and synthesis with neutral descriptions.
+- Removed residual assertions about an unsupported citation-trend graph and disciplinary network analysis. The inherited text provides no reproducible data for those results.
+- Clarified the scope of the comparison and retained the existing bounded claim review. Other historical claims and source locators remain candidates for review.
+
 ## 0.2.1 — 2027-01-01
 
 - Replaced an overgeneralized cross-cultural comparison and broken source locators with bounded textual comparisons. Added three scoped checks.

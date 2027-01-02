@@ -32,9 +32,9 @@
   },
   "rights": "CC0-1.0 per inherited text metadata; third-party quotation rights not independently reassessed. Unverified cover excluded.",
   "imported": "2026-12-12",
-  "revision": "0.2.1",
+  "revision": "0.2.2",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "AI-assisted bounded source review of selected claims. Other historical, interpretive and citation claims remain provisional.",
+  "review": "AI-assisted editorial normalization and bounded source review. Much of the historical survey and its inherited references remain unverified.",
   "next_action": "Review remaining claims and references individually; obtain independent specialist review where appropriate."
 }

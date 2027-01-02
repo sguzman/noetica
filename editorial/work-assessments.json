@@ -2340,7 +2340,7 @@
     "ART-0034": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
-      "scope": "Selected Confucian and Indian comparisons of language, knowledge and objectivity.",
+      "scope": "Selected cross-cultural comparisons and the editorial distinction between methods, viewpoints and historical interpretations.",
       "axes": {
         "definitional_precision": {
           "level": "partial",
@@ -2387,9 +2387,10 @@
         },
         "scope_limitations": {
           "level": "adequate",
-          "reason": "The analogy is explicitly restricted to the selected passages and questions.",
+          "reason": "The draft limits comparisons to selected texts and removes unsupported claims of bibliometric results.",
           "claims": [
             "ART-0034-C01",
+            "ART-0034-C02",
             "ART-0034-C03"
           ]
         }

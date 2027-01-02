@@ -64,6 +64,8 @@ ART-0054 adds a bounded IEC scope check and an illustrative drive-and-motor powe
 
 ART-0035 checks the Business Roundtable announcement and NAFSA’s estimation method. The article distinguishes modeled jobs from observed hires and leaves firm motives unverified. C06 adds nine comparisons of corporate reasons and allocation. The January 2 DEA listing recheck found no new final disposition on that listing.
 
+ART-0034 received a targeted C04 pass on its summary, introduction and synthesis. Unsupported bibliometric results were removed. Remaining historical claims and source locators are provisional. A register scan covered all 103 editable bodies and flagged 15 for inspection, including quotation and bibliography false positives.
+
 ## Verification
 
 The [build and deployment for 361a1b6](https://github.com/sguzman/noetica/actions/runs/53299182977) completed successfully. All twelve changed files matched the committed content. ART-0053 and ART-0054 remain working drafts, and C06 now has 467 provisional public pair judgments.
