@@ -3312,12 +3312,12 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Historical periods and case studies screened; Erlangen source retrieval failed. Primary-text and quotation audit pending.",
+      "review": "AI-assisted review of Klein's translated program and a bounded invariant argument. Other historical claims remain unverified.",
       "related_articles": [],
-      "next_action": "Verify primary records, historical chronology and inherited bibliography. Historical periods and case studies screened; Erlangen source retrieval failed. Primary-text and quotation audit pending."
+      "next_action": "Check the original German edition, historical reception and remaining sources."
     },
     {
       "id": "ART-0090",
@@ -3638,12 +3638,12 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified.",
+      "review": "AI-assisted mathematical example and bounded check of the Stacks complex definition. Historical attribution remains unverified.",
       "related_articles": [],
-      "next_action": "Audit original references and historical claims. Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified."
+      "next_action": "Audit dated sources on the institutional history of operators."
     },
     {
       "id": "ART-0099",

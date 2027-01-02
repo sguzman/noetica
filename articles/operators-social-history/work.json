@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified.",
+  "review": "AI-assisted mathematical example and bounded check of the Stacks complex definition. Historical attribution remains unverified.",
   "related_articles": [],
-  "next_action": "Audit original references and historical claims. Operator history screened for conceptual distinctions. Stacks complex definitions checked as a modern reference; historical attribution remains unverified."
+  "next_action": "Audit dated sources on the institutional history of operators."
 }
