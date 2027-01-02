@@ -57,3 +57,5 @@ The [calibration and records review](CALIBRATION-AND-RECORDS-REVIEW.md) records 
 The [review of inquiry records and stopping rules](INQUIRY-RECORDS-REVIEW.md) records ten further provisional pair judgments.
 
 The [monetary functions and ownership review](MONETARY-FUNCTIONS-REVIEW.md) records ten further provisional pair judgments.
+
+The [narrative interpretation review](NARRATIVE-INTERPRETATION-REVIEW.md) records nine provisional pair judgments.
