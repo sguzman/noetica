@@ -2723,6 +2723,97 @@
       "kind": "related",
       "reason": "Control over access may be used to channel political activity, but dependency alone does not establish that political effect.",
       "status": "provisional"
+    },
+    {
+      "a": "abundance-discipline",
+      "b": "sovereignty-over-abundance",
+      "kind": "process-and-state",
+      "reason": "Choosing limits is one practice through which the capacity to govern abundant options can develop. The capacity may also involve choosing without explicit limits.",
+      "status": "provisional"
+    },
+    {
+      "a": "constraint-substitution",
+      "b": "abundance-discipline",
+      "kind": "related",
+      "reason": "Replacing a constraint can support self-chosen limits when the person controls the replacement. An externally imposed replacement does not by itself establish discipline.",
+      "status": "provisional"
+    },
+    {
+      "a": "consumer-semiotics",
+      "b": "allegiance-inference",
+      "kind": "related",
+      "reason": "Studying signs of consumption can reveal inferences about affiliation. The study itself does not cause an audience to infer allegiance.",
+      "status": "provisional"
+    },
+    {
+      "a": "consumer-semiotics",
+      "b": "content-bypass",
+      "kind": "distinction",
+      "reason": "An analysis of consumer signs can describe affiliation cues. Content bypass requires attention to shift away from substance, which the presence of a cue alone does not establish.",
+      "status": "provisional"
+    },
+    {
+      "a": "cultural-metabolism",
+      "b": "american-horror-through-japanese-eyes",
+      "kind": "specialization",
+      "reason": "The horror example can instantiate selective transformation of borrowed material if the borrowing and transformation are documented for the works.",
+      "status": "provisional"
+    },
+    {
+      "a": "cultural-refraction",
+      "b": "reflexive-estrangement",
+      "kind": "process-and-result",
+      "reason": "A transformed representation can prompt reconsideration of familiar assumptions. The audience response is contingent and requires evidence.",
+      "status": "provisional"
+    },
+    {
+      "a": "cultural-return-effect",
+      "b": "cultural-estrangement",
+      "kind": "process-and-result",
+      "reason": "A returned representation can make familiar material seem unfamiliar to an audience. Recognition and estrangement vary across viewers.",
+      "status": "provisional"
+    },
+    {
+      "a": "declarative-procedural-modeling",
+      "b": "procedural-visual-language",
+      "kind": "related",
+      "reason": "A visual procedure can implement a specification of desired properties. Declarative constraints and the operations used to realize them remain distinct.",
+      "status": "provisional"
+    },
+    {
+      "a": "convergent-architecture",
+      "b": "non-telepathic-social-inference",
+      "kind": "related",
+      "reason": "A simulation may require inference from observable cues when its agents have limited access to one another. The requirement depends on the architecture's information rules.",
+      "status": "provisional"
+    },
+    {
+      "a": "confession-without-submission",
+      "b": "interpretive-sovereignty",
+      "kind": "related",
+      "reason": "Disclosure without surrendering interpretive authority can preserve the speaker's choice. It does not establish that others accept the speaker's interpretation.",
+      "status": "provisional"
+    },
+    {
+      "a": "procedural-self-analysis",
+      "b": "analytical-cruelty",
+      "kind": "distinction",
+      "reason": "Fairness and stopping rules can constrain punitive analysis. The rules' existence does not guarantee that a person applies them fairly.",
+      "status": "provisional"
+    },
+    {
+      "a": "interior-surveillance",
+      "b": "making-the-self-available-to-itself",
+      "kind": "related",
+      "reason": "Monitoring can make experiences available for reflection. Monitoring can also narrow what a person is willing to acknowledge.",
+      "status": "provisional"
+    },
+    {
+      "a": "investigating-the-investigator",
+      "b": "epistemic-immunity",
+      "kind": "distinction",
+      "reason": "Examining an observer challenges a possible exemption from scrutiny. The examination does not ensure that all exemptions or biases have been removed.",
+      "status": "provisional"
     }
   ]
 }
