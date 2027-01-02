@@ -32,9 +32,9 @@
   },
   "rights": "CC0-1.0 per inherited text metadata; third-party quotation rights not independently reassessed. Unverified cover excluded.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Targeted philosophical and bibliographic corrections, presentation normalization and explicit limits on empirical and cross-cultural scope. Selected source records checked; comprehensive claim audit pending.",
-  "next_action": "Audit historical attributions and named citations, particularly Daston/Galison, Haraway and cross-cultural accounts; verify survey dates and figures; distinguish intersubjective agreement from truth and assess counterexamples; compare related epistemology work."
+  "review": "AI-assisted bounded source review of selected claims. Other historical, interpretive and citation claims remain provisional.",
+  "next_action": "Review remaining claims and references individually; obtain independent specialist review where appropriate."
 }

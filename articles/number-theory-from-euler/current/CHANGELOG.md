@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-01
+
+- Corrected selected theorem hypotheses, award history, modularity and Sato–Tate scope, and the Dimitrov attribution. Added six bounded claim checks.
+
 ## 0.2.1 — 2027-01-01
 
 - Normalized mathematical notation for the site’s Markdown renderer. The change preserves the intended formulas and makes no new claim assessment.

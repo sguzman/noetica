@@ -23,9 +23,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed. No cover copied.",
   "imported": "2026-12-12",
-  "revision": "0.2.1",
+  "revision": "0.2.2",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Independent editorial revision with limited bibliographic/date corrections; inherited 2025 frontier snapshot remains dated. Original source preserved. Comprehensive historical and mathematical claim audit and source verification remain pending.",
-  "next_action": "Audit theorem hypotheses, chronology and references section by section; compare related mathematical surveys; normalize converted mathematical notation after math rendering support; independently update research frontier only in a later dated revision."
+  "review": "AI-assisted bounded source review of selected claims. Other historical, interpretive and citation claims remain provisional.",
+  "next_action": "Review remaining claims and references individually; obtain independent specialist review where appropriate."
 }

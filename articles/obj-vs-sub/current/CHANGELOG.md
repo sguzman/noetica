@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Replaced an overgeneralized cross-cultural comparison and broken source locators with bounded textual comparisons. Added three scoped checks.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved original body and metadata exactly; no inherited changelog exists at the pinned source.

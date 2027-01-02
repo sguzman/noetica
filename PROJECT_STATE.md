@@ -10,6 +10,8 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
+ART-0031 and ART-0034 received bounded checks for mathematical scope, award history and cross-cultural interpretation. Independent review remains open.
+
 ART-0011–0022 scoped assessments now distinguish assumptions from their other fields. These changes document the existing checks.
 
 The scoped assessments in ART-0023–0025 and ART-0027–0030 now record assumptions and objections separately from limitations. This is a documentation correction to the existing checks.
