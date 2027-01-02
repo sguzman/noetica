@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Distinguished the 1852 statutory framework from incorporation and limited liability under the 1862 Act.
+- Recorded conflicting periodical dates and the catalogue’s issue range. The final issue date remains unverified.
+
 ## 0.2.1 — 2027-01-01
 
 - Corrected the college reference and bounded the inconsistent journal chronology.

@@ -20,11 +20,15 @@ ART-0031 now distinguishes linear and polynomial prime progressions from bounded
 
 ART-0063 now checks *Murphy*, *Medellín* and the Rules Enabling Act against their texts. These checks do not establish the current law for a specific dispute.
 
+ART-0032 distinguishes the 1852 and 1862 cooperative legislation and records conflicting evidence on the journal chronology.
+
 The work-level assessment ledger records seven separate axes for 45 works. The latest additions cover ART-0049, 0053 and 0056. The latest additions cover ART-0031, 0034, 0052 and 0054, with bounded historical, comparative and engineering-standard scopes. The most recent additions cover ART-0039, 0044, 0066, 0073, 0096, 0065, 0069, 0042, 0087, 0081, 0047, 0078, 0093, 0094 and 0095. Each assessment applies only to its stated scope. Other works remain unassessed at this level. The site displays dated, AI-assisted judgments and their claim references.
 
 C06 has 429 provisional public pair judgments, including reviews of institutional access, cultural interpretation, self-regulation, adversarial verification, calibration, record integrity and inquiry stopping rules. Source relationships and identities remain unchanged. Earlier formatting work corrected selected mathematical notation and control characters. ART-0050 and ART-0079 retain bounded historical and executive-pay checks. ART-0051 rechecks a BEA table. ART-0056 records IRS guidance and the December 29 DEA procedural order.
 
 ## Verification
+
+The [workflow for commit 29b4ab7](https://github.com/sguzman/noetica/actions/runs/53287758969) completed build and deploy successfully. The concept loader validated 912 concepts and 429 distinct review pairs.
 
 The workflows for commits [4774737](https://github.com/sguzman/noetica/actions/runs/53287532178) and [e8c5ef2](https://github.com/sguzman/noetica/actions/runs/53287645671) completed successfully. The work-assessment validator checked all 45 records against current claim IDs.
 
