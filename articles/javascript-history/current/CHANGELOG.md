@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Added a bounded worked example with explicit assumptions and limitations.
+
 ## 0.2.1 — 2027-01-01
 
 - Added edition-specific ECMAScript module and async-function checks with host and runtime boundaries.

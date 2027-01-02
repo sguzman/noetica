@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Recorded the scope of the existing source review in the work assessment ledger.
+
 ## 0.2.1 — 2027-01-01
 
 - Checked the scope of the WZB elite survey and Census population measure.

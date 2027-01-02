@@ -3594,6 +3594,317 @@
         }
       },
       "generative_potential": "A dated empirical study could examine differences between quoted and executable prices."
+    },
+    "ART-0057": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Survey definitions and the distinction between elite attitudes and intentional migration policy.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text separates nativity, voting eligibility and attitudes.",
+          "claims": [
+            "ART-0057-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The attitude comparison does not establish a policy mechanism.",
+          "claims": [
+            "ART-0057-C01"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The cited survey and census support only bounded descriptive claims.",
+          "claims": [
+            "ART-0057-C01",
+            "ART-0057-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two sources support selected definitions; the wider literature remains open.",
+          "claims": [
+            "ART-0057-C01",
+            "ART-0057-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Alternative motives and non-coordination are explicit.",
+          "claims": [
+            "ART-0057-C01"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The text limits the inference from population and attitudes to intent.",
+          "claims": [
+            "ART-0057-C01",
+            "ART-0057-C02"
+          ]
+        }
+      },
+      "generative_potential": "A comparative study could test policy influence with documents and matched surveys."
+    },
+    "ART-0061": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Company capacity statements, reported financing status and a hypothetical operating break-even model.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Capacity, saleable output and margin are distinguished.",
+          "claims": [
+            "ART-0061-C01",
+            "ART-0061-C02",
+            "ART-0061-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The operating model follows from the stated unit margin and fixed costs.",
+          "claims": [
+            "ART-0061-C04"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The calculation is derived; reporting does not establish financial performance.",
+          "claims": [
+            "ART-0061-C01",
+            "ART-0061-C02",
+            "ART-0061-C03",
+            "ART-0061-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Company and local reporting cover selected claims, with no audited accounts.",
+          "claims": [
+            "ART-0061-C01",
+            "ART-0061-C02",
+            "ART-0061-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with other farm studies was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The text separates operating status from solvency and identifies changing costs.",
+          "claims": [
+            "ART-0061-C03",
+            "ART-0061-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The invented inputs exclude financing and do not describe Westbrook.",
+          "claims": [
+            "ART-0061-C04"
+          ]
+        }
+      },
+      "generative_potential": "Audited yield and cost data could support a facility-specific sensitivity analysis."
+    },
+    "ART-0070": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected historical accounts of labor restructuring in Mississippi, Arkansas and North Carolina.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes nativity, race and workforce shares.",
+          "claims": [
+            "ART-0070-C01",
+            "ART-0070-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The case narratives allow several mechanisms without identifying their effects.",
+          "claims": [
+            "ART-0070-C01",
+            "ART-0070-C02",
+            "ART-0070-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Selected sources document historical accounts and reported conditions.",
+          "claims": [
+            "ART-0070-C01",
+            "ART-0070-C02",
+            "ART-0070-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Three targeted sources were checked; other case materials remain open.",
+          "claims": [
+            "ART-0070-C01",
+            "ART-0070-C02",
+            "ART-0070-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic novelty review was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Mechanization and migration are competing explanations; allegations remain attributed.",
+          "claims": [
+            "ART-0070-C02",
+            "ART-0070-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No county-level causal estimate or current workplace finding is claimed.",
+          "claims": [
+            "ART-0070-C02",
+            "ART-0070-C03"
+          ]
+        }
+      },
+      "generative_potential": "Comparable employer-level panels could distinguish recruitment changes from displacement."
+    },
+    "ART-0088": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected W3C publication milestones and a two-layer cascade example.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes module levels, publication dates and implementation.",
+          "claims": [
+            "ART-0088-C02",
+            "ART-0088-C03",
+            "ART-0088-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The layer example follows the specified order under explicit matching assumptions.",
+          "claims": [
+            "ART-0088-C04"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The W3C documents establish publication and cascade rules; browser tests remain open.",
+          "claims": [
+            "ART-0088-C01",
+            "ART-0088-C02",
+            "ART-0088-C03",
+            "ART-0088-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected W3C records do not cover the entire historical literature.",
+          "claims": [
+            "ART-0088-C01",
+            "ART-0088-C02",
+            "ART-0088-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No novelty comparison was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The example notes reversed important-layer order and other cascade criteria.",
+          "claims": [
+            "ART-0088-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No universal browser support is inferred from publication.",
+          "claims": [
+            "ART-0088-C02",
+            "ART-0088-C03",
+            "ART-0088-C04"
+          ]
+        }
+      },
+      "generative_potential": "Version-specific implementation tests could connect document milestones with browser practice."
+    },
+    "ART-0092": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected ECMAScript editions and the control flow of a small async example.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Language semantics are separated from host APIs.",
+          "claims": [
+            "ART-0092-C01",
+            "ART-0092-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The example prints in the stated order in the local JavaScript runtime.",
+          "claims": [
+            "ART-0092-C04"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The editions specify language behavior and the example was run locally.",
+          "claims": [
+            "ART-0092-C01",
+            "ART-0092-C02",
+            "ART-0092-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected editions and the standard record cover language milestones only.",
+          "claims": [
+            "ART-0092-C01",
+            "ART-0092-C02",
+            "ART-0092-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic novelty review was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Rejection and host scheduling are explicitly distinguished.",
+          "claims": [
+            "ART-0092-C02",
+            "ART-0092-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The example does not establish framework adoption or general host-task order.",
+          "claims": [
+            "ART-0092-C03",
+            "ART-0092-C04"
+          ]
+        }
+      },
+      "generative_potential": "A runtime-by-runtime study could trace adoption and host-specific scheduling."
     }
   }
 }

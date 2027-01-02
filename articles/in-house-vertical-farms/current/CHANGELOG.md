@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.3 — 2027-01-02
+
+- Added a bounded worked example with explicit assumptions and limitations.
+
 ## 0.2.2 — 2027-01-01
 
 - Clarified the reported dismissal and checked the scope of company capacity statements.

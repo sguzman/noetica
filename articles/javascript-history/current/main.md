@@ -49,3 +49,23 @@ AI-assisted review of selected Ecma editions. Browser APIs and runtime adoption 
 | ART-0092-C01 | supported | [ECMA-262 sixth edition](https://262.ecma-international.org/6.0/) identifies ECMAScript 2015 and specifies module syntax and semantics. | Language edition | The edition defines language-level behavior. | Host environments determine parts of loading and resolution. | No browser or server release dates were verified. |
 | ART-0092-C02 | supported | [ECMAScript 2017](https://262.ecma-international.org/8.0/) specifies async functions. | Language edition | Async functions return promises and await operates within the specified evaluation rules. | A promise can reject, and awaiting can resume by throwing. | Transpiler behavior and adoption were not tested. |
 | ART-0092-C03 | supported | The [Ecma standard record](https://ecma-international.org/publications-and-standards/standards/ecma-262/) lists distinct editions. | Edition history | A published edition is a specification milestone. | Publication does not establish runtime performance or availability. | Framework popularity and release chronology remain unverified. |
+| ART-0092-C04 | supported | The [ECMAScript 2017 specification](https://262.ecma-international.org/8.0/) defines async function and await evaluation. | Example control flow | The awaited promise is already fulfilled and the program runs without intervening application code. | Rejection follows the throw path and can be caught inside the function. | Host scheduling and transpiler behavior are outside this example. |
+
+## An asynchronous evaluation example — 2027-01-02
+
+Consider this small program in an ordinary JavaScript execution environment.
+
+```javascript
+async function readValue() {
+  console.log("inside");
+  const value = await Promise.resolve(7);
+  console.log("resumed", value);
+  return value + 1;
+}
+const result = readValue();
+console.log("outside");
+result.then(value => console.log("result", value));
+```
+
+The synchronous call prints `inside`, then control returns to the caller and prints `outside`. The continuation prints `resumed 7`, and the fulfillment handler prints `result 8`. If the awaited promise rejects, evaluation resumes with a throw at the await point. Without a matching handler, the async function's returned promise rejects. These observations concern this example and do not specify the ordering of arbitrary host tasks.
+
