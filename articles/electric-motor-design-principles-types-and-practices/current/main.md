@@ -10,11 +10,9 @@ This article is a conceptual overview. It is not a motor design, winding manual,
 
 A motor produces torque through the interaction of magnetic fields and current-carrying conductors. In a rotating system, mechanical output power is:
 
-[
-P_{mathrm{mech}}=Tomega
-]
+`P_mech = τω`,
 
-where (T) is torque and (omega) is angular velocity. In simplified operating regions, torque is related to current and back electromotive force is related to rotational speed. Actual relationships depend on motor topology, magnetic circuit, winding, commutation, drive and operating conditions.
+where `τ` is torque and `ω` is angular velocity. In simplified operating regions, torque is related to current and back electromotive force is related to rotational speed. Actual relationships depend on motor topology, magnetic circuit, winding, commutation, drive and operating conditions.
 
 These equations express basic relationships; they do not determine a safe winding, rotor, shaft, bearing, controller or power rating. A design must account for losses, transient loads, cooling, insulation, manufacturing tolerances and the application duty cycle.
 
@@ -59,7 +57,7 @@ Electrical steel, copper, insulation, permanent magnets, structural materials, a
 
 Motor losses include winding resistance, magnetic hysteresis and eddy currents, mechanical friction and windage, and losses in the drive electronics. Their relative importance changes with speed, torque, temperature, supply and control method.
 
-Efficiency should be measured under defined conditions using an applicable test method. A single headline efficiency value cannot describe the full operating map or predict performance in a different application. IEC 60034-2-1:2024 provides standard methods for determining losses and efficiency from tests for machines within its scope.
+Efficiency should be measured under defined conditions using an applicable test method. A single headline efficiency value cannot describe the full operating map or predict performance in a different application. IEC 60034-2-1:2024 provides methods for determining losses and efficiency from tests for machines within its scope. Its title excludes traction-vehicle machines.
 
 ## Application selection
 
@@ -105,3 +103,13 @@ The most reliable design process begins with an explicit application envelope, u
 ## Editorial provenance
 
 This is an AI-assisted safety-scoped reconstruction of the inherited March 18, 2026 report. The original Markdown and metadata are preserved separately. The current edition removes unvalidated sizing examples, component prescriptions, BOM material, winding and manufacturing details, and wiring instructions. No electromagnetic, thermal, mechanical, electrical or prototype validation was performed.
+
+## Bounded standards review — 2027-01-01
+
+AI-assisted review of public standard descriptions. The full standards and either conceptual design were not validated.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0054-C01 | supported | [IEC 60034-1:2026](https://webstore.iec.ch/en/publication/89961) excludes rotating electric machines for rail and road vehicles. | Rating and performance scope | The machine is classified by its actual application. | Vehicle applications may require other standards. | No product classification or compliance decision was made. |
+| ART-0054-C02 | supported | [IEC 60034-2-1:2024](https://webstore.iec.ch/en/publication/67756) covers methods for determining losses and efficiency and excludes traction-vehicle machines. | Test-method scope | The machine falls within the stated scope. | A test method for one class may not apply to a vehicle traction motor. | No efficiency or test result was established. |
+| ART-0054-C03 | supported | [IEC 61800-5-1:2022’s published scope](https://mycatalogo.ceinorme.it/iec/item/iec_112292?sso=y) addresses drive-system hazards and excludes driven equipment except at interfaces. | Drive-system safety | The drive is within the standard’s defined scope. | A drive evaluation does not validate the driven equipment. | No system safety assessment or certification was performed. |

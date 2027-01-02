@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Checked public IEC standard scopes and application exclusions. Clarified the road-vehicle scope limitation.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata byte-for-byte; no inherited changelog or assets were present in the pinned package.

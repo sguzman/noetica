@@ -25,12 +25,12 @@
   "source_date_note": "Inherited report dated 2026-03-18; current edition dated 2026-12-12.",
   "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Full inherited Markdown and metadata inspected. IEC 60034-1:2026, IEC 60034-2-1:2024, IEC 61800-5-1:2022 and UL 1004-1 scope checked. Original sizing example, BOM, detailed manufacturing and wiring prescriptions removed. No electromagnetic, thermal, mechanical, electrical or prototype validation performed.",
+  "review": "AI-assisted bounded review of public standard scopes. No design or application has been validated.",
   "related_articles": [
     "ART-0055"
   ],
-  "next_action": "No build specifications. Any practical motor design requires application-specific electromagnetic, thermal, mechanical and electrical engineering, safety review, testing and applicable certification."
+  "next_action": "Obtain qualified application-specific engineering review and verify applicable standards before any practical design."
 }

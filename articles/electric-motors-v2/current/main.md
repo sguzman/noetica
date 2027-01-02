@@ -68,7 +68,7 @@ Both examples illustrate why motor design must be treated as a system-level engi
 - vibration, acoustic and environmental testing;
 - application-specific certification and independent review.
 
-Applicable standards may include the IEC 60034 series for rotating electrical machines, IEC 61800-5-1 for adjustable-speed drive-system hazards and product-specific UL requirements. Their scope differs: a motor standard does not automatically certify a complete aircraft, vehicle, propeller, wheel, battery or installation.
+Applicable standards may include the IEC 60034 series for rotating electrical machines, IEC 61800-5-1 for adjustable-speed drive-system hazards and product-specific UL requirements. Their scopes differ. IEC 60034-1:2026 excludes rotating electric machines for rail and road vehicles, which it refers to the IEC 60349 series. IEC 60034-2-1:2024 excludes traction-vehicle machines. A motor standard does not automatically certify a complete aircraft, vehicle, propeller, wheel, battery or installation.
 
 ## Emerging methods
 
@@ -92,3 +92,13 @@ The transferable lesson is not a set of dimensions or components. It is that mot
 This is an AI-assisted safety-scoped reconstruction of the inherited April 20, 2026 report. The original Markdown and metadata are preserved separately. The BLDC aerial propulsion and axial-flux hub motor examples are retained as conceptual archetypes only. The inherited dimensions, winding details, component specifications, bills of materials and unverified performance/cost claims are not reproduced.
 
 No electromagnetic, thermal, structural, rotor-containment, vehicle or flight validation was performed. This article is not a build guide or a recommendation to construct either design.
+
+## Bounded standards review — 2027-01-01
+
+AI-assisted review of public standard descriptions. The full standards and either conceptual design were not validated.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0055-C01 | supported | [IEC 60034-1:2026](https://webstore.iec.ch/en/publication/89961) excludes rotating electric machines for rail and road vehicles. | Rating and performance scope | The machine is classified by its actual application. | Vehicle applications may require other standards. | No product classification or compliance decision was made. |
+| ART-0055-C02 | supported | [IEC 60034-2-1:2024](https://webstore.iec.ch/en/publication/67756) covers methods for determining losses and efficiency and excludes traction-vehicle machines. | Test-method scope | The machine falls within the stated scope. | A test method for one class may not apply to a vehicle traction motor. | No efficiency or test result was established. |
+| ART-0055-C03 | supported | [IEC 61800-5-1:2022’s published scope](https://mycatalogo.ceinorme.it/iec/item/iec_112292?sso=y) addresses drive-system hazards and excludes driven equipment except at interfaces. | Drive-system safety | The drive is within the standard’s defined scope. | A drive evaluation does not validate the driven equipment. | No system safety assessment or certification was performed. |
