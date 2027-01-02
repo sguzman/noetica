@@ -4212,6 +4212,2134 @@
         }
       },
       "generative_potential": "A historical comparison could trace the general theorem across later formulations."
+    },
+    "ART-0011": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Founding-era texts and selected interpretations of constitutional rights.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article separates rights language from its application.",
+          "claims": [
+            "ART-0011-C02",
+            "ART-0011-C03",
+            "ART-0011-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The historical sequence distinguishes original provisions and later amendments.",
+          "claims": [
+            "ART-0011-C02",
+            "ART-0011-C03",
+            "ART-0011-C04"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The texts support particular provisions, not equal application.",
+          "claims": [
+            "ART-0011-C01",
+            "ART-0011-C02",
+            "ART-0011-C03",
+            "ART-0011-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "One historical interpretation and selected public records are covered.",
+          "claims": [
+            "ART-0011-C01",
+            "ART-0011-C04",
+            "ART-0011-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "State variation and later amendments limit the generalization.",
+          "claims": [
+            "ART-0011-C03",
+            "ART-0011-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The foreign-policy classification is dated and non-exhaustive.",
+          "claims": [
+            "ART-0011-C03",
+            "ART-0011-C05"
+          ]
+        }
+      },
+      "generative_potential": "Compare the original texts with state-level practice."
+    },
+    "ART-0016": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected status-loss cases and a conditional comparison of elite responses.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Legal privilege, cultural influence and status threat are distinguished.",
+          "claims": [
+            "ART-0016-C01",
+            "ART-0016-C03",
+            "ART-0016-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The proposed mechanism remains conditional across different cases.",
+          "claims": [
+            "ART-0016-C02",
+            "ART-0016-C03",
+            "ART-0016-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The sources document cases and a disputed survey interpretation.",
+          "claims": [
+            "ART-0016-C01",
+            "ART-0016-C02",
+            "ART-0016-C03",
+            "ART-0016-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The selected historical and survey studies leave other cases open.",
+          "claims": [
+            "ART-0016-C01",
+            "ART-0016-C02",
+            "ART-0016-C04"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Resistance and conversion are both possible; case selection matters.",
+          "claims": [
+            "ART-0016-C01",
+            "ART-0016-C03",
+            "ART-0016-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The model does not establish individual motives or a universal trajectory.",
+          "claims": [
+            "ART-0016-C04",
+            "ART-0016-C05"
+          ]
+        }
+      },
+      "generative_potential": "Compare matched groups with different residual resources after institutional change."
+    },
+    "ART-0018": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected measures of embeddedness, workplace management and social contact.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes contact, trust and institutional dependence.",
+          "claims": [
+            "ART-0018-C01",
+            "ART-0018-C04",
+            "ART-0018-C06"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The proposed criteria do not form a validated causal index.",
+          "claims": [
+            "ART-0018-C02",
+            "ART-0018-C06"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The surveys and studies cover specified measures and populations.",
+          "claims": [
+            "ART-0018-C03",
+            "ART-0018-C04",
+            "ART-0018-C05"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected sociology and OECD records address distinct questions.",
+          "claims": [
+            "ART-0018-C01",
+            "ART-0018-C02",
+            "ART-0018-C03",
+            "ART-0018-C04",
+            "ART-0018-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Remote contact and changing welfare arrangements complicate simple decline claims.",
+          "claims": [
+            "ART-0018-C04",
+            "ART-0018-C06"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The review does not identify liberalism as the cause of observed changes.",
+          "claims": [
+            "ART-0018-C03",
+            "ART-0018-C04",
+            "ART-0018-C06"
+          ]
+        }
+      },
+      "generative_potential": "Test a defined institution against the proposed exit and portability criteria."
+    },
+    "ART-0019": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected meme corpora and the proposed style hypothesis.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes style dimensions from ideological labels.",
+          "claims": [
+            "ART-0019-C01",
+            "ART-0019-C02",
+            "ART-0019-C05"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "Different corpora cannot support a direct prevalence comparison.",
+          "claims": [
+            "ART-0019-C01",
+            "ART-0019-C02",
+            "ART-0019-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Reported percentages are tied to the original sample and coding rules.",
+          "claims": [
+            "ART-0019-C01",
+            "ART-0019-C02",
+            "ART-0019-C03",
+            "ART-0019-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Three corpora and an experiment provide varied but limited coverage.",
+          "claims": [
+            "ART-0019-C01",
+            "ART-0019-C02",
+            "ART-0019-C03",
+            "ART-0019-C04"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Confrontation also occurs outside the proposed style category.",
+          "claims": [
+            "ART-0019-C03",
+            "ART-0019-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The proposed ideological association remains a hypothesis.",
+          "claims": [
+            "ART-0019-C01",
+            "ART-0019-C05"
+          ]
+        }
+      },
+      "generative_potential": "Use matched samples with independently coded style and ideology."
+    },
+    "ART-0020": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "A proposed matched design for political meme styles.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The design separates labels, style codes and sample selection.",
+          "claims": [
+            "ART-0020-C01",
+            "ART-0020-C02",
+            "ART-0020-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "Holdouts address leakage while leaving selection bias possible.",
+          "claims": [
+            "ART-0020-C04",
+            "ART-0020-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Existing studies motivate the design without testing it.",
+          "claims": [
+            "ART-0020-C01",
+            "ART-0020-C02",
+            "ART-0020-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The reviewed studies cover selected communities and platforms.",
+          "claims": [
+            "ART-0020-C01",
+            "ART-0020-C02",
+            "ART-0020-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Shared templates and topic differences could drive classification.",
+          "claims": [
+            "ART-0020-C02",
+            "ART-0020-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No cross-ideological prevalence estimate has been established.",
+          "claims": [
+            "ART-0020-C04",
+            "ART-0020-C05"
+          ]
+        }
+      },
+      "generative_potential": "Collect source and time holdouts before estimating classifier performance."
+    },
+    "ART-0021": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected policy histories, projections and a comparative explanation.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes proposals, enacted provisions and forecasts.",
+          "claims": [
+            "ART-0021-C01",
+            "ART-0021-C02",
+            "ART-0021-C03",
+            "ART-0021-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The explanatory claim remains hypothetical across policy domains.",
+          "claims": [
+            "ART-0021-C01",
+            "ART-0021-C02",
+            "ART-0021-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The cited records establish particular events and projections.",
+          "claims": [
+            "ART-0021-C01",
+            "ART-0021-C02",
+            "ART-0021-C03",
+            "ART-0021-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected CRS, CBO and USTR documents do not cover the full causal history.",
+          "claims": [
+            "ART-0021-C01",
+            "ART-0021-C02",
+            "ART-0021-C03",
+            "ART-0021-C04"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Cross-party enactment and differing baselines complicate partisan attribution.",
+          "claims": [
+            "ART-0021-C01",
+            "ART-0021-C02",
+            "ART-0021-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The CBO estimate concerns a defined chapter and baseline.",
+          "claims": [
+            "ART-0021-C03",
+            "ART-0021-C05"
+          ]
+        }
+      },
+      "generative_potential": "Compare enacted and failed proposals against contemporaneous baselines."
+    },
+    "ART-0022": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected studies of consumption, belonging and online expression.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Subjective need, expression and consumption are distinct measures.",
+          "claims": [
+            "ART-0022-C01",
+            "ART-0022-C02",
+            "ART-0022-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The proposed loop requires evidence for each transition.",
+          "claims": [
+            "ART-0022-C01",
+            "ART-0022-C02",
+            "ART-0022-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The studies support bounded relationships, not industry-wide dependence.",
+          "claims": [
+            "ART-0022-C01",
+            "ART-0022-C02",
+            "ART-0022-C03",
+            "ART-0022-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected experiments and reviews do not establish the full feedback loop.",
+          "claims": [
+            "ART-0022-C01",
+            "ART-0022-C02",
+            "ART-0022-C03",
+            "ART-0022-C04"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Direct need resolution and reciprocal relationships remain alternatives.",
+          "claims": [
+            "ART-0022-C01",
+            "ART-0022-C02",
+            "ART-0022-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The proposed mechanism is conditional on measures and setting.",
+          "claims": [
+            "ART-0022-C04",
+            "ART-0022-C05"
+          ]
+        }
+      },
+      "generative_potential": "Use repeated measures to test the proposed relief and recurrence loop."
+    },
+    "ART-0028": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected examples of institutional critique and a proposed comparison.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article separates internal critique from vocabulary frequency.",
+          "claims": [
+            "ART-0028-C01",
+            "ART-0028-C02",
+            "ART-0028-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "A single platform or commentary cannot estimate comparative rates.",
+          "claims": [
+            "ART-0028-C01",
+            "ART-0028-C03",
+            "ART-0028-C06"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The cited examples establish possible cases rather than prevalence.",
+          "claims": [
+            "ART-0028-C01",
+            "ART-0028-C02",
+            "ART-0028-C03",
+            "ART-0028-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Institutional texts and reporting cover a limited set of genres.",
+          "claims": [
+            "ART-0028-C01",
+            "ART-0028-C02",
+            "ART-0028-C03",
+            "ART-0028-C04"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Word choice may target different institutions and does not settle affiliation.",
+          "claims": [
+            "ART-0028-C02",
+            "ART-0028-C03",
+            "ART-0028-C06"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The asymmetry claim requires matched institutional samples.",
+          "claims": [
+            "ART-0028-C01",
+            "ART-0028-C06"
+          ]
+        }
+      },
+      "generative_potential": "Sample comparable genres and code the target of critique."
+    },
+    "ART-0030": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Constitutional sources and the proposed analogy between integration and empire.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes political analogy from legal classification.",
+          "claims": [
+            "ART-0030-C01",
+            "ART-0030-C05"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The proposed effect varies by mechanism and affected group.",
+          "claims": [
+            "ART-0030-C02",
+            "ART-0030-C03",
+            "ART-0030-C06"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Constitutional text and selected cases support bounded legal statements.",
+          "claims": [
+            "ART-0030-C01",
+            "ART-0030-C02",
+            "ART-0030-C03",
+            "ART-0030-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected decisions and conceptual analysis do not settle the broader thesis.",
+          "claims": [
+            "ART-0030-C01",
+            "ART-0030-C03",
+            "ART-0030-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Federal intervention can expand individual rights while limiting state discretion.",
+          "claims": [
+            "ART-0030-C02",
+            "ART-0030-C06"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No general legal classification of the United States follows from the analogy.",
+          "claims": [
+            "ART-0030-C05",
+            "ART-0030-C06"
+          ]
+        }
+      },
+      "generative_potential": "Compare effects on state discretion and individual rights by intervention."
+    },
+    "ART-0043": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected records of U.S. intervention and authorization.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article separates plans, actions, authorization and motive.",
+          "claims": [
+            "ART-0043-C01",
+            "ART-0043-C02",
+            "ART-0043-C03",
+            "ART-0043-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "Agency accounts are distinguished from a complete causal history.",
+          "claims": [
+            "ART-0043-C01",
+            "ART-0043-C02",
+            "ART-0043-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The records document stated instructions and a legislative vote.",
+          "claims": [
+            "ART-0043-C01",
+            "ART-0043-C02",
+            "ART-0043-C03",
+            "ART-0043-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The selected documents leave local accounts and wider comparisons open.",
+          "claims": [
+            "ART-0043-C01",
+            "ART-0043-C02",
+            "ART-0043-C03",
+            "ART-0043-C04"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Agency denials and legislative authorization do not settle every causal or legal question.",
+          "claims": [
+            "ART-0043-C03",
+            "ART-0043-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No individual motive or complete causal account of the Chilean coup is established.",
+          "claims": [
+            "ART-0043-C02",
+            "ART-0043-C03",
+            "ART-0043-C04"
+          ]
+        }
+      },
+      "generative_potential": "Compare agency documents with independent and local historical records."
+    },
+    "ART-0071": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Surveyed party identification and one committee registration.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes identification, voting and institutional spending.",
+          "claims": [
+            "ART-0071-C01",
+            "ART-0071-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "Survey affiliation and committee activity answer different questions.",
+          "claims": [
+            "ART-0071-C01",
+            "ART-0071-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The sources support one survey description and a registration record.",
+          "claims": [
+            "ART-0071-C01",
+            "ART-0071-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two records cannot establish a comprehensive political history.",
+          "claims": [
+            "ART-0071-C01",
+            "ART-0071-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Subgroup sampling uncertainty and other organizations limit interpretation.",
+          "claims": [
+            "ART-0071-C01",
+            "ART-0071-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No individual vote or causal policy influence follows from the records.",
+          "claims": [
+            "ART-0071-C01",
+            "ART-0071-C02"
+          ]
+        }
+      },
+      "generative_potential": "Compare dated survey and spending records with explicit population definitions."
+    },
+    "ART-0072": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "A historical report of charges and a separate national survey.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Charges, guilt and national survey responses are distinguished.",
+          "claims": [
+            "ART-0072-C01",
+            "ART-0072-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The two records cannot establish individual exposure or guilt.",
+          "claims": [
+            "ART-0072-C01",
+            "ART-0072-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The sources support only a historical allegation report and survey design.",
+          "claims": [
+            "ART-0072-C01",
+            "ART-0072-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The source coverage is narrow and does not include later case dispositions.",
+          "claims": [
+            "ART-0072-C01",
+            "ART-0072-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "An allegation is not a conviction and a national sample is not a creator’s audience.",
+          "claims": [
+            "ART-0072-C01",
+            "ART-0072-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No case outcome or causal exposure estimate was verified.",
+          "claims": [
+            "ART-0072-C01",
+            "ART-0072-C02"
+          ]
+        }
+      },
+      "generative_potential": "Check case dispositions and use audience-specific data for any exposure claim."
+    },
+    "ART-0077": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected organizational documents and a House resolution.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes membership organizations, caucuses and resolutions.",
+          "claims": [
+            "ART-0077-C01",
+            "ART-0077-C02",
+            "ART-0077-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "Policy overlap alone does not establish shared doctrine.",
+          "claims": [
+            "ART-0077-C02",
+            "ART-0077-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The documents identify institutional commitments and a proposed resolution.",
+          "claims": [
+            "ART-0077-C01",
+            "ART-0077-C02",
+            "ART-0077-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The selected records do not trace the full intellectual history.",
+          "claims": [
+            "ART-0077-C01",
+            "ART-0077-C02",
+            "ART-0077-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Different institutional roles can coexist with overlapping policy positions.",
+          "claims": [
+            "ART-0077-C01",
+            "ART-0077-C02",
+            "ART-0077-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No individual affiliations or causal influence were audited.",
+          "claims": [
+            "ART-0077-C01",
+            "ART-0077-C02",
+            "ART-0077-C03"
+          ]
+        }
+      },
+      "generative_potential": "Compare historical texts and affiliations before arguing for intellectual transmission."
+    },
+    "ART-0003": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected type-inference results, parametricity and System F chronology.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes soundness, principal schemes and parametricity.",
+          "claims": [
+            "ART-0003-C01",
+            "ART-0003-C02",
+            "ART-0003-C16",
+            "ART-0003-C17"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The claims depend on distinct calculi and assumptions.",
+          "claims": [
+            "ART-0003-C01",
+            "ART-0003-C02",
+            "ART-0003-C16"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The cited papers support scoped results and chronology.",
+          "claims": [
+            "ART-0003-C01",
+            "ART-0003-C02",
+            "ART-0003-C16",
+            "ART-0003-C17"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected original papers do not cover all type-theoretic history.",
+          "claims": [
+            "ART-0003-C01",
+            "ART-0003-C02",
+            "ART-0003-C17"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Extra effects and type inspection can invalidate the free theorem.",
+          "claims": [
+            "ART-0003-C16"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Results are limited to the stated calculi and assumptions.",
+          "claims": [
+            "ART-0003-C01",
+            "ART-0003-C02",
+            "ART-0003-C16",
+            "ART-0003-C17"
+          ]
+        }
+      },
+      "generative_potential": "Compare the precise calculi and assumptions across the original papers."
+    },
+    "ART-0005": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected cases of officeholding and the valuation of knowledge.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes office, expertise and hereditary privilege.",
+          "claims": [
+            "ART-0005-C01",
+            "ART-0005-C02",
+            "ART-0005-C07",
+            "ART-0005-C08"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The institutional examples do not imply uniform status.",
+          "claims": [
+            "ART-0005-C01",
+            "ART-0005-C02",
+            "ART-0005-C07"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Selected studies support particular chairs and office arrangements.",
+          "claims": [
+            "ART-0005-C01",
+            "ART-0005-C02",
+            "ART-0005-C07",
+            "ART-0005-C08"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The sources cover selected cities and periods only.",
+          "claims": [
+            "ART-0005-C01",
+            "ART-0005-C02",
+            "ART-0005-C07",
+            "ART-0005-C08"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Inheritance conditions and local institutions complicate generalization.",
+          "claims": [
+            "ART-0005-C07",
+            "ART-0005-C08"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The financing argument is not established for every office.",
+          "claims": [
+            "ART-0005-C07",
+            "ART-0005-C08"
+          ]
+        }
+      },
+      "generative_potential": "Compare legal privileges and financial obligations across offices."
+    },
+    "ART-0006": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Author statements on winter and political economy in fictional worlds.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article separates author statements from interpretive ratings.",
+          "claims": [
+            "ART-0006-C01",
+            "ART-0006-C02",
+            "ART-0006-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The proposed comparisons depend on assumptions about the fictional settings.",
+          "claims": [
+            "ART-0006-C01",
+            "ART-0006-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The archived exchange and interview reproduction support attributed statements.",
+          "claims": [
+            "ART-0006-C01",
+            "ART-0006-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The sources do not supply a chapter-by-chapter textual analysis.",
+          "claims": [
+            "ART-0006-C01",
+            "ART-0006-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Author intentions do not settle how the novels function.",
+          "claims": [
+            "ART-0006-C02",
+            "ART-0006-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The ratings are analytical judgments rather than measured properties.",
+          "claims": [
+            "ART-0006-C01",
+            "ART-0006-C02",
+            "ART-0006-C03"
+          ]
+        }
+      },
+      "generative_potential": "Compare attributed author statements with passages from the published novels."
+    },
+    "ART-0008": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected passages and historical context in Moby-Dick.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The reading distinguishes textual passages from political interpretation.",
+          "claims": [
+            "ART-0008-C01",
+            "ART-0008-C02",
+            "ART-0008-C05",
+            "ART-0008-C06"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The relationship between passages remains an interpretive argument.",
+          "claims": [
+            "ART-0008-C01",
+            "ART-0008-C02",
+            "ART-0008-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The text, annotations and port history support selected claims.",
+          "claims": [
+            "ART-0008-C01",
+            "ART-0008-C02",
+            "ART-0008-C05",
+            "ART-0008-C06"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The checked passages do not exhaust the critical literature.",
+          "claims": [
+            "ART-0008-C01",
+            "ART-0008-C02",
+            "ART-0008-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Individual character speech can complicate a national reading.",
+          "claims": [
+            "ART-0008-C02",
+            "ART-0008-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Port departure counts do not establish crew composition.",
+          "claims": [
+            "ART-0008-C05",
+            "ART-0008-C06"
+          ]
+        }
+      },
+      "generative_potential": "Test the proposed reading against passages that resist the national interpretation."
+    },
+    "ART-0009": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected Manifesto passages and retrospective prefaces.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes the 1847 draft, 1848 text and later terminology.",
+          "claims": [
+            "ART-0009-C01",
+            "ART-0009-C02",
+            "ART-0009-C04",
+            "ART-0009-C05"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "A later preface cannot establish the wording of an earlier edition by itself.",
+          "claims": [
+            "ART-0009-C01",
+            "ART-0009-C04",
+            "ART-0009-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The cited transcriptions support selected textual claims.",
+          "claims": [
+            "ART-0009-C01",
+            "ART-0009-C02",
+            "ART-0009-C04",
+            "ART-0009-C05"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The review covers selected editions and not all contemporary uses.",
+          "claims": [
+            "ART-0009-C01",
+            "ART-0009-C04",
+            "ART-0009-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Predictions and retrospective qualifications require different evidence.",
+          "claims": [
+            "ART-0009-C02",
+            "ART-0009-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Terminological priority remains open.",
+          "claims": [
+            "ART-0009-C04",
+            "ART-0009-C05"
+          ]
+        }
+      },
+      "generative_potential": "Compare the original-language editions and later translations."
+    },
+    "ART-0010": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Property and possession in Proudhon’s texts and the credit bibliography.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes possession, property and later formulations.",
+          "claims": [
+            "ART-0010-C01",
+            "ART-0010-C02",
+            "ART-0010-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The later formulation requires historical context.",
+          "claims": [
+            "ART-0010-C01",
+            "ART-0010-C02",
+            "ART-0010-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Selected texts and the publisher record support specific attributions.",
+          "claims": [
+            "ART-0010-C01",
+            "ART-0010-C02",
+            "ART-0010-C04",
+            "ART-0010-C05"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The checked works do not cover the full mutualist literature.",
+          "claims": [
+            "ART-0010-C01",
+            "ART-0010-C02",
+            "ART-0010-C04",
+            "ART-0010-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Marx’s polemic provides a competing interpretation.",
+          "claims": [
+            "ART-0010-C02",
+            "ART-0010-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The bibliographic correction does not establish bank performance.",
+          "claims": [
+            "ART-0010-C02",
+            "ART-0010-C04"
+          ]
+        }
+      },
+      "generative_potential": "Compare the original French editions with the translation and later interpretations."
+    },
+    "ART-0015": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected interpretations of Deleuze and Guattari and the proposed institutional test.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes territorialization and the body without organs.",
+          "claims": [
+            "ART-0015-C01",
+            "ART-0015-C02",
+            "ART-0015-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The proposed test adds criteria beyond textual interpretation.",
+          "claims": [
+            "ART-0015-C02",
+            "ART-0015-C04",
+            "ART-0015-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The sources support named readings rather than a definitive interpretation.",
+          "claims": [
+            "ART-0015-C01",
+            "ART-0015-C02",
+            "ART-0015-C03",
+            "ART-0015-C04",
+            "ART-0015-C05"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected commentary covers several readings without a full literature survey.",
+          "claims": [
+            "ART-0015-C01",
+            "ART-0015-C02",
+            "ART-0015-C03",
+            "ART-0015-C04",
+            "ART-0015-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Widder’s reading challenges the proposed test.",
+          "claims": [
+            "ART-0015-C03",
+            "ART-0015-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The institutional test remains a contested interpretation.",
+          "claims": [
+            "ART-0015-C04",
+            "ART-0015-C05"
+          ]
+        }
+      },
+      "generative_potential": "Compare the institutional test with other political interpretations."
+    },
+    "ART-0029": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Complex-plane arithmetic and selected historical and experimental accounts.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article separates multiplication, geometric representation and dynamics.",
+          "claims": [
+            "ART-0029-C02",
+            "ART-0029-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The geometric examples require nonzero multipliers for rotation and scaling.",
+          "claims": [
+            "ART-0029-C02",
+            "ART-0029-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The arithmetic and cited studies support different kinds of claims.",
+          "claims": [
+            "ART-0029-C01",
+            "ART-0029-C02",
+            "ART-0029-C03",
+            "ART-0029-C05",
+            "ART-0029-C06"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected biographies and experiments do not exhaust the literature.",
+          "claims": [
+            "ART-0029-C01",
+            "ART-0029-C05",
+            "ART-0029-C06"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Alternative composition assumptions change the comparison of formulations.",
+          "claims": [
+            "ART-0029-C05",
+            "ART-0029-C06"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Finite orbit plots and experimental tests have limited scope.",
+          "claims": [
+            "ART-0029-C03",
+            "ART-0029-C05",
+            "ART-0029-C06"
+          ]
+        }
+      },
+      "generative_potential": "Compare historical representations and the assumptions of alternative quantum formulations."
+    },
+    "ART-0033": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Grünberg’s account of early uses of socialism and the citation corrections.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text separates reported attestations from absolute priority.",
+          "claims": [
+            "ART-0033-C01",
+            "ART-0033-C02",
+            "ART-0033-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The conflicting dates remain unresolved.",
+          "claims": [
+            "ART-0033-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The 1909 study supports attribution to its author and reports earlier uses.",
+          "claims": [
+            "ART-0033-C01",
+            "ART-0033-C02",
+            "ART-0033-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The original periodical issues were not independently checked.",
+          "claims": [
+            "ART-0033-C01",
+            "ART-0033-C02",
+            "ART-0033-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "An earlier attestation could change the priority claim.",
+          "claims": [
+            "ART-0033-C02",
+            "ART-0033-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The review does not establish the first use of the term.",
+          "claims": [
+            "ART-0033-C02",
+            "ART-0033-C03"
+          ]
+        }
+      },
+      "generative_potential": "Inspect the original periodical issues to resolve the conflicting dates."
+    },
+    "ART-0035": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "The SEC notice of Nasdaq’s filing to repeal a listing requirement.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The review distinguishes an institutional filing from firm motives.",
+          "claims": [
+            "ART-0035-C01"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The reversal alone cannot establish why firms acted.",
+          "claims": [
+            "ART-0035-C01"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The SEC notice supports the source-specific filing statement.",
+          "claims": [
+            "ART-0035-C01"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "One notice does not establish corporate political behavior.",
+          "claims": [
+            "ART-0035-C01"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Institutional and firm-level motivations may differ.",
+          "claims": [
+            "ART-0035-C01"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The review concerns the filing and stated rationale only.",
+          "claims": [
+            "ART-0035-C01"
+          ]
+        }
+      },
+      "generative_potential": "Compare firm-level statements and actions before inferring motives."
+    },
+    "ART-0036": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "A university renaming and a labor representation proceeding.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text separates symbolic recognition from bargaining.",
+          "claims": [
+            "ART-0036-C01",
+            "ART-0036-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The two decisions have different processes and possible effects.",
+          "claims": [
+            "ART-0036-C01",
+            "ART-0036-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The cited records establish particular institutional actions.",
+          "claims": [
+            "ART-0036-C01",
+            "ART-0036-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two cases do not establish a general pattern of institutional dissent.",
+          "claims": [
+            "ART-0036-C01",
+            "ART-0036-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Renaming can have effects and a vote does not establish contract outcomes.",
+          "claims": [
+            "ART-0036-C01",
+            "ART-0036-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No causal effects or later bargaining results were verified.",
+          "claims": [
+            "ART-0036-C01",
+            "ART-0036-C02"
+          ]
+        }
+      },
+      "generative_potential": "Compare decisions and subsequent institutional outcomes in matched cases."
+    },
+    "ART-0037": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected legislation, an executive-order revocation and a House vote.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes enactment, revocation and a leadership vote.",
+          "claims": [
+            "ART-0037-C01",
+            "ART-0037-C02",
+            "ART-0037-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "Each record describes a different institutional event.",
+          "claims": [
+            "ART-0037-C01",
+            "ART-0037-C02",
+            "ART-0037-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The official records support the specified actions.",
+          "claims": [
+            "ART-0037-C01",
+            "ART-0037-C02",
+            "ART-0037-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected records do not cover the full implementation history.",
+          "claims": [
+            "ART-0037-C01",
+            "ART-0037-C02",
+            "ART-0037-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Revocation does not erase earlier effects.",
+          "claims": [
+            "ART-0037-C02",
+            "ART-0037-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The vote does not establish individual motives or policy durability.",
+          "claims": [
+            "ART-0037-C01",
+            "ART-0037-C02",
+            "ART-0037-C03"
+          ]
+        }
+      },
+      "generative_potential": "Trace implementation and policy durability across administrations."
+    },
+    "ART-0040": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "A GAO appropriations opinion and a Pulitzer reporting record.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article separates legal findings from reporting history.",
+          "claims": [
+            "ART-0040-C01",
+            "ART-0040-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "Neither record establishes a general model of newsroom behavior.",
+          "claims": [
+            "ART-0040-C01",
+            "ART-0040-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The records support a narrow legal conclusion and publication history.",
+          "claims": [
+            "ART-0040-C01",
+            "ART-0040-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two institutional records do not cover editorial independence.",
+          "claims": [
+            "ART-0040-C01",
+            "ART-0040-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "GAO expressly excluded other questions about commercial ties.",
+          "claims": [
+            "ART-0040-C01",
+            "ART-0040-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The legal opinion is limited to the prohibition considered.",
+          "claims": [
+            "ART-0040-C01",
+            "ART-0040-C02"
+          ]
+        }
+      },
+      "generative_potential": "Compare the documented decisions with newsroom process records."
+    },
+    "ART-0041": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "The 1935 labor statute and the Brown school-segregation decision.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes legal enactment from professional motives.",
+          "claims": [
+            "ART-0041-C01",
+            "ART-0041-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The two decisions do not explain all lawyers’ political behavior.",
+          "claims": [
+            "ART-0041-C01",
+            "ART-0041-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The primary records support specific institutional facts.",
+          "claims": [
+            "ART-0041-C01",
+            "ART-0041-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected legal texts do not establish a comprehensive professional history.",
+          "claims": [
+            "ART-0041-C01",
+            "ART-0041-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Implementation required additional political and legal action.",
+          "claims": [
+            "ART-0041-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The historical statute is not a statement of current labor law.",
+          "claims": [
+            "ART-0041-C01",
+            "ART-0041-C02"
+          ]
+        }
+      },
+      "generative_potential": "Compare legal texts with evidence of lawyers’ roles in implementation."
+    },
+    "ART-0074": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Professional ethics guidance, bylines and a reported correction.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text separates professional guidance from individual responsibility.",
+          "claims": [
+            "ART-0074-C01",
+            "ART-0074-C02",
+            "ART-0074-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "A byline and a correction cannot establish who caused an error.",
+          "claims": [
+            "ART-0074-C02",
+            "ART-0074-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The records support the code date, bylines and reported correction.",
+          "claims": [
+            "ART-0074-C01",
+            "ART-0074-C02",
+            "ART-0074-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The sources do not include a complete newsroom version history.",
+          "claims": [
+            "ART-0074-C01",
+            "ART-0074-C02",
+            "ART-0074-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "A correction may have multiple causes.",
+          "claims": [
+            "ART-0074-C01",
+            "ART-0074-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The ethical assessment cannot establish individual responsibility.",
+          "claims": [
+            "ART-0074-C02",
+            "ART-0074-C03"
+          ]
+        }
+      },
+      "generative_potential": "Compare the published versions and the relevant newsroom policies."
+    },
+    "ART-0076": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "The 1789 declaration and a parliamentary account of Beveridge.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article separates declarations, proposals and implementation.",
+          "claims": [
+            "ART-0076-C01",
+            "ART-0076-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "A proposal cannot alone explain all later reforms.",
+          "claims": [
+            "ART-0076-C01",
+            "ART-0076-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The texts support limited claims about declarations and policy planning.",
+          "claims": [
+            "ART-0076-C01",
+            "ART-0076-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two historical records do not establish a comparative causal account.",
+          "claims": [
+            "ART-0076-C01",
+            "ART-0076-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Universal principles can coexist with restricted participation.",
+          "claims": [
+            "ART-0076-C01",
+            "ART-0076-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Implementation and causal effects require separate study.",
+          "claims": [
+            "ART-0076-C01",
+            "ART-0076-C02"
+          ]
+        }
+      },
+      "generative_potential": "Compare principles with implementation across defined cases."
+    },
+    "ART-0090": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "The chain-complex quotient and selected spectral-sequence definitions.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes cycles, boundaries and homology.",
+          "claims": [
+            "ART-0090-C01",
+            "ART-0090-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "Zero composition gives the required image inclusion.",
+          "claims": [
+            "ART-0090-C01"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The quotient argument is direct and the reference covers spectral sequences.",
+          "claims": [
+            "ART-0090-C01",
+            "ART-0090-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The Stacks Project supplies definitions rather than a full historical survey.",
+          "claims": [
+            "ART-0090-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "An associated graded object can leave extension questions open.",
+          "claims": [
+            "ART-0090-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No application-specific convergence result was checked.",
+          "claims": [
+            "ART-0090-C01",
+            "ART-0090-C02"
+          ]
+        }
+      },
+      "generative_potential": "Work through an example with explicit convergence and extension hypotheses."
+    },
+    "ART-0091": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Selected HTML and XHTML recommendations and the W3C–WHATWG agreement.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes dated recommendations and living standards.",
+          "claims": [
+            "ART-0091-C01",
+            "ART-0091-C02",
+            "ART-0091-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The dates describe different publication and governance events.",
+          "claims": [
+            "ART-0091-C01",
+            "ART-0091-C02",
+            "ART-0091-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The W3C records support the selected milestones.",
+          "claims": [
+            "ART-0091-C01",
+            "ART-0091-C02",
+            "ART-0091-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The review does not cover all browser implementation history.",
+          "claims": [
+            "ART-0091-C01",
+            "ART-0091-C02",
+            "ART-0091-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "XML and HTML parsing have distinct requirements.",
+          "claims": [
+            "ART-0091-C01"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No implementation completeness was established.",
+          "claims": [
+            "ART-0091-C01",
+            "ART-0091-C02",
+            "ART-0091-C03"
+          ]
+        }
+      },
+      "generative_potential": "Compare browser versions and actual document media types with the dated specifications."
+    },
+    "ART-0099": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "The boundary of an oriented triangle and continuity from a discrete space.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The examples state their orientation and topology assumptions.",
+          "claims": [
+            "ART-0099-C01",
+            "ART-0099-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The boundary terms cancel and discrete inverse images are open.",
+          "claims": [
+            "ART-0099-C01",
+            "ART-0099-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Both examples are directly checkable from the definitions.",
+          "claims": [
+            "ART-0099-C01",
+            "ART-0099-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The examples do not establish the historical chronology.",
+          "claims": [
+            "ART-0099-C01",
+            "ART-0099-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Changing orientation or the domain topology changes the presentation.",
+          "claims": [
+            "ART-0099-C01",
+            "ART-0099-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The claims concern the stated examples and domain.",
+          "claims": [
+            "ART-0099-C01",
+            "ART-0099-C02"
+          ]
+        }
+      },
+      "generative_potential": "Extend the boundary argument to a general simplicial chain complex."
+    },
+    "ART-0100": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
+      "scope": "Bounded linear maps and differentiation with the supremum norm.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes the operator and its domain norm.",
+          "claims": [
+            "ART-0100-C01",
+            "ART-0100-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "Linearity gives the continuity bound and the monomials rule out a uniform derivative bound.",
+          "claims": [
+            "ART-0100-C01",
+            "ART-0100-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The norm calculations establish the stated examples.",
+          "claims": [
+            "ART-0100-C01",
+            "ART-0100-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The examples do not provide a full historical account.",
+          "claims": [
+            "ART-0100-C01",
+            "ART-0100-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "A stronger domain norm changes the boundedness result.",
+          "claims": [
+            "ART-0100-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No unbounded spectral theorem or application-specific result was checked.",
+          "claims": [
+            "ART-0100-C01",
+            "ART-0100-C02"
+          ]
+        }
+      },
+      "generative_potential": "Compare derivative operators under norms that control additional derivatives."
     }
   }
 }

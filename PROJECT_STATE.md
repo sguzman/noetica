@@ -28,7 +28,7 @@ ART-0025 now derives attenuation and delay for a reflection-free uniform line un
 
 Selected passages in ART-0014 and 0025 were edited for the controlled register. Existing claim checks remain scoped to their sources.
 
-The work-level assessment ledger records seven separate axes for 69 works. The latest additions cover ART-0050, 0060, 0079, 0101 and 0102. The latest additions cover ART-0057, 0061, 0070, 0088 and 0092. The latest additions cover ART-0001, 0002, 0051, 0055 and 0103. The latest additions cover ART-0013, 0023, 0027 and 0064. The latest additions cover ART-0014, 0024, 0025 and 0026. The latest assessment covers the bounded legal and chronological checks in ART-0032. The latest additions cover ART-0049, 0053 and 0056. The latest additions cover ART-0031, 0034, 0052 and 0054, with bounded historical, comparative and engineering-standard scopes. The most recent additions cover ART-0039, 0044, 0066, 0073, 0096, 0065, 0069, 0042, 0087, 0081, 0047, 0078, 0093, 0094 and 0095. Each assessment applies only to its stated scope. Other works remain unassessed at this level. The site displays dated, AI-assisted judgments and their claim references.
+The work-level assessment ledger records seven separate axes for 102 works. ART-0038 retains its separate bounded passage audit; a work-level record has not been added. The latest additions cover ART-0050, 0060, 0079, 0101 and 0102. The latest additions cover ART-0057, 0061, 0070, 0088 and 0092. The latest additions cover ART-0001, 0002, 0051, 0055 and 0103. The latest additions cover ART-0013, 0023, 0027 and 0064. The latest additions cover ART-0014, 0024, 0025 and 0026. The latest assessment covers the bounded legal and chronological checks in ART-0032. The latest additions cover ART-0049, 0053 and 0056. The latest additions cover ART-0031, 0034, 0052 and 0054, with bounded historical, comparative and engineering-standard scopes. The most recent additions cover ART-0039, 0044, 0066, 0073, 0096, 0065, 0069, 0042, 0087, 0081, 0047, 0078, 0093, 0094 and 0095. Each assessment applies only to its stated scope. Other works remain unassessed at this level. The site displays dated, AI-assisted judgments and their claim references.
 
 C06 has 448 provisional public pair judgments, including reviews of institutional access, cultural interpretation, self-regulation, adversarial verification, calibration, record integrity, inquiry stopping rules and monetary ownership and narrative interpretation. Source relationships and identities remain unchanged. Earlier formatting work corrected selected mathematical notation and control characters. ART-0050 and ART-0079 retain bounded historical and executive-pay checks. ART-0051 rechecks a BEA table. ART-0056 records IRS guidance and the December 29 DEA procedural order.
 
@@ -44,9 +44,11 @@ ART-0101 adds a simplified balanced-entry example. ART-0102 derives the two-by-t
 
 The build for 0186cbc reported catalog/package revision drift. The individual work records for the ten revised articles have been synchronized with the catalog. The failed deployment was skipped.
 
+The [corrected build and deployment](https://github.com/sguzman/noetica/actions/runs/53293307335) succeeded after all 103 catalog records were synchronized with their work files. The expanded work-level ledger reviews existing bounded source notes. It does not establish independent verification or complete claim coverage.
+
 ## Verification
 
-The work-assessment validator checked all 69 records against the current repository claim IDs. The narrative interpretation review adds nine provisional pairs, bringing C06 to 448.
+The work-assessment validator checked all 102 records against the current repository claim IDs. The narrative interpretation review adds nine provisional pairs, bringing C06 to 448.
 
 The workflows for [804bc98](https://github.com/sguzman/noetica/actions/runs/53289023838), [1e7aa95](https://github.com/sguzman/noetica/actions/runs/53289154703), [3857032](https://github.com/sguzman/noetica/actions/runs/53289242307), [a8f24c9](https://github.com/sguzman/noetica/actions/runs/53289308380) and [8bb01a1](https://github.com/sguzman/noetica/actions/runs/53289449194) completed build and deploy successfully.
 
