@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Checked selected Guatemala, Chile and Iraq documentary records.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved original Markdown and metadata exactly; no inherited changelog.

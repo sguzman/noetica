@@ -24,12 +24,12 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Inherited analytical sections and metadata inspected. Five cases and four mechanisms retained; targeted indexed checks for Stuesse/Helton, Encyclopedia of Arkansas and HRW. Distinguishes composition, displacement, wage effects and perceived competition. Full quantitative and archival audit pending. ART-0064 source shingle Jaccard 0.00034.",
+  "review": "AI-assisted bounded historical source review. Causal claims and remaining source details remain unverified.",
   "related_articles": [
     "ART-0064"
   ],
-  "next_action": "Audit all five primary case literatures, reconcile occupational definitions and denominators, distinguish displacement from composition and demand changes, and examine cross-group organizing."
+  "next_action": "Audit remaining historical records and compare independent accounts before drawing causal or general conclusions."
 }

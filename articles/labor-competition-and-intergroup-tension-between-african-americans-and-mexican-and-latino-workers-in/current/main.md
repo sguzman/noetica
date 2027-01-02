@@ -60,3 +60,13 @@ ART-0064 addresses a broader indirect employer-subsidy hypothesis. This manuscri
 ## Evidence limits
 
 The original analytical sections and metadata were inspected. Three external historical and investigative sources received targeted indexed-text checks: Stuesse and Helton, Encyclopedia of Arkansas, and Human Rights Watch. No full quantitative replication, independent archival audit or current legal analysis was performed. The original statistics, detailed case timelines and bibliography remain preserved; unsupported causal conclusions and incomparable numerical series are not republished as findings. All five cases remain research leads.
+
+## Bounded labor-history source review — 2027-01-01
+
+AI-assisted check of selected source descriptions and investigative passages. Historical case comparisons remain provisional.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0070-C01 | supported | [Stuesse and Helton’s abstract](https://escholarship.org/uc/item/9b21q5qd) connects poultry restructuring and immigrant recruitment with African American labor history. | Mississippi historical study | The abstract summarizes the authors’ argument. | It does not identify the size of a causal displacement effect. | The full study and underlying figures were not replicated. |
+| ART-0070-C02 | supported | The [Arkansas historical entry](https://encyclopediaofarkansas.net/entries/bracero-program-5548/) describes displacement of African American workers in the Bracero era. | Arkansas agriculture | This is a historical synthesis of the state’s experience. | Mechanization and migration may also affect employment. | No county-level causal estimate was verified. |
+| ART-0070-C03 | supported | [Human Rights Watch’s report](https://www.hrw.org/report/2005/01/24/blood-sweat-and-fear/workers-rights-us-meat-and-poultry-plants) includes interviews and discussion of the Tar Heel plant. | Reported labor conditions | The report’s evidence reflects its stated research period. | An allegation in an investigation does not establish a legal finding. | Later organizing outcomes and current conditions remain unverified. |
