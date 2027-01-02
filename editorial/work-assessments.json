@@ -185,7 +185,9 @@
           "reason": "The survey separates jurisdiction, applicability, validity and precedent, and distinguishes statutory from regulatory interpretation.",
           "claims": [
             "ART-0063-C01",
-            "ART-0063-C03"
+            "ART-0063-C03",
+            "ART-0063-C07",
+            "ART-0063-C08"
           ]
         },
         "internal_coherence": {
@@ -202,7 +204,9 @@
           "claims": [
             "ART-0063-C01",
             "ART-0063-C02",
-            "ART-0063-C03"
+            "ART-0063-C03",
+            "ART-0063-C07",
+            "ART-0063-C08"
           ]
         },
         "literature_coverage": {
@@ -232,7 +236,9 @@
           "reason": "The draft identifies its introductory scope and avoids applying a holding to a particular dispute.",
           "claims": [
             "ART-0063-C02",
-            "ART-0063-C03"
+            "ART-0063-C03",
+            "ART-0063-C07",
+            "ART-0063-C08"
           ]
         }
       },

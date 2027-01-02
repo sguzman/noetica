@@ -23,10 +23,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.2",
+  "revision": "0.2.3",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "AI-assisted bounded legal source review. No comprehensive citator, empirical replication or current-law audit has been performed.",
+  "review": "Selected Supreme Court opinions and statutory provisions support bounded legal distinctions. Subsequent case history and application-specific review remain open.",
   "related_articles": [
     "ART-0041"
   ],

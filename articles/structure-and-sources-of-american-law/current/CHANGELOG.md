@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.2.3 — 2027-01-02
+
+- Expanded the bounded comparison of Kisor and Loper Bright using the Court’s opinions.
+- Distinguished regulatory interpretation, statutory interpretation and delegated discretion.
+
 ## 0.2.2 — 2027-01-02
 
 - Checked the anti-commandeering distinction, treaty enforceability example and Rules Enabling Act limitation against the cited opinions and statute. Added three bounded checks.

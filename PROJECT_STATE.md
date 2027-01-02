@@ -50,6 +50,8 @@ The [build and deployment for 4685c11](https://github.com/sguzman/noetica/action
 
 ART-0056 adds the dated DOJ registration announcement and clarifies the scope of the December 29 procedural order. The January 2 check found no final Administrator decision on the DEA listing; independent legal and tax review remains pending.
 
+ART-0063 distinguishes the conditions discussed in Kisor from statutory interpretation and delegated discretion in Loper Bright. The review is limited to the cited opinions and does not check subsequent case history.
+
 ## Verification
 
 The work-assessment validator checked all 102 records against the current repository claim IDs. The narrative interpretation review adds nine provisional pairs, bringing C06 to 448.
