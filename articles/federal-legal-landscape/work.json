@@ -46,9 +46,9 @@
   "source_date_note": "Inherited report dated 2026-01-31 and converted 2026-04-20; this edition updates the legal status through 2026-12-12.",
   "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.5.0",
+  "revision": "0.5.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Dated checks cover the limited DEA rule, FinCEN guidance, the December 29 procedural order and IRS transitional guidance. No individual legal or tax determination.",
+  "review": "Dated federal source checks cover the limited medical rule, registration announcement, procedural order and IRS transition guidance. Independent legal and tax review remains pending.",
   "next_action": "Check for a final DEA disposition and changes to IRS or California guidance before any later legal update."
 }

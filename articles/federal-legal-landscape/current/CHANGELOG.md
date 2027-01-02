@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.5.1 — 2027-01-02
+
+- Checked the DEA docket listing and clarified the exceptions and response deadlines.
+- Added the dated DOJ registration announcement and distinguished federal registration from state licensure.
+
 ## 0.5.0 — 2027-01-01
 
 - Added the December 29 DEA procedural order and IRS Notice 2027-06 transitional guidance.

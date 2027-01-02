@@ -3136,6 +3136,76 @@
       "kind": "distinction",
       "reason": "The proposed mode classifies a way of telling a story. Diegetic truth concerns events and rules within that story. An in-world claim about injury need not determine the classification.",
       "status": "provisional"
+    },
+    {
+      "a": "temporal-laundering-of-legitimacy",
+      "b": "infinite-license",
+      "kind": "related",
+      "reason": "Treating longevity as a substitute for renewed review can stabilize an unlimited permission claim. A permission may be excessive from the outset without relying on its age.",
+      "status": "provisional"
+    },
+    {
+      "a": "temporal-laundering-of-legitimacy",
+      "b": "revocation-asymmetry",
+      "kind": "related",
+      "reason": "Longstanding authority can obscure unequal withdrawal powers. The asymmetry itself requires comparing each party’s actual costs and procedures.",
+      "status": "provisional"
+    },
+    {
+      "a": "temporal-laundering-of-legitimacy",
+      "b": "contestability",
+      "kind": "contrast",
+      "reason": "An appeal can require renewed scrutiny of an inherited decision. Duration alone does not defeat contestability when effective review remains available.",
+      "status": "provisional"
+    },
+    {
+      "a": "revocation-asymmetry",
+      "b": "infinite-license",
+      "kind": "related",
+      "reason": "Unequal powers of withdrawal can sustain an apparently unlimited permission. A revocable permission can still be narrow, so the concepts remain distinct.",
+      "status": "provisional"
+    },
+    {
+      "a": "compulsion-generated-rights",
+      "b": "contestability",
+      "kind": "related",
+      "reason": "A proposed duty to provide review under compulsory obligations could justify contestability. The normative proposal needs an argument about the particular obligation and remedy.",
+      "status": "provisional"
+    },
+    {
+      "a": "fiscal-standing",
+      "b": "contestability",
+      "kind": "specialization",
+      "reason": "The ability to challenge a fiscal decision is one application of review access. Legal standing and a moral claim to review need separate assessment.",
+      "status": "provisional"
+    },
+    {
+      "a": "contestability",
+      "b": "shift-dependency",
+      "kind": "related",
+      "reason": "Review can test whether a change of provider leaves meaningful alternatives. An appeal route alone does not establish that a dependence has shifted.",
+      "status": "provisional"
+    },
+    {
+      "a": "contestability",
+      "b": "sovereign-system-builders",
+      "kind": "related",
+      "reason": "Effective review may help people alter the systems governing their choices. The ability to build or alter a system can also exist without a formal appeal.",
+      "status": "provisional"
+    },
+    {
+      "a": "managed-dependency",
+      "b": "institutional-legibility",
+      "kind": "related",
+      "reason": "An organization may use records to set the terms of support. Managed dependence can persist through informal decisions, so legibility is not a universal prerequisite.",
+      "status": "provisional"
+    },
+    {
+      "a": "compulsion-generated-rights",
+      "b": "fiscal-standing",
+      "kind": "related",
+      "reason": "A proposed right arising from compulsory payment can motivate fiscal review. Whether legal standing exists depends on the applicable rules and may differ from the moral argument.",
+      "status": "provisional"
     }
   ]
 }

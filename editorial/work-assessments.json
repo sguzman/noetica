@@ -2578,7 +2578,7 @@
     "ART-0056": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
-      "scope": "The dated federal rescheduling procedure and IRS transition guidance described in the cannabis regulation article.",
+      "scope": "Dated federal rescheduling procedure, registration announcement and IRS transition guidance.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
@@ -2586,7 +2586,9 @@
           "claims": [
             "ART-0056-C03",
             "ART-0056-C04",
-            "ART-0056-C05"
+            "ART-0056-C05",
+            "ART-0056-C06",
+            "ART-0056-C07"
           ]
         },
         "internal_coherence": {
@@ -2603,7 +2605,9 @@
           "claims": [
             "ART-0056-C03",
             "ART-0056-C04",
-            "ART-0056-C05"
+            "ART-0056-C05",
+            "ART-0056-C06",
+            "ART-0056-C07"
           ]
         },
         "literature_coverage": {
@@ -2632,7 +2636,9 @@
           "reason": "The procedural dates do not predict a final outcome. The review is dated.",
           "claims": [
             "ART-0056-C03",
-            "ART-0056-C04"
+            "ART-0056-C04",
+            "ART-0056-C06",
+            "ART-0056-C07"
           ]
         }
       },

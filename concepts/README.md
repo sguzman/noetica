@@ -59,3 +59,5 @@ The [review of inquiry records and stopping rules](INQUIRY-RECORDS-REVIEW.md) re
 The [monetary functions and ownership review](MONETARY-FUNCTIONS-REVIEW.md) records ten further provisional pair judgments.
 
 The [narrative interpretation review](NARRATIVE-INTERPRETATION-REVIEW.md) records nine provisional pair judgments.
+
+The [review of power and procedure](PROCEDURAL-POWER-REVIEW.md) records ten provisional comparisons of review, dependence and revocation.
