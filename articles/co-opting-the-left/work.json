@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Consolidated repeated draft sections into eight thematic sections. Reviewed headings, concepts, cases and alternatives. Checked the NLRB historical account of Taft–Hartley; causal interpretations and most citations remain unverified. Related ART-0028 and ART-0036 address overlapping institutional themes with different questions.",
+  "review": "Consolidated repeated draft sections into eight thematic sections. Reviewed headings, concepts, cases and alternatives. Checked the NLRB historical account of Taft–Hartley; causal interpretations and most citations remain unverified. Related ART-0028 and ART-0036 address overlapping institutional themes with different questions. Rechecked the NLRB account and separated structural changes from movement-level effects.",
   "related_articles": [
     "ART-0028",
     "ART-0036"

@@ -42,3 +42,14 @@ A case weighs against the proposed mechanism when moderation precedes institutio
 
 - [NLRB history of the 1947 Taft–Hartley amendments](https://www.nlrb.gov/about-nlrb/who-we-are/our-history/1947-taft-hartley-passage-and-nlrb-structural-changes) provides an institutional chronology.
 - The [legacy text](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/co-opting-the-left/main.md) preserves the inherited references and draft variants. Most references and historical attributions remain unaudited.
+
+## Institutional record check — 2027-01-02
+
+The [NLRB history](https://www.nlrb.gov/about-nlrb/who-we-are/our-history/1947-taft-hartley-passage-and-nlrb-structural-changes) describes the 1947 law's expansion of the Board from three to five members and the creation of a separate general counsel. It also notes that Congress retained the collective-bargaining policy language while restricting certain union practices. These changes document a legal and administrative restructuring. They do not by themselves establish whether particular movements lost autonomy through incorporation.
+
+A test of the co-optation hypothesis would identify a movement's prior demands and independent capacity, date its institutional access, then trace changes in decisions and resources. Repression or successful policy change could produce a similar decline in protest. The comparison needs evidence capable of distinguishing those explanations.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0085-C01 | supported | The [NLRB history](https://www.nlrb.gov/about-nlrb/who-we-are/our-history/1947-taft-hartley-passage-and-nlrb-structural-changes) records the Board expansion and separate general counsel. | 1947 institutional changes | The agency account summarizes the statute. | Institutional history may emphasize agency structure. | This does not establish movement-level effects. |
+| ART-0085-C02 | hypothetical | Co-optation could reduce independent capacity after institutional access. | Proposed mechanism | Prior demands and subsequent decisions can be measured. | Successful reform can also reduce protest. | No matched movement comparison was performed. |

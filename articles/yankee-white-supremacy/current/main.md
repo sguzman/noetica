@@ -27,9 +27,9 @@ Sources: [National Archives educational overview](https://www.archives.gov/educa
 
 ### Philippines, 1898
 
-McKinley's December 21 proclamation presents American occupation as benevolent while explicitly asserting military authority and American sovereignty. The conjunction is direct textual evidence of humanitarian legitimation of imposed rule. It does not establish a common motive across unrelated American institutions or regions. Filipino independence movements, political institutions and contemporary responses must be central to a fuller historical account.
+McKinley's December 21 executive order presents American occupation as benevolent while explicitly asserting military authority and American sovereignty. The conjunction is direct textual evidence of humanitarian legitimation of imposed rule. It does not establish a common motive across unrelated American institutions or regions. Filipino independence movements, political institutions and contemporary responses must be central to a fuller historical account.
 
-Source: [December 21, 1898 proclamation, transcription identifying the Statutes at Large as its source](https://www.msc.edu.ph/centennial/mc981221.html). The transcription was checked at indexed-text level.
+Source: [December 21, 1898 executive order, American Presidency Project transcription](https://www.presidency.ucsb.edu/documents/executive-order-132). An [additional transcription](https://www.msc.edu.ph/centennial/mc981221.html) was previously checked at indexed-text level.
 
 ### Point Four, 1949
 
@@ -49,6 +49,15 @@ To establish a specifically regional historical tradition rather than a general 
 
 ## Conclusion and limits
 
-Humanitarian language can coexist with unequal authority; it can also describe real cooperation. The strongest bounded example here is the explicit combination of benevolent rhetoric and imposed sovereignty in the 1898 proclamation. The Reconstruction and Point Four materials raise more differentiated questions. The four hypotheses remain unvalidated across the proposed historical corpus.
+Humanitarian language can coexist with unequal authority; it can also describe real cooperation. The strongest bounded example here is the explicit combination of benevolent rhetoric and imposed sovereignty in the 1898 executive order. The Reconstruction and Point Four materials raise more differentiated questions. The four hypotheses remain unvalidated across the proposed historical corpus.
 
-This edition is a conceptual reconstruction with targeted checks of two National Archives indexed records, the indexed proclamation transcription and the Truman address. No systematic archival sampling, recipient-outcome analysis or causal attribution was performed. The original title, full argument and citations remain in the preserved source.
+This edition is a conceptual reconstruction with targeted checks of two National Archives indexed records, the executive-order transcriptions and the Truman address. No systematic archival sampling, recipient-outcome analysis or causal attribution was performed. The original title, full argument and citations remain in the preserved source.
+
+## Documentary scope review — 2027-01-02
+
+The [December 21 order](https://www.presidency.ucsb.edu/documents/executive-order-132) directs expansion of military administration while presenting American authority as protective. It asserts a claim to sovereignty. The text alone does not establish the legitimacy of that claim, Filipino consent or later implementation. The [June 1949 Point Four message](https://www.trumanlibrary.gov/library/public-papers/139/special-message-congress-recommending-point-4-legislation) emphasizes local effort while proposing external technical assistance and a substantial contribution to costs from recipient countries. These are statements of proposed policy. Assessing actual control requires program agreements and recipient accounts.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0068-C01 | supported | The [1898 order](https://www.presidency.ucsb.edu/documents/executive-order-132) combines protective language with instructions for military administration. | Textual juxtaposition | The transcription represents the order. | The document is a statement by the occupying power. | It does not establish local consent or a general regional motive. |
+| ART-0068-C02 | supported | The [1949 message](https://www.trumanlibrary.gov/library/public-papers/139/special-message-congress-recommending-point-4-legislation) assigns a major role to local effort and proposes foreign assistance. | Stated policy | The speech describes proposed arrangements. | Formal commitments may differ from practice. | No recipient outcomes or decision rights were audited. |
