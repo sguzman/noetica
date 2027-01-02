@@ -131,3 +131,28 @@ Under [BIP 141](https://github.com/bitcoin/bips/blob/24e96e870fffaa257b465ce1f03
 These sizes and hashes were calculated from the BIP's signed example with a local byte parser. [Bitcoin Core 29.0 decoderawtransaction](https://bitcoincore.org/en/doc/29.0.0/rpc/rawtransactions/decoderawtransaction/) documents the corresponding fields. [gettxout](https://bitcoincore.org/en/doc/29.0.0/rpc/blockchain/gettxout/) describes lookup of an unspent output, and [testmempoolaccept](https://bitcoincore.org/en/doc/29.0.0/rpc/rawtransactions/testmempoolaccept/) describes the local acceptance test. Neither RPC was run against a node in this review. The example does not establish security or suitability for any deployment.
 
 The [regression check](https://github.com/sguzman/noetica/blob/main/tooling/test_bip143_example.py) reproduces the byte parsing, arithmetic and identifier calculations from the pinned signed example. The input values remain assumptions taken from BIP 143.
+
+## Comparison with an Ethereum type-2 transaction
+
+[EIP-2718](https://eips.ethereum.org/EIPS/eip-2718) defines a typed envelope. [EIP-1559](https://eips.ethereum.org/EIPS/eip-1559) specifies type 2 and its fee fields. Consider a hypothetical ordinary type-2 transaction with a block base fee of 30 gwei per gas, a maximum fee of 32 gwei per gas and a maximum priority fee of 3 gwei per gas. Assume a gas limit of 30,000 and charged gas of 21,000. The example excludes blob fees and other transaction types.
+
+The effective priority fee is min(3, 32 − 30) = 2 gwei per gas. The effective gas price is 32 gwei per gas. The execution fee is 21,000 × 32 = 672,000 gwei, or 0.000672 ETH. Of this amount, 0.000630 ETH is burned as the base fee and 0.000042 ETH is the priority payment. The gas limit is an upper bound on gas consumption, and the maximum fee is a price cap. Neither is the amount necessarily charged.
+
+| Layer | Observation and limit |
+| --- | --- |
+| Custody | A valid signature authorizes the transaction under the applicable rules. It does not identify the beneficial owner. |
+| Execution | The sender's nonce, balance and execution state must satisfy the applicable rules. The charged gas is an assumption here. |
+| Fees | A maximum fee below the block base fee fails the type-2 inclusion condition. A higher priority cap cannot overcome the total fee cap. |
+| Consensus | Inclusion and finalization require separate observations of the chain. Ethereum's proof-of-stake documentation describes checkpoint voting and finality. |
+| Access | A remote RPC response can report a receipt. Independent verification requires checking the relevant chain data and execution rules. |
+
+Unlike the Bitcoin example above, the execution fee depends on a block base fee and charged gas. The comparison uses a specification example on one side and hypothetical inputs on the other. It supplies no empirical comparison of cost, throughput or security. No Ethereum transaction was signed or submitted, and no node or receipt was queried.
+
+### Assessment record
+
+- Claim: ART-0062-C02, the type-2 fee calculation and cap condition above.
+- Assessment: derived from the EIP-1559 fee rules under the stated inputs.
+- Rationale: the priority fee is capped by the difference between the maximum fee and the base fee. Multiplying each component by charged gas gives the example totals.
+- Assumption: the transaction otherwise meets applicable rules and the stated gas is charged.
+- Limitation or objection: this calculation does not validate a signature, execute code, establish inclusion or include other fee types.
+- Review: Noetica AI-assisted specification review and arithmetic regression, 2027-01-02. Independent technical review pending.

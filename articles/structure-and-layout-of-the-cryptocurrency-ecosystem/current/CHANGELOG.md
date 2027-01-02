@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.5.0 — 2027-01-02
+
+- Compared the pinned Bitcoin example with a hypothetical Ethereum type-2 fee calculation using EIP-1559 and EIP-2718.
+- Added regression tests for fee caps, arithmetic and inconsistent inputs. No live transaction or node validation was performed.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved exact original Markdown and metadata; no inherited changelog.
