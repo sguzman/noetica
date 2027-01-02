@@ -23,9 +23,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party rights not independently reassessed.",
   "imported": "2026-12-12",
-  "revision": "0.2.1",
+  "revision": "0.2.2",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "AI-assisted bounded institutional review. Causal and historical generalizations remain unverified.",
+  "review": "AI-assisted bounded institutional review, including California professional conduct rules. Causal and historical generalizations remain unverified.",
   "next_action": "Check remaining historical evidence and compare competing explanations before making causal claims."
 }

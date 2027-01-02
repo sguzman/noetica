@@ -5948,14 +5948,16 @@
     "ART-0041": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
-      "scope": "The 1935 labor statute and the Brown school-segregation decision.",
+      "scope": "The 1935 labor statute, Brown decision and California professional conduct rules.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
           "reason": "The text distinguishes legal enactment from professional motives.",
           "claims": [
             "ART-0041-C01",
-            "ART-0041-C02"
+            "ART-0041-C02",
+            "ART-0041-C03",
+            "ART-0041-C04"
           ]
         },
         "internal_coherence": {
@@ -5963,15 +5965,19 @@
           "reason": "The two decisions do not explain all lawyers’ political behavior.",
           "claims": [
             "ART-0041-C01",
-            "ART-0041-C02"
+            "ART-0041-C02",
+            "ART-0041-C03",
+            "ART-0041-C04"
           ]
         },
         "evidence_or_proof": {
           "level": "partial",
-          "reason": "The primary records support specific institutional facts.",
+          "reason": "Primary records support specific institutional facts and a jurisdiction-specific division of professional authority.",
           "claims": [
             "ART-0041-C01",
-            "ART-0041-C02"
+            "ART-0041-C02",
+            "ART-0041-C03",
+            "ART-0041-C04"
           ]
         },
         "literature_coverage": {
@@ -5999,7 +6005,9 @@
           "reason": "The historical statute is not a statement of current labor law.",
           "claims": [
             "ART-0041-C01",
-            "ART-0041-C02"
+            "ART-0041-C02",
+            "ART-0041-C03",
+            "ART-0041-C04"
           ]
         }
       },

@@ -72,7 +72,7 @@ ART-0064 now includes a dated statutory H-1B portability example and distinguish
 
 ART-0043 checks the Libya resolution and executive letter, separating authorization, stated objectives and reported conduct.
 
-Eight additional public concept pairs compare jurisdiction, standing, competence and claims of authority. Their judgments remain provisional. ART-0075 checks the ICJ's 1986 reasoning on coercion and intervention in support of an internal opposition, with case-specific limits. ART-0057 checks the WZB technical report’s sampling and nonresponse limitations and the population-survey comparison. No independent weighting or causal estimation was performed.
+ART-0041 checks California professional conduct rules on the division of client and lawyer authority. Eight additional public concept pairs compare jurisdiction, standing, competence and claims of authority. Their judgments remain provisional. ART-0075 checks the ICJ's 1986 reasoning on coercion and intervention in support of an internal opposition, with case-specific limits. ART-0057 checks the WZB technical report’s sampling and nonresponse limitations and the population-survey comparison. No independent weighting or causal estimation was performed.
 
 ## Verification
 
