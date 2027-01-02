@@ -4,7 +4,7 @@
   "title": "Brickmaking: History, Materials, Processes, and Production Planning",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "unassessed-by-noetica",
+  "epistemic_status": "provisional; bounded source review",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -26,9 +26,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "body": "current/main.md",
-  "review": "Academic-register edit and seven bounded source checks completed. Updated ASTM edition listings and dated EPA process values. Site-specific engineering remains unverified.",
-  "next_action": "Review the material-science references and remaining historical claims. Independent engineering review remains pending.",
+  "review": "Bounded checks cover process figures, standards, emissions, silica, a historical kiln, material-science review records and a museum example. Independent engineering review remains pending.",
+  "next_action": "Review remaining historical and material-science claims against primary studies; obtain independent review for any engineering application.",
   "revision_history": "current/CHANGELOG.md"
 }

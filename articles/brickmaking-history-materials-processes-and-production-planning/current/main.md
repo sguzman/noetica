@@ -16,7 +16,7 @@ Decarbonizing kiln heat is one area of current development in fired-clay product
 
 ## Historical Lineage
 
-Brickmaking has ancient roots in earthen construction. Sun-dried earthen units and fired clay bricks both long predate industrial production, and reviews of fired-clay technology treat the transition from hand-molded, sun-dried units to fired ceramics as part of a millennia-long development rather than a single invention event. [Sutcu, 2014, *Journal of Environmental Management*](https://doi.org/10.1016/j.jenvman.2014.05.006)
+Brickmaking has ancient roots in earthen construction. The Metropolitan Museum of Art describes mud brick as a characteristic building material in the ancient Near East. Its catalog also records baked bricks in the building program of Nebuchadnezzar II at Babylon, dated to the sixth century BCE. These examples establish use in specific contexts and do not identify the first invention of fired brick. [Metropolitan Museum, *Art of the Ancient Near East*](https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/art-of-the-ancient-near-east.pdf) · [Babylon building inscription](https://www.metmuseum.org/art/collection/search/321676)
 
 The industrial history most relevant to modern plant design is much more recent. Nineteenth-century brick production was constrained by intermittent kilns that had to be heated, cooled, unloaded, and reloaded as separate firing cycles. Historic England records the first successful Hoffmann continuous kiln in **1857** and Hoffmann’s patent in **1858**. The design divided the kiln into chambers or bays fired sequentially, allowing heat and combustion gases to be reused across the continuous cycle and reducing the repeated heat-up and cool-down losses of isolated batch firing. [Historic England, Hoffmann Kiln, Sheffield](https://historicengland.org.uk/listing/the-list/list-entry/1021089)
 
@@ -88,7 +88,7 @@ A brick plant should separate **test methods** from **product specifications**.
 
 ### ASTM C67/C67M
 
-As of August 2026, ASTM lists **ASTM C67/C67M-25, Standard Test Methods for Sampling and Testing Brick and Structural Clay Tile**, as active. Its scope includes procedures for:
+At the January 2027 catalog check, ASTM lists **ASTM C67/C67M-26, Standard Test Methods for Sampling and Testing Brick and Structural Clay Tile**, as active. Its scope includes procedures for:
 
 - modulus of rupture;
 - compressive strength;
@@ -317,3 +317,19 @@ The stable engineering core of the process remains recognizable across decades. 
 - ART-0007-C07, historical kiln. [Historic England’s listing](https://historicengland.org.uk/listing/the-list/list-entry/1021089) dates the first successful example to 1857 and the patent to 1858. The listing provides historical context for the Sheffield site. The wider chronology of kiln adoption remains unreviewed.
 
 AI-assisted review for Noetica on 2027-01-01. The remaining material-science references and site-specific engineering assumptions require independent review.
+
+## Material-science and source follow-up — 2027-01-02
+
+The [Wang et al. review](https://doi.org/10.1016/j.jobe.2022.105802) surveys thermal behavior of clay minerals and its relation to fired-brick properties. The publisher's abstract and article record were checked. This is a review of varied materials, and its conclusions do not give a validated firing schedule for a particular deposit.
+
+[Muñoz Velasco et al.](https://doi.org/10.1016/j.conbuildmat.2014.03.045) review waste additions to fired clay bricks. Their discussion notes differences between laboratory preparation and factory procedures and the importance of documenting clay composition and processing. The accessible introduction and conclusions support this limited characterization. The paper does not establish that a particular waste additive is safe or suitable for a given product.
+
+The earlier historical citation to DOI 10.1016/j.jenvman.2014.05.006 was removed. The [publisher record](https://www.sciencedirect.com/science/article/pii/S0301479714002461) identifies a review by Bories and colleagues on pore-forming agents. It does not establish a first invention of fired brick. The museum evidence above supports a narrower historical example.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0007-C08 | supported | [ASTM's C67/C67M-26 listing](https://store.astm.org/standards/c67_c67m) marks the 2026 edition active. | Catalog status at review | The publisher catalog is current. | A project may adopt an earlier edition. | Full test procedures and local adoption were not reviewed. |
+| ART-0007-C09 | supported | [Wang et al.](https://doi.org/10.1016/j.jobe.2022.105802) and [Muñoz Velasco et al.](https://doi.org/10.1016/j.conbuildmat.2014.03.045) discuss composition and processing in reviews of fired brick. | Review-level source characterization | The accessible records accurately describe the reviewed literature. | Results from one formulation may differ from another. | The underlying experiments and all review citations were not replicated. |
+| ART-0007-C10 | supported | The [Metropolitan Museum's Babylon object record](https://www.metmuseum.org/art/collection/search/321676) describes baked bricks in Nebuchadnezzar II's building program. | One historical setting | The museum's dating and attribution apply to the described object and context. | Evidence of use cannot establish the earliest use. | The broader chronology of fired brick remains unreviewed. |
+
+Reviewer provenance: AI-assisted Noetica source review, 2027-01-02. Independent materials and historical review remain pending.

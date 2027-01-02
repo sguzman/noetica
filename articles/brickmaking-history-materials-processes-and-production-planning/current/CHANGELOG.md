@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.3.0 — 2027-01-02
+
+- Corrected the active C67/C67M edition in the standards section.
+- Replaced a mismatched historical citation with a dated museum example and checked two materials-review records within their accessible scope.
+
 ## 0.2.0 — 2027-01-01
 
 - Established a working version and revised rhetorical passages for the academic-neutral register.
