@@ -2,7 +2,7 @@
 
 An open, versioned portfolio of concepts, research notes, essays, and living articles. Noetica exposes intellectual development, including incomplete arguments, negative findings, revisions, and corrections, without conflating publication with validation.
 
-- [Public site](https://sguzman.github.io/noetica/) ([verified deployment](https://github.com/sguzman/noetica/actions/runs/53293802273))
+- [Public site](https://sguzman.github.io/noetica/) ([verified deployment](https://github.com/sguzman/noetica/actions/runs/53295803649))
 - [Editorial constitution](editorial/CONSTITUTION.md) · [Controlled English](editorial/REGISTER.md) · [Epistemic assessment](editorial/EPISTEMIC.md)
 - [Concept catalog](concepts/registry.json) · [Concept review policy](concepts/README.md)
 - [Research queue](research/queue.json) · [Queue policy](research/README.md)
