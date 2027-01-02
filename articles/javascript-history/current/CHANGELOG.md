@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Added edition-specific ECMAScript module and async-function checks with host and runtime boundaries.
+
 ## 0.2.0 — 2026-12-23
 
 - Preserved source text and metadata.

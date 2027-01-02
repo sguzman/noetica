@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records.",
+  "review": "AI-assisted bounded source review. Historical adoption and independent validation remain open.",
   "related_articles": [],
-  "next_action": "Verify primary records, historical chronology and inherited bibliography. WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records."
+  "next_action": "Verify implementation chronology and remaining inherited source claims against dated records."
 }

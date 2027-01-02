@@ -3279,12 +3279,12 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Reviewed formal standards, community practices and modern features. W3C history and CSS1 Recommendation checked; browser implementation dates and community attributions remain unverified.",
+      "review": "AI-assisted bounded source review. Historical adoption and independent validation remain open.",
       "related_articles": [],
-      "next_action": "Verify specification dates and browser implementation histories against dated W3C and engine records; audit community sources."
+      "next_action": "Verify implementation chronology and remaining inherited source claims against dated records."
     },
     {
       "id": "ART-0089",
@@ -3378,12 +3378,12 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records.",
+      "review": "AI-assisted bounded source review. Historical adoption and independent validation remain open.",
       "related_articles": [],
-      "next_action": "Verify primary records, historical chronology and inherited bibliography. WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records."
+      "next_action": "Verify implementation chronology and remaining inherited source claims against dated records."
     },
     {
       "id": "ART-0092",
@@ -3411,12 +3411,12 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified.",
+      "review": "AI-assisted bounded source review. Historical adoption and independent validation remain open.",
       "related_articles": [],
-      "next_action": "Verify primary records, historical chronology and inherited bibliography. Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified."
+      "next_action": "Verify implementation chronology and remaining inherited source claims against dated records."
     },
     {
       "id": "ART-0093",

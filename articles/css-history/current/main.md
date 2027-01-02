@@ -46,3 +46,13 @@ The timeline is selective. Dates for proposals, drafts, recommendations and ship
 - [CSS1 Recommendation](https://www.w3.org/TR/CSS1/)
 - [CSS Grid Layout Module Level 1](https://www.w3.org/TR/css-grid-1/)
 - [Legacy text and bibliography](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/css-history/main.md), retained for further review.
+
+## Dated specification review — 2027-01-01
+
+AI-assisted review of selected W3C records. These dates identify documents, not universal browser support.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0088-C01 | supported | The [W3C retrospective](https://www.w3.org/Style/CSS20/history.html) places the start of the CSS effort in 1994. | Origin narrative | The retrospective describes the proposal period. | Earlier presentation systems existed. | This is a retrospective account, not a complete priority survey. |
+| ART-0088-C02 | supported | [CSS2](https://www.w3.org/TR/1998/REC-CSS2-19980512/) became a Recommendation on 12 May 1998 and [CSS 2.1](https://www.w3.org/TR/2011/REC-CSS2-20110607/) on 7 June 2011. | Publication milestones | Recommendation dates are distinct from draft dates. | Implementations may precede or lag publication. | No browser-version support was established. |
+| ART-0088-C03 | supported | The [Grid Level 1 record](https://www.w3.org/TR/2025/CRD-css-grid-1-20250326/) and [Flexbox Level 1 record](https://www.w3.org/TR/2025/CRD-css-flexbox-1-20251014/) identify separate module drafts. | Module status | The dated documents describe their own status. | A module level is not a release number for all CSS. | The latest drafts and implementation results may differ. |

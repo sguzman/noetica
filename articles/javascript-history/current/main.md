@@ -39,3 +39,13 @@ Ecma editions establish language features. Runtime support and ecosystem popular
 - [Legacy report and bibliography](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/javascript-history/main.md)
 
 Ecma's ECMA-262 record and TC39 living specification checked. Release chronology and framework adoption claims remain unverified.
+
+## Dated specification review — 2027-01-01
+
+AI-assisted review of selected Ecma editions. Browser APIs and runtime adoption require separate evidence.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0092-C01 | supported | [ECMA-262 sixth edition](https://262.ecma-international.org/6.0/) identifies ECMAScript 2015 and specifies module syntax and semantics. | Language edition | The edition defines language-level behavior. | Host environments determine parts of loading and resolution. | No browser or server release dates were verified. |
+| ART-0092-C02 | supported | [ECMAScript 2017](https://262.ecma-international.org/8.0/) specifies async functions. | Language edition | Async functions return promises and await operates within the specified evaluation rules. | A promise can reject, and awaiting can resume by throwing. | Transpiler behavior and adoption were not tested. |
+| ART-0092-C03 | supported | The [Ecma standard record](https://ecma-international.org/publications-and-standards/standards/ecma-262/) lists distinct editions. | Edition history | A published edition is a specification milestone. | Publication does not establish runtime performance or availability. | Framework popularity and release chronology remain unverified. |

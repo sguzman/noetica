@@ -35,3 +35,13 @@ Specification publication, implementation and adoption are different milestones.
 - [Legacy report and bibliography](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/html-history/main.md)
 
 WHATWG introduction and W3C HTML 4.01 recommendation metadata checked. Browser adoption and early chronology require dated records.
+
+## Dated specification review — 2027-01-01
+
+AI-assisted review of selected standards and institutional records.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0091-C01 | supported | [HTML 4.01](https://www.w3.org/TR/1999/REC-html401-19991224/) is dated 24 December 1999. [XHTML 1.0](https://www.w3.org/TR/xhtml1/) was first recommended on 26 January 2000 and revised in 2002. | W3C publication | The linked XHTML document is the second edition. | The XML reformulation does not make HTML parsing and XML parsing identical. | Browser support and actual media-type use remain unchecked. |
+| ART-0091-C02 | supported | [HTML5](https://www.w3.org/TR/2014/REC-html5-20141028/) became a W3C Recommendation on 28 October 2014. | W3C edition | This date names one published edition. | The WHATWG work continued independently of that dated snapshot. | No implementation completeness was assessed. |
+| ART-0091-C03 | supported | The [2019 W3C–WHATWG memorandum](https://www.w3.org/2019/04/WHATWG-W3C-MOU.html) sets out cooperation on a single HTML and DOM standard. | Institutional agreement | The memorandum records commitments at that date. | It does not freeze the living standards at their 2019 contents. | Subsequent governance and browser adoption were not audited. |

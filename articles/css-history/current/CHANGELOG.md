@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Added dated CSS specification milestones and distinguished module maturity from browser adoption.
+
 ## 0.2.0 — 2026-12-23
 
 - Preserved original files and reconstructed ten thematic sections.
