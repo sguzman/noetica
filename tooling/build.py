@@ -9,6 +9,7 @@ import shutil
 from pathlib import Path
 from markdown_it import MarkdownIt
 from concept_catalog import load_concepts, render_concepts
+from work_assessments import load_assessments, assessment_panel
 
 REPO = "https://github.com/sguzman/noetica"
 STAGES = {"proposal", "outline", "working-draft", "under-review", "revised",
@@ -194,7 +195,7 @@ def queue_card(q):
 <p>{esc(q.get('question',''))}</p><p class="muted">{esc(q['epistemic_status'])}</p>
 <p><strong>Next investigation:</strong> {esc(q['next_action'])}</p></article>'''
 
-def render_article(root, out, w):
+def render_article(root, out, w, assessment=None):
     pkg = root / "articles" / w["slug"]
     raw = inside(pkg, w["body"]).read_text(encoding="utf-8")
     # The page supplies the H1; strip only a matching source H1 at the start.
@@ -211,7 +212,7 @@ def render_article(root, out, w):
 <p>Original Noetica research · <a href="../../research/index.html">{esc(src['queue_id'])}</a></p>
 <p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>
 <p><a href="{esc(history_url)}">Noetica revision history</a></p></div>
-<div class="prose">{body}</div><section class="review"><h2>Research and review agenda</h2><p>{esc(w['next_action'])}</p>
+<div class="prose">{body}</div>{assessment_panel(assessment)}<section class="review"><h2>Research and review agenda</h2><p>{esc(w['next_action'])}</p>
 <details><summary>Evidence and limitations ledger</summary><div class="prose">{evidence}</div></details>
 <details open><summary>Noetica editorial revision history</summary><div class="prose">{revisions}</div></details></section></article>'''
         write(out, f"articles/{w['slug']}/index.html", layout(w["title"], content, "../../"))
@@ -243,7 +244,7 @@ def render_article(root, out, w):
 <p>Epistemic status: {esc(w['epistemic_status'].replace('-', ' '))}. Imported {esc(w['imported'])}.</p>
 <p>{esc(w['review'])}</p><p>{esc(w['rights'])}</p>{asset_note}{revision_note}{alternate_links}{source_format_links}
 <p><a href="{esc(source_url)}">Pinned legacy source</a> · <a href="{esc(history_url)}">Noetica revision history</a></p></div>
-<div class="prose">{body}</div><section class="review"><h2>Research and review agenda</h2><p>{esc(w['next_action'])}</p>
+<div class="prose">{body}</div>{assessment_panel(assessment)}<section class="review"><h2>Research and review agenda</h2><p>{esc(w['next_action'])}</p>
 <p>Available source checks appear in the article. Full claim-level assessment remains incomplete.</p>
 {revision_panel}<details><summary>Inherited revision history</summary><div class="prose">{changes}</div></details></section></article>'''
     write(out, f"articles/{w['slug']}/index.html", layout(w["title"], content, "../../"))
@@ -251,6 +252,7 @@ def render_article(root, out, w):
 def build(root, out):
     works, queue = records(root)
     concepts, _ = load_concepts(root)
+    assessments = load_assessments(root, works)
     public = [w for w in works if w["stage"] != "withdrawn"]
     require(not out.exists() or (out.is_dir() and not any(out.iterdir())), "Output must be a new or empty directory")
     out.mkdir(parents=True, exist_ok=True)
@@ -271,9 +273,10 @@ def build(root, out):
     editorial = '<h1>Editorial standards</h1>'
     for name in ("CONSTITUTION.md","REGISTER.md","EPISTEMIC.md"):
         editorial += '<section class="prose">'+MD.render((root/"editorial"/name).read_text(encoding="utf-8"))+'</section>'
+    write(out, "editorial/work-assessments.json", (root / "editorial/work-assessments.json").read_text(encoding="utf-8"))
     write(out, "editorial/index.html", layout("Editorial standards", editorial, "../"))
     for w in public:
-        render_article(root,out,w)
+        render_article(root,out,w,assessments.get(w['id']))
     render_concepts(root, out, write, layout, esc)
     print(f"Built {len(public)} article pages, {len(queue)} research items and {len(concepts)} concepts.")
 

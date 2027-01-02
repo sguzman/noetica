@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from build import records, MD, require
 from concept_catalog import load_concepts
+from work_assessments import load_assessments
 
 class Page(HTMLParser):
     def __init__(self):
@@ -19,7 +20,8 @@ class Page(HTMLParser):
 
 def check(root, site):
     works, queue = records(root)
-    for name in ("index.html","library/index.html","research/index.html","editorial/index.html",".nojekyll"):
+    assessments = load_assessments(root, works)
+    for name in ("index.html","library/index.html","research/index.html","editorial/index.html","editorial/work-assessments.json",".nojekyll"):
         require((site/name).is_file(), f"Missing output {name}")
     for w in works:
         page = site/"articles"/w["slug"]/"index.html"
@@ -28,6 +30,7 @@ def check(root, site):
             content = page.read_text()
             provenance = "Original Noetica research" if w["source"].get("kind") == "native" else "Pinned legacy source"
             require(w["id"] in content and "Epistemic status:" in content and provenance in content, "Missing provenance/assessment")
+            require(("Work-level assessment ·" in content) == (w["id"] in assessments), "Assessment display mismatch")
             if w["source"].get("kind") == "native":
                 require("Evidence and limitations ledger" in content and "Inherited revision history" not in content,
                         "Incorrect native research panels")

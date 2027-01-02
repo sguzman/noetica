@@ -16,11 +16,13 @@ Recent bounded reviews covered ART-0031–0034, 0043, 0049, 0052–0055, 0057, 0
 
 An integrity scan found ART-0103's editable body had been overwritten with a placeholder. Its last intact version was recovered from Git history. The build rejects empty and placeholder bodies and unexpected control bytes in editable text. The full site check also identified a broken legacy-report link, now replaced with a pinned source URL.
 
+The work-level assessment ledger now records seven separate axes for ART-0083, 0086 and 0097. Other works remain unassessed at this level. The site displays the dated, AI-assisted judgments and their claim references.
+
 C06 has 389 provisional public pair judgments, including fifteen new reviews of institutional access, dependence and continuity. Source relationships and identities remain unchanged. Earlier formatting work corrected selected mathematical notation and control characters. ART-0050 and ART-0079 retain bounded historical and executive-pay checks. ART-0051 rechecks a BEA table. ART-0056 records IRS guidance and the December 29 DEA procedural order.
 
 ## Verification
 
-The [earlier successful workflow](https://github.com/sguzman/noetica/actions/runs/53219893248) completed build and deploy. Later runs were queued at the last check. A local snapshot was verified against Git blob hashes and tested with Python and markdown-it-py. After the link correction, the local snapshot built 103 article pages and 912 concepts. Source integrity, catalog, queue, page coverage, local links and Markdown safety passed, along with 51 unit tests. This used Python and markdown-it-py outside the Nix environment. Deployment of later commits remains unconfirmed until their jobs succeed.
+The [earlier successful workflow](https://github.com/sguzman/noetica/actions/runs/53219893248) completed build and deploy. Later runs were queued at the last check. A local snapshot was verified against Git blob hashes and tested with Python and markdown-it-py. After the link correction, the local snapshot built 103 article pages and 912 concepts. Source integrity, catalog, queue, page coverage, local links and Markdown safety passed, along with 54 unit tests. This used Python and markdown-it-py outside the Nix environment. Deployment of later commits remains unconfirmed until their jobs succeed.
 
 ## Next work
 

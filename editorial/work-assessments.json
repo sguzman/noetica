@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "assessments": {
+    "ART-0083": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "The categorical definitions, double-dual example and selected publication metadata in the current working draft.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Objects, morphisms, functors and natural transformations are distinguished in the definitions and evaluation example.",
+          "claims": [
+            "ART-0083-C01",
+            "ART-0083-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The evaluation computation agrees with the naturality equation when both sides are evaluated at a functional.",
+          "claims": [
+            "ART-0083-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The double-dual argument checks the stated finite-dimensional case. The wider categorical results have not been proved here.",
+          "claims": [
+            "ART-0083-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The 1945 publication is identified. Correspondence and reception records remain unaudited.",
+          "claims": [
+            "ART-0083-C01"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with earlier expositions or original contributions has been made.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The draft distinguishes objectwise isomorphism from natural isomorphism. Historical alternatives to the motivation remain to be assessed.",
+          "claims": [
+            "ART-0083-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The example distinguishes arbitrary from finite-dimensional spaces and separates calculation from historical motivation.",
+          "claims": [
+            "ART-0083-C02"
+          ]
+        }
+      },
+      "generative_potential": "The naturality example could support a separate exposition of adjunctions after the relevant hypotheses are developed."
+    },
+    "ART-0086": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "The contour formula and geometric-series example, with a selective historical overview.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The contour, interior and holomorphic neighborhood are specified for the reviewed formula.",
+          "claims": [
+            "ART-0086-C01"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The coefficient calculation uses a series on a circle inside its convergence disk.",
+          "claims": [
+            "ART-0086-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The example follows by termwise integration under uniform convergence. Other theorems and applications remain unverified.",
+          "claims": [
+            "ART-0086-C01",
+            "ART-0086-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "DLMF supports the integration formula. Historical source coverage is limited.",
+          "claims": [
+            "ART-0086-C01"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic originality or literature-priority search was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The draft notes singularities and domain restrictions. Alternative numerical methods have not been compared.",
+          "claims": [
+            "ART-0086-C01",
+            "ART-0086-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The example states the radius restriction and does not claim numerical stability.",
+          "claims": [
+            "ART-0086-C02"
+          ]
+        }
+      },
+      "generative_potential": "A worked application could extend the coefficient-extraction example after its numerical limitations are studied."
+    },
+    "ART-0097": {
+      "date": "2027-01-01",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Three historical publication records and the reported 2012 competition result.",
+      "axes": {
+        "definitional_precision": {
+          "level": "partial",
+          "reason": "The draft distinguishes gradient calculation, optimization and architecture. Some terms need fuller definitions.",
+          "claims": [
+            "ART-0097-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The competition result is separated from arbitrary-image performance and earlier model descriptions.",
+          "claims": [
+            "ART-0097-C01",
+            "ART-0097-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The cited papers support selected historical statements. Experiments and results were not replicated.",
+          "claims": [
+            "ART-0097-C01",
+            "ART-0097-C02",
+            "ART-0097-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Three original papers are checked. The broader history and prior work remain incomplete.",
+          "claims": [
+            "ART-0097-C01",
+            "ART-0097-C02",
+            "ART-0097-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No exhaustive priority or novelty assessment was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Earlier work and biological differences are acknowledged. Competing historical accounts remain open.",
+          "claims": [
+            "ART-0097-C01",
+            "ART-0097-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The reported error is scoped to an ensemble and the named competition.",
+          "claims": [
+            "ART-0097-C03"
+          ]
+        }
+      },
+      "generative_potential": "A comparative account of evaluation protocols could be developed using the original experimental records."
+    }
+  }
+}
