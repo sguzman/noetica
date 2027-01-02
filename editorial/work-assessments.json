@@ -3267,6 +3267,333 @@
         }
       },
       "generative_potential": "Independent readings could test whether the criteria distinguish the proposed cases."
+    },
+    "ART-0001": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected learnability studies, developmental input and the proposed comparative research program.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The proposal separates learner constraints, input and human targets.",
+          "claims": [
+            "ART-0001-C01",
+            "ART-0001-C05",
+            "ART-0001-C12"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The program distinguishes behavioral performance from cognitive explanation.",
+          "claims": [
+            "ART-0001-C06",
+            "ART-0001-C08",
+            "ART-0001-C09"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Selected studies support bounded reports. The proposed program has not been run.",
+          "claims": [
+            "ART-0001-C01",
+            "ART-0001-C03",
+            "ART-0001-C12",
+            "ART-0001-C14"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Several debates and empirical studies are identified. Full books and all results were not reviewed.",
+          "claims": [
+            "ART-0001-C07",
+            "ART-0001-C08",
+            "ART-0001-C09"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic originality comparison was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The account includes limits on both generic-learner success and strong innateness claims.",
+          "claims": [
+            "ART-0001-C04",
+            "ART-0001-C08",
+            "ART-0001-C09"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Model diagnostics and developmental associations have explicit limits.",
+          "claims": [
+            "ART-0001-C01",
+            "ART-0001-C12",
+            "ART-0001-C14"
+          ]
+        }
+      },
+      "generative_potential": "A controlled comparison could test a specific proposed learner bias."
+    },
+    "ART-0002": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected empirical and theoretical claims in the evidence-audit companion on language models.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The account distinguishes model diagnostics from claims about human learning.",
+          "claims": [
+            "ART-0002-C03",
+            "ART-0002-C04",
+            "ART-0002-C06"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The critique separates observed model differences from the interpretation of those differences.",
+          "claims": [
+            "ART-0002-C04",
+            "ART-0002-C09",
+            "ART-0002-C10"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Selected studies support attributed findings. No new model experiment is reported.",
+          "claims": [
+            "ART-0002-C03",
+            "ART-0002-C04",
+            "ART-0002-C12",
+            "ART-0002-C14"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The debate includes competing published positions and selected developmental studies.",
+          "claims": [
+            "ART-0002-C07",
+            "ART-0002-C08",
+            "ART-0002-C10"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of originality was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The account presents opposing arguments and notes diagnostic confounds.",
+          "claims": [
+            "ART-0002-C04",
+            "ART-0002-C08",
+            "ART-0002-C10"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The evidence is bounded by model settings, tasks and populations.",
+          "claims": [
+            "ART-0002-C03",
+            "ART-0002-C12",
+            "ART-0002-C14"
+          ]
+        }
+      },
+      "generative_potential": "Matched experiments could distinguish competing explanations of the reported behavior."
+    },
+    "ART-0051": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected dated U.S. tax parameters and fiscal data in the tax-structure overview.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The account distinguishes tax years, fiscal years and annualized quarterly data.",
+          "claims": [
+            "ART-0051-C02",
+            "ART-0051-C03",
+            "ART-0051-C08"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The figures use distinct reporting periods and accounting definitions.",
+          "claims": [
+            "ART-0051-C06",
+            "ART-0051-C08",
+            "ART-0051-C10"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Selected agency tables support reported values. Estimates remain subject to revision.",
+          "claims": [
+            "ART-0051-C03",
+            "ART-0051-C07",
+            "ART-0051-C11"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Federal, state and budget sources are identified. No exhaustive legal review was performed.",
+          "claims": [
+            "ART-0051-C05",
+            "ART-0051-C09",
+            "ART-0051-C10"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original tax analysis was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Tax-expenditure estimates and distributional measures have different baselines and limits.",
+          "claims": [
+            "ART-0051-C06",
+            "ART-0051-C09"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The draft identifies the vintages and avoids calculating individual liabilities.",
+          "claims": [
+            "ART-0051-C02",
+            "ART-0051-C07",
+            "ART-0051-C11"
+          ]
+        }
+      },
+      "generative_potential": "A later update could reconcile revisions across the cited statistical vintages."
+    },
+    "ART-0055": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Published standards scopes and the limits of two conceptual motor case studies.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes machine ratings, test methods and drive safety.",
+          "claims": [
+            "ART-0055-C01",
+            "ART-0055-C02",
+            "ART-0055-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The standards’ exclusions are consistent with the system-level limitations.",
+          "claims": [
+            "ART-0055-C01",
+            "ART-0055-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Published scope descriptions support the exclusions. No design was tested.",
+          "claims": [
+            "ART-0055-C01",
+            "ART-0055-C02",
+            "ART-0055-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected standards are identified. Full application-specific requirements remain open.",
+          "claims": [
+            "ART-0055-C01",
+            "ART-0055-C02",
+            "ART-0055-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No comparison of original motor designs was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "A motor or drive test cannot establish safety of a complete vehicle or aircraft.",
+          "claims": [
+            "ART-0055-C02",
+            "ART-0055-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The cases are conceptual and make no certification claim.",
+          "claims": [
+            "ART-0055-C01",
+            "ART-0055-C03"
+          ]
+        }
+      },
+      "generative_potential": "A qualified application-specific review could identify the necessary validation evidence."
+    },
+    "ART-0103": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "A general fraud warning and a hypothetical constant-product swap in the recovered cryptoasset overview.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The draft separates quoted value, reserve ratios and execution proceeds.",
+          "claims": [
+            "ART-0103-C02",
+            "ART-0103-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The output formula follows from the stated fee-adjusted invariant.",
+          "claims": [
+            "ART-0103-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The calculation is checkable and the whitepaper describes the design. No live pool was inspected.",
+          "claims": [
+            "ART-0103-C01",
+            "ART-0103-C02",
+            "ART-0103-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "A protocol whitepaper and an investor alert provide limited coverage.",
+          "claims": [
+            "ART-0103-C01",
+            "ART-0103-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with other market studies was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Other pool designs and intervening transactions can change the example.",
+          "claims": [
+            "ART-0103-C02",
+            "ART-0103-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The example is hypothetical and no specific fraud allegation is made.",
+          "claims": [
+            "ART-0103-C01",
+            "ART-0103-C03"
+          ]
+        }
+      },
+      "generative_potential": "A dated empirical study could examine differences between quoted and executable prices."
     }
   }
 }
