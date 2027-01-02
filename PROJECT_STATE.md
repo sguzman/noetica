@@ -68,6 +68,8 @@ ART-0034 received a targeted C04 pass on its summary, introduction and synthesis
 
 ART-0067 now checks selected study coding and model results and the Canadian and UK Uber reasons. C06 adds eight provisional comparisons and links the judicial-outcomes article to related institutional research.
 
+ART-0064 now includes a dated statutory H-1B portability example and distinguishes legal conditions from a hypothetical economic mechanism.
+
 ## Verification
 
 The [corporate source review](https://github.com/sguzman/noetica/actions/runs/53303109181) and [objectivity normalization](https://github.com/sguzman/noetica/actions/runs/53303393874) completed build and deployment successfully. The latter commit’s six changed files matched the committed content.

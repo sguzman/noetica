@@ -3095,7 +3095,7 @@
     "ART-0064": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
-      "scope": "Selected fiscal and labor-market claims and hypothetical comparisons in the migration-policy article.",
+      "scope": "Selected fiscal and labor studies, hypothetical comparisons and a dated statutory portability example.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
@@ -3115,12 +3115,11 @@
         },
         "evidence_or_proof": {
           "level": "partial",
-          "reason": "The cited records support bounded statements. Neither hypothetical example estimates an actual effect.",
+          "reason": "The statutory text supports a conditional legal example. The proposed economic mechanism has not been estimated.",
           "claims": [
-            "ART-0064-C01",
-            "ART-0064-C02",
             "ART-0064-C03",
-            "ART-0064-C05"
+            "ART-0064-C06",
+            "ART-0064-C07"
           ]
         },
         "literature_coverage": {
@@ -3147,10 +3146,10 @@
         },
         "scope_limitations": {
           "level": "adequate",
-          "reason": "The examples distinguish wage costs from fiscal transfers and state causal assumptions.",
+          "reason": "The statutory example is dated and does not determine eligibility or establish an employer subsidy.",
           "claims": [
-            "ART-0064-C04",
-            "ART-0064-C05"
+            "ART-0064-C06",
+            "ART-0064-C07"
           ]
         }
       },

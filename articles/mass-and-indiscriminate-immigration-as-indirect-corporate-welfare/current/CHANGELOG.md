@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.3 — 2027-01-02
+
+- Added a dated, bounded statutory example of H-1B portability and separated the legal provision from the proposed mobility mechanism.
+
 ## 0.2.2 — 2027-01-02
 
 - Added separate hypothetical wage-bill and difference-in-differences examples with assumptions. Linked the Bracero study’s published record.
