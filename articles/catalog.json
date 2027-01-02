@@ -2277,15 +2277,15 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed; diagram excluded.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited body and metadata inspected in sections. Targeted indexed checks of National Academies, ILO and Bracero study records. Distinguishes employer advantage from subsidy, retains six conditional mechanisms and adds explicit counterfactuals. Removes unverified numerical estimates and current legal assertions. Related manuscripts compared by six-word shingles: 0.00000, 0.00121.",
+      "review": "AI-assisted bounded source review. Broader historical, legal and causal claims remain provisional.",
       "related_articles": [
         "ART-0035",
         "ART-0057"
       ],
-      "next_action": "Audit study-level estimates and current program rules; pre-register counterfactuals, outcomes and falsifiers; compare permit mobility reforms and fiscal incidence without assuming employer rents."
+      "next_action": "Review remaining primary records and methods before making case-specific causal or legal findings."
     },
     {
       "id": "ART-0065",
@@ -2556,11 +2556,11 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed. Referenced cover.png absent from pinned tree.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited body and metadata inspected. Five historical periods and institutional participation channels retained; targeted Pew survey and FEC indexed checks. Corrected UDP chronology; removed unverified financial and population figures, unsupported identity attributions and collective influence inferences. Full archival and financial audit pending.",
-      "next_action": "Audit the five historical periods against primary records; reconcile survey definitions and historical estimates; verify committee-specific financial records and distinguish participation from causal influence."
+      "review": "AI-assisted bounded source review. Broader historical, legal and causal claims remain provisional.",
+      "next_action": "Review remaining primary records and methods before making case-specific causal or legal findings."
     },
     {
       "id": "ART-0072",
@@ -2718,14 +2718,14 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; both illustrations and third-party rights unverified.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited narrative and metadata reviewed. Three historical cases and four normative concerns retained. Four targeted indexed HTML records checked; corrected Charter exceptions, R2P scope, historical-law distinction and chronology. Both images source-only; absolute paths and raw timeline removed. Related ART-0068 source shingle Jaccard 0.000613.",
+      "review": "AI-assisted bounded source review. Broader historical, legal and causal claims remain provisional.",
       "related_articles": [
         "ART-0068"
       ],
-      "next_action": "Audit Indian and Algerian historical sources and McKinley's order; inspect Resolution 2625, Nicaragua and historical occupation law; verify both illustrations against original collection records before reuse."
+      "next_action": "Review remaining primary records and methods before making case-specific causal or legal findings."
     },
     {
       "id": "ART-0076",

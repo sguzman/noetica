@@ -48,3 +48,13 @@ Possible falsifying observations include no improvement in worker mobility after
 Worker mobility, enforceable labor standards, accessible remedies and transparent public financing are possible institutional responses to the mechanisms considered here. Their effects and trade-offs should be evaluated rather than assumed. Migration can support entrepreneurship, innovation, demand, family welfare and adjustment to demographic change; restricting it can impose substantial costs on migrants, incumbent workers, consumers and firms.
 
 This edition is a bounded conceptual reconstruction with targeted indexed checks of the National Academies, ILO and Bracero study records. It is not a comprehensive literature review, causal estimate, current legal survey or finding that any named employer receives a subsidy. The original diagram is excluded from republication pending provenance review. The full inherited text remains available separately.
+
+## Bounded evidence review — 2027-01-01
+
+AI-assisted check of the scope of the cited synthesis, policy brief and historical study.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0064-C01 | supported | The [National Academies’ fiscal chapter](https://www.nationalacademies.org/read/23550/chapter/12) distinguishes public revenues and expenditures across levels of government. | Fiscal incidence | A fiscal estimate depends on the accounting horizon and jurisdiction. | Public expenditure alone does not identify a transfer to employers. | No employer-specific incidence estimate was calculated. |
+| ART-0064-C02 | supported | The [ILO brief](https://www.ilo.org/publications/thematic-brief-promoting-internal-labour-market-mobility-arab-states) discusses internal labor mobility in Arab states. | Policy discussion | Institutional rules vary across countries and periods. | A regional brief cannot establish the current law of a particular jurisdiction. | No current visa-rule audit was performed. |
+| ART-0064-C03 | supported | [Clemens, Lewis and Postel](https://pubmed.ncbi.nlm.nih.gov/30008480/) report that their state-level analysis rejects the modeled no-technical-change effect and fails to reject a null effect. | Bracero exclusion study | The inference concerns the study’s historical design. | Failure to reject a null is not proof of no effect in every labor market. | The data and estimates were not replicated. |

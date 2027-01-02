@@ -60,3 +60,12 @@ The inherited thematic questions about labor rights, civil rights, religious fre
 The original historical sections and metadata were inspected. Targeted indexed checks covered Pew's 2020 survey overview and political-views chapter and the FEC committee record. The original source locators for Cheryl Greenberg's civil-rights essay, Bennett Muraskin's labor history, the 1952 American Jewish Year Book and lobbying profiles remain available in the preserved manuscript. They were not independently audited in this iteration. The metadata references cover.png, but no cover file exists in the pinned package tree.
 
 No full archival, financial or bibliographic audit was performed. This version is a provisional historical framework, not a validated comprehensive history or a new empirical finding.
+
+## Bounded survey and record review — 2027-01-01
+
+AI-assisted check of the published survey and committee record.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0071-C01 | supported | [Pew’s political-views chapter](https://www.pewresearch.org/religion/2021/05/11/u-s-jews-political-views/) reports about seven in ten Jewish adults identifying with or leaning Democratic and 75% of Orthodox Jews identifying with or leaning Republican. | 2020 U.S. survey | The figures concern identification or leaning among respondents. | Party leaning does not measure individual votes or policy influence. | Subgroup estimates have sampling uncertainty. |
+| ART-0071-C02 | supported | The [FEC committee record](https://www.fec.gov/data/committee/C00799031/?cycle=2024) lists the United Democracy Project as an independent-expenditure-only committee registered January 3, 2022. | Committee registration | The identifier refers to this specific committee. | Other organizations and earlier activity require separate records. | Registration alone does not establish the impact of expenditures. |

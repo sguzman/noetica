@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Clarified the Charter wording and checked the World Summit Outcome’s conditions.
+
 ## 0.2.0 — 2026-12-13
 
 - Preserved inherited Markdown and metadata.

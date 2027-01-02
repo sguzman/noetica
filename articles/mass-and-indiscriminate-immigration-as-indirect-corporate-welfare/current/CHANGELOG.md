@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Recorded the scope of the fiscal, mobility and Bracero evidence.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata; no inherited changelog.

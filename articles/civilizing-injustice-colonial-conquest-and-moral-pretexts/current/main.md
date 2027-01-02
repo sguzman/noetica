@@ -42,13 +42,13 @@ These three selected cases illuminate distinct mechanisms of justification. They
 
 ## Contemporary legal framework
 
-The [United Nations Charter](https://www.un.org/en/about-us/un-charter/full-text), in force since 1945, prohibits threats or uses of force against states in Article 2(4). Article 51 preserves self-defense under its stated conditions; Chapter VII provides for Security Council action. Lawful uses of force, military occupation and acquisition of sovereign title are distinct legal questions. The existence of an injustice does not establish a unilateral right to annex another state's territory.
+The [United Nations Charter](https://www.un.org/en/about-us/un-charter/full-text), in force since 1945, in Article 2(4) prohibits threats or uses of force against territorial integrity or political independence, or otherwise inconsistent with UN purposes. Article 51 preserves self-defense under its stated conditions; Chapter VII provides for Security Council action. Lawful uses of force, military occupation and acquisition of sovereign title are distinct legal questions. The existence of an injustice does not establish a unilateral right to annex another state's territory.
 
 The Charter framework must not be applied retroactively as if it governed nineteenth-century events at the time they occurred. The inherited reference to the 1907 Hague Regulations also requires a separate historical legal audit; it does not establish that every pre-1945 conquest was prohibited in the same way as contemporary aggression. General Assembly Resolution 2625 and the Nicaragua judgment remain inherited legal research leads for the customary-law and self-determination analysis.
 
 ## Humanitarian intervention and Responsibility to Protect
 
-The UN's [Responsibility to Protect overview](https://www.un.org/en/genocide-prevention/responsibility-protect/about) and [2005 World Summit summary](https://www.un.org/en/conferences/environment/newyork2005) identify the four atrocity categories covered by the 2005 commitment: genocide, war crimes, ethnic cleansing and crimes against humanity. The framework includes prevention, assistance and peaceful responses, with collective action through the Security Council under the Charter where the specified conditions are met.
+The UN's [Responsibility to Protect overview](https://www.un.org/en/genocide-prevention/responsibility-protect/about) and [2005 World Summit Outcome, paragraphs 138–139](https://mandates.un.org/mandate/A/RES/60/1) identify the four atrocity categories covered by the 2005 commitment: genocide, war crimes, ethnic cleansing and crimes against humanity. The framework includes prevention, assistance and peaceful responses, with collective action through the Security Council on a case-by-case basis when peaceful means are inadequate and national authorities are manifestly failing to protect their populations from the specified crimes.
 
 The commitment is not limited to cases where a government directly perpetrates crimes; inability or failure to protect also matters. The legal status of unilateral humanitarian intervention without Security Council authorization remains contested. The inherited references to Kosovo and Libya are leads for a separate comparative study of mandates, outcomes and legal arguments. Neither protection nor humanitarian justification creates a general entitlement to annex territory.
 
@@ -63,3 +63,13 @@ A defensible protection framework should evaluate necessity, proportionality, av
 The original narrative and metadata were reviewed. Four external HTML records received targeted indexed checks: the UN Charter, two UN Responsibility to Protect records and the State Department's Philippine-American War history. The other historical locators are inherited, not newly audited. No comprehensive archival or international-law literature review was performed.
 
 Two original illustrations were referenced through absolute filesystem paths. Their captions identify a painting associated with Sati and a French colonial centenary poster, but the specific files, attribution and reproduction rights remain unverified. Both are preserved by pinned source manifest only and excluded from the current edition. No broken image references or raw timeline markup are retained. The immutable original text and metadata preserve the inherited argument and bibliography.
+
+## Bounded legal-source review — 2027-01-01
+
+AI-assisted check of the UN outcome document and selected historical records. This is not a legal determination about any intervention.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0075-C01 | supported | [World Summit Outcome](https://mandates.un.org/mandate/A/RES/60/1) paragraphs 138–139 identify four atrocity categories and describe case-by-case collective action through the Security Council. | 2005 political commitment | The conditions in paragraph 139 are read together. | The text does not authorize unilateral annexation. | Application to a specific situation requires separate legal analysis. |
+| ART-0075-C02 | supported | [UN Article 51 record](https://legal.un.org/repertory/art51.shtml) states the armed-attack condition and reporting requirement for self-defense. | Charter framework | The Charter text is distinguished from disputed interpretations. | The provision does not resolve all disputes over the scope of self-defense. | No particular use of force was evaluated. |
+| ART-0075-C03 | supported | The [State Department’s historical account](https://history.state.gov/milestones/1899-1913/war) describes the U.S. annexation dispute and Philippine-American War. | U.S. historical account | This account is read as one institutional source. | Filipino perspectives and other archives may emphasize different events. | No comprehensive colonial-history review was performed. |

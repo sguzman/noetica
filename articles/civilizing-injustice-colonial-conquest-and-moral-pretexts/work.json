@@ -39,12 +39,12 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; both illustrations and third-party rights unverified.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Inherited narrative and metadata reviewed. Three historical cases and four normative concerns retained. Four targeted indexed HTML records checked; corrected Charter exceptions, R2P scope, historical-law distinction and chronology. Both images source-only; absolute paths and raw timeline removed. Related ART-0068 source shingle Jaccard 0.000613.",
+  "review": "AI-assisted bounded source review. Broader historical, legal and causal claims remain provisional.",
   "related_articles": [
     "ART-0068"
   ],
-  "next_action": "Audit Indian and Algerian historical sources and McKinley's order; inspect Resolution 2625, Nicaragua and historical occupation law; verify both illustrations against original collection records before reuse."
+  "next_action": "Review remaining primary records and methods before making case-specific causal or legal findings."
 }
