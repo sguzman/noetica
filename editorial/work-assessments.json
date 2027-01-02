@@ -976,6 +976,423 @@
         }
       },
       "generative_potential": "The scoped findings can inform further source checks and a more complete review of the work's open questions."
+    },
+    "ART-0059": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Federal traffic-control applicability and the distinction from roadway design.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The review distinguishes traffic-control devices from roadway geometry.",
+          "claims": [
+            "ART-0059-C05",
+            "ART-0059-C06"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The scope of private-road coverage follows the access distinction.",
+          "claims": [
+            "ART-0059-C04",
+            "ART-0059-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "FHWA records establish the cited edition and scope, without site-specific engineering validation.",
+          "claims": [
+            "ART-0059-C04",
+            "ART-0059-C05",
+            "ART-0059-C06"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The federal manual was checked. State supplements and project documents were not.",
+          "claims": [
+            "ART-0059-C04",
+            "ART-0059-C05"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Private ownership and facility exclusions qualify the general description.",
+          "claims": [
+            "ART-0059-C05",
+            "ART-0059-C06"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The review excludes site classification and engineering design.",
+          "claims": [
+            "ART-0059-C04",
+            "ART-0059-C05",
+            "ART-0059-C06"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The scoped findings identify specific questions for further source or independent review."
+    },
+    "ART-0089": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Klein's translated program and a subgroup invariant example.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The same action is restricted to a subgroup.",
+          "claims": [
+            "ART-0089-C01"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The implication and its failed converse are illustrated by distances.",
+          "claims": [
+            "ART-0089-C01"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The subgroup implication is direct and the dilation supplies a counterexample. Historical reception remains open.",
+          "claims": [
+            "ART-0089-C01",
+            "ART-0089-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "One translated primary account was checked.",
+          "claims": [
+            "ART-0089-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The example limits the reach of the program and acknowledges earlier invariant work.",
+          "claims": [
+            "ART-0089-C01",
+            "ART-0089-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The account distinguishes the translation from the 1872 German text and broad modern geometry.",
+          "claims": [
+            "ART-0089-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The scoped findings identify specific questions for further source or independent review."
+    },
+    "ART-0098": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Finite-dimensional basis change and the scope of the Stacks reference.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The basis and the underlying map are distinguished.",
+          "claims": [
+            "ART-0098-C01"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The stated matrices satisfy the similarity calculation.",
+          "claims": [
+            "ART-0098-C01"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Direct multiplication verifies the example. Social history is not established.",
+          "claims": [
+            "ART-0098-C01",
+            "ART-0098-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "deficient",
+          "reason": "The only checked reference concerns complexes, not historical development.",
+          "claims": [
+            "ART-0098-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The basis example does not settle historical priority or unbounded domains.",
+          "claims": [
+            "ART-0098-C01",
+            "ART-0098-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The modern definition is explicitly separated from historical claims.",
+          "claims": [
+            "ART-0098-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The scoped findings identify specific questions for further source or independent review."
+    },
+    "ART-0058": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Metric definitions and the 2024 Pew sample boundary.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Live views, unique viewers and viewer-hours are distinguished.",
+          "claims": [
+            "ART-0058-C01",
+            "ART-0058-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The hypothetical total follows from a time-weighted average.",
+          "claims": [
+            "ART-0058-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The measurement definitions are documented. No historical channel dataset was verified.",
+          "claims": [
+            "ART-0058-C01",
+            "ART-0058-C02",
+            "ART-0058-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Platform documentation and the Pew method were checked within their current or dated scopes.",
+          "claims": [
+            "ART-0058-C01",
+            "ART-0058-C03"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The sample boundary and identical viewer-hours under different attendance patterns limit inference.",
+          "claims": [
+            "ART-0058-C02",
+            "ART-0058-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No persuasion, income or historical metric estimate is inferred from the example.",
+          "claims": [
+            "ART-0058-C01",
+            "ART-0058-C02",
+            "ART-0058-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The scoped findings identify specific questions for further source or independent review."
+    },
+    "ART-0082": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Two publication records for the semantics of analysis.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The draft distinguishes word usage, method and institutional naming.",
+          "claims": [
+            "ART-0082-C01",
+            "ART-0082-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The dates are used as examples without implying a common transition date.",
+          "claims": [
+            "ART-0082-C01",
+            "ART-0082-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Two publication dates are documented. The larger semantic thesis needs corpus evidence.",
+          "claims": [
+            "ART-0082-C01",
+            "ART-0082-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The Euler Archive and SIAM records were rechecked without a full bibliography audit.",
+          "claims": [
+            "ART-0082-C01",
+            "ART-0082-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "A journal title cannot establish disciplinary consensus or first usage.",
+          "claims": [
+            "ART-0082-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The review limits both dates to their bibliographic records.",
+          "claims": [
+            "ART-0082-C01",
+            "ART-0082-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The scoped findings identify specific questions for further source or independent review."
+    },
+    "ART-0068": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "The 1898 executive order and 1949 Point Four message as documentary evidence.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Rhetoric, administrative authority and racial hierarchy are separated.",
+          "claims": [
+            "ART-0068-C01",
+            "ART-0068-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The two documents are interpreted as statements of policy with different contexts.",
+          "claims": [
+            "ART-0068-C01",
+            "ART-0068-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The transcribed order and presidential message support textual claims. Implementation was not audited.",
+          "claims": [
+            "ART-0068-C01",
+            "ART-0068-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two documents supplement previously checked historical records.",
+          "claims": [
+            "ART-0068-C01",
+            "ART-0068-C02"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The Point Four message qualifies a simple inference from benevolent language to denial of agency.",
+          "claims": [
+            "ART-0068-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Local consent, legitimacy and actual control require other evidence.",
+          "claims": [
+            "ART-0068-C01",
+            "ART-0068-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The scoped findings identify specific questions for further source or independent review."
+    },
+    "ART-0085": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "The 1947 institutional restructuring and the proposed co-optation mechanism.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The article distinguishes incorporation from a reduction of independent capacity.",
+          "claims": [
+            "ART-0085-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The documented restructuring is kept separate from the causal hypothesis.",
+          "claims": [
+            "ART-0085-C01",
+            "ART-0085-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The NLRB account documents structural changes. No movement comparison was conducted.",
+          "claims": [
+            "ART-0085-C01",
+            "ART-0085-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The agency history was checked. Movement archives and comparative scholarship remain open.",
+          "claims": [
+            "ART-0085-C01"
+          ]
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Repression and successful reform can also reduce protest.",
+          "claims": [
+            "ART-0085-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The causal mechanism remains hypothetical and no general movement effect is claimed.",
+          "claims": [
+            "ART-0085-C01",
+            "ART-0085-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        }
+      },
+      "generative_potential": "The scoped findings identify specific questions for further source or independent review."
     }
   }
 }
