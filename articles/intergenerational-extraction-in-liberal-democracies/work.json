@@ -4,7 +4,7 @@
   "title": "Intergenerational Extraction in Liberal Democracies",
   "type": "living-article",
   "stage": "working-draft",
-  "epistemic_status": "unassessed-by-noetica",
+  "epistemic_status": "provisional; bounded cohort-accounting review; extraction hypothesis unvalidated",
   "source": {
     "repository": "sguzman/ai-research-reports",
     "commit": "a9134946bc2cbccaff76187f1ce0e8b35dab83ea",
@@ -26,9 +26,9 @@
   },
   "rights": "CC0-1.0 per inherited metadata; third-party quotation rights not independently reassessed",
   "imported": "2026-12-12",
-  "revision": "0.2.2",
+  "revision": "0.3.0",
   "body": "current/main.md",
-  "review": "Academic-register edit and six scoped assessments completed. The extraction mechanism remains a hypothesis without cohort incidence estimates.",
-  "next_action": "Verify dated international indicators and construct comparable cohort incidence evidence.",
+  "review": "Six earlier assessments and a historical CBO cohort comparison and SSA legacy-debt analysis are documented. No comprehensive cohort incidence or political-causation estimate was made.",
+  "next_action": "Construct a current comparable cohort-incidence analysis with explicit policy counterfactuals and sensitivity to discount rates.",
   "revision_history": "current/CHANGELOG.md"
 }

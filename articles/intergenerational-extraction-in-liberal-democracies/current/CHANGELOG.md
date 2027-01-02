@@ -1,5 +1,10 @@
 # Revision history
 
+## 0.3.0 — 2027-01-02
+
+- Added a dated CBO cohort comparison and SSA analysis of actuarial legacy debt.
+- Defined the discounting and counterfactual assumptions and separated program accounting from political extraction.
+
 ## 0.2.2 — 2027-01-01
 
 - Recorded assumptions separately in the existing claim assessments. No new source verification is claimed.

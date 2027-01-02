@@ -214,3 +214,31 @@ Reviewer provenance: AI-assisted Noetica review. The assessments distinguish sou
 | ART-0017-C06 | hypothetical | The proposed lifetime-incidence test connects political power with uncompensated cohort costs. | Comparison against a specified policy counterfactual | The comparison requires a specified counterfactual and discounting convention. | Insurance, public investment and inherited assets can offset costs. | No complete cohort accounts are estimated here. |
 
 The imported text remains in `legacy/main.md`. The IMF vintage, country fertility figures, and remaining empirical references require further verification against fixed data releases.
+
+## Historical cohort comparison — 2027-01-02
+
+A [2013 CBO analysis](https://www.cbo.gov/publication/44597) estimated real lifetime Social Security benefits and payroll taxes for birth cohorts, discounted to age 62 at a 3 percent real rate. The estimates assumed scheduled benefits were paid. Selected figures reported by CBO are approximate.
+
+| Birth decade | Median lifetime benefits | Median lifetime payroll taxes |
+| --- | ---: | ---: |
+| 1940s | $190,000 | $205,000 |
+| 1960s | $240,000 | $245,000 |
+| 1980s | $310,000 | $260,000 |
+
+These are historical projections from the 2013 publication, not updated estimates. Subtracting the two separate medians does not in general produce the median individual net transfer. The figures cover Social Security, not all taxes, public services or private transfers. The scheduled-benefit assumption matters when comparing cohorts exposed to future financing changes.
+
+[Leimer's 2016 SSA Bulletin analysis](https://www.ssa.gov/policy/docs/ssb/v76n3/v76n3p1.html) distinguishes an actuarial legacy-debt measure from a claim about an economic burden. Its estimates depend on the cohort boundary, valuation date and interest-rate convention. The analysis discusses how effects on private saving and returns affect the interpretation. It does not establish that a political coalition deliberately extracted resources.
+
+For a specified policy comparison, let B(c,t) and T(c,t) be expected real benefits and taxes for cohort c in year t. With a common valuation date v and real discount rate r, the program-level net present value is
+
+`NPV(c) = sum_t (B(c,t) - T(c,t)) / (1+r)^(t-v)`.
+
+The terms must use the same price base, population boundary and survival assumptions. A policy effect is the difference between this quantity under the policy and under an explicit counterfactual. Estimating extraction additionally requires evidence about political influence, other taxes and services, intergenerational transfers and the incidence of adjustment. The formula alone cannot supply that evidence.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0017-C07 | supported | [CBO, 2013](https://www.cbo.gov/publication/44597) reports the selected cohort estimates and 3 percent real discount rate. | Historical Social Security projection | Scheduled benefits are paid. | Separate medians cannot identify median net benefits. | No current cohort model was run. |
+| ART-0017-C08 | supported | [Leimer, 2016](https://www.ssa.gov/policy/docs/ssb/v76n3/v76n3p1.html) distinguishes actuarial legacy debt from economic burden. | Interpretation of OASI transfers | The measure uses a specified cohort boundary and valuation date. | Program accounting does not identify all welfare effects. | The paper's assumptions and all underlying estimates were not independently replicated. |
+| ART-0017-C09 | derived | The discounted sum above compares expected program benefits and taxes at a common date. | Defined accounting model | Real flows and discount rate share a consistent basis. | A different counterfactual or discount rate can change the comparison. | No comprehensive cohort incidence or political-causation estimate follows. |
+
+AI-assisted source and accounting review. Independent fiscal and empirical review remains pending.
