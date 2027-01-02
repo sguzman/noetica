@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.4 — 2027-01-02
+
+- Removed an inaccurate section pinpoint from the Loper Bright source note.
+
 ## 0.2.3 — 2027-01-02
 
 - Expanded the bounded comparison of Kisor and Loper Bright using the Court’s opinions.
