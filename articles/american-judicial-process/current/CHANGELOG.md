@@ -1,5 +1,10 @@
 # Revision history
 
+## 0.4.0 — 2027-01-02
+
+- Checked California appellate and trial selection descriptions and Florida constitutional selection provisions.
+- Distinguished local options and vacancy appointments from regular elections.
+
 ## 0.3.0 — 2027-01-02
 
 - Checked the Texas 2026 selection chart and Arizona commission and constitutional records.
