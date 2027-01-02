@@ -2782,7 +2782,7 @@
     "ART-0024": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
-      "scope": "Selected inquiry procedures, regulatory records and causal limits in the financial-crisis review.",
+      "scope": "Official inquiry findings, regulatory records and distinct FCIC dissenting explanations.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
@@ -2806,7 +2806,9 @@
           "claims": [
             "ART-0024-C02",
             "ART-0024-C05",
-            "ART-0024-C06"
+            "ART-0024-C06",
+            "ART-0024-C09",
+            "ART-0024-C10"
           ]
         },
         "literature_coverage": {
@@ -2828,7 +2830,9 @@
           "reason": "The dissent and the possibility of immediate benefits from rescues complicate the account.",
           "claims": [
             "ART-0024-C01",
-            "ART-0024-C06"
+            "ART-0024-C06",
+            "ART-0024-C09",
+            "ART-0024-C10"
           ]
         },
         "scope_limitations": {
@@ -2836,7 +2840,9 @@
           "reason": "Interview totals and recommendations are not proof of causal adequacy or implementation.",
           "claims": [
             "ART-0024-C07",
-            "ART-0024-C08"
+            "ART-0024-C08",
+            "ART-0024-C09",
+            "ART-0024-C10"
           ]
         }
       },
@@ -2966,7 +2972,7 @@
     "ART-0014": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
-      "scope": "Selected U.S. postwar GDP, productivity, education and housing comparisons.",
+      "scope": "Historical GDP, productivity, housing, education, inflation and union measures.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
@@ -2993,7 +2999,9 @@
             "ART-0014-C01",
             "ART-0014-C02",
             "ART-0014-C03",
-            "ART-0014-C04"
+            "ART-0014-C04",
+            "ART-0014-C06",
+            "ART-0014-C07"
           ]
         },
         "literature_coverage": {
@@ -3016,7 +3024,9 @@
           "claims": [
             "ART-0014-C03",
             "ART-0014-C04",
-            "ART-0014-C05"
+            "ART-0014-C05",
+            "ART-0014-C06",
+            "ART-0014-C07"
           ]
         },
         "scope_limitations": {
@@ -3024,7 +3034,9 @@
           "reason": "Aggregate figures and study-specific estimates are distinguished.",
           "claims": [
             "ART-0014-C01",
-            "ART-0014-C03"
+            "ART-0014-C03",
+            "ART-0014-C06",
+            "ART-0014-C07"
           ]
         }
       },

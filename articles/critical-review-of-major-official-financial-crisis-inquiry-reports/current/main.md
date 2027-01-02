@@ -235,3 +235,14 @@ Reviewed 2027-01-01 with AI assistance. The following checks cover selected clai
 | ART-0024-C08 | supported | The [2013 parliamentary commission](https://publications.parliament.uk/pa/jt201314/jtselect/jtpcbs/27/2703.htm) recommended Banking Standards Rules. | Recommendation | The statement concerns the commission’s proposal. | A recommendation does not itself enact a rule. | Subsequent implementation was not checked. |
 
 The imported text remains in `legacy/main.md`.
+
+## Distinguishing the FCIC conclusions and dissents — 2027-01-02
+
+The [official report](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) contains the commission's conclusion and separate dissenting statements. The majority described the crisis as avoidable and emphasized failures of human decisions and oversight. Hennessey, Holtz-Eakin and Thomas emphasized a broader credit bubble, including evidence beyond U.S. housing. Wallison assigned a central role to U.S. government housing policy. These are competing interpretations within the same published report. The presence of a dissent does not establish the accuracy of its causal account.
+
+A comparison should specify the mechanism each account proposes, the observations it explains and evidence that would distinguish it from competing accounts. A claim about the origin of a credit expansion and a claim about why a given institution failed can concern different levels of explanation.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0024-C09 | supported | The [FCIC report](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) states the commission's conclusion that the crisis was avoidable. | Commission conclusions | This describes the majority's judgment. | The report includes dissenting views. | The statement does not independently establish the counterfactual. |
+| ART-0024-C10 | supported | The [dissenting statements](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) distinguish a broad credit-bubble account from Wallison's emphasis on housing policy. | Authors' explanations | Each statement is attributed to its authors. | The accounts can share observations while assigning different causal weight. | The comparison does not adjudicate the competing causal claims. |

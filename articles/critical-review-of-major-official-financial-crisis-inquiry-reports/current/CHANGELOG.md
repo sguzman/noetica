@@ -1,5 +1,9 @@
 # Revision history
 
+## 0.2.3 — 2027-01-02
+
+- Added a bounded primary-source comparison and recorded its limitations.
+
 ## 0.2.1 — 2027-01-01
 
 - Recorded assumptions and objections separately for the existing scoped claim assessments. No new source verification is claimed.

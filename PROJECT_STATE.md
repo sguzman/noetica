@@ -108,6 +108,10 @@ A local Python 3.13 and markdown-it-py 3.0 snapshot initially found catalog revi
 
 The [latest checked Actions run](https://github.com/sguzman/noetica/actions/runs/53306989915) was still queued at the last check. Its deployment and subsequent commits remain unverified.
 
+## Historical source checkpoint — 2027-01-02
+
+ART-0014 checks the 1975 housing survey comparison and the BLS historical union-membership denominator. ART-0024 distinguishes the FCIC majority and two dissenting accounts without resolving their causal claims. The DEA docket listing still displayed the recommendation and procedural order at the latest check. No new final decision was found on that listing.
+
 ## Next work
 
 1. Verify the latest Actions build and deployment. A repository commit alone does not establish deployment.

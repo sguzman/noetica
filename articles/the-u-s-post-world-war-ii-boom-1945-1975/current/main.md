@@ -280,3 +280,14 @@ The following checks cover selected figures and interpretations. The causal cont
 | ART-0014-C05 | supported within scope | [Federal Reserve History](https://www.federalreservehistory.org/essays/great-inflation) dates the Great Inflation from 1965. Its [Bretton Woods account](https://www.federalreservehistory.org/essays/bretton-woods-created) dates full operation to 1958 and describes mounting dollar-gold pressure. | Federal Reserve History’s periodization | The chronology follows the cited Federal Reserve historical account. | Chronology rules out a sole 1973 origin but does not identify every cause. | The chronology rules out the 1973 oil shock as the sole starting point of inflation. It does not apportion causes of the productivity slowdown. |
 
 The imported text remains in `legacy/main.md`. The remaining statistical and historical references require further checking.
+
+## Homeownership and union membership by measure — 2027-01-02
+
+The [Census Bureau's historical report](https://www2.census.gov/library/publications/1979/demographics/p23-080.pdf), in its housing chapter, reports 1975 homeownership rates of 44 percent for Black households and 67 percent for White households. These figures come from the 1975 Annual Housing Survey. The difference is 23 percentage points. This survey comparison describes a gap at one time. It does not isolate the effect of a particular mortgage policy or identify the experience of every household.
+
+[BLS's retrospective on the Monthly Labor Review](https://www.bls.gov/opub/mlr/2016/article/the-monthly-labor-review-at-100-part-ii.htm) reports a union-membership peak of 28.3 percent of employed workers in 1954. Membership and collective-bargaining coverage are distinct measures. This historical figure should not be applied to a different denominator without checking the series.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0014-C06 | supported | The [Census report](https://www2.census.gov/library/publications/1979/demographics/p23-080.pdf) gives 1975 homeownership as 44% for Black households and 67% for White households. | 1975 Annual Housing Survey | The report's household categories and survey definitions apply. | The figures differ in source from the decennial census series. | The 23-point gap does not identify a causal effect. |
+| ART-0014-C07 | supported | [BLS](https://www.bls.gov/opub/mlr/2016/article/the-monthly-labor-review-at-100-part-ii.htm) reports union membership at 28.3% of employed workers in 1954. | Historical membership measure | The denominator is employed workers as reported. | Membership and coverage can differ. | No causal effect of unionization is estimated here. |
