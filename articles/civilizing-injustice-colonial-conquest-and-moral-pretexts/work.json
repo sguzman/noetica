@@ -39,10 +39,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; both illustrations and third-party rights unverified.",
   "imported": "2026-12-13",
-  "revision": "0.2.1",
+  "revision": "0.2.2",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "AI-assisted bounded source review. Broader historical, legal and causal claims remain provisional.",
+  "review": "AI-assisted bounded source review, including the 1986 ICJ judgment. Broader historical, legal and causal claims remain provisional.",
   "related_articles": [
     "ART-0068"
   ],

@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Checked the ICJ's 1986 non-intervention reasoning and its limits.
+- Clarified the distinction between a moral objection and a legal finding.
+
 ## 0.2.1 — 2027-01-01
 
 - Clarified the Charter wording and checked the World Summit Outcome’s conditions.

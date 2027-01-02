@@ -312,9 +312,9 @@
       "generative_potential": "The proposed coding design could support a separate empirical study if a defined sample and independent coders become available."
     },
     "ART-0075": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
-      "scope": "Selected UN legal and institutional records and a US historical account in a normative comparison.",
+      "scope": "Selected UN records, the 1986 ICJ judgment and a US historical account in a normative comparison.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
@@ -330,16 +330,18 @@
           "claims": [
             "ART-0075-C01",
             "ART-0075-C02",
-            "ART-0075-C03"
+            "ART-0075-C03",
+            "ART-0075-C04"
           ]
         },
         "evidence_or_proof": {
           "level": "partial",
-          "reason": "The UN records support selected legal-framework descriptions. The historical cases and normative argument require further assessment.",
+          "reason": "The UN records and ICJ judgment support bounded legal descriptions. Historical cases and the normative argument require further assessment.",
           "claims": [
             "ART-0075-C01",
             "ART-0075-C02",
-            "ART-0075-C03"
+            "ART-0075-C03",
+            "ART-0075-C04"
           ]
         },
         "literature_coverage": {
@@ -359,7 +361,8 @@
           "reason": "The draft recognizes beneficial reforms and mixed motives. Competing legal interpretations need further review.",
           "claims": [
             "ART-0075-C01",
-            "ART-0075-C02"
+            "ART-0075-C02",
+            "ART-0075-C04"
           ]
         },
         "scope_limitations": {
@@ -367,7 +370,8 @@
           "reason": "The draft distinguishes political commitments from case-specific legal determinations.",
           "claims": [
             "ART-0075-C01",
-            "ART-0075-C02"
+            "ART-0075-C02",
+            "ART-0075-C04"
           ]
         }
       },
@@ -3616,7 +3620,7 @@
     "ART-0057": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
-      "scope": "Survey definitions and the distinction between elite attitudes and intentional migration policy.",
+      "scope": "Survey design, nonresponse and population definitions in the descriptive comparison.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
@@ -3634,10 +3638,12 @@
         },
         "evidence_or_proof": {
           "level": "partial",
-          "reason": "The cited survey and census support only bounded descriptive claims.",
+          "reason": "The technical report supports the design and identifies selection limits. No microdata or causal effects were assessed.",
           "claims": [
-            "ART-0057-C01",
-            "ART-0057-C02"
+            "ART-0057-C02",
+            "ART-0057-C03",
+            "ART-0057-C04",
+            "ART-0057-C05"
           ]
         },
         "literature_coverage": {
@@ -3655,17 +3661,18 @@
         },
         "counterarguments": {
           "level": "partial",
-          "reason": "Alternative motives and non-coordination are explicit.",
+          "reason": "Nonresponse and timing may affect observed differences between surveyed groups.",
           "claims": [
-            "ART-0057-C01"
+            "ART-0057-C04",
+            "ART-0057-C05"
           ]
         },
         "scope_limitations": {
           "level": "adequate",
-          "reason": "The text limits the inference from population and attitudes to intent.",
+          "reason": "The report cautions against representativeness and the comparison does not establish intent.",
           "claims": [
-            "ART-0057-C01",
-            "ART-0057-C02"
+            "ART-0057-C04",
+            "ART-0057-C05"
           ]
         }
       },

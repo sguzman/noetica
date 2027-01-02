@@ -72,6 +72,8 @@ ART-0064 now includes a dated statutory H-1B portability example and distinguish
 
 ART-0043 checks the Libya resolution and executive letter, separating authorization, stated objectives and reported conduct.
 
+ART-0075 checks the ICJ's 1986 reasoning on coercion and intervention in support of an internal opposition, with case-specific limits. ART-0057 checks the WZB technical report’s sampling and nonresponse limitations and the population-survey comparison. No independent weighting or causal estimation was performed.
+
 ## Verification
 
 The [judicial review](https://github.com/sguzman/noetica/actions/runs/53304237925), [migration update](https://github.com/sguzman/noetica/actions/runs/53304583384) and [Libya source check](https://github.com/sguzman/noetica/actions/runs/53305035979) had queued build jobs at the last check. Their deployments remain unverified. The changed files for the migration update matched the committed versions.

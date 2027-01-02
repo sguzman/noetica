@@ -2015,10 +2015,10 @@
       "source_date_note": "Inherited report dated 2026-01-31 and converted 2026-04-20; current edition is a conceptual and evidentiary reframing dated 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.2",
+      "revision": "0.2.3",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "AI-assisted bounded source review. No independent empirical or engineering validation was performed.",
+      "review": "AI-assisted review of selected survey methodology and Census definitions. No survey microdata, weighting or causal claims were independently validated.",
       "next_action": "Review remaining primary evidence and application-specific claims before drawing broader conclusions."
     },
     {
@@ -2720,7 +2720,7 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; both illustrations and third-party rights unverified.",
       "imported": "2026-12-13",
-      "revision": "0.2.1",
+      "revision": "0.2.2",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
       "review": "AI-assisted bounded source review. Broader historical, legal and causal claims remain provisional.",

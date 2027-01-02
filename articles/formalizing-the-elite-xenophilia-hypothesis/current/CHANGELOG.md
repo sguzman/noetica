@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.3 — 2027-01-02
+
+- Added the survey technical report’s response and representativeness limitations. Distinguished descriptive comparisons from evidence of policy intent.
+
 ## 0.2.2 — 2027-01-02
 
 - Recorded the scope of the existing source review in the work assessment ledger.
