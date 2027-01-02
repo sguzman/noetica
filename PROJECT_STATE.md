@@ -36,6 +36,8 @@ ART-0013 distinguishes textual publication and reception from disputed delivery 
 
 ART-0023 adds a hypothetical paired coding example and clarifies the sampling denominator. ART-0027 specifies how unresolved criteria affect the proposed literary classification.
 
+ART-0103 now includes a hypothetical constant-product swap derivation and distinguishes a marked valuation from execution proceeds. No live market was assessed.
+
 ## Verification
 
 The work-assessment validator checked all 54 records against the current repository claim IDs. The narrative interpretation review adds nine provisional pairs, bringing C06 to 448.
