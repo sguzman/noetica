@@ -1456,10 +1456,10 @@
       },
       "rights": "CC0-1.0 per inherited metadata; third-party quotations in original not independently reassessed; no lyrics reproduced in current text.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Bounded reconstruction with ten inspected source records at declared depth, dated examples and competing interpretations. No inference of deception or causal co-optation.",
+      "review": "Bounded reconstruction with ten inspected source records at declared depth, dated examples and competing interpretations. No inference of deception or causal co-optation. Rechecked the award category and reported grant total.",
       "next_action": "Verify full primary materials, assess original quotation rights separately, compare peer artists with a predetermined corpus and document material outcomes before drawing causal conclusions."
     },
     {
@@ -3003,10 +3003,10 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party quotations and reference rights not independently audited.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Bounded section-wise reconstruction from heading census and selected passages. Five historical eras, eight conceptual families (including linear algebra), six application studies. Six related pinned texts compared; four targeted external records checked (three HTML pages opened, one indexed encyclopedia record). Missing promised sections disclosed; no full mathematical proof, historical citation, or bibliography audit.",
+      "review": "Bounded section-wise reconstruction from heading census and selected passages. Five historical eras, eight conceptual families (including linear algebra), six application studies. Six related pinned texts compared; four targeted external records checked (three HTML pages opened, one indexed encyclopedia record). Missing promised sections disclosed; no full mathematical proof, historical citation, or bibliography audit. Added a bounded example distinguishing an individual quintic from the general radical formula.",
       "related_articles": [
         "ART-0031"
       ],
@@ -3235,10 +3235,10 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Eight thematic sections reviewed. Conservation and asymmetry treated as testable hypotheses; the complex-plane analogy has no demonstrated invariant. WID political cleavages overview checked; full causal and bibliography audit pending. Related ART-0085 addresses institutional incorporation separately.",
+      "review": "Eight thematic sections reviewed. Conservation and asymmetry treated as testable hypotheses; the complex-plane analogy has no demonstrated invariant. WID political cleavages overview checked; full causal and bibliography audit pending. Related ART-0085 addresses institutional incorporation separately. Rechecked the WID overview and added an aggregate-count counterexample.",
       "related_articles": [
         "ART-0085",
         "ART-0036"

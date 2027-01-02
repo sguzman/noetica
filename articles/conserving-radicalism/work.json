@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Eight thematic sections reviewed. Conservation and asymmetry treated as testable hypotheses; the complex-plane analogy has no demonstrated invariant. WID political cleavages overview checked; full causal and bibliography audit pending. Related ART-0085 addresses institutional incorporation separately.",
+  "review": "Eight thematic sections reviewed. Conservation and asymmetry treated as testable hypotheses; the complex-plane analogy has no demonstrated invariant. WID political cleavages overview checked; full causal and bibliography audit pending. Related ART-0085 addresses institutional incorporation separately. Rechecked the WID overview and added an aggregate-count counterexample.",
   "related_articles": [
     "ART-0085",
     "ART-0036"

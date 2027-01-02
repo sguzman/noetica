@@ -88,3 +88,14 @@ A future editorial review can examine the relation between abstraction and compu
 ## 6. Source and verification notes
 
 The immutable legacy manuscript and metadata are retained alongside this revision. The four linked records above address selected historical and definitional corrections only. The inherited references include a mixture of scholarship, encyclopedic summaries and secondary web links; claims of direct reading and publication-trend analysis have not been independently substantiated. Six related pinned manuscripts were compared using normalized six-token shingles with URLs removed; maximum Jaccard similarity was below 0.00032. No full theorem-by-theorem, historical quotation, bibliographic or application-specific validation has been completed. This is a working draft, not a peer-reviewed survey.
+
+## A bounded example of radical solvability — 2027-01-02
+
+A degree-five equation can have solutions expressible by radicals. For example, over the complex numbers the roots of x⁵ − 2 are 2^(1/5) times the five fifth roots of unity. For example, a primitive fifth root of unity is (√5 − 1 + i√(10 + 2√5))/4, and its powers give the five roots of unity. The example is consistent with the Abel–Ruffini theorem, which rules out a general radical formula for arbitrary quintics.
+
+The example supplies no general formula and proves no historical priority. In characteristic zero, the [Galois-group criterion](https://jmilne.org/math/CourseNotes/FT.pdf), theorem 5.34, relates radical solvability to solvability of the splitting field's Galois group. A complete account would require the definitions of solvable groups and radical extensions.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0081-C01 | derived | The roots of x⁵ − 2 have fifth powers equal to 2. | One polynomial over the complex numbers | Fifth roots of unity are included. | A specific solvable quintic does not supply a general formula. | The Abel–Ruffini theorem is not proved here. |
+| ART-0081-C02 | supported | [Milne, theorem 5.34](https://jmilne.org/math/CourseNotes/FT.pdf), states that the radical-solvability criterion uses the Galois group in characteristic zero. | Standard Galois theory | The splitting field is taken over the coefficient field. | The characteristic matters. | No full Galois-theoretic proof is supplied. |

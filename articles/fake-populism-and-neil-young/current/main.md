@@ -61,3 +61,12 @@ The reviewed examples establish coexistence between anti-commercial expression, 
 The inherited claims about personal sincerity, wealth, audience demographics, political affiliations and production intentions are not findings of this revision. Fan interpretations and critical commentary may be studied as reception evidence, but cannot establish an artist's private motives. No lyric excerpts are reproduced in the current text.
 
 The article is a provisional cultural case study, not a general theory of populist musicians. It shares a question about symbolic recognition with Noetica's Rebel-PMC framework, while treating artistic representation and political institutional authority as distinct objects of study.
+
+## Institutional record check — 2027-01-02
+
+The [Recording Academy's 2011 record](https://www.grammy.com/awards/categories/best-rock-song/2011/) identifies Young as the Best Rock Song winner for *Angry World*. The category recognizes songwriting. [Farm Aid's 2024 report](https://www.farmaid.org/our-work/meet-farm-aids-2024-grantees/) reports $1,471,412 in grants. This is the organization's reported total. It does not allocate the total to Young or measure the grants' long-term effects.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0042-C01 | supported | The [Recording Academy](https://www.grammy.com/awards/categories/best-rock-song/2011/) lists the 2011 Best Rock Song award. | Award record | The category is a songwriting award. | Recognition can have several meanings. | No inference about sincerity follows. |
+| ART-0042-C02 | supported | [Farm Aid](https://www.farmaid.org/our-work/meet-farm-aids-2024-grantees/) reports its 2024 grant total. | Organizational report | The figure is self-reported. | Disbursement does not establish impact. | No independent financial audit was performed. |

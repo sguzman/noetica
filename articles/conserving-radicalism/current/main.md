@@ -36,3 +36,14 @@ The claim of asymmetric co-optability requires comparable cases and definitions.
 
 - [World Inequality Report 2026, Political Cleavages](https://wir2026.wid.world/insight/political-cleavages/) discusses variation in education and income voting divides across countries.
 - The [legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/conserving-radicalism/main.md) retains the inherited bibliography. Its causal claims and historical examples require independent review.
+
+## Descriptive evidence and conservation — 2027-01-02
+
+The [World Inequality Report overview](https://wir2026.wid.world/insight/political-cleavages/) describes changing relationships between education, income and voting in selected democracies. Such group-level patterns can motivate comparison. They do not track a person's grievance moving between movements.
+
+A conservation claim needs a defined quantity and a rule for counting transfers. If one movement loses 20 members and another gains 20, the totals alone do not show that the same people transferred. Entrants and exits from the observed population can produce the same figures. Individual transitions and a defined observation window are needed to distinguish these cases.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0087-C01 | supported | The [WID overview](https://wir2026.wid.world/insight/political-cleavages/) discusses income and education voting divides. | Descriptive overview | The figures concern specified countries and periods. | Aggregate patterns may differ across countries. | No transfer of individual grievances is measured. |
+| ART-0087-C02 | derived | Equal changes in two totals do not identify transfers between groups. | Hypothetical counts | Only aggregate membership is observed. | Linked records could distinguish transfers. | Membership is not itself a measure of radicalism. |

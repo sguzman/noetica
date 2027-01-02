@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party quotations and reference rights not independently audited.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Bounded section-wise reconstruction from heading census and selected passages. Five historical eras, eight conceptual families (including linear algebra), six application studies. Six related pinned texts compared; four targeted external records checked (three HTML pages opened, one indexed encyclopedia record). Missing promised sections disclosed; no full mathematical proof, historical citation, or bibliography audit.",
+  "review": "Bounded section-wise reconstruction from heading census and selected passages. Five historical eras, eight conceptual families (including linear algebra), six application studies. Six related pinned texts compared; four targeted external records checked (three HTML pages opened, one indexed encyclopedia record). Missing promised sections disclosed; no full mathematical proof, historical citation, or bibliography audit. Added a bounded example distinguishing an individual quintic from the general radical formula.",
   "related_articles": [
     "ART-0031"
   ],

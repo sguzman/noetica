@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Rechecked the award record and the organization’s reported grant total.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved full original text and metadata; inherited changelog absent.

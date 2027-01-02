@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Added a specific solvable quintic to clarify the scope of Abel–Ruffini.
+
 ## 0.2.0 — 2026-12-13
 
 - Preserved both original source files byte-identically.
