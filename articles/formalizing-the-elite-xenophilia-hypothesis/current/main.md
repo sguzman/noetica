@@ -168,3 +168,12 @@ The most defensible research program is therefore not to assume “elite xenophi
 This is an AI-assisted conceptual and evidentiary reconstruction of the inherited January 31, 2026 report. The original Markdown and metadata are preserved separately. The revision retains the nested hypothesis structure and comparative case prompts while replacing “native majority” and “outsider” as default analytical categories with more precise institutional and legal terms.
 
 The original cross-country numerical table was removed because it mixed non-comparable population, legal-status and electoral measures. The broken local diagram was replaced with a verbal feedback model. The strongest intentional anti-majority and spite claims are explicitly unproven; no coordinated motive is asserted. The cited literature has not been exhaustively re-audited, and the case studies remain prompts for a later primary-source evidence matrix.
+
+## Bounded evidence review — 2027-01-01
+
+AI-assisted check of source definitions. No cross-country comparison or motive was independently established.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0057-C01 | supported | [The WZB study](https://bibliothek.wzb.eu/articles/2017/f-20950.pdf) compares an international survey of more than 1,600 top leaders with mass-public surveys. | Surveyed attitudes | The comparison uses the study’s definitions and samples. | A difference in attitudes does not establish a coordinated policy strategy. | Survey weighting and country-level estimates were not replicated. |
+| ART-0057-C02 | supported | The [Census Bureau](https://www.census.gov/newsroom/press-releases/2024/foreign-born-population.html) reports 46.2 million foreign-born residents, 13.9% of the U.S. population, in 2022. | 2022 ACS estimate | Foreign-born is a nativity measure. | It does not identify voting eligibility or political preferences. | No causal or electoral inference follows from the population count. |

@@ -156,13 +156,13 @@ The most important lesson is that no generic recipe can turn a dirt road into a 
 
 ## References
 
-- Federal Highway Administration. [Gravel Roads Construction and Maintenance Guide](https://www.ndltap.org/events/conference/downloads/2022-strength-and-safety.pdf).
-- Federal Highway Administration. [Geotechnical Aspects of Pavements Reference Manual](https://highways.dot.gov/media/1351).
+- Federal Highway Administration. [Gravel Roads Construction and Maintenance Guide, August 2015](https://www.fhwa.dot.gov/construction/pubs/ots15002.pdf).
+- Federal Highway Administration. [Geotechnical Aspects of Pavements, publication record](https://www.fhwa.dot.gov/pavement/pub_details.cfm?id=555).
 - Federal Highway Administration. [Bases and Subbases for Concrete Pavement](https://www.fhwa.dot.gov/pavement/concrete/pubs/hif16005.pdf).
 - Federal Highway Administration. [Measuring and Specifying Pavement Smoothness](https://www.fhwa.dot.gov/pavement/pubs/hif16032.pdf).
 - Federal Highway Administration. [AASHO Road Test](https://highways.dot.gov/highway-history/interstate-system/50th-anniversary/aasho-road-test).
 - Federal Highway Administration. [Manual on Uniform Traffic Control Devices](https://mutcd.fhwa.dot.gov/).
-- U.S. Environmental Protection Agency. [Gravel Roads: Maintenance and Design Manual](https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_appd_0.pdf).
+- U.S. Environmental Protection Agency. [Gravel Roads: Maintenance and Design Manual, Appendix D](https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_appd_0.pdf).
 - Delft University of Technology. [Self-Healing Technology for Asphalt Pavements](https://research.tudelft.nl/files/45373235/Self_healing_Technology_for_Asphalt_Pavements_Revised.pdf).
 
 ## Editorial provenance
@@ -170,3 +170,13 @@ The most important lesson is that no generic recipe can turn a dirt road into a 
 This is an AI-assisted safety-scoped reconstruction of the inherited February 12, 2026 report. The original Markdown and metadata are preserved separately. The current edition removes unvalidated universal CBR/modulus thresholds, pavement-layer thicknesses, compaction percentages, crown/cross-slope values, chemical-stabilization dosage, mix-design prescriptions and construction instructions. The inherited cover reference was not imported because no corresponding media file was present in the pinned package.
 
 No geotechnical investigation, traffic analysis, hydrologic model, pavement design, road-safety audit, environmental review or construction-quality inspection was performed. The article is an educational overview, not a project design or construction guide.
+
+## Bounded reference review — 2027-01-01
+
+AI-assisted check of public document titles and scope. No pavement design or site investigation was performed.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0059-C01 | supported | The [FHWA gravel-roads guide](https://www.fhwa.dot.gov/construction/pubs/ots15002.pdf) is the construction and maintenance guide dated August 2015. | Bibliographic correction | The title page identifies the publication. | A separate training presentation is a different source. | This check does not validate a project design. |
+| ART-0059-C02 | supported | The [FHWA record](https://www.fhwa.dot.gov/pavement/pub_details.cfm?id=555) identifies the geotechnical reference manual and its coverage of subgrades and drainage. | Reference scope | The publication record describes the manual. | General guidance cannot establish local soil properties. | No site-specific geotechnical data were reviewed. |
+| ART-0059-C03 | supported | The [EPA-hosted document](https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_appd_0.pdf) is Appendix D on when to pave a gravel road. | Document identity | The link points to the appendix. | The appendix is not the complete manual. | No local paving decision was assessed. |

@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Checked the scope of the WZB elite survey and Census population measure.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown and metadata byte-for-byte; the inherited media directory contained no usable diagram asset.

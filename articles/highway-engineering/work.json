@@ -25,9 +25,9 @@
   "source_date_note": "Inherited report dated 2026-02-12; current edition is a safety-scoped conceptual review dated 2026-12-12.",
   "rights": "CC0-1.0 declared in inherited metadata; no external cover asset or diagram imported; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Full inherited Markdown and metadata inspected. Retained FHWA pavement, gravel-road and AASHO Road Test references; removed unvalidated universal CBR/modulus thresholds, layer thickness, compaction percentages, crown/cross-slope values, lime dosage, mix-design prescriptions and construction instructions. No geotechnical investigation, traffic analysis, hydrologic model, pavement design, safety audit or construction quality review performed.",
-  "next_action": "No project-specific specifications. Any real road upgrade requires qualified geotechnical, pavement, drainage, traffic and safety engineering, current state-DOT/AASHTO criteria, environmental review, permitting and independent QA."
+  "review": "AI-assisted bounded source review. No independent empirical or engineering validation was performed.",
+  "next_action": "Review remaining primary evidence and application-specific claims before drawing broader conclusions."
 }

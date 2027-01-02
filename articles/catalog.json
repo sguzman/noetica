@@ -2015,11 +2015,11 @@
       "source_date_note": "Inherited report dated 2026-01-31 and converted 2026-04-20; current edition is a conceptual and evidentiary reframing dated 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no third-party quotations reproduced at length; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and metadata inspected. Reframed the loaded term 'elite xenophilia' as a provisional label, disaggregated elite actors and migrant populations, removed non-comparable cross-national numerical snapshot and broken diagram, and downgraded strong anti-majority motive claims. The current edition preserves historical case prompts but does not independently reverify every statistic or establish causal effects.",
-      "next_action": "Build a case-by-case primary-source evidence matrix for stated motives, policy instruments, migration outcomes and political incorporation; verify demographic/electoral statistics and counterfactuals before any stronger causal claim."
+      "review": "AI-assisted bounded source review. No independent empirical or engineering validation was performed.",
+      "next_action": "Review remaining primary evidence and application-specific claims before drawing broader conclusions."
     },
     {
       "id": "ART-0058",
@@ -2102,11 +2102,11 @@
       "source_date_note": "Inherited report dated 2026-02-12; current edition is a safety-scoped conceptual review dated 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no external cover asset or diagram imported; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and metadata inspected. Retained FHWA pavement, gravel-road and AASHO Road Test references; removed unvalidated universal CBR/modulus thresholds, layer thickness, compaction percentages, crown/cross-slope values, lime dosage, mix-design prescriptions and construction instructions. No geotechnical investigation, traffic analysis, hydrologic model, pavement design, safety audit or construction quality review performed.",
-      "next_action": "No project-specific specifications. Any real road upgrade requires qualified geotechnical, pavement, drainage, traffic and safety engineering, current state-DOT/AASHTO criteria, environmental review, permitting and independent QA."
+      "review": "AI-assisted bounded source review. No independent empirical or engineering validation was performed.",
+      "next_action": "Review remaining primary evidence and application-specific claims before drawing broader conclusions."
     },
     {
       "id": "ART-0060",
@@ -2168,11 +2168,11 @@
       "source_date_note": "Inherited report dated 2026-04-04; current case-study update dated 2026-12-12.",
       "rights": "CC0-1.0 declared in inherited metadata; no external images or missing absolute-path assets imported; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.1",
+      "revision": "0.2.2",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and metadata inspected. Updated project status using Vertical Harvest's current website, WGME reporting from June 25, 2026, Portland Press Herald reporting from September 22, 2026 and Maine Public reporting from January 12, 2026. Removed unverified CAPEX/OPEX projections, BOM, nutrient recipes, HVAC/electrical settings, construction schedule and operational SOPs. No audited financial statements, verified production totals or energy-per-unit data located.",
-      "next_action": "For any investment, public-funding or operational decision, obtain audited financials, verified production and sales, energy/water intensity, customer contracts, food-safety records and current debt/court documents. Do not treat company targets as achieved output."
+      "review": "AI-assisted bounded source review. No independent empirical or engineering validation was performed.",
+      "next_action": "Review remaining primary evidence and application-specific claims before drawing broader conclusions."
     },
     {
       "id": "ART-0062",
