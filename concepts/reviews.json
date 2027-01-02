@@ -3444,6 +3444,62 @@
       "kind": "contrast",
       "reason": "A grievance may warrant a hearing or a remedy. Converting it into a claim to govern beyond the remedy is an additional step that requires justification.",
       "status": "provisional"
+    },
+    {
+      "a": "declarative-procedural-modeling",
+      "b": "predicate-presence",
+      "kind": "related",
+      "reason": "A property can be represented as a predicate within a declaration. The declaration also needs a procedure and rules for resolving unspecified or conflicting properties.",
+      "status": "provisional"
+    },
+    {
+      "a": "generative-modeling",
+      "b": "declarative-character",
+      "kind": "related",
+      "reason": "A character specified through attributes can be an instance of a generative model. A generative model can also produce outputs other than characters.",
+      "status": "provisional"
+    },
+    {
+      "a": "generative-modeling",
+      "b": "predicate-presence",
+      "kind": "related",
+      "reason": "A generator may use predicates to select behaviors or properties. Representing a predicate alone does not specify a generation procedure.",
+      "status": "provisional"
+    },
+    {
+      "a": "declarative-character",
+      "b": "predicate-presence",
+      "kind": "distinction",
+      "reason": "A declarative character can include predicates for its attributes. Predicate presence concerns a representation choice and need not describe a character.",
+      "status": "provisional"
+    },
+    {
+      "a": "enriched-transition-semantics",
+      "b": "morphological-semantics",
+      "kind": "related",
+      "reason": "A shape change can communicate additional information during a transition. A shape change can also be decorative, so enrichment requires identifiable added meaning.",
+      "status": "provisional"
+    },
+    {
+      "a": "micro-semantics",
+      "b": "transition-semantics",
+      "kind": "related",
+      "reason": "A small transition can carry meaning through its manner of change. Micro-semantics can also concern a sign or action without a change between states.",
+      "status": "provisional"
+    },
+    {
+      "a": "micro-semantics",
+      "b": "morphological-semantics",
+      "kind": "related",
+      "reason": "A small change in shape may convey meaning. Morphological semantics can operate at other scales, and a small sign need not change shape.",
+      "status": "provisional"
+    },
+    {
+      "a": "representational-regime-switching",
+      "b": "identity-invariance-under-representation-change",
+      "kind": "related",
+      "reason": "A change of depiction convention can preserve a recognizable identity if sufficient cues remain. A switch alone does not establish that viewers recognize the same subject.",
+      "status": "provisional"
     }
   ]
 }

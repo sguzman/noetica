@@ -112,6 +112,8 @@ The [latest checked Actions run](https://github.com/sguzman/noetica/actions/runs
 
 ART-0014 checks the 1975 housing survey comparison and the BLS historical union-membership denominator. ART-0024 distinguishes the FCIC majority and two dissenting accounts without resolving their causal claims. The DEA docket listing still displayed the recommendation and procedural order at the latest check. No new final decision was found on that listing.
 
+The modeling and representation review adds eight provisional public pairs covering declarations, predicates, changes of depiction and communicated meaning. No implementation or viewer response was validated.
+
 ## Next work
 
 1. Verify the latest Actions build and deployment. A repository commit alone does not establish deployment.
