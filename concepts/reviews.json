@@ -2814,6 +2814,41 @@
       "kind": "distinction",
       "reason": "Examining an observer challenges a possible exemption from scrutiny. The examination does not ensure that all exemptions or biases have been removed.",
       "status": "provisional"
+    },
+    {
+      "a": "adversarial-verification",
+      "b": "narrative-coherence-pressure",
+      "kind": "distinction",
+      "reason": "Seeking failure conditions is a method that can expose gaps in a coherent account. Coherence pressure is a tendency to favor the account despite those gaps.",
+      "status": "provisional"
+    },
+    {
+      "a": "trustworthiness-under-adversarial-reality-testing",
+      "b": "epistemic-submission",
+      "kind": "distinction",
+      "reason": "The first is an evaluative standard for observing a response to challenge. The second is a commitment to allow evidence to overturn a model. A single response cannot establish the commitment.",
+      "status": "provisional"
+    },
+    {
+      "a": "belief-revision-calibration-failure",
+      "b": "trustworthiness-under-adversarial-reality-testing",
+      "kind": "process-and-result",
+      "reason": "A mismatch in revision can be evidence relevant to the reliability assessment. The assessment also depends on the strength of the challenge and the prior evidence.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-state",
+      "b": "trustworthiness-under-adversarial-reality-testing",
+      "kind": "distinction",
+      "reason": "An epistemic state records beliefs, confidence and accessible evidence. A reliability judgment concerns the reasoner's responses across challenges and cannot be read from one state alone.",
+      "status": "provisional"
+    },
+    {
+      "a": "seamless-replacement-of-disproven-explanations",
+      "b": "trustworthiness-under-adversarial-reality-testing",
+      "kind": "failure-mode",
+      "reason": "Unacknowledged replacement can conceal a failure to respond to counterevidence. A documented revision can instead be a legitimate response to a challenge.",
+      "status": "provisional"
     }
   ]
 }
