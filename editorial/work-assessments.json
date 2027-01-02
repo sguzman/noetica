@@ -2260,6 +2260,256 @@
         }
       },
       "generative_potential": "The bounded review identifies questions for further evidence or independent assessment."
+    },
+    "ART-0031": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected theorem statements and source attributions in the historical number theory survey.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The prime progression and gap statements specify distinct mathematical properties.",
+          "claims": [
+            "ART-0031-C07",
+            "ART-0031-C08",
+            "ART-0031-C09"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The revised summary separates finite progressions from bounded gaps.",
+          "claims": [
+            "ART-0031-C07",
+            "ART-0031-C08"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Publisher records and the authors’ abstract support the stated results. Their proofs were not checked.",
+          "claims": [
+            "ART-0031-C07",
+            "ART-0031-C08",
+            "ART-0031-C09"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected primary publications are identified. The inherited bibliography has not been comprehensively checked.",
+          "claims": [
+            "ART-0031-C04",
+            "ART-0031-C05",
+            "ART-0031-C07"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions to this survey was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The account distinguishes the disputed proof from Scholze and Stix’s objection. It does not adjudicate the dispute.",
+          "claims": [
+            "ART-0031-C10"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The original gap bound and theorem hypotheses are distinguished from stronger assertions.",
+          "claims": [
+            "ART-0031-C08",
+            "ART-0031-C09",
+            "ART-0031-C10"
+          ]
+        }
+      },
+      "generative_potential": "A comparative timeline of results and their hypotheses could support further historical study."
+    },
+    "ART-0034": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected Confucian and Indian comparisons of language, knowledge and objectivity.",
+      "axes": {
+        "definitional_precision": {
+          "level": "partial",
+          "reason": "The analogy distinguishes rectification of names from modern subject–object terminology.",
+          "claims": [
+            "ART-0034-C01",
+            "ART-0034-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The comparison identifies a shared question while acknowledging different aims.",
+          "claims": [
+            "ART-0034-C01",
+            "ART-0034-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "A primary passage and a scholarly overview support the limited comparison.",
+          "claims": [
+            "ART-0034-C01",
+            "ART-0034-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The two-truths overview identifies differing accounts. Primary texts and translations require further examination.",
+          "claims": [
+            "ART-0034-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with existing comparative scholarship was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The draft acknowledges that similar vocabulary may conceal different aims.",
+          "claims": [
+            "ART-0034-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The analogy is explicitly restricted to the selected passages and questions.",
+          "claims": [
+            "ART-0034-C01",
+            "ART-0034-C03"
+          ]
+        }
+      },
+      "generative_potential": "A comparison of specific translations could clarify where the analogy succeeds or breaks down."
+    },
+    "ART-0052": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Published scopes of selected small-wind and electrical safety standards, without evaluation of a turbine design.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes small-wind engineering integrity from electrical evaluation.",
+          "claims": [
+            "ART-0052-C02",
+            "ART-0052-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The safety boundary is consistent with the cited exclusions. Site-specific loads were not checked.",
+          "claims": [
+            "ART-0052-C02",
+            "ART-0052-C03",
+            "ART-0052-C04"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Public standard descriptions support the scope comparison. Full design evidence was not reviewed.",
+          "claims": [
+            "ART-0052-C02",
+            "ART-0052-C03",
+            "ART-0052-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected standard editions are identified. Applicability and later revisions require separate review.",
+          "claims": [
+            "ART-0052-C02",
+            "ART-0052-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No comparison of original turbine design contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The electrical scope does not establish mechanical safety or protection under every load.",
+          "claims": [
+            "ART-0052-C03",
+            "ART-0052-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The article disclaims certification and design-specific structural verification.",
+          "claims": [
+            "ART-0052-C03",
+            "ART-0052-C04"
+          ]
+        }
+      },
+      "generative_potential": "A qualified review could map a specific turbine’s hazards to applicable standards and evidence."
+    },
+    "ART-0054": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected IEC rating, efficiency-test and drive-system safety scopes in the motor survey.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The account separates machine ratings, test methods and drive-system safety.",
+          "claims": [
+            "ART-0054-C01",
+            "ART-0054-C02",
+            "ART-0054-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The exclusions support the distinction between a drive and its driven equipment.",
+          "claims": [
+            "ART-0054-C01",
+            "ART-0054-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The published scopes support the stated exclusions. No motor was tested.",
+          "claims": [
+            "ART-0054-C01",
+            "ART-0054-C02",
+            "ART-0054-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Three standard descriptions are identified. The complete standards were not reviewed.",
+          "claims": [
+            "ART-0054-C01",
+            "ART-0054-C02",
+            "ART-0054-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The draft notes that a test method or drive evaluation cannot validate every application.",
+          "claims": [
+            "ART-0054-C02",
+            "ART-0054-C03"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The review is limited to scope and makes no certification finding.",
+          "claims": [
+            "ART-0054-C01",
+            "ART-0054-C03"
+          ]
+        }
+      },
+      "generative_potential": "An application-specific comparison could identify which test methods and safety requirements apply."
     }
   }
 }
