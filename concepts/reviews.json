@@ -3003,6 +3003,76 @@
       "kind": "contrast",
       "reason": "Preserving a satisfied prerequisite avoids repeated checks under unchanged conditions. Review may be warranted when new evidence changes the basis for accepting it.",
       "status": "provisional"
+    },
+    {
+      "a": "monetary-specialization",
+      "b": "multi-currency-specialization",
+      "kind": "specialization",
+      "reason": "The latter restricts the division of functions to currencies or balances. The broader proposal can also distinguish instruments with different rules of use.",
+      "status": "provisional"
+    },
+    {
+      "a": "monetary-specialization",
+      "b": "divergent-monetary-trajectory",
+      "kind": "distinction",
+      "reason": "Specialization describes how functions are divided. A divergent trajectory compares forms that share a starting point and later acquire different rules.",
+      "status": "provisional"
+    },
+    {
+      "a": "monetary-specialization",
+      "b": "monetization-dilution",
+      "kind": "distinction",
+      "reason": "A division of functions need not follow from cash convertibility. The dilution proposal concerns a possible weakening after conversion rights change.",
+      "status": "provisional"
+    },
+    {
+      "a": "sovereign-game-money-hybrid",
+      "b": "hybrid-monetary-sovereignty",
+      "kind": "specialization",
+      "reason": "The game proposal applies divided monetary control to an operator and holders. The broader account also covers other settings with enforceable holder rights.",
+      "status": "provisional"
+    },
+    {
+      "a": "portable-game-currency",
+      "b": "operator-independent-game-ownership",
+      "kind": "distinction",
+      "reason": "A usable balance may persist beyond an issuer while particular ownership rights remain uncertain. The ownership proposal concerns which rights survive the operator’s control.",
+      "status": "provisional"
+    },
+    {
+      "a": "sovereign-game-money-hybrid",
+      "b": "operator-independent-game-ownership",
+      "kind": "distinction",
+      "reason": "A hybrid can allocate rights while the operator remains active. Independence concerns whether specified rights persist beyond the operator’s control.",
+      "status": "provisional"
+    },
+    {
+      "a": "monetization-dilution",
+      "b": "portable-game-currency",
+      "kind": "distinction",
+      "reason": "Conversion into money and use beyond an issuer are different properties. Either can change without establishing the other.",
+      "status": "provisional"
+    },
+    {
+      "a": "multi-currency-specialization",
+      "b": "hybrid-monetary-sovereignty",
+      "kind": "distinction",
+      "reason": "Multiple balances can divide monetary functions without dividing authority between operator and holders. The sovereignty proposal concerns the distribution of control and rights.",
+      "status": "provisional"
+    },
+    {
+      "a": "monetary-specialization",
+      "b": "hybrid-monetary-sovereignty",
+      "kind": "related",
+      "reason": "Rules governing instruments can reflect the distribution of authority. Functional specialization alone does not establish holder rights.",
+      "status": "provisional"
+    },
+    {
+      "a": "divergent-monetary-trajectory",
+      "b": "monetization-dilution",
+      "kind": "related",
+      "reason": "A change in conversion rights can contribute to divergence between monetary forms. The proposed dilution effect depends on behavior and is not implied by divergence alone.",
+      "status": "provisional"
     }
   ]
 }
