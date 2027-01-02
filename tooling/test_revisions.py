@@ -340,6 +340,15 @@ class RevisionTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Unexpected control byte"):
                 records(self.root)
 
+    def test_editable_placeholder_rejected(self):
+        self.editable()
+        self.save()
+        body = self.pkg / "current/main.md"
+        for content in ("", "   ", "undefined\n\nClaim review", "null\n"):
+            body.write_text(content)
+            with self.assertRaisesRegex(ValueError, "Empty or placeholder editable body"):
+                records(self.root)
+
     def test_editable_crlf_and_tab(self):
         self.editable()
         self.save()

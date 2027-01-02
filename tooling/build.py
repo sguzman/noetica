@@ -37,6 +37,8 @@ def blob_sha(path):
 def check_editorial_text(path):
     # Normalize CRLF before checking for conversion artifacts.
     data = path.read_bytes().replace(b"\r\n", b"\n")
+    require(bool(data.strip()) and data.strip().splitlines()[0].strip() not in {b"undefined", b"null"},
+            f"Empty or placeholder editable body: {path}")
     bad = re.search(rb"[\x00-\x08\x0b-\x1f]", data)
     if bad:
         raise ValueError(f"Unexpected control byte {bad.group()[0]} at offset {bad.start()}: {path}")

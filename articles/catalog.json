@@ -3811,12 +3811,12 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.3.0",
+      "revision": "0.3.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Draft recovered as a descriptive market study. SEC investor alert checked for fraud context; market data and current legal status remain unverified. One specific claim checked against SEC alert; No project-specific enforcement finding or current legal classification checked.",
+      "review": "Recovered the intact working body from Git history and checked the scope of the SEC investor alert. Other claims remain provisional.",
       "related_articles": [],
-      "next_action": "No project-specific enforcement finding or current legal classification checked. Audit remaining bibliography and claims."
+      "next_action": "Audit historical market claims and source dates without inferring current legal status or investment performance."
     }
   ]
 }
