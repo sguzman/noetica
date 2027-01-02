@@ -74,6 +74,10 @@ ART-0043 checks the Libya resolution and executive letter, separating authorizat
 
 ## Verification
 
+The [judicial review](https://github.com/sguzman/noetica/actions/runs/53304237925), [migration update](https://github.com/sguzman/noetica/actions/runs/53304583384) and [Libya source check](https://github.com/sguzman/noetica/actions/runs/53305035979) had queued build jobs at the last check. Their deployments remain unverified. The changed files for the migration update matched the committed versions.
+
+A local run of the repository’s work-assessment validator passed for 102 records using claim IDs extracted from all 103 committed bodies. Its three unit tests passed. A separate schema check found 912 concept identities and 484 distinct review pairs with valid endpoints and kinds. These checks do not establish a successful site build or deployment.
+
 The [corporate source review](https://github.com/sguzman/noetica/actions/runs/53303109181) and [objectivity normalization](https://github.com/sguzman/noetica/actions/runs/53303393874) completed build and deployment successfully. The latter commit’s six changed files matched the committed content.
 
 The [build and deployment for 361a1b6](https://github.com/sguzman/noetica/actions/runs/53299182977) completed successfully. All twelve changed files matched the committed content. ART-0053 and ART-0054 remain working drafts, and C06 now has 467 provisional public pair judgments.
