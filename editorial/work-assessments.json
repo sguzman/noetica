@@ -4835,7 +4835,7 @@
     "ART-0043": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted assessment of recorded source notes. Independent review has not been performed.",
-      "scope": "Selected records of U.S. intervention and authorization.",
+      "scope": "Selected intervention records, including the distinction between the Libya authorization and the executive account.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
@@ -4858,12 +4858,14 @@
         },
         "evidence_or_proof": {
           "level": "partial",
-          "reason": "The records document stated instructions and a legislative vote.",
+          "reason": "Selected official documents establish bounded statements about authorization and reported conduct.",
           "claims": [
             "ART-0043-C01",
             "ART-0043-C02",
             "ART-0043-C03",
-            "ART-0043-C04"
+            "ART-0043-C04",
+            "ART-0043-C05",
+            "ART-0043-C06"
           ]
         },
         "literature_coverage": {
@@ -4891,11 +4893,10 @@
         },
         "scope_limitations": {
           "level": "adequate",
-          "reason": "No individual motive or complete causal account of the Chilean coup is established.",
+          "reason": "The records distinguish stated authority and objectives from outcomes and comprehensive legal assessment.",
           "claims": [
-            "ART-0043-C02",
-            "ART-0043-C03",
-            "ART-0043-C04"
+            "ART-0043-C05",
+            "ART-0043-C06"
           ]
         }
       },

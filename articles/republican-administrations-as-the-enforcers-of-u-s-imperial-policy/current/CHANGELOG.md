@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Checked the Libya resolution and presidential letter. Distinguished international authorization, the executive’s stated authority and reported conduct.
+
 ## 0.2.1 — 2027-01-01
 
 - Checked selected Guatemala, Chile and Iraq documentary records.
