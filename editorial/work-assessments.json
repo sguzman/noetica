@@ -2700,6 +2700,65 @@
         }
       },
       "generative_potential": "A comparative history could trace how later amendments changed the scope of controls."
+    },
+    "ART-0032": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected institutional history, cooperative legislation and periodical chronology in the Victorian Christian socialism survey.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The revised timeline distinguishes a statutory framework from later incorporation.",
+          "claims": [
+            "ART-0032-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The legal sequence is consistent with the 1862 preamble. The journal chronology remains unresolved.",
+          "claims": [
+            "ART-0032-C03",
+            "ART-0032-C04"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The statute supports the legal distinction. The periodical sources do not establish a final issue date.",
+          "claims": [
+            "ART-0032-C03",
+            "ART-0032-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The institutional account, catalogue and selected historical accounts are identified. The full journal run was not inspected.",
+          "claims": [
+            "ART-0032-C01",
+            "ART-0032-C04"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with existing histories was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The account records conflicting dates and the possibility of a title transition.",
+          "claims": [
+            "ART-0032-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The legal and periodical checks are confined to the stated sources.",
+          "claims": [
+            "ART-0032-C03",
+            "ART-0032-C04"
+          ]
+        }
+      },
+      "generative_potential": "Inspection of dated issues could resolve the periodical chronology."
     }
   }
 }
