@@ -1,5 +1,10 @@
 # Noetica editorial history
 
+## 0.2.3 — 2027-01-02
+
+- Corrected the scope of the Green–Tao, Zhang and Tao–Ziegler results against their papers. Replaced the inherited informal reading guidance with an attributed account of Scholze and Stix’s objection.
+- Added four bounded checks. The broader survey and inherited bibliography remain provisional.
+
 ## 0.2.2 — 2027-01-01
 
 - Corrected selected theorem hypotheses, award history, modularity and Sato–Tate scope, and the Dimitrov attribution. Added six bounded claim checks.
