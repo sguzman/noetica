@@ -3444,12 +3444,12 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified.",
+      "review": "Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified. Rechecked composition and publication dates against archive metadata.",
       "related_articles": [],
-      "next_action": "Audit original references and historical claims. Two Marx texts checked at landing-page level. Bibliographic editions, translations and annotations remain unverified."
+      "next_action": "Verify original editions, translations and historical reception against dated records."
     },
     {
       "id": "ART-0094",
@@ -3498,12 +3498,12 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit.",
+      "review": "Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit. Rechecked composition and publication dates against archive metadata.",
       "related_articles": [],
-      "next_action": "Audit original references and historical claims. Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit."
+      "next_action": "Verify original editions, translations and historical reception against dated records."
     },
     {
       "id": "ART-0095",
@@ -3531,12 +3531,12 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
       "imported": "2026-12-23",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy.",
+      "review": "AI-assisted correction of the RFC reference and a checkable matrix example. Historical genealogy remains unverified.",
       "related_articles": [],
-      "next_action": "Audit original references and historical claims. Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy."
+      "next_action": "Find dated sources connecting specific matrix practices to institutions and applications."
     },
     {
       "id": "ART-0096",

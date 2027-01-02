@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy.",
+  "review": "AI-assisted correction of the RFC reference and a checkable matrix example. Historical genealogy remains unverified.",
   "related_articles": [],
-  "next_action": "Audit original references and historical claims. Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy."
+  "next_action": "Find dated sources connecting specific matrix practices to institutions and applications."
 }

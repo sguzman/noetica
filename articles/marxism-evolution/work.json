@@ -45,10 +45,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit.",
+  "review": "Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit. Rechecked composition and publication dates against archive metadata.",
   "related_articles": [],
-  "next_action": "Audit original references and historical claims. Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit."
+  "next_action": "Verify original editions, translations and historical reception against dated records."
 }

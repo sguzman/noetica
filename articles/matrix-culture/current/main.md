@@ -26,7 +26,18 @@ A grid, a matrix and a cultural metaphor are distinct. The source's broad parall
 
 ## References and limits
 
-- https://www.rfc-editor.org/rfc/rfc20
+- [RFC 20, ASCII format for network interchange](https://www.rfc-editor.org/rfc/rfc20), a character-encoding document previously cited here.
 - [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/matrix-culture/main.md)
 
-Historical synthesis and cultural analogy screened. RFC 20 checked as a computing-era reference; it does not establish a matrix genealogy.
+RFC 20 concerns character encoding and supplies no evidence for the history of matrices.
+
+## Matrix multiplication and source scope — 2027-01-02
+
+Let A = [[0, 1], [0, 0]] and B = [[0, 0], [1, 0]]. Then AB = [[1, 0], [0, 0]] and BA = [[0, 0], [0, 1]]. The products differ, so multiplication of square matrices need not commute. Some pairs do commute, including any matrix and the identity of the same size.
+
+The [RFC Editor record](https://www.rfc-editor.org/rfc/rfc20) identifies RFC 20 as a 1969 specification for ASCII interchange. Its use of a table does not establish a historical connection to matrix algebra. The earlier citation has been retained only to document this correction.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0095-C01 | derived | Direct multiplication gives different products for the stated A and B. | Two square matrices | Ordinary matrix multiplication is used. | Some matrices commute. | No historical claim follows. |
+| ART-0095-C02 | supported | RFC 20 specifies ASCII interchange. | Document identity | The RFC Editor record identifies the document. | A tabular presentation can resemble an array. | It provides no matrix genealogy. |

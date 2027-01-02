@@ -30,4 +30,15 @@ A chronology of schools is not an evaluation of every state or movement. Verify 
 - https://www.marxists.org/archive/marx/works/1875/gotha/
 - [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/marxism-evolution/main.md)
 
-Two primary-text landing pages checked. Consolidates near-identical research-clarifications conversion; historical claims need full audit.
+The archive landing pages distinguish composition and publication dates. The near-identical research-clarifications conversion remains an alternate. Historical claims need full audit.
+
+## Publication chronology — 2027-01-02
+
+The [Manifesto landing page](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/) dates composition to late 1847 and first publication to February 1848. The [Gotha critique landing page](https://www.marxists.org/archive/marx/works/1875/gotha/) dates composition to 1875 and identifies an abridged first publication in 1890–91. Its background notes the 1891 publication. These dates describe different events. The archive also identifies the later collected editions used for its English transcriptions.
+
+The delay between composition and publication matters when tracing reception. A work's composition date alone cannot establish when a wider public could read it. The archive's metadata does not establish how particular parties or schools received either work.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0094-C01 | supported | The [Manifesto archive record](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/) gives late 1847 and February 1848 for composition and first publication. | Archive metadata | The record distinguishes the two dates. | The consulted English edition is later. | The original printing was not inspected. |
+| ART-0094-C02 | supported | The [Gotha archive record](https://www.marxists.org/archive/marx/works/1875/gotha/) dates writing to 1875 and first publication to 1890–91. | Archive metadata | The first publication is identified as abridged. | A later edition can differ in text. | Reception and translation history were not audited. |
