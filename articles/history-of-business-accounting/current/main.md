@@ -40,3 +40,13 @@ Draft recovered with accounting methods and institutional history separated. IFR
 The IFRS Foundation lists standards by identifier. A standards list does not establish adoption in a jurisdiction. [IFRS standards navigator](https://www.ifrs.org/issued-standards/list-of-standards/).
 
 Historical attribution and jurisdiction-specific effective dates remain unchecked.
+
+## Bounded institutional review — 2027-01-01
+
+AI-assisted review of selected standard-setter records. Reporting requirements depend on jurisdiction and reporting period.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0101-C01 | supported | [FASB’s institutional history](https://www.fasb.org/about-us/facts) dates its establishment to 1973. | US standard setting | The date concerns the institution. | Accounting standards and practice predate FASB. | Earlier US standard-setting bodies were not audited. |
+| ART-0101-C02 | supported | The [IFRS Foundation’s Mexico profile](https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/mexico/) describes IFRS adoption for listed companies with exceptions for financial and insurance companies. | Jurisdiction profile | The profile states the adoption scope and effective periods. | Adoption differs for other entities. | Consult local rules for a particular reporting obligation. |
+| ART-0101-C03 | supported | [IFRS 18](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/) is effective for annual periods beginning on or after 1 January 2027, with earlier application permitted. | Standard effective date | The date is the IASB standard’s effective date. | Jurisdictional endorsement can differ. | No entity-specific or local endorsement determination was made. |

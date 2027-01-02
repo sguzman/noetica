@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Checked Cayley’s 1858 matrix memoir and clarified the scope of its historical attribution.
+
 ## 0.2.0 — 2026-12-23
 
 - Preserved original text and metadata.

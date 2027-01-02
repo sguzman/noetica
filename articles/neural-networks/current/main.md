@@ -40,3 +40,13 @@ Dropout paper abstract record checked. Historical priority, benchmark values and
 The paper presents dropout as a method for reducing co-adaptation of feature detectors. Its abstract record does not establish later benchmark performance. [Dropout paper](https://arxiv.org/abs/1207.0580).
 
 Full experimental methods and broader historical chronology remain unchecked.
+
+## Bounded historical review — 2027-01-01
+
+AI-assisted review of selected papers. The chronology is selective and does not establish priority for every technique.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0097-C01 | supported | [McCulloch and Pitts](https://www.cs.cmu.edu/~cdm/resources/McCullochPitts1943.pdf) model neural activity using logical propositions in their 1943 paper. | Early formal model | The model abstracts neural events into simplified units. | Biological neurons have dynamics beyond the model. | This does not establish an exclusive origin for neural computation. |
+| ART-0097-C02 | supported | [Rumelhart, Hinton and Williams](https://www.cs.toronto.edu/~hinton/absps/naturebp.pdf) describe weight adjustment by back-propagating errors in 1986. | Published learning procedure | The paper concerns learning representations in networks. | Earlier differentiation and learning work existed. | Priority across all applications of reverse differentiation was not assessed. |
+| ART-0097-C03 | supported | [Krizhevsky, Sutskever and Hinton](https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) report 15.3% top-five test error for an ensemble in ILSVRC 2012. | Competition result | The reported figure combines predictions from multiple networks. | It is not the error rate of a single model on arbitrary images. | The experiment was not independently replicated. |

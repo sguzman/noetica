@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.3.1 — 2027-01-01
+
+- Reviewed original neural computation and backpropagation papers and the 2012 ImageNet evaluation.
+
 ## 0.2.0 — 2026-12-23
 
 - Preserved source text and metadata.

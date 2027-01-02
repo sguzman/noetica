@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending.",
+  "review": "AI-assisted bounded source review. Broader chronology and independent validation remain open.",
   "related_articles": [],
-  "next_action": "Verify dated sources and inherited bibliography. Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending."
+  "next_action": "Check remaining historical attributions and source claims against original records."
 }

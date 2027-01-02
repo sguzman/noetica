@@ -34,3 +34,12 @@ The chronology and attribution list require verification against original texts.
 - [Legacy report](https://github.com/sguzman/ai-research-reports/blob/a9134946bc2cbccaff76187f1ce0e8b35dab83ea/data/md/linear-algebra-history-report/main.md)
 
 Draft recovered as a history of linear algebra. Distinct from ART-0081's broader algebra survey. Stacks complexes reference checked for terminology context; original historical sources remain pending.
+
+## Bounded historical review — 2027-01-01
+
+AI-assisted review of a historical primary text. The modern terminology below is retrospective.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0102-C01 | supported | [Cayley’s 1858 memoir](https://www.jstor.org/stable/108649) explicitly develops matrix algebra, including multiplication. | Matrix operations | The [facsimile](https://mathsmartinthomas.wordpress.com/wp-content/uploads/2017/02/cayleymatrices.pdf) is read in its historical notation. | Earlier work on determinants and linear systems predates the memoir. | No comprehensive priority claim is made. |
+| ART-0102-C02 | supported | The [memoir](https://www.jstor.org/stable/108649) states a matrix polynomial identity and develops a two-by-two case. | Historical theorem | The statement is interpreted in modern terms as the Cayley–Hamilton identity. | A worked special case does not constitute a modern general proof. | The full proof history and later formulations remain unchecked. |

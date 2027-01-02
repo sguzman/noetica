@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.3.0",
+  "revision": "0.3.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Draft recovered with accounting methods and institutional history separated. IFRS standards navigator checked; historical dates and jurisdictional claims remain unverified. One specific claim checked against IFRS standards navigator; Historical attribution and jurisdiction-specific effective dates remain unchecked.",
+  "review": "AI-assisted bounded source review. Broader chronology and independent validation remain open.",
   "related_articles": [],
-  "next_action": "Historical attribution and jurisdiction-specific effective dates remain unchecked. Audit remaining bibliography and claims."
+  "next_action": "Check remaining historical attributions and source claims against original records."
 }

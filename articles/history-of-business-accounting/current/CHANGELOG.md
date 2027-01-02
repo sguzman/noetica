@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.3.1 — 2027-01-01
+
+- Added standard-setter and jurisdiction records, including the effective date of IFRS 18.
+
 ## 0.2.0 — 2026-12-23
 
 - Preserved original text and metadata.
