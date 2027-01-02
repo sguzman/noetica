@@ -2849,6 +2849,90 @@
       "kind": "failure-mode",
       "reason": "Unacknowledged replacement can conceal a failure to respond to counterevidence. A documented revision can instead be a legitimate response to a challenge.",
       "status": "provisional"
+    },
+    {
+      "a": "epistemic-maturation",
+      "b": "narrative-coherence-pressure",
+      "kind": "contrast",
+      "reason": "Methods that revise confidence under challenge can resist the preference for a coherent account. Coherence alone can still be useful when evidence supports it.",
+      "status": "provisional"
+    },
+    {
+      "a": "belief-revision-calibration-failure",
+      "b": "epistemic-maturation",
+      "kind": "contrast",
+      "reason": "Calibration failure concerns a mismatch between evidence and revision. Maturation concerns changes in methods that can improve revision, without guaranteeing success.",
+      "status": "provisional"
+    },
+    {
+      "a": "belief-revision-calibration-failure",
+      "b": "epistemic-submission",
+      "kind": "distinction",
+      "reason": "Accepting that evidence can overturn a model does not determine how much confidence should change. Calibration requires assessing the strength of the evidence.",
+      "status": "provisional"
+    },
+    {
+      "a": "belief-revision-calibration-failure",
+      "b": "seamless-replacement-of-disproven-explanations",
+      "kind": "related",
+      "reason": "An unacknowledged replacement can hide a revision error. A poorly calibrated revision can also occur openly, and replacement alone does not establish miscalibration.",
+      "status": "provisional"
+    },
+    {
+      "a": "belief-revision-calibration-failure",
+      "b": "false-precision",
+      "kind": "related",
+      "reason": "An unjustifiably precise estimate can conceal uncertainty relevant to revision. A mismatch in revision can occur without any numerical precision claim.",
+      "status": "provisional"
+    },
+    {
+      "a": "false-precision",
+      "b": "epistemic-state",
+      "kind": "distinction",
+      "reason": "False precision describes an unsupported appearance of exactness. An epistemic state includes the confidence and evidence actually available, which may be obscured by that appearance.",
+      "status": "provisional"
+    },
+    {
+      "a": "false-precision",
+      "b": "epistemic-maturation",
+      "kind": "related",
+      "reason": "A method that revises confidence in response to evidence should examine unwarranted precision. Correcting a precise estimate alone does not establish a general change in method.",
+      "status": "provisional"
+    },
+    {
+      "a": "false-precision",
+      "b": "narrative-coherence-pressure",
+      "kind": "related",
+      "reason": "An exact-looking figure can make an account appear coherent despite weak evidence. Either tendency can occur without the other.",
+      "status": "provisional"
+    },
+    {
+      "a": "gaslighting-epistemic-fraud",
+      "b": "seamless-replacement-of-disproven-explanations",
+      "kind": "failure-mode",
+      "reason": "The proposed record corruption can involve a rejected explanation being silently replaced. An undocumented revision alone does not establish deliberate deception.",
+      "status": "provisional"
+    },
+    {
+      "a": "gaslighting-epistemic-fraud",
+      "b": "epistemic-state",
+      "kind": "related",
+      "reason": "Misrepresenting earlier claims can obscure what a reasoner knew at a given time. The current state and the history of the record remain separate questions.",
+      "status": "provisional"
+    },
+    {
+      "a": "gaslighting-epistemic-fraud",
+      "b": "epistemic-chain-of-custody",
+      "kind": "failure-mode",
+      "reason": "Erasing or misrepresenting records can break the trace from a claim to its support. A gap in that trace does not by itself establish intentional corruption.",
+      "status": "provisional"
+    },
+    {
+      "a": "gaslighting-epistemic-fraud",
+      "b": "epistemic-submission",
+      "kind": "contrast",
+      "reason": "A corrupted inquiry record can obstruct correction. Epistemic submission concerns willingness to revise a model; it cannot by itself restore missing records.",
+      "status": "provisional"
     }
   ]
 }

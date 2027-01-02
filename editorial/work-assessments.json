@@ -662,6 +662,320 @@
         }
       },
       "generative_potential": "A separately specified observation model could make the proposed persistence question testable."
+    },
+    "ART-0004": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected classical equations, historical source attributions and the ideal coherent-state example.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The microscopic SI field equations and source-free wave assumptions are identified.",
+          "claims": [
+            "ART-0004-C03",
+            "ART-0004-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The continuity argument and Poisson variance derivation follow under their stated assumptions.",
+          "claims": [
+            "ART-0004-C04",
+            "ART-0004-C10"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The local mathematical derivations are checkable. The wider historical synthesis and interacting quantum theory are not proved.",
+          "claims": [
+            "ART-0004-C04",
+            "ART-0004-C10"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected original writings and Glauber's lecture are identified. The historical literature is incomplete.",
+          "claims": [
+            "ART-0004-C02",
+            "ART-0004-C06",
+            "ART-0004-C07",
+            "ART-0004-C09"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic priority or originality review was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The draft distinguishes Maxwell's theory from later notation and limits the coherent-state example.",
+          "claims": [
+            "ART-0004-C06",
+            "ART-0004-C09",
+            "ART-0004-C10"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The reviewed examples state differentiability, vacuum and ideal-mode assumptions.",
+          "claims": [
+            "ART-0004-C04",
+            "ART-0004-C10"
+          ]
+        }
+      },
+      "generative_potential": "The scoped findings can inform further source checks and a more complete review of the work's open questions."
+    },
+    "ART-0007": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected process descriptions, standard catalog scopes and historical and materials-review records.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The test-method suite is distinguished from product specifications.",
+          "claims": [
+            "ART-0007-C03",
+            "ART-0007-C08"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The active-edition references have been aligned. Process figures remain descriptive.",
+          "claims": [
+            "ART-0007-C01",
+            "ART-0007-C02",
+            "ART-0007-C08"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The reviewed public records support the bounded descriptions. No plant or material performance was tested.",
+          "claims": [
+            "ART-0007-C01",
+            "ART-0007-C09"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Two review records and a museum object were checked. The broader chronology is open.",
+          "claims": [
+            "ART-0007-C09",
+            "ART-0007-C10"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic novelty assessment was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The draft notes that different bodies and products require separate qualification.",
+          "claims": [
+            "ART-0007-C08",
+            "ART-0007-C09"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "Historical examples and catalog status are explicitly limited.",
+          "claims": [
+            "ART-0007-C08",
+            "ART-0007-C10"
+          ]
+        }
+      },
+      "generative_potential": "The scoped findings can inform further source checks and a more complete review of the work's open questions."
+    },
+    "ART-0017": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Historical cohort accounting and the proposed extraction hypothesis.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Program net transfers and political extraction are separately defined.",
+          "claims": [
+            "ART-0017-C06",
+            "ART-0017-C09"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The discounted sum is consistent with a common valuation date and real price basis.",
+          "claims": [
+            "ART-0017-C09"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "CBO and SSA records support bounded program comparisons. No full cohort incidence or causal estimate exists.",
+          "claims": [
+            "ART-0017-C07",
+            "ART-0017-C08",
+            "ART-0017-C09"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The historical CBO and SSA analyses are identified. Current cross-country coverage remains incomplete.",
+          "claims": [
+            "ART-0017-C02",
+            "ART-0017-C07",
+            "ART-0017-C08"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with prior extraction theories was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The draft recognizes social insurance, investment and inheritance as alternative explanations for net transfers.",
+          "claims": [
+            "ART-0017-C06",
+            "ART-0017-C08"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The comparison is limited to scheduled Social Security benefits and distinguishes the broader political claim.",
+          "claims": [
+            "ART-0017-C07",
+            "ART-0017-C09"
+          ]
+        }
+      },
+      "generative_potential": "The scoped findings can inform further source checks and a more complete review of the work's open questions."
+    },
+    "ART-0012": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected federal offices and four state judicial-selection systems.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Article III, other federal offices and state selection methods are distinguished.",
+          "claims": [
+            "ART-0012-C01",
+            "ART-0012-C06",
+            "ART-0012-C07",
+            "ART-0012-C08",
+            "ART-0012-C09"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "Regular elections, retention and vacancy appointments are treated as separate mechanisms.",
+          "claims": [
+            "ART-0012-C06",
+            "ART-0012-C08",
+            "ART-0012-C09"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Official charts and constitutional provisions support the selected comparisons. Full legal review remains open.",
+          "claims": [
+            "ART-0012-C06",
+            "ART-0012-C07",
+            "ART-0012-C09"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Four state systems and selected federal sources are documented. Other states and case law are outside scope.",
+          "claims": [
+            "ART-0012-C01",
+            "ART-0012-C06",
+            "ART-0012-C07",
+            "ART-0012-C08",
+            "ART-0012-C09"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic originality review was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The Texas business court and Arizona county option qualify broad election-versus-appointment categories.",
+          "claims": [
+            "ART-0012-C06",
+            "ART-0012-C07"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The draft identifies local options and limits claims about individual vacancies.",
+          "claims": [
+            "ART-0012-C07",
+            "ART-0012-C09"
+          ]
+        }
+      },
+      "generative_potential": "The scoped findings can inform further source checks and a more complete review of the work's open questions."
+    },
+    "ART-0062": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Layered architecture, a pinned Bitcoin example and a hypothetical Ethereum type-2 fee calculation.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "Custody, execution, consensus and fee caps are distinguished.",
+          "claims": [
+            "ART-0062-C01",
+            "ART-0062-C02"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The Ethereum fee components sum to the charged execution fee under the stated inputs.",
+          "claims": [
+            "ART-0062-C02"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The Bitcoin parser and Ethereum arithmetic tests check examples. Live validation and security analysis remain open.",
+          "claims": [
+            "ART-0062-C02"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected SEC bulletins and protocol specifications support the examples. Coverage of other architectures is limited.",
+          "claims": [
+            "ART-0062-C01",
+            "ART-0062-C02"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic originality review was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The comparison acknowledges different example types and the absence of a security or cost ranking.",
+          "claims": [
+            "ART-0062-C02"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The examples exclude live inclusion and other fee types.",
+          "claims": [
+            "ART-0062-C02"
+          ]
+        }
+      },
+      "generative_potential": "The scoped findings can inform further source checks and a more complete review of the work's open questions."
     }
   }
 }
