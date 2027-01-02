@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Checked the consolidated IEC drive-system standard’s public scope and added a hypothetical motor-and-drive efficiency calculation.
+
 ## 0.2.1 — 2027-01-01
 
 - Checked public IEC standard scopes and application exclusions. Corrected the mechanical-power notation.

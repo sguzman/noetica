@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.3.2 — 2027-01-02
+
+- Checked the DOE recovery definition and added a hypothetical mass and solute balance with explicit assumptions and limits.
+
 ## 0.3.1 — 2027-01-01
 
 - Clarified the WHO edition and checked the public WHO, California and EPA guidance scopes.

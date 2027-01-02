@@ -61,3 +61,5 @@ The [monetary functions and ownership review](MONETARY-FUNCTIONS-REVIEW.md) reco
 The [narrative interpretation review](NARRATIVE-INTERPRETATION-REVIEW.md) records nine provisional pair judgments.
 
 The [review of power and procedure](PROCEDURAL-POWER-REVIEW.md) records ten provisional comparisons of review, dependence and revocation.
+
+The [justification and review comparison](JUSTIFICATION-AND-REVIEW.md) records nine provisional judgments about evidential states, justification and review.

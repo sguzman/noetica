@@ -2462,32 +2462,29 @@
     "ART-0054": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
-      "scope": "Selected IEC rating, efficiency-test and drive-system safety scopes in the motor survey.",
+      "scope": "Public motor and drive standard scopes and a hypothetical steady-state efficiency calculation.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
-          "reason": "The account separates machine ratings, test methods and drive-system safety.",
+          "reason": "The example separates motor, drive and combined efficiency at one operating point.",
           "claims": [
-            "ART-0054-C01",
-            "ART-0054-C02",
-            "ART-0054-C03"
+            "ART-0054-C04",
+            "ART-0054-C05"
           ]
         },
         "internal_coherence": {
-          "level": "partial",
-          "reason": "The exclusions support the distinction between a drive and its driven equipment.",
+          "level": "adequate",
+          "reason": "The illustrative input power equals shaft output plus both losses.",
           "claims": [
-            "ART-0054-C01",
-            "ART-0054-C03"
+            "ART-0054-C05"
           ]
         },
         "evidence_or_proof": {
           "level": "partial",
-          "reason": "The published scopes support the stated exclusions. No motor was tested.",
+          "reason": "The public IEC scope supports the classification statement and the arithmetic is derived. No product test was reviewed.",
           "claims": [
-            "ART-0054-C01",
-            "ART-0054-C02",
-            "ART-0054-C03"
+            "ART-0054-C04",
+            "ART-0054-C05"
           ]
         },
         "literature_coverage": {
@@ -2514,10 +2511,10 @@
         },
         "scope_limitations": {
           "level": "adequate",
-          "reason": "The review is limited to scope and makes no certification finding.",
+          "reason": "The calculation excludes auxiliary loads and varying duty cycles and makes no compliance claim.",
           "claims": [
-            "ART-0054-C01",
-            "ART-0054-C03"
+            "ART-0054-C04",
+            "ART-0054-C05"
           ]
         }
       },
@@ -2526,33 +2523,29 @@
     "ART-0053": {
       "date": "2027-01-02",
       "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
-      "scope": "Published drinking-water guidance and discharge-permitting scope in the desalination overview.",
+      "scope": "Published drinking-water guidance, discharge permitting and a hypothetical conservation balance.",
       "axes": {
         "definitional_precision": {
           "level": "adequate",
-          "reason": "The text distinguishes global guidance from jurisdictional permitting.",
+          "reason": "The text distinguishes volume recovery, mass recovery and solute mass fraction.",
           "claims": [
-            "ART-0053-C02",
-            "ART-0053-C03",
-            "ART-0053-C04"
+            "ART-0053-C05",
+            "ART-0053-C06"
           ]
         },
         "internal_coherence": {
-          "level": "partial",
-          "reason": "The source scopes support separate water-safety and discharge considerations.",
+          "level": "adequate",
+          "reason": "The hypothetical flow and solute equations conserve mass under the stated boundary.",
           "claims": [
-            "ART-0053-C02",
-            "ART-0053-C03",
-            "ART-0053-C04"
+            "ART-0053-C06"
           ]
         },
         "evidence_or_proof": {
           "level": "partial",
-          "reason": "Public descriptions support the bounded claims. No plant data or permit was examined.",
+          "reason": "DOE defines volume recovery and the illustrative balance is derived. No plant data were assessed.",
           "claims": [
-            "ART-0053-C02",
-            "ART-0053-C03",
-            "ART-0053-C04"
+            "ART-0053-C05",
+            "ART-0053-C06"
           ]
         },
         "literature_coverage": {
@@ -2578,10 +2571,10 @@
         },
         "scope_limitations": {
           "level": "adequate",
-          "reason": "No facility approval or design validation is claimed.",
+          "reason": "The example excludes additional streams and makes no design or permit determination.",
           "claims": [
             "ART-0053-C03",
-            "ART-0053-C04"
+            "ART-0053-C06"
           ]
         }
       },

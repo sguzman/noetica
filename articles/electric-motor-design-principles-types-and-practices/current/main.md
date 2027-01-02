@@ -113,3 +113,18 @@ AI-assisted review of public standard descriptions. The full standards and eithe
 | ART-0054-C01 | supported | [IEC 60034-1:2026](https://webstore.iec.ch/en/publication/89961) excludes rotating electric machines for rail and road vehicles. | Rating and performance scope | The machine is classified by its actual application. | Vehicle applications may require other standards. | No product classification or compliance decision was made. |
 | ART-0054-C02 | supported | [IEC 60034-2-1:2024](https://webstore.iec.ch/en/publication/67756) covers methods for determining losses and efficiency and excludes traction-vehicle machines. | Test-method scope | The machine falls within the stated scope. | A test method for one class may not apply to a vehicle traction motor. | No efficiency or test result was established. |
 | ART-0054-C03 | supported | [IEC 61800-5-1:2022’s published scope](https://mycatalogo.ceinorme.it/iec/item/iec_112292?sso=y) addresses drive-system hazards and excludes driven equipment except at interfaces. | Drive-system safety | The drive is within the standard’s defined scope. | A drive evaluation does not validate the driven equipment. | No system safety assessment or certification was performed. |
+
+## Motor and drive boundaries — 2027-01-02
+
+The public description of [IEC 61800-9-2:2023+AMD1:2025](https://webstore.iec.ch/en/publication/111276) identifies efficiency indicators and classification procedures for drive modules, power drive systems and motor starters. It also identifies the speed and torque profile and operating points over time as relevant to system efficiency. The public description does not certify a particular installation.
+
+Consider a hypothetical steady motoring operating point. Suppose a drive is 95% efficient and the motor is 90% efficient at the resulting input. With 10 kW entering the drive, 9.5 kW enters the motor and 8.55 kW reaches the shaft. The drive loss is 0.5 kW and the motor loss is 0.95 kW. The combined efficiency is 0.95 × 0.90 = 0.855, or 85.5%. The power balance is 10 = 8.55 + 0.95 + 0.5 kW.
+
+This calculation assumes consistent power boundaries, no additional auxiliary loads and no energy accumulation. It does not describe starting, regeneration or a duty cycle. Efficiency over a varying load is the ratio of total output energy to total input energy over the chosen interval. An unweighted average of point efficiencies need not give that ratio. These inputs are invented and do not represent a tested motor.
+
+### Assessment record
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0054-C04 | supported | [IEC’s public consolidated-edition description](https://webstore.iec.ch/en/publication/111276) identifies drive-system efficiency indicators and classification procedures. | Published standard scope | The listed equipment falls within the standard’s scope. | A component classification does not determine application energy use. | The full standard and any product were not evaluated. |
+| ART-0054-C05 | derived | The hypothetical drive and motor deliver 8.55 kW from 10 kW, giving 85.5% combined efficiency. | One steady motoring point | Efficiencies apply at the same operating point and auxiliary loads are excluded. | A varying duty cycle requires energy accounting across time. | No measured motor or drive performance is claimed. |

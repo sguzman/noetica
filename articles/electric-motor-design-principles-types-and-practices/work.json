@@ -25,10 +25,10 @@
   "source_date_note": "Inherited report dated 2026-03-18; current edition dated 2026-12-12.",
   "rights": "CC0-1.0 declared in inherited metadata; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.1",
+  "revision": "0.2.2",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "AI-assisted bounded review of public standard scopes. No design or application has been validated.",
+  "review": "AI-assisted bounded review of public standard scopes and an illustrative efficiency calculation. No design or application has been validated.",
   "related_articles": [
     "ART-0055"
   ],

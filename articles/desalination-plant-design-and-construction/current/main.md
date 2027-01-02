@@ -174,3 +174,26 @@ AI-assisted review of official guidance and public program descriptions. No plan
 | ART-0053-C02 | supported | [WHO’s 2026 publication record](https://www.who.int/publications/i/item/9789240121225) identifies the fourth edition incorporating three addenda and describes a framework for water safety. | Global guidance | WHO guidance informs national standards and local assessment. | Guidance does not by itself establish a jurisdiction’s legal limits. | No site water-quality data were reviewed. |
 | ART-0053-C03 | supported | [California’s Ocean Plan desalination program](https://www.waterboards.ca.gov/water_issues/programs/ocean/desalination/) describes provisions for seawater intakes and brine discharges. | California seawater facilities | The proposed facility falls under the applicable Ocean Plan provisions. | Other locations and brackish-water projects may have different requirements. | No individual permit or project-specific mitigation decision was reviewed. |
 | ART-0053-C04 | supported | [EPA’s NPDES overview](https://www.epa.gov/npdes/npdes-permit-basics) describes permit requirements for point-source pollutant discharges to waters of the United States. | U.S. discharge permitting | The discharge meets the relevant statutory and regulatory definitions. | A different disposal route may trigger different authorities or no NPDES permit. | Jurisdiction and permit conditions require case-specific review. |
+
+## Recovery and salt balance — 2027-01-02
+
+The [U.S. Department of Energy’s laboratory water guidance](https://www.energy.gov/cmei/femp/best-management-practice-12-laboratory-and-medical-equipment) defines recovery as the volume of filtered purified water divided by the feed-water volume. Its discussion concerns laboratory and medical equipment. A volume recovery figure alone does not establish water quality, environmental acceptability or a suitable operating point.
+
+For a hypothetical steady two-outlet boundary, let F, P and B be the feed, product and concentrate **mass** flow rates. Let xF, xP and xB be the corresponding dissolved-solute mass fractions. Assume no accumulation, reaction, added material or other outlet. Conservation gives
+
+```text
+F = P + B
+F xF = P xP + B xB
+xB = (F xF - P xP) / (F - P), for F > P
+```
+
+For illustration only, take F = 1,000 kg/h, P = 600 kg/h, xF = 0.035 and xP = 0.0005. Then B = 400 kg/h. The feed carries 35 kg/h of solute and the product carries 0.3 kg/h. The remaining 34.7 kg/h gives xB = 0.08675, or 8.675% by mass. The mass recovery is 60%. It equals the volumetric recovery only if the feed and product densities are equal. These invented values are not a plant estimate or a feasible operating recommendation.
+
+The balance cannot predict membrane performance, chemical precipitation, treatment losses or discharge impacts. A wider boundary must account for other streams and any accumulation. A concentration alone also cannot establish receiving-water exposure.
+
+### Assessment record
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0053-C05 | supported | [DOE guidance](https://www.energy.gov/cmei/femp/best-management-practice-12-laboratory-and-medical-equipment) defines recovery by purified-water volume relative to feed volume. | Laboratory water guidance | Both volumes use the same time interval. | Mass and volume recovery can differ with density. | No site recovery was measured. |
+| ART-0053-C06 | derived | The two conservation equations give 400 kg/h concentrate at 8.675% solute for the stated inputs. | Hypothetical mass balance | Steady state, conserved solute and exactly two outlets. | Additional streams or precipitation change the balance. | No process feasibility or environmental conclusion follows. |

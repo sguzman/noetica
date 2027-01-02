@@ -25,9 +25,9 @@
   "source_date_note": "Inherited report dated 2026-04-11; the current edition is a safety-scoped conceptual review dated 2026-12-12.",
   "rights": "CC0-1.0 declared in inherited metadata; no external diagrams or assets imported; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.3.1",
+  "revision": "0.3.2",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "AI-assisted bounded review of selected public guidance and standards scopes. No engineering validation or independent review has been performed.",
+  "review": "AI-assisted bounded review of selected public guidance and standards scopes, with an illustrative mass balance. No engineering validation or independent review has been performed.",
   "next_action": "Obtain qualified independent review of any proposed design, safety case and jurisdiction-specific requirements."
 }

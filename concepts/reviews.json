@@ -3206,6 +3206,69 @@
       "kind": "related",
       "reason": "A proposed right arising from compulsory payment can motivate fiscal review. Whether legal standing exists depends on the applicable rules and may differ from the moral argument.",
       "status": "provisional"
+    },
+    {
+      "a": "epistemic-debt",
+      "b": "false-precision",
+      "kind": "related",
+      "reason": "Unsupported exactness can disguise justification still owed. A claim can owe justification without presenting any precise figure.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-debt",
+      "b": "epistemic-state",
+      "kind": "distinction",
+      "reason": "A state records confidence and accessible evidence. Debt concerns the gap between the support available and the confidence requested.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-debt",
+      "b": "epistemic-review",
+      "kind": "related",
+      "reason": "Review can identify or reduce a justification gap. Reopening a claim does not itself supply the missing support.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-debt",
+      "b": "epistemic-maturity",
+      "kind": "distinction",
+      "reason": "Maturity describes development of support and testing. Debt depends on the strength of the claim being made, so even a developed idea may be presented too confidently.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-debt",
+      "b": "epistemic-immunity",
+      "kind": "related",
+      "reason": "Exemption from scrutiny can allow a justification gap to persist. An unsupported claim need not be protected from scrutiny.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-state",
+      "b": "epistemic-maturity",
+      "kind": "distinction",
+      "reason": "A state describes what is believed and supported at a time. Maturity concerns development of an idea's support and testing over time.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-state",
+      "b": "provenance-of-belief",
+      "kind": "distinction",
+      "reason": "Present confidence and accessible evidence differ from the history of how a belief formed. That history may include evidence no longer accessible.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-maturity",
+      "b": "epistemic-review",
+      "kind": "related",
+      "reason": "Review can assess the development of an idea's support. A single review does not establish that the idea is mature or true.",
+      "status": "provisional"
+    },
+    {
+      "a": "epistemic-debt",
+      "b": "epistemic-submission",
+      "kind": "distinction",
+      "reason": "Willingness to let evidence overturn a model does not discharge its justification debt. A reasoner can accept correction while support remains incomplete.",
+      "status": "provisional"
     }
   ]
 }
