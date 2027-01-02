@@ -2,9 +2,9 @@
 
 ## Argument in brief
 
-Oliver Heaviside is often introduced through a cluster of heroic simplifications: the self-taught telegraphist who compressed Maxwell's twenty equations into four, invented operational calculus, made long-distance telephony possible, and somehow anticipated half of twentieth-century physics. Each claim contains a real achievement. Put together carelessly, however, they turn Heaviside into a Victorian wizard and obscure what actually made his work important.
+Accounts of Oliver Heaviside often emphasize his reformulation of Maxwell’s equations, operational calculus and work on signal transmission. These contributions arose in different mathematical and institutional contexts. Their relationship is clearer when each is distinguished from later developments.
 
-His deepest contribution was more coherent and more interesting:
+The central argument of this article is that Heaviside developed mathematical methods that connected electromagnetic field theory with the engineering of signals.
 
 > **Heaviside built mathematical machinery that made electromagnetic field theory usable for the engineering of signals.**
 
@@ -16,7 +16,7 @@ Second, he used that field-centered viewpoint to attack the practical problem he
 
 Third, Heaviside developed an operational calculus that turned differential equations for circuits and fields into algebraic expressions involving an operator such as `p = d/dt`. His rules were powerful before their mathematical foundations were secure. Later work connected parts of his procedure to integral equations, Laplace-transform methods, Fourier analysis, and other rigorous operational calculi. The historically accurate lesson is therefore not that Heaviside discovered a secretly complete Laplace transform decades early. It is that he created an engineering calculus whose successful symbolic rules forced later mathematicians to explain why they worked and where they did not.
 
-Seen this way, Heaviside is not best understood as a romantic rebel against rigor. He was a mathematical engineer working at an unusually fertile boundary: **field theory supplied the physics, telecommunication supplied the problems, and symbolic manipulation supplied the speed**.
+Heaviside’s work connected field theory, practical problems in telecommunications and symbolic methods for calculation.
 
 ## From telegraph clerk to Maxwellian
 
@@ -28,7 +28,7 @@ Maxwell's *Treatise on Electricity and Magnetism* appeared in 1873. Heaviside st
 
 His institutional position remained unusual. He worked largely outside a university or laboratory appointment, publishing extensively in *The Electrician* and other technical journals. Yet “outsider” should not be confused with “unrecognized crank.” By 1891 he was elected a Fellow of the Royal Society. His surviving [certificate of election](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=EC%2F1891%2F13&src=CalmView.Catalog) praises precisely his application of higher mathematics to Maxwell's electromagnetic wave theory and lists work on induction, waves, signalling, conductance operators, self-induction, and Maxwell's equations. In 1922 the IET awarded him its first Faraday Medal.
 
-The productive tension in his career was therefore not **genius versus everybody else**. It was a conflict among institutions, styles of proof, engineering priorities, and mathematical languages.
+His career illustrates tensions among institutional recognition, standards of proof, engineering priorities and mathematical notation.
 
 ## What Heaviside actually did to Maxwell's theory
 
