@@ -114,6 +114,12 @@ ART-0014 checks the 1975 housing survey comparison and the BLS historical union-
 
 The modeling and representation review adds eight provisional public pairs covering declarations, predicates, changes of depiction and communicated meaning. No implementation or viewer response was validated.
 
+## Build and test checkpoint — 2027-01-02
+
+The [catalog synchronization deployment](https://github.com/sguzman/noetica/actions/runs/53307691089) and [historical review deployment](https://github.com/sguzman/noetica/actions/runs/53309077318) each completed build and deploy successfully. The [modeling and representation commit](https://github.com/sguzman/noetica/commit/2d221ce9b580643547a06a9199fd6b88dcc94fad) has 500 provisional concept pairs. Its [workflow](https://github.com/sguzman/noetica/actions/runs/53309229726) was queued at the last check.
+
+A local Python 3.13 and markdown-it-py 3.0 build passed with 103 article pages, 165 research items and 912 concepts. Site checks passed, as did 59 unit tests and the committed relationship-audit comparison. Nix was not available for this local run. The latest checkpoint commit requires separate deployment verification.
+
 ## Next work
 
 1. Verify the latest Actions build and deployment. A repository commit alone does not establish deployment.
