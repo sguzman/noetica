@@ -2510,6 +2510,196 @@
         }
       },
       "generative_potential": "An application-specific comparison could identify which test methods and safety requirements apply."
+    },
+    "ART-0053": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Published drinking-water guidance and discharge-permitting scope in the desalination overview.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes global guidance from jurisdictional permitting.",
+          "claims": [
+            "ART-0053-C02",
+            "ART-0053-C03",
+            "ART-0053-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The source scopes support separate water-safety and discharge considerations.",
+          "claims": [
+            "ART-0053-C02",
+            "ART-0053-C03",
+            "ART-0053-C04"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Public descriptions support the bounded claims. No plant data or permit was examined.",
+          "claims": [
+            "ART-0053-C02",
+            "ART-0053-C03",
+            "ART-0053-C04"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "WHO, California and EPA records are identified. Local requirements remain outside the check.",
+          "claims": [
+            "ART-0053-C02",
+            "ART-0053-C03",
+            "ART-0053-C04"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No comparison of original process contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Alternative disposal routes may trigger different requirements.",
+          "claims": [
+            "ART-0053-C04"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "No facility approval or design validation is claimed.",
+          "claims": [
+            "ART-0053-C03",
+            "ART-0053-C04"
+          ]
+        }
+      },
+      "generative_potential": "A site-specific review could compare applicable permits with a defined project boundary."
+    },
+    "ART-0056": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "The dated federal rescheduling procedure and IRS transition guidance described in the cannabis regulation article.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The draft distinguishes a recommended decision from a final rule and separates tax treatment from scheduling.",
+          "claims": [
+            "ART-0056-C03",
+            "ART-0056-C04",
+            "ART-0056-C05"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The transition guidance is treated as conditional on the relevant activities.",
+          "claims": [
+            "ART-0056-C04",
+            "ART-0056-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The cited order and notice support the limited procedural and tax statements.",
+          "claims": [
+            "ART-0056-C03",
+            "ART-0056-C04",
+            "ART-0056-C05"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected federal documents are checked. The full state and local record remains open.",
+          "claims": [
+            "ART-0056-C03",
+            "ART-0056-C04",
+            "ART-0056-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of legal commentary was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Mixed activities can change the tax analysis. The notice specifies conditions for separate businesses.",
+          "claims": [
+            "ART-0056-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The procedural dates do not predict a final outcome. The review is dated.",
+          "claims": [
+            "ART-0056-C03",
+            "ART-0056-C04"
+          ]
+        }
+      },
+      "generative_potential": "A later review could track the final administrative disposition and changes to guidance."
+    },
+    "ART-0049": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected U.S. market-control milestones in the history of quantitative finance.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The account distinguishes one enforcement finding from the scope of two regulatory measures.",
+          "claims": [
+            "ART-0049-C01",
+            "ART-0049-C02",
+            "ART-0049-C03"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The examples support the historical sequence without claiming universal industry practice.",
+          "claims": [
+            "ART-0049-C01",
+            "ART-0049-C02",
+            "ART-0049-C03"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Agency records identify the events. Their broader effects were not measured.",
+          "claims": [
+            "ART-0049-C01",
+            "ART-0049-C02",
+            "ART-0049-C03"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "The selected regulatory records do not constitute a full history of market controls.",
+          "claims": [
+            "ART-0049-C02",
+            "ART-0049-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with other histories was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "One enforcement matter cannot establish the prevalence of control failures.",
+          "claims": [
+            "ART-0049-C01"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The account separates original adoption from subsequent amendments.",
+          "claims": [
+            "ART-0049-C02",
+            "ART-0049-C03"
+          ]
+        }
+      },
+      "generative_potential": "A comparative history could trace how later amendments changed the scope of controls."
     }
   }
 }
