@@ -124,3 +124,14 @@ Institutional labels are evidence about naming and organization, not sufficient 
 The original text and metadata remain immutable in the legacy directory. Its primary and secondary bibliography, annotated timeline and extended profiles remain available there. Seven targeted indexed records were checked for the specific corrections above; the underlying full texts, translated quotations and complete bibliography were not audited. Claims of widespread usage, national differentiation and institutional causation remain hypotheses. Five related manuscripts were compared by normalized six-token shingles after URL removal; maximum Jaccard similarity was below 0.00020. The inherited cover reference was not listed in the pinned inventory and no image was copied.
 
 This working draft preserves the central question: how did analysis become at once a method, a collection of mathematical techniques, and an institutionally recognizable discipline? It does not present that interpretive thesis as a completed quantitative history of terminology.
+
+## Two dated source checks — 2027-01-02
+
+The [Euler Archive record](https://scholarlycommons.pacific.edu/euler-works/101/) dates volume 1 of *Introductio in analysin infinitorum* to 1748. Its account describes functions and infinite expressions as central to that work. This supports the bibliographic date and the example of usage, without establishing how quickly other mathematicians adopted the terminology.
+
+The [SIAM issue record](https://epubs.siam.org/toc/sjmaah/1/1) identifies volume 1, issue 1 of the *SIAM Journal on Mathematical Analysis* as 1970. A journal title demonstrates an institutional use of the word. It cannot by itself date the origin of analysis as a discipline or establish a uniform curriculum.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0082-C01 | supported | The Euler Archive dates the first *Introductio* volume to 1748. | Publication record | The record identifies volume 1. | The written date differs from publication. | No reception history was checked. |
+| ART-0082-C02 | supported | SIAM dates its journal's first volume and issue to 1970. | Journal issue identity | The issue record is read as a publication date. | Other venues used the term earlier. | A title alone cannot establish disciplinary consensus. |

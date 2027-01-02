@@ -46,9 +46,9 @@
   "source_date_note": "The canonical inherited report's quantitative snapshot largely ends in mid-2025; this edition is explicitly a historical 2018–2025 case study, not a current audience ranking.",
   "rights": "CC0-1.0 declared in both inherited metadata packages; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Two inherited reports were compared and found to be near-identical (six-word shingle Jaccard 0.99948); the longer/newer 'hasan' report is canonical and the other is retained as an alternate. Current edition removes undated/outdated metrics, self-selected audience demographics, unsupported platform-bias claims, causal claims linking controversy to growth and weakly sourced characterizations. No current popularity data collected.",
-  "next_action": "If updated beyond 2025, rebuild all metrics from timestamped TwitchTracker, SullyGnome and StreamsCharts observations; define each measure, avoid treating followers as unique viewers, and require representative audience or official platform data for demographic and enforcement claims."
+  "review": "AI-assisted review of metric definitions and a bounded comparison with Pew's sampling frame. No historical channel metrics or audience effects verified.",
+  "next_action": "Collect dated historical measurements and comparable source records before making quantitative or causal claims."
 }

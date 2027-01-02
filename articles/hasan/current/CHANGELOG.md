@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Checked current Twitch metric definitions and the Pew sampling frame. Added a hypothetical viewer-hours example and historical limits.
+
 ## 0.2.0 — 2026-12-12
 
 - Compared the inherited “hasan” and “hasanabi-popularity-analysis” reports; six-word-shingle Jaccard similarity is approximately 0.99948. Retained the longer/newer “hasan” report as canonical and the second as an immutable alternate, not a separate article.

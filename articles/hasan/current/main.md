@@ -166,3 +166,17 @@ This case study is therefore best understood as an analysis of platform-native p
 This is an AI-assisted historical reconstruction of the inherited February 12, 2026 report. A second inherited report, “HasanAbi Popularity Analysis,” was compared against it and retained as an alternate source rather than imported as a separate article; the two texts have a six-word-shingle Jaccard similarity of approximately 0.99948.
 
 The current edition narrows its quantitative scope to a historical 2018–2025 case study and removes stale follower/watch-time figures, self-selected audience demographics, weakly sourced allegations, unsupported platform-bias claims and causal claims that controversy drives growth. No current channel metrics, audience survey, income estimate or platform enforcement audit was performed.
+
+## Measurement source review — 2027-01-02
+
+Twitch's [analytics overview](https://help.twitch.tv/s/article/channel-analytics?language=en_US) distinguishes live views from unique viewers over a selected period. Its [stream summary](https://help.twitch.tv/s/article/stream-summary?language=en_US) presents average, maximum and unique viewers separately. These current descriptions are useful for defining a proposed measure. They do not establish which definitions applied throughout 2018–2025.
+
+For a hypothetical example, a two-hour stream averaging 60 concurrent viewers represents approximately 120 viewer-hours if the average is time-weighted. It could reflect many short visits or fewer long visits. Neither the unique audience nor any political effect follows from that figure. Actual platform calculations and filtering require their own documentation.
+
+[Pew's 2024 methodology](https://www.pewresearch.org/journalism/2024/11/18/news-influencers-methodology/) defines a news-influencer sample using five named social platforms. Twitch is not one of those five. The study therefore cannot supply a representative sample of this creator's Twitch audience. Nor does this observation establish whether the creator appeared in a different part of the study.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0058-C01 | supported | Twitch's analytics documentation separates live views and unique viewers. | Current documentation | Platform terms are read as documented. | Historical definitions can change. | No historical channel measurements were retrieved. |
+| ART-0058-C02 | derived | Two hours times a time-weighted mean of 60 gives 120 viewer-hours. | Hypothetical example | The average is time-weighted over the full interval. | Different audience patterns yield the same total. | No unique count or persuasion estimate follows. |
+| ART-0058-C03 | supported | Pew's sample definition lists Facebook, Instagram, TikTok, X and YouTube. | 2024 study design | The listed platforms define the account collection. | Cross-platform creators can still be included. | This is not a Twitch audience sample. |

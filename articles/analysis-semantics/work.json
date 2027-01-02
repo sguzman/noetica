@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party quotations and cover provenance not independently audited; referenced cover not listed in pinned inventory.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Bounded section-level screening of timeline, chronological narrative, glossary, profiles, method atlas, textbooks, institutions and bibliography. Five related pinned texts distinct; seven indexed source records checked. Corrected Newton and Bolzano chronology and qualified Cauchy–Weierstrass narrative; first SIAM volume dated 1970. No independent full corpus, primary-text or quantitative institutional audit.",
+  "review": "Bounded section-level screening of timeline, chronological narrative, glossary, profiles, method atlas, textbooks, institutions and bibliography. Five related pinned texts distinct; seven indexed source records checked. Corrected Newton and Bolzano chronology and qualified Cauchy–Weierstrass narrative; first SIAM volume dated 1970. No independent full corpus, primary-text or quantitative institutional audit. Two dated publication records were rechecked.",
   "related_articles": [
     "ART-0081",
     "ART-0031"

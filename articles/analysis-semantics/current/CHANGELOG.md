@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Added bounded claims for the Euler Archive and SIAM publication dates.
+
 ## 0.2.0 — 2026-12-13
 
 - Preserved both source blobs and inherited published metadata; assigned provisional working-draft status to current reconstruction.
