@@ -53,9 +53,9 @@
   },
   "rights": "CC0-1.0 per inherited text metadata; third-party quotation rights not independently reassessed. Unverified cover excluded.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Canonical source selected from published legacy variant; alternate conversion used for readable table. Full normalized body token sequence and 228 ordered URLs match. Historical claims and quotations remain unaudited; journal chronology flagged.",
-  "next_action": "Verify primary-text quotations, dates, reception claims and historical interpretations; reconcile journal closing chronology; review related early-socialism survey; replace inherited conversion bibliography with verified source records."
+  "review": "AI-assisted bounded historical source review. Remaining chronology, quotations and source claims require independent verification.",
+  "next_action": "Check original periodical issues and remaining historical quotations against dated editions."
 }

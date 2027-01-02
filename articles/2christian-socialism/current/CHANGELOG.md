@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Corrected the college reference and bounded the inconsistent journal chronology.
+
 ## 0.2.0 — 2026-12-12
 
 - Selected the published Christian Socialism package as canonical identity; preserved both original Markdown bodies and metadata exactly. Neither source has a changelog.

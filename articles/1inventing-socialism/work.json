@@ -32,9 +32,9 @@
   },
   "rights": "CC0-1.0 per inherited text metadata; third-party quotation and translation rights not independently reassessed. Unverified cover excluded.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Structural normalization and targeted evidentiary qualification. Priority claims and quotations remain provisional; 1831 journal conflict and Cabet secondary-source attribution flagged. No independent historical source audit.",
-  "next_action": "Verify early English and French attestations separately for socialism/socialist/socialisme/socialiste; authenticate 1831 journal and author, check Deville attribution and Cabet edition details, verify quotations/translations against primary sources, compare related intellectual history reports."
+  "review": "AI-assisted bounded historical source review. Remaining chronology, quotations and source claims require independent verification.",
+  "next_action": "Check original periodical issues and remaining historical quotations against dated editions."
 }

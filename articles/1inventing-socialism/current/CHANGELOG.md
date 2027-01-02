@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Separated the Le Semeur and Le Globe reports and corrected the attribution of Grünberg’s 1909 study.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved both original text blobs; no inherited changelog at pinned source.
