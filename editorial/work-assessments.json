@@ -3010,6 +3010,263 @@
         }
       },
       "generative_potential": "A distributional comparison could clarify which households benefited from the expansion."
+    },
+    "ART-0013": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected historical transmission and reception claims in the Puritan genealogy.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The discussion distinguishes textual transmission, delivery and later reception.",
+          "claims": [
+            "ART-0013-C05",
+            "ART-0013-C06",
+            "ART-0013-C07"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The account allows several channels of reform rather than a single descent.",
+          "claims": [
+            "ART-0013-C01",
+            "ART-0013-C04",
+            "ART-0013-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Selected records support specific reception claims. The wider causal genealogy remains provisional.",
+          "claims": [
+            "ART-0013-C02",
+            "ART-0013-C04",
+            "ART-0013-C05",
+            "ART-0013-C06"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Historical scholarship and institutional records are identified. The bibliography is not fully checked.",
+          "claims": [
+            "ART-0013-C01",
+            "ART-0013-C03",
+            "ART-0013-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of originality was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The reception account allows earlier appropriations and competing historical explanations.",
+          "claims": [
+            "ART-0013-C05",
+            "ART-0013-C07"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The circumstances of delivery remain disputed and textual transmission is bounded.",
+          "claims": [
+            "ART-0013-C06",
+            "ART-0013-C07"
+          ]
+        }
+      },
+      "generative_potential": "Further manuscript and reception research could clarify disputed details."
+    },
+    "ART-0064": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected fiscal and labor-market claims and hypothetical comparisons in the migration-policy article.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The text distinguishes fiscal transfers, employer advantages and worker mobility.",
+          "claims": [
+            "ART-0064-C01",
+            "ART-0064-C04"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The fixed-hours calculation and the policy comparison use different assumptions.",
+          "claims": [
+            "ART-0064-C04",
+            "ART-0064-C05"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "The cited records support bounded statements. Neither hypothetical example estimates an actual effect.",
+          "claims": [
+            "ART-0064-C01",
+            "ART-0064-C02",
+            "ART-0064-C03",
+            "ART-0064-C05"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected syntheses and one historical study are identified. Current legal rules remain open.",
+          "claims": [
+            "ART-0064-C01",
+            "ART-0064-C02",
+            "ART-0064-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison of original contributions was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "The historical study and the example allow for adjustment and selection.",
+          "claims": [
+            "ART-0064-C03",
+            "ART-0064-C05"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The examples distinguish wage costs from fiscal transfers and state causal assumptions.",
+          "claims": [
+            "ART-0064-C04",
+            "ART-0064-C05"
+          ]
+        }
+      },
+      "generative_potential": "A policy-specific study could identify the incidence of a defined intervention."
+    },
+    "ART-0023": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "Selected examples and a proposed comparison of psychoanalytic attributions in public commentary.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The design defines eligible passages before coding explicit attribution.",
+          "claims": [
+            "ART-0023-C01",
+            "ART-0023-C02",
+            "ART-0023-C07"
+          ]
+        },
+        "internal_coherence": {
+          "level": "adequate",
+          "reason": "The paired example follows the stated denominators.",
+          "claims": [
+            "ART-0023-C06",
+            "ART-0023-C07"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Commentary illustrates usage. The numerical example is hypothetical and no corpus was tested.",
+          "claims": [
+            "ART-0023-C01",
+            "ART-0023-C02",
+            "ART-0023-C07"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Related studies are identified. Their constructs differ from psychoanalytic attribution.",
+          "claims": [
+            "ART-0023-C03",
+            "ART-0023-C04",
+            "ART-0023-C05"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic originality comparison was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Genre, topic and speaker dependence can complicate the comparison.",
+          "claims": [
+            "ART-0023-C06",
+            "ART-0023-C07"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The proposed test does not infer individual motives or diagnoses.",
+          "claims": [
+            "ART-0023-C06",
+            "ART-0023-C07"
+          ]
+        }
+      },
+      "generative_potential": "A preregistered corpus study could test the proposed asymmetry."
+    },
+    "ART-0027": {
+      "date": "2027-01-02",
+      "reviewer": "AI-assisted editorial review. Independent review has not been performed.",
+      "scope": "The proposed literary taxonomy and selected scholarly and critical source descriptions.",
+      "axes": {
+        "definitional_precision": {
+          "level": "adequate",
+          "reason": "The three proposed criteria and unresolved cases are distinguished.",
+          "claims": [
+            "ART-0027-C06",
+            "ART-0027-C07"
+          ]
+        },
+        "internal_coherence": {
+          "level": "partial",
+          "reason": "The classification rule is consistent with treating supporting features separately.",
+          "claims": [
+            "ART-0027-C06",
+            "ART-0027-C07"
+          ]
+        },
+        "evidence_or_proof": {
+          "level": "partial",
+          "reason": "Publisher and reviewer descriptions support limited context. The taxonomy remains interpretive.",
+          "claims": [
+            "ART-0027-C01",
+            "ART-0027-C04",
+            "ART-0027-C05",
+            "ART-0027-C07"
+          ]
+        },
+        "literature_coverage": {
+          "level": "partial",
+          "reason": "Selected sources describe Gothic and trauma studies. Full arguments were not reviewed.",
+          "claims": [
+            "ART-0027-C01",
+            "ART-0027-C02",
+            "ART-0027-C03"
+          ]
+        },
+        "originality": {
+          "level": "unassessed",
+          "reason": "No systematic comparison with all neighboring categories was performed.",
+          "claims": []
+        },
+        "counterarguments": {
+          "level": "partial",
+          "reason": "Alternative Gothic and trauma readings may explain the examples as well.",
+          "claims": [
+            "ART-0027-C06",
+            "ART-0027-C07"
+          ]
+        },
+        "scope_limitations": {
+          "level": "adequate",
+          "reason": "The rule is conditional on the proposed criteria and makes no clinical diagnosis.",
+          "claims": [
+            "ART-0027-C07"
+          ]
+        }
+      },
+      "generative_potential": "Independent readings could test whether the criteria distinguish the proposed cases."
     }
   }
 }
