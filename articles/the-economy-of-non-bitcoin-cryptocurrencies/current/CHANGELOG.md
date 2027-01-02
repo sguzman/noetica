@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.3.2 — 2027-01-01
+
+- Replaced the broken relative legacy-report link with the pinned source URL after the full site link check.
+
 ## 0.3.1 — 2027-01-01
 
 - Restored the last intact seven-section working body from Git history after an accidental placeholder overwrite. Retained the bounded SEC check and added its claim record.
