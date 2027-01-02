@@ -45,3 +45,12 @@ Stacks Project complexes and filtered-complex spectral sequence sections checked
 A chain complex has successive differentials whose composition is zero. The Stacks Project gives definitions of complexes and their morphisms. [Stacks Project: complexes](https://stacks.math.columbia.edu/tag/010V).
 
 Historical priority and advanced applications remain unchecked.
+
+## Bounded mathematical review — 2027-01-01
+
+AI-assisted checks of selected definitions. Let d_n map C_n to C_(n−1) and assume d_n d_(n+1) = 0. If y = d_(n+1)(x), then d_n(y) = 0. Hence im(d_(n+1)) is contained in ker(d_n), and the quotient defining H_n is well-defined.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0090-C01 | derived | The inclusion of boundaries in cycles follows from the displayed zero composition. | Chain-complex homology | The maps are homomorphisms of the relevant groups or modules. | A sequence of arbitrary maps need not be a complex. | This checks the definition, not a particular computation. |
+| ART-0090-C02 | supported | The [Stacks Project treatment of filtered complexes](https://stacks.math.columbia.edu/tag/012K) gives spectral-sequence constructions and hypotheses. | Filtered complexes | Convergence is read with the hypotheses of the specific result. | A page or graded object alone need not identify the target object. | No application-specific convergence or extension problem was checked. |

@@ -32,10 +32,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review.",
+  "review": "AI-assisted bounded mathematical review. Historical and independent validation remain open.",
   "related_articles": [],
-  "next_action": "Audit original references and historical claims. Modern algebraic references checked for complexes and Ext. Historical chronology and advanced frontier claims require primary-text review."
+  "next_action": "Verify remaining theorem applications, historical attributions and inherited bibliography."
 }

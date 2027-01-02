@@ -24,10 +24,10 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; third-party material not independently cleared.",
   "imported": "2026-12-23",
-  "revision": "0.3.0",
+  "revision": "0.3.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Stacks Project complexes and filtered-complex spectral sequence sections checked. Historical attributions and advanced case studies need independent verification. One specific claim checked against Stacks Project: complexes; Historical priority and advanced applications remain unchecked.",
+  "review": "AI-assisted bounded mathematical review. Historical and independent validation remain open.",
   "related_articles": [],
-  "next_action": "Historical priority and advanced applications remain unchecked. Audit remaining bibliography and claims."
+  "next_action": "Verify remaining theorem applications, historical attributions and inherited bibliography."
 }

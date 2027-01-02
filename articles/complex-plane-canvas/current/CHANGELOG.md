@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-01
+
+- Specified contour hypotheses and added a coefficient-extraction derivation.
+
 ## 0.2.1 — 2027-01-01
 
 - Normalized mathematical notation for the site’s Markdown renderer. The change preserves the intended formulas and makes no new claim assessment.

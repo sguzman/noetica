@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Added a boundedness derivation and an explicit unbounded differentiation example.
+
 ## 0.2.0 — 2026-12-23
 
 - Preserved original text and metadata.

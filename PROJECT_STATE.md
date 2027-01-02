@@ -10,9 +10,9 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
-The catalog contains 103 works, 165 proposals and 912 concepts. All 103 bodies point to working copies. As of this checkpoint, 67 bodies contain at least one explicit claim ID. This count does not establish complete C05 review. C04 and C05 remain open for eligible drafts and unassessed claims.
+The catalog contains 103 works, 165 proposals and 912 concepts. All 103 bodies point to working copies. As of this checkpoint, 71 bodies contain at least one explicit claim ID. This count does not establish complete C05 review. C04 and C05 remain open for eligible drafts and unassessed claims.
 
-Recent bounded reviews covered ART-0031–0034, 0043, 0049, 0052–0055, 0057, 0059, 0061, 0063–0064, 0067, 0070–0072, 0074–0077, 0088, 0091–0092, 0097, 0101 and 0102. Corrections include mathematical hypotheses and award history, historical attributions, legal and study scope, engineering-standard exclusions and the SPJ code date. These checks do not establish independent validation.
+Recent bounded reviews covered ART-0031–0034, 0043, 0049, 0052–0055, 0057, 0059, 0061, 0063–0064, 0067, 0070–0072, 0074–0077, 0088, 0091–0092, 0097, 0101 and 0102. Mathematical derivations were added to ART-0086, 0090, 0099 and 0100. Corrections include mathematical hypotheses and award history, historical attributions, legal and study scope, engineering-standard exclusions and the SPJ code date. These checks do not establish independent validation.
 
 An integrity scan found ART-0103's editable body had been overwritten with a placeholder. Its last intact version was recovered from Git history. The build rejects empty and placeholder bodies and unexpected control bytes in editable text. The full site check also identified a broken legacy-report link, now replaced with a pinned source URL.
 
