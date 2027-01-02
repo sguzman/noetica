@@ -33,13 +33,13 @@
   },
   "rights": "CC0-1.0 declared in inherited metadata; cover image rights and third-party rights not independently verified.",
   "imported": "2026-12-13",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Two partial section-screening passes; indexed source checks establish ethical principles, article attribution, reported editorial defense and correction controversy. Unverified personal allegations, identifying details of a reportedly young user, and nonreproducible empirical claims excluded from current edition. Full source and privacy audit pending; cover source-only.",
+  "review": "AI-assisted bounded source review. No complete primary record or individual conduct finding was established.",
   "related_articles": [
     "ART-0040",
     "ART-0072"
   ],
-  "next_action": "Audit the dated original articles and corrections; review historical ethics-code versions and newsroom standards; validate or discard asserted sentiment research; complete source-by-source and privacy review."
+  "next_action": "Review remaining primary records and dated versions before making case-specific findings."
 }

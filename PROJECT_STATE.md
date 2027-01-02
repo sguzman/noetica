@@ -10,6 +10,8 @@ C06 label-only entries need authorized context. Do not release private Conceptar
 
 ## Current checkpoint
 
+ART-0072 and ART-0074 now distinguish source scope, allegations and bylines. The SPJ revision date was corrected to 2014. No individual misconduct finding was made.
+
 ART-0043 and ART-0070 now record bounded historical source checks. The intervention and labor comparisons remain hypotheses requiring further evidence.
 
 ART-0063 and ART-0067 now record bounded checks of administrative-law opinions, selected holdings and the NBER study’s reported result. Independent legal and empirical review remains open.

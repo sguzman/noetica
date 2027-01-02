@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-01
+
+- Checked selected source scopes and recorded bounded assessments. Corrected the SPJ code revision date to 2014.
+
 ## 0.2.0 — 2026-12-13
 
 - Preserved inherited Markdown and metadata.

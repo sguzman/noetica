@@ -45,3 +45,12 @@ Distinguish government restrictions on speech from private platform policies, an
 - [YouTube, statement on antisemitism policy](https://blog.youtube/inside-youtube/our-commitment-combat-antisemitism/)
 
 These links are inherited from the source, not newly inspected or certified. The full original manuscript and metadata remain preserved. No new factual adjudication, legal research, audience analysis or operational communications campaign was performed.
+
+## Bounded source review — 2027-01-01
+
+AI-assisted check of source scope. No video, individual court disposition or school budget was independently adjudicated.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0072-C01 | supported | [ABC7’s June 2017 report](https://abc7ny.com/post/mugshots-more-nj-couples-charged-with-welfare-fraud/2159354/) reports charges. | Historical news report | The report is evidence of what was alleged at that time. | Charges do not establish guilt. | Subsequent case dispositions were not checked. |
+| ART-0072-C02 | supported | [Pew’s April 2024 report](https://www.pewresearch.org/short-reads/2024/04/02/younger-americans-stand-out-in-their-views-of-the-israel-hamas-war/) describes a weighted survey of 12,693 U.S. adults fielded February 13–25. | National survey | The estimates concern the surveyed U.S. adult population. | The sample does not identify a particular creator’s audience. | No individual exposure or causal effect was measured here. |

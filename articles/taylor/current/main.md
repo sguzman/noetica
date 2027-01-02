@@ -8,7 +8,7 @@ The relevant questions concern identity disclosure, public interest, source prot
 
 ## Four ethical principles
 
-The [Society of Professional Journalists' Code of Ethics](https://www.spj.org/spj-code-of-ethics/) identifies four foundational principles: seek truth and report it, minimize harm, act independently, and be accountable and transparent. Apply these as analytical questions, not as a legal verdict. The four principles were retained in the 2026 revision; the applicable historical version and newsroom standards must be checked before evaluating earlier conduct.
+The [Society of Professional Journalists' Code of Ethics](https://www.spj.org/spj-code-of-ethics/) identifies four foundational principles: seek truth and report it, minimize harm, act independently, and be accountable and transparent. Apply these as analytical questions, not as a legal verdict. The SPJ page identifies its revision as September 6, 2014. The applicable newsroom standards must be checked before evaluating particular conduct.
 
 | Principle | Evidence to examine |
 |---|---|
@@ -58,3 +58,13 @@ A subsequent investigation should use a dated source corpus, an explicit inclusi
 ## Evidence limits
 
 This edition is based on two partial section-screening passes, not a complete sentence-level audit. Indexed checks covered the SPJ principles, the Metz byline, the Lorenz article byline, the reported editorial defense and two correction-controversy records. No full primary article revision-history audit, interview, database search or sentiment replication was performed. The original text remains preserved in the legacy package; the cover image remains source-only pending rights and provenance review. No finding of corruption, intentional deception or individual ethical liability is established.
+
+## Bounded source review — 2027-01-01
+
+AI-assisted check of published code, bylines and correction coverage. The review does not determine individual intent or responsibility.
+
+| ID | Status | Evidence | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0074-C01 | supported | The [SPJ code](https://www.spj.org/spj-code-of-ethics/) identifies a September 2014 revision and lists four principles. | Professional guidance | The code is an ethical framework. | A principle alone cannot determine whether a particular disclosure was justified. | Newsroom rules and historical versions require separate review. |
+| ART-0074-C02 | supported | The [Indian Express article](https://indianexpress.com/article/technology/tech-news-technology/slate-star-codex-silicon-valleys-safe-space-7191099/) credits Cade Metz; the [Washington Post article](https://www.washingtonpost.com/technology/2022/04/19/libs-of-tiktok-right-wing-media/) credits Taylor Lorenz. | Published bylines | Bylines identify the credited authors. | A byline does not establish an individual’s role in other reporting. | Editorial communications were not reviewed. |
+| ART-0074-C03 | supported | [TheWrap’s June 3 report](https://www.thewrap.com/washington-post-taylor-lorenz-column-youtubers/) describes a correction to the Post column. | Contemporary correction coverage | The report documents a correction dispute. | A correction does not by itself establish who caused the error. | The complete version history was not obtained. |
