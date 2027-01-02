@@ -68,6 +68,8 @@ ART-0034 received a targeted C04 pass on its summary, introduction and synthesis
 
 ## Verification
 
+The [corporate source review](https://github.com/sguzman/noetica/actions/runs/53303109181) and [objectivity normalization](https://github.com/sguzman/noetica/actions/runs/53303393874) completed build and deployment successfully. The latter commit’s six changed files matched the committed content.
+
 The [build and deployment for 361a1b6](https://github.com/sguzman/noetica/actions/runs/53299182977) completed successfully. All twelve changed files matched the committed content. ART-0053 and ART-0054 remain working drafts, and C06 now has 467 provisional public pair judgments.
 
 The work-assessment validator checked all 102 records against the current repository claim IDs. The narrative interpretation review adds nine provisional pairs, bringing C06 to 448.
