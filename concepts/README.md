@@ -45,3 +45,5 @@ The [epistemic relationship review](EPISTEMIC-RELATIONSHIP-REVIEW.md) records a 
 The [causal and evidential relationship review](CAUSAL-EVIDENCE-RELATIONSHIP-REVIEW.md) records additional provisional pair judgments.
 
 The [prestige and abundance review](PRESTIGE-RELATIONSHIP-REVIEW.md) records the conditions and limits of the proposed links.
+
+The [institutional relationships review](INSTITUTIONAL-RELATIONSHIP-REVIEW.md) records fifteen additional provisional pair judgments.

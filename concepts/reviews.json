@@ -2618,6 +2618,111 @@
       "kind": "related",
       "reason": "A recognized label may convey status while distinguishing few features. A certification mark can also communicate specific, verified qualities.",
       "status": "provisional"
+    },
+    {
+      "a": "contestability",
+      "b": "anti-domination",
+      "kind": "related",
+      "reason": "Meaningful review is one way to constrain domination. Anti-domination also concerns practical exit and other checks, so the two terms are not interchangeable.",
+      "status": "provisional"
+    },
+    {
+      "a": "contestability",
+      "b": "institutional-legibility",
+      "kind": "distinction",
+      "reason": "A record can make a person legible to an institution without giving that person an effective appeal. Review may expose errors in the categories used.",
+      "status": "provisional"
+    },
+    {
+      "a": "contestability",
+      "b": "managed-dependency",
+      "kind": "related",
+      "reason": "Review can limit a provider’s discretion over access when appeals are effective. Dependence can persist even with an appeal route.",
+      "status": "provisional"
+    },
+    {
+      "a": "institutional-legibility",
+      "b": "institutional-mediation",
+      "kind": "related",
+      "reason": "Records may help administer access through rules. Mediation can also operate through roles without detailed records, so legibility alone is insufficient.",
+      "status": "provisional"
+    },
+    {
+      "a": "institutional-legibility",
+      "b": "social-disembedding",
+      "kind": "related",
+      "reason": "Removing activity from an earlier setting can make it easier to record in standardized categories. Neither process necessarily produces the other.",
+      "status": "provisional"
+    },
+    {
+      "a": "institutional-mediation",
+      "b": "managed-dependency",
+      "kind": "failure-mode",
+      "reason": "Rule-based access can produce dependence when an institution controls withdrawal and alternatives are weak. Mediation can also increase access and exit options.",
+      "status": "provisional"
+    },
+    {
+      "a": "institutional-mediation",
+      "b": "political-domestication",
+      "kind": "related",
+      "reason": "Institutional channels can direct political activity into administrable forms. Some mediation expands participation, so the proposed domestication needs evidence of excluded alternatives.",
+      "status": "provisional"
+    },
+    {
+      "a": "state-legibility",
+      "b": "political-domestication",
+      "kind": "related",
+      "reason": "Administrative categories may help channel political activity. Legibility alone does not establish an intention or effect of political control.",
+      "status": "provisional"
+    },
+    {
+      "a": "decommodification",
+      "b": "anti-domination",
+      "kind": "related",
+      "reason": "Reducing reliance on market purchase may strengthen exit options. Eligibility rules can introduce other forms of discretionary power.",
+      "status": "provisional"
+    },
+    {
+      "a": "adaptive-continuity",
+      "b": "social-disembedding",
+      "kind": "contrast",
+      "reason": "Adaptive continuity preserves selected practices through change. Disembedding separates activities from former settings, although some practices can survive that separation.",
+      "status": "provisional"
+    },
+    {
+      "a": "adaptive-continuity",
+      "b": "anti-domination",
+      "kind": "related",
+      "reason": "Checks on power can guide which adaptations preserve agency. Continuity can also preserve unequal relationships, so the connection depends on the changes made.",
+      "status": "provisional"
+    },
+    {
+      "a": "adaptive-continuity",
+      "b": "institutional-mediation",
+      "kind": "related",
+      "reason": "Institutions can carry practices across changing conditions. Continuity can also occur informally, and mediation can alter what is preserved.",
+      "status": "provisional"
+    },
+    {
+      "a": "shift-dependency",
+      "b": "institutional-legibility",
+      "kind": "related",
+      "reason": "A transfer of reliance may make people visible to a new provider. Legibility is not necessary for every change of dependency.",
+      "status": "provisional"
+    },
+    {
+      "a": "defamilialization",
+      "b": "institutional-mediation",
+      "kind": "related",
+      "reason": "Public or other organized provision can reduce reliance on family support. The change depends on eligibility and actual access.",
+      "status": "provisional"
+    },
+    {
+      "a": "political-domestication",
+      "b": "managed-dependency",
+      "kind": "related",
+      "reason": "Control over access may be used to channel political activity, but dependency alone does not establish that political effect.",
+      "status": "provisional"
     }
   ]
 }
