@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Checked Coase's marginal comparison and the OSI field-of-use criterion against their source texts.
+
 ## 0.2.0 — 2026-12-12
 
 - Preserved inherited Markdown, metadata and LaTeX source byte-for-byte with exact source filenames and Git blob hashes; no inherited changelog exists in the pinned package.

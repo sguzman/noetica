@@ -31,10 +31,10 @@
   "source_date_note": "The TeX title page dates the manuscript 2023-06-24; accompanying Markdown metadata dates the package 2026-02-11. Their exact version chronology is not independently established.",
   "rights": "CC0-1.0 declared in inherited metadata; source contains no extended third-party quotations; independent rights review not performed.",
   "imported": "2026-12-12",
-  "revision": "0.2.0",
+  "revision": "0.2.1",
   "body": "current/main.md",
   "revision_history": "current/CHANGELOG.md",
-  "review": "Full inherited Markdown and LaTeX source and metadata inspected. Berle–Means, Coase, Jensen–Meckling and the Open Source Definition checked at catalog/abstract/official-definition level. AI-assisted conceptual reconstruction; no empirical comparative study or comprehensive literature review.",
+  "review": "Full inherited Markdown and LaTeX source and metadata inspected. Berle–Means, Coase, Jensen–Meckling and the Open Source Definition checked at catalog/abstract/official-definition level. AI-assisted conceptual reconstruction; no empirical comparative study or comprehensive literature review. Rechecked Coase's original argument and the OSI definition.",
   "related_articles": [
     "ART-0036",
     "ART-0039"

@@ -59,3 +59,14 @@ The inherited audience-specific rhetorical playbook is not carried into the curr
 The original narrative, metadata and bibliography were inspected. No new external source audit, archival investigation or quantitative replication was performed. All cited links are inherited locators. Three image assets are recorded by pinned hash and excluded pending provenance and visual verification; absolute filesystem paths and raw timeline/flowchart syntax are removed. The comparative table and conditional causal narrative replace the surrounding diagram explanations, not the original visuals.
 
 The original text and metadata remain immutable. The essay's broad causal claims, historical statistics and normative conclusions are distinguished from established findings. Further work should verify the historical cases, compare alternative explanations, and examine constitutional safeguards for both local autonomy and individual rights.
+
+## Two documentary checks — 2027-01-02
+
+[Orwell's essay](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/notes-on-nationalism/) explicitly distinguishes attachment to a place or way of life from a pursuit of prestige and power for a collective. His use of nationalism extends beyond nations. The distinction belongs to his argument and does not establish a universal definition.
+
+The [Office of the Historian's documentary note](https://history.state.gov/historicaldocuments/frus1919Parisv13/ch10subch1) dates the San Remo allocation of the A mandates to April 25, 1920. It identifies France for Syria and Britain for Mesopotamia and Palestine. The 1916 agreement and the later allocation are different documents. Neither date alone explains subsequent borders or conflict.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0078-C01 | supported | [Orwell's essay](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/notes-on-nationalism/) uses a distinction between patriotism and nationalism. | Author's terminology | The terms are interpreted in the essay's own sense. | Other authors define them differently. | No general consensus is established. |
+| ART-0078-C02 | supported | The [historical note](https://history.state.gov/historicaldocuments/frus1919Parisv13/ch10subch1) dates the San Remo mandate allocation to April 1920. | Documentary chronology | The note describes the allocation decision. | Implementation and boundaries developed separately. | No causal account of later conflict follows. |

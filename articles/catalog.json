@@ -1638,10 +1638,10 @@
       "source_date_note": "The TeX title page dates the manuscript 2023-06-24; accompanying Markdown metadata dates the package 2026-02-11. Their exact version chronology is not independently established.",
       "rights": "CC0-1.0 declared in inherited metadata; source contains no extended third-party quotations; independent rights review not performed.",
       "imported": "2026-12-12",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Full inherited Markdown and LaTeX source and metadata inspected. Berle–Means, Coase, Jensen–Meckling and the Open Source Definition checked at catalog/abstract/official-definition level. AI-assisted conceptual reconstruction; no empirical comparative study or comprehensive literature review.",
+      "review": "Full inherited Markdown and LaTeX source and metadata inspected. Berle–Means, Coase, Jensen–Meckling and the Open Source Definition checked at catalog/abstract/official-definition level. AI-assisted conceptual reconstruction; no empirical comparative study or comprehensive literature review. Rechecked Coase's original argument and the OSI definition.",
       "related_articles": [
         "ART-0036",
         "ART-0039"
@@ -2878,10 +2878,10 @@
       },
       "rights": "CC0-1.0 declared in inherited metadata; three maps and third-party rights independently unverified.",
       "imported": "2026-12-13",
-      "revision": "0.2.0",
+      "revision": "0.2.1",
       "body": "current/main.md",
       "revision_history": "current/CHANGELOG.md",
-      "review": "Inherited narrative and bibliography inspected; four theoretical perspectives, three historical comparisons and five institutional proposals retained. Conditional border hypothesis and competing arguments distinguished from findings. Audience-specific persuasion playbook not carried into current edition. Three maps source-only; absolute paths and raw diagrams removed. No new external audit or visual inspection. Two related manuscripts textually distinct.",
+      "review": "Inherited narrative and bibliography inspected; four theoretical perspectives, three historical comparisons and five institutional proposals retained. Conditional border hypothesis and competing arguments distinguished from findings. Audience-specific persuasion playbook not carried into current edition. Three maps source-only; absolute paths and raw diagrams removed. No new external audit or visual inspection. Two related manuscripts textually distinct. Rechecked Orwell's terminology and the San Remo allocation chronology.",
       "related_articles": [
         "ART-0075",
         "ART-0073"

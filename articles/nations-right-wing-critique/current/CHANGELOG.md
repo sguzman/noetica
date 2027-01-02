@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.1 — 2027-01-02
+
+- Added bounded checks of Orwell's terminology and the San Remo mandate allocation. Maps remain unverified.
+
 ## 0.2.0 — 2026-12-13
 
 - Preserved inherited Markdown and metadata.

@@ -157,3 +157,14 @@ The proposed alternative is a set of institutional design principles: explicit a
 This is an AI-assisted reconstruction of the inherited essay, not an empirical finding or a validated theory of managerial power. The original Markdown and LaTeX sources are preserved separately. The source TeX title page dates the essay 2023-06-24, while its accompanying Markdown metadata dates the package 2026-02-11; the version chronology remains unresolved. The generated PDF is not imported.
 
 The historical polemic remains available in the immutable source. The current edition narrows its claims, rejects the proposal to abolish personal privacy, and distinguishes recognized agency and coordination theories from the essay's untested hypotheses. No comparative case study, comprehensive literature review or independent peer review has been performed.
+
+## Coordination and licensing source check — 2027-01-02
+
+[Coase's 1937 article](https://pdodds.w3.uvm.edu/research/papers/others/1937/coase1937a.pdf) compares the costs of market exchange with the costs of organizing transactions within a firm. His marginal comparison also allows internal organization to become more costly as a firm expands. This is a theory of organizational boundaries. It does not establish that any particular manager is unaccountable.
+
+[The Open Source Definition](https://opensource.org/osd), criterion 6, rules out restrictions on use in a field of endeavor, including business. License permissions and a project's decision-making rules are distinct. An openly licensed project can still have concentrated maintainership.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0047-C01 | supported | [Coase's article](https://pdodds.w3.uvm.edu/research/papers/others/1937/coase1937a.pdf) compares internal organizing costs with market transaction costs. | Theoretical account | The comparison concerns marginal organization. | Other explanations of firm boundaries may matter. | No firm-level estimates were made. |
+| ART-0047-C02 | supported | [OSI criterion 6](https://opensource.org/osd) disallows field-of-use restrictions. | License definition | The criterion concerns qualifying open-source licenses. | Governance can remain concentrated. | The definition does not measure accountability. |
