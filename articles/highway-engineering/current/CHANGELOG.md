@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Checked the current FHWA edition and clarified applicability to private roads open to public travel, exclusions and the distinction from roadway design guidance.
+
 ## 0.2.1 — 2027-01-01
 
 - Corrected two FHWA source destinations and the EPA appendix title.

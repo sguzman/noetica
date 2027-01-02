@@ -105,7 +105,7 @@ A complete safety review may consider:
 - drainage and surface friction;
 - emergency access and incident response.
 
-The appropriate criteria depend on road classification, design context, jurisdiction and users. The Manual on Uniform Traffic Control Devices governs traffic-control devices on U.S. public roads, while geometric and pavement criteria are set through AASHTO guidance and state or local transportation-agency standards. No dimensions, sight-distance values, cross slopes or barrier specifications are prescribed here.
+The appropriate criteria depend on road classification, design context, jurisdiction and users. The Manual on Uniform Traffic Control Devices (MUTCD) covers traffic-control devices on facilities open to public travel, including certain privately owned roadways. Geometric and pavement design require separate applicable design guidance and agency standards. No dimensions, sight-distance values, cross slopes or barrier specifications are prescribed here.
 
 ## 7. Maintenance and lifecycle planning
 
@@ -180,3 +180,13 @@ AI-assisted check of public document titles and scope. No pavement design or sit
 | ART-0059-C01 | supported | The [FHWA gravel-roads guide](https://www.fhwa.dot.gov/construction/pubs/ots15002.pdf) is the construction and maintenance guide dated August 2015. | Bibliographic correction | The title page identifies the publication. | A separate training presentation is a different source. | This check does not validate a project design. |
 | ART-0059-C02 | supported | The [FHWA record](https://www.fhwa.dot.gov/pavement/pub_details.cfm?id=555) identifies the geotechnical reference manual and its coverage of subgrades and drainage. | Reference scope | The publication record describes the manual. | General guidance cannot establish local soil properties. | No site-specific geotechnical data were reviewed. |
 | ART-0059-C03 | supported | The [EPA-hosted document](https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_appd_0.pdf) is Appendix D on when to pave a gravel road. | Document identity | The link points to the appendix. | The appendix is not the complete manual. | No local paving decision was assessed. |
+
+## Traffic-control scope review — 2027-01-02
+
+The [FHWA current edition](https://mutcd.fhwa.dot.gov/kno_11th_Editionr1.htm) identifies the 11th Edition with Revision 1, effective March 5, 2026. [Part 1](https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/part1r1.pdf) distinguishes the traffic-control standard from roadway design guidance. Section 1B.01 includes some privately owned roads open to public travel and lists exclusions, including parking areas and their driving aisles. Ownership alone does not determine applicability. A specific site requires review of access conditions and applicable state and local requirements.
+
+| Claim | Assessment | Evidence and rationale | Scope | Assumption | Objection | Limitation |
+| --- | --- | --- | --- | --- | --- | --- |
+| ART-0059-C04 | supported | FHWA identifies Revision 1 of the 11th Edition as effective March 5, 2026. | Federal publication date | The current FHWA edition page identifies the version. | State supplements may differ. | No particular state adoption was verified. |
+| ART-0059-C05 | supported | Part 1, section 1B.01, includes qualifying private roads and excludes specified facilities. | Federal manual applicability | Public access conditions matter. | Private ownership alone cannot settle applicability. | No specific site was classified. |
+| ART-0059-C06 | supported | Section 1A.05 distinguishes the MUTCD from a roadway design manual. | Document function | Design guidance depends on the application. | A traffic-control decision can interact with geometric design. | No design was reviewed. |
