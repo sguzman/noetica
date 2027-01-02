@@ -1,5 +1,9 @@
 # Noetica editorial history
 
+## 0.2.2 — 2027-01-02
+
+- Added separate hypothetical wage-bill and difference-in-differences examples with assumptions. Linked the Bracero study’s published record.
+
 ## 0.2.1 — 2027-01-01
 
 - Recorded the scope of the fiscal, mobility and Bracero evidence.

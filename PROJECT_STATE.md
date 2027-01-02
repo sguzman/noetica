@@ -32,6 +32,8 @@ The work-level assessment ledger records seven separate axes for 50 works. The l
 
 C06 has 439 provisional public pair judgments, including reviews of institutional access, cultural interpretation, self-regulation, adversarial verification, calibration, record integrity, inquiry stopping rules and monetary ownership. Source relationships and identities remain unchanged. Earlier formatting work corrected selected mathematical notation and control characters. ART-0050 and ART-0079 retain bounded historical and executive-pay checks. ART-0051 rechecks a BEA table. ART-0056 records IRS guidance and the December 29 DEA procedural order.
 
+ART-0013 distinguishes textual publication and reception from disputed delivery circumstances. ART-0064 adds hypothetical wage-bill and policy-comparison calculations with explicit assumptions.
+
 ## Verification
 
 The workflows for [804bc98](https://github.com/sguzman/noetica/actions/runs/53289023838), [1e7aa95](https://github.com/sguzman/noetica/actions/runs/53289154703), [3857032](https://github.com/sguzman/noetica/actions/runs/53289242307), [a8f24c9](https://github.com/sguzman/noetica/actions/runs/53289308380) and [8bb01a1](https://github.com/sguzman/noetica/actions/runs/53289449194) completed build and deploy successfully.
